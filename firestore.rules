@@ -4,7 +4,7 @@ service cloud.firestore {
 
     // ----- NeurIPS 2026 explorer -----
     // If this Firebase project already has rules for another app, copy the function and the
-    // two "match /neurips2026_..." blocks below into its existing rules. Do not replace them.
+    // three "match /neurips2026_..." blocks below into its existing rules. Do not replace them.
 
     function signedIn() {
       return request.auth != null;
@@ -19,6 +19,16 @@ service cloud.firestore {
         && request.resource.data.name is string && request.resource.data.name.size() <= 40
         && request.resource.data.color is string && request.resource.data.color.size() <= 2
         && request.resource.data.picks is string && request.resource.data.picks.size() <= 40000;
+      allow delete: if signedIn() && request.auth.uid == uid;
+    }
+
+    // One document per person: what they upvoted ("interesting", not "going").
+    // Anyone can read; people can only write their own.
+    match /neurips2026_votes/{uid} {
+      allow read: if true;
+      allow create, update: if signedIn() && request.auth.uid == uid
+        && request.resource.data.keys().hasOnly(['votes', 'updated'])
+        && request.resource.data.votes is string && request.resource.data.votes.size() <= 40000;
       allow delete: if signedIn() && request.auth.uid == uid;
     }
 

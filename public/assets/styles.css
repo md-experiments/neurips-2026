@@ -104,7 +104,7 @@ a{color:inherit}
 .nx-talk[data-has]{border-color:var(--color-fg);font-weight:var(--cds-font-weight-medium)}
 .nx-ev .nx-talk{font-size:.85em}
 .nx-table td:first-child>*{margin:0 4px 4px 0}
-.nx-talkpanel{position:fixed;top:0;right:0;bottom:0;width:min(440px,100vw);box-sizing:border-box;background:var(--color-panel);border-left:1px solid var(--color-border-line);box-shadow:var(--cds-shadow-popover);display:flex;flex-direction:column;gap:var(--cds-gap-md);padding:var(--cds-pad-lg);z-index:50}
+.nx-talkpanel{position:fixed;top:var(--nx-bar);right:0;bottom:0;width:min(440px,100vw);box-sizing:border-box;background:var(--color-panel);border-left:1px solid var(--color-border-line);box-shadow:var(--cds-shadow-popover);display:flex;flex-direction:column;gap:var(--cds-gap-md);padding:var(--cds-pad-lg);z-index:50}
 .nx-talk-head{display:flex;gap:var(--cds-gap-md);align-items:flex-start;justify-content:space-between}
 .nx-talk-head .nx-h{margin:2px 0 4px;overflow-wrap:anywhere}
 .nx-talk-going{display:flex;flex-wrap:wrap;gap:4px;align-items:center}
@@ -115,3 +115,11 @@ a{color:inherit}
 .nx-talk-form textarea{font:inherit;color:var(--color-fg);background:var(--color-bg);border:1px solid var(--color-border-line);border-radius:var(--cds-radius);padding:8px;resize:vertical;box-sizing:border-box;width:100%}
 .nx-talk-actions{display:flex;gap:var(--cds-gap-sm);align-items:center;justify-content:flex-end}
 .nx-toggle[aria-pressed="true"]{background:var(--color-fg);color:var(--color-bg);border-color:var(--color-fg)}
+:root{--nx-bar:48px}
+.nx-topbar{position:sticky;top:0;z-index:60;height:var(--nx-bar);box-sizing:border-box;display:flex;gap:var(--cds-gap-md);align-items:center;background:var(--color-bg);border-bottom:1px solid var(--color-border-line);margin-bottom:var(--cds-gap-md)}
+.nx-topbar-title{font-weight:var(--cds-font-weight-medium)}
+.nx-btn:disabled{opacity:.45;cursor:default}
+.nx-vote{padding:2px 8px;border:1px solid var(--color-border-line);border-radius:999px;background:var(--color-panel);color:var(--color-fg);font:inherit;font-size:var(--cds-font-size-caption);font-variant-numeric:tabular-nums;cursor:pointer;white-space:nowrap}
+.nx-vote[aria-pressed="true"]{background:var(--color-fg);color:var(--color-bg);border-color:var(--color-fg)}
+.nx-ev .nx-vote{font-size:.85em}
+.nx #list,.nx #calendar,.nx #hier{scroll-margin-top:calc(var(--nx-bar) + 8px)}

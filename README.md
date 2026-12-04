@@ -3,13 +3,17 @@
 A single-page explorer for the NeurIPS 2026 Sydney program: 6,388 papers, oral talks, workshops,
 tutorials, Expo sessions and events, with the data stored in this repo.
 
-- **Calendar view** (the opening view): every agenda slot placed by the hour, one day under another, so overlaps are visible.
+- **Calendar view** (the opening view, counting by agenda slot): every agenda slot placed by the hour, one day under another, so overlaps are visible.
+- **Back**: a bar fixed at the top has a Back button. Every filter, view change and opened panel is a step in the browser
+  history, so Back (in the page or the browser's own) returns to the previous view at the same scroll position.
 - **Hierarchy view**: a topic tree (area › subtopic › theme) with counts on every branch.
 - **Industry filter**: each item carries one industry tag; click an industry to filter both views and the list.
 - **Other filters**: day, time of day, type, track, first-author country, text search, and "count by paper or by agenda slot".
 - **Picks**: people sign in with Google (optional; browsing needs no account) and mark what they are going to. Names show on calendar slots, tree branches and list rows.
 - **Paper talk**: every paper, event and agenda slot has a comment thread (the 💬 button) that updates live.
   **See latest chats** shows the 10 threads with the most recent comments, newest first, and filters the page to them.
+- **Upvotes**: the ▲ button on every paper, event and agenda slot is a +1 for "interesting" (separate from "Going").
+  **Most upvoted** shows the 20 with the most upvotes, highest first.
 
 ## Layout
 
@@ -47,7 +51,10 @@ project and are meant to be public. Three things have to be switched on in the F
 3. **Firestore and its rules**: create a Firestore database if the project has none, then add the rules from
    `firestore.rules` and publish them.
    **If the project already has rules for another app, do not replace them.** Copy the `signedIn` function
-   and the two `match /neurips2026_...` blocks into the existing rules.
+   and the three `match /neurips2026_...` blocks into the existing rules.
+
+`firestore.rules` changes when a feature needs new data (upvotes added the `neurips2026_votes` block), so publish it
+again after pulling such a change. Until then the new feature shows "That wasn't saved".
 
 Until these are done the site still works for browsing, but sign-in fails with a message saying what is missing,
 and saving shows "That wasn't saved".
@@ -57,6 +64,7 @@ and saving shows "That wasn't saved".
 | Collection | One document per | Fields |
 |---|---|---|
 | `neurips2026_picks` | person (their Firebase user id) | `name`, `color`, `picks` (comma-separated item ids), `updated` |
+| `neurips2026_votes` | person (their Firebase user id) | `votes` (comma-separated ids of what they upvoted), `updated` |
 | `neurips2026_threads` | comment thread (item id, or `slot-<agenda slot id>`) | `count`, `updated` |
 | `neurips2026_threads/{thread}/comments` | comment | `uid`, `name`, `color`, `text`, `at` |
 
@@ -67,11 +75,11 @@ The `neurips2026_` prefix keeps these apart from anything else in the same Fireb
 With the rules as written:
 
 - Anyone who opens the site can read who is going where and every comment, without signing in.
-- Anyone with a Google account can sign in, add themselves and comment. People can only change their own
-  picks and delete their own comments.
+- Anyone with a Google account can sign in, add themselves, upvote and comment. People can only change their own
+  picks and upvotes and delete their own comments.
 
 To limit reading to signed-in people, change `allow read: if true;` to `allow read: if signedIn();` in the
-three places it appears. To limit the site to one organisation, also require an email domain, for example
+four places it appears. To limit the site to one organisation, also require an email domain, for example
 `request.auth.token.email.matches('.*@example[.]com')`.
 
 ### Running without Firebase

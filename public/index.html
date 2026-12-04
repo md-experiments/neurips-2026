@@ -10,6 +10,10 @@
 </head>
 <body>
 <div id="dash-root">
+<div class="nx-topbar" id="nx-topbar">
+  <button class="nx-btn" type="button" id="nx-back" disabled>← Back</button>
+  <span class="nx-topbar-title">NeurIPS 2026 Sydney</span>
+</div>
 <div class="nx">
   <header id="top">
     <h1 class="nx-title">NeurIPS 2026 Sydney — what's on, by topic</h1>
@@ -75,11 +79,12 @@
     </span>
     <span class="nx-group" role="group" aria-label="What to count">
       <span class="nx-label">Count by</span>
-      <button type="button" class="nx-seg" data-p="unit" data-v="" aria-pressed="true">Paper / talk</button>
-      <button type="button" class="nx-seg" data-p="unit" data-v="agenda" aria-pressed="false">Agenda slot</button>
+      <button type="button" class="nx-seg" data-p="unit" data-v="agenda" aria-pressed="true">Agenda slot</button>
+      <button type="button" class="nx-seg" data-p="unit" data-v="paper" aria-pressed="false">Paper / talk</button>
     </span>
     <label class="nx-check"><input type="checkbox" id="going-only"> Only what someone is going to</label>
     <button type="button" class="nx-btn nx-toggle" id="nx-chats" aria-pressed="false" hidden>💬 See latest chats</button>
+    <button type="button" class="nx-btn nx-toggle" id="nx-top" aria-pressed="false" hidden>▲ Most upvoted</button>
   </div>
   <p class="nx-note" data-draw="unitnote">—</p>
 
@@ -147,7 +152,7 @@
     <p class="nx-sub">Authors, track, spotlight status and country come from the public NeurIPS 2026 paper list (Paper Copilot, from OpenReview). 1,734 calendar papers aren't in that list. They show with no authors or country, under the track "Not in paper list", and are labelled from their title only, so they have a higher chance of being misplaced or unclassified.</p>
     <p class="nx-sub">NeurIPS has no official topic label on most 2026 papers. The first two levels are a keyword taxonomy applied to each title (and abstract where known). The third level is an automatic clustering inside each subtopic, named by its most distinctive terms. Non-research events sit under "Community &amp; Events". "Country" is the country of the first listed affiliation.</p>
     <p class="nx-sub">Industry: each item gets one industry tag from keywords in its title (and abstract where known), such as healthcare, robotics or finance. Most papers are general methods with no single industry, so they are tagged "General AI/ML (no specific industry)". The tag is automatic, so expect some misses.</p>
-    <p class="nx-sub">Picks and comments: browsing needs no account. Sign in with Google to add yourself to papers and events with “+ Going”, and to post in “Paper talk”, the comment thread that every paper, event and agenda slot has (the 💬 button). “See latest chats” shows the 10 threads with the most recent comments, newest first, and hides everything else. Everyone who opens the site sees who is going and what was said. A person is counted in a branch, slot or session if they picked at least one paper or event in it.</p>
+    <p class="nx-sub">Picks and comments: browsing needs no account. Sign in with Google to add yourself to papers and events with “+ Going”, and to post in “Paper talk”, the comment thread that every paper, event and agenda slot has (the 💬 button). “See latest chats” shows the 10 threads with the most recent comments, newest first, and hides everything else. The ▲ button is an upvote: it says a session looks interesting, not that you are going. “Most upvoted” shows the 20 sessions with the most upvotes, highest first. Everyone who opens the site sees who is going and what was said. A person is counted in a branch, slot or session if they picked at least one paper or event in it.</p>
   </details>
 </div>
 
