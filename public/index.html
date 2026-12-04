@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>NeurIPS 2026 Sydney — Topic Explorer</title>
+<meta name="description" content="Every NeurIPS 2026 Sydney paper, talk, workshop and event, by time, topic and industry, with a shared list of who is going to what.">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+<div id="dash-root">
+<div class="nx">
+  <header id="top">
+    <h1 class="nx-title">NeurIPS 2026 Sydney — what's on, by topic</h1>
+    <p class="nx-lede" data-draw="lede">—</p>
+  </header>
+
+  <div class="nx-me" id="me" role="group" aria-label="Your sessions">
+    <span class="nx-label">You</span>
+    <input class="nx-name" type="text" maxlength="40" placeholder="Your name" aria-label="Your name, shown next to sessions you pick">
+    <span class="nx-swatches" data-draw="swatches" aria-label="Your colour"></span>
+    <span class="nx-note" data-draw="mestatus">—</span>
+    <p class="nx-warn" id="unsaved" hidden>That wasn't saved. Check your connection and try again.</p>
+    <p class="nx-warn" id="needname" hidden>Add your name first, so others know who's going.</p>
+    <span class="nx-group" id="nx-local" hidden>
+      <button class="nx-btn" type="button" id="nx-export">Export my picks</button>
+      <label class="nx-btn" for="nx-import">Import picks</label>
+      <input id="nx-import" type="file" accept=".json,application/json" multiple hidden>
+      <button class="nx-btn" type="button" id="nx-clear">Remove imported</button>
+      <span class="nx-note" id="nx-io"></span>
+    </span>
+    <span class="nx-note" id="nx-mode"></span>
+  </div>
+
+  <div class="nx-filters" id="filters" role="group" aria-label="Filters">
+    <input class="nx-search" type="search" placeholder="Search titles &amp; authors…" aria-label="Search titles and authors">
+    <select class="dash-select" data-f="day" aria-label="Day">
+      <option value="">All days</option>
+      <option value="Sun Dec 6">Sun Dec 6 · Expo</option>
+      <option value="Mon Dec 7">Mon Dec 7 · Tutorials &amp; Education</option>
+      <option value="Tue Dec 8">Tue Dec 8</option>
+      <option value="Wed Dec 9">Wed Dec 9</option>
+      <option value="Thu Dec 10">Thu Dec 10</option>
+      <option value="Fri Dec 11">Fri Dec 11 · Workshops</option>
+      <option value="Sat Dec 12">Sat Dec 12 · Workshops</option>
+    </select>
+    <select class="dash-select" data-f="part" aria-label="Time of day">
+      <option value="">Any time</option>
+      <option value="Morning">Morning</option>
+      <option value="Afternoon">Afternoon</option>
+      <option value="Evening">Evening</option>
+      <option value="All day">All day</option>
+    </select>
+    <select class="dash-select" data-f="kind" data-draw="kind" aria-label="Type" data-source="talks"></select>
+    <select class="dash-select" data-f="track" data-draw="track" aria-label="Track" data-source="talks"></select>
+    <select class="dash-select" data-f="country" data-draw="country" aria-label="First affiliation country" data-source="talks"></select>
+    <select class="dash-select" data-f="who" data-draw="who" aria-label="Person going" data-source="picks"></select>
+    <button class="nx-btn" type="button" id="reset">Reset</button>
+  </div>
+
+  <div class="nx-switches" id="switches">
+    <span class="nx-group" role="group" aria-label="View">
+      <span class="nx-label">View</span>
+      <button type="button" class="nx-seg" data-p="view" data-v="calendar" aria-pressed="true">Calendar</button>
+      <button type="button" class="nx-seg" data-p="view" data-v="hierarchy" aria-pressed="false">Hierarchy</button>
+    </span>
+    <span class="nx-group" role="group" aria-label="What to count">
+      <span class="nx-label">Count by</span>
+      <button type="button" class="nx-seg" data-p="unit" data-v="" aria-pressed="true">Paper / talk</button>
+      <button type="button" class="nx-seg" data-p="unit" data-v="agenda" aria-pressed="false">Agenda slot</button>
+    </span>
+    <label class="nx-check"><input type="checkbox" id="going-only"> Only what someone is going to</label>
+  </div>
+  <p class="nx-note" data-draw="unitnote">—</p>
+
+  <section class="nx-kpis" id="kpis" aria-label="Totals for the current selection">
+    <div class="nx-card"><div class="nx-kpi-label">Shown</div><div class="nx-kpi-val dash-skeleton" data-draw="k-items" data-source="kpis" data-field="items" data-row="0">—</div></div>
+    <div class="nx-card"><div class="nx-kpi-label">Papers</div><div class="nx-kpi-val dash-skeleton" data-draw="k-post" data-source="kpis" data-field="papers" data-row="0">—</div></div>
+    <div class="nx-card"><div class="nx-kpi-label">Orals</div><div class="nx-kpi-val dash-skeleton" data-draw="k-orals" data-source="kpis" data-field="orals" data-row="0">—</div></div>
+    <div class="nx-card"><div class="nx-kpi-label">Workshops &amp; tutorials</div><div class="nx-kpi-val dash-skeleton" data-draw="k-ws" data-source="kpis" data-field="wst" data-row="0">—</div></div>
+    <div class="nx-card"><div class="nx-kpi-label">Expo, talks &amp; other</div><div class="nx-kpi-val dash-skeleton" data-draw="k-tut" data-source="kpis" data-field="other" data-row="0">—</div></div>
+    <div class="nx-card"><div class="nx-kpi-label">People going</div><div class="nx-kpi-val dash-skeleton" data-draw="k-ppl" data-source="kpis" data-field="people" data-row="0">—</div></div>
+  </section>
+
+  <section class="nx-card" id="industries">
+    <h2 class="nx-h">Industries</h2>
+    <p class="nx-sub">Each paper and event is tagged with the industry it is about, where there is one. Click an industry to see only that industry everywhere on the page, including the calendar. Click it again to clear.</p>
+    <div class="nx-inds" data-draw="industries" data-source="industries"></div>
+  </section>
+
+  <div class="nx-two" id="hier" hidden>
+    <section class="nx-card" id="topics">
+      <h2 class="nx-h">Topic tree</h2>
+      <p class="nx-sub">Click a branch to drill down: area › subtopic › theme. The pill shows how many people are going to something in that branch.</p>
+      <nav class="nx-crumbs" data-draw="crumbs" aria-label="Topic path"></nav>
+      <div class="nx-here" data-draw="here" data-source="picks"></div>
+      <div class="nx-branches" data-draw="branches" data-source="branches"></div>
+    </section>
+
+    <section class="nx-card" id="when">
+      <h2 class="nx-h">When it happens</h2>
+      <p class="nx-sub">The selected branch by day and time of day (AEDT). Morning is before noon, afternoon noon–5pm, evening after 5pm. Click a bar to filter to it.</p>
+      <div class="nx-chart" data-draw="slots" data-source="slots"></div>
+    </section>
+  </div>
+
+  <section class="nx-card" id="calendar">
+    <h2 class="nx-h">Calendar</h2>
+    <p class="nx-sub">Every agenda slot that matches the filters, one day under another, placed by the hour (AEDT) so you can see what overlaps. Events at the same time sit side by side; scroll sideways on busy days. Names show who is going, with the number of papers they picked inside a session. Mark single events here, and papers in the list below.</p>
+    <div class="nx-cal" data-draw="calendar" data-source="talks picks"></div>
+  </section>
+
+  <section class="nx-card" id="list">
+    <h2 class="nx-h">Sessions in this branch</h2>
+    <p class="nx-sub" data-draw="listnote">—</p>
+    <div class="nx-tablewrap">
+      <table class="nx-table" data-source="talks" data-row-key="id">
+        <thead><tr>
+          <th>Going</th>
+          <th data-field="title">Title</th>
+          <th data-field="kind">Type</th>
+          <th data-field="day">When</th>
+          <th data-field="room">Where</th>
+          <th data-field="l3">Theme</th>
+          <th data-field="industry">Industry</th>
+          <th data-field="country">Country</th>
+        </tr></thead>
+        <tbody data-draw="rows"></tbody>
+      </table>
+    </div>
+    <div class="nx-foot"><button class="nx-btn" type="button" id="more">Show 100 more</button></div>
+  </section>
+
+  <details id="notes" class="nx-card">
+    <summary>How the topic tree, schedule and picks work</summary>
+    <p class="nx-sub" style="margin-top:var(--cds-gap-sm)">Everything comes from the official NeurIPS 2026 Sydney calendar on neurips.cc (saved 30 Nov 2026; this site does not update itself): the 6,075 papers in Sydney poster sessions 1–6, the 92 oral talks in oral sessions 1A–3F, workshops, tutorials, Expo talks, demos and workshops, invited talks, competitions, Creative AI, the Education Track, MLRC, affinity events and socials. Breaks and registration desks are left out. Each paper is counted once. An oral paper is shown at its talk slot (3:30–5pm), and its poster session is noted under it. Duplicate calendar entries are counted once: one workshop listed twice, and Education Track pieces that appear both as a talk and as a poster.</p>
+    <p class="nx-sub">Authors, track, spotlight status and country come from the public NeurIPS 2026 paper list (Paper Copilot, from OpenReview). 1,734 calendar papers aren't in that list. They show with no authors or country, under the track "Not in paper list", and are labelled from their title only, so they have a higher chance of being misplaced or unclassified.</p>
+    <p class="nx-sub">NeurIPS has no official topic label on most 2026 papers. The first two levels are a keyword taxonomy applied to each title (and abstract where known). The third level is an automatic clustering inside each subtopic, named by its most distinctive terms. Non-research events sit under "Community &amp; Events". "Country" is the country of the first listed affiliation.</p>
+    <p class="nx-sub">Industry: each item gets one industry tag from keywords in its title (and abstract where known), such as healthcare, robotics or finance. Most papers are general methods with no single industry, so they are tagged "General AI/ML (no specific industry)". The tag is automatic, so expect some misses.</p>
+    <p class="nx-sub">Picks: add your name and colour, then mark papers and events with “+ Going”. When this site has a picks store connected, everyone who opens it sees everyone's picks. Without one, picks stay in your browser, and “Export my picks” / “Import picks” let a team swap them as files. A person is counted in a branch, slot or session if they picked at least one paper or event in it.</p>
+  </details>
+</div>
+</div>
+<script src="assets/d3.min.js"></script>
+<script src="assets/runtime.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>

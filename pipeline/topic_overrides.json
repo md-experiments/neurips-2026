@@ -1,0 +1,114 @@
+{
+ "Physical Understanding for Decision-Making: Bridging Foundation Models and Reliable Agents": [
+  "Robotics & Embodied AI",
+  "World models"
+ ],
+ "The Third Workshop on Agents in the Wild: Safety, Security, and Beyond": [
+  "Trust, Safety & Society",
+  "Safety, jailbreaks & red-teaming"
+ ],
+ "NeurIPS 2026 Workshop on Dynamic Alignment in Human-AI Coupled Systems": [
+  "LLMs & Foundation Models",
+  "Post-training, RLHF & alignment"
+ ],
+ "Diffusion Language Models: Foundations, Efficiency, and Reasoning": [
+  "Generative Models",
+  "Discrete & diffusion language models"
+ ],
+ "AI for Stochastic Dynamics: From Theoretical Foundations to Scientific Applications": [
+  "AI for Science & Health",
+  "Physics, PDEs & climate"
+ ],
+ "Foundation Models for Temporal Systems: From Forecasting to World Modeling": [
+  "Representation & Structured Data",
+  "Time series & sequential data"
+ ],
+ "Workshop for Autonomous Machine Learning Research": [
+  "AI for Science & Health",
+  "Math & scientific discovery"
+ ],
+ "Agentic AI for Biological Discovery: Toward Closed-Loop Life-Science Intelligence": [
+  "AI for Science & Health",
+  "Biology & drug discovery"
+ ],
+ "Managing Agents that Manage Agents: Workshop on Responsible Use of Meta-Agents that Build, Optimize, and Supervise Other Agents": [
+  "LLMs & Foundation Models",
+  "Agents & tool use"
+ ],
+ "OPT 2026: Optimization for Machine Learning": [
+  "Theory & Optimization",
+  "Optimization algorithms"
+ ],
+ "Self-Evolving Diversity-Driven Search for Robust AI Systems": [
+  "Theory & Optimization",
+  "Optimization algorithms"
+ ],
+ "AI Foundations for Power Grids: From Models to Deployment at Scale": [
+  "AI for Science & Health",
+  "Physics, PDEs & climate"
+ ],
+ "On-Device Intelligence: Foundation Models under Real-World Constraints": [
+  "LLMs & Foundation Models",
+  "Efficient inference & compression"
+ ],
+ "Interpreting Agent Behavior (IAB): Human-Centered Interpretation for Understanding Agents, Humans, and Interaction": [
+  "Trust, Safety & Society",
+  "Interpretability & explainability"
+ ],
+ "Real-Time Conversational Agents: Toward Natural Multimodal Interaction": [
+  "Vision & Multimodal",
+  "Speech, audio & music"
+ ],
+ "ML for Systems": [
+  "LLMs & Foundation Models",
+  "Efficient inference & compression"
+ ],
+ "Who Verifies the Agents? Toward Reliable Agent Development": [
+  "LLMs & Foundation Models",
+  "Agents & tool use"
+ ],
+ "PTA: From Pretrained Representations to Acting Agents -- Bridging Pretraining, Planning, and Test-Time Decision Making": [
+  "Reinforcement Learning & Decisions",
+  "Deep & online RL"
+ ],
+ "Can We Trust AI Evaluation? Robustness, Causality, and Risk in Modern AI Assessment": [
+  "Data, Benchmarks & Evaluation",
+  "Benchmarks & evaluation"
+ ],
+ "Workshop on the Linguistic Principles for Foundation Models": [
+  "LLMs & Foundation Models",
+  "Pretraining, architectures & scaling"
+ ],
+ "Responsible Communication of Machine Learning Research in Biomedicine": [
+  "AI for Science & Health",
+  "Healthcare & medicine"
+ ],
+ "Multi-Objective Optimization for Modern Machine Learning: Foundations, Recent Advances, and Emerging Applications": [
+  "Theory & Optimization",
+  "Optimization algorithms"
+ ],
+ "Uncertainty Quantification: From Detecting LLM Hallucinations to Strengthening Reasoning and AI Agents": [
+  "Trust, Safety & Society",
+  "Uncertainty & calibration"
+ ],
+ "The Principles of Diffusion Models: Toward Fast and Scalable Diffusion LLMs": [
+  "Generative Models",
+  "Diffusion & flow matching"
+ ],
+ "Formal Guarantees for Frontier AI Systems": [
+  "Trust, Safety & Society",
+  "Safety, jailbreaks & red-teaming"
+ ],
+ "From Heuristics to Guarantees: Bandit and RL Blueprint for Reliable Agentic-AI": [
+  "Reinforcement Learning & Decisions",
+  "Bandits & online learning"
+ ],
+ "Neuro-Symbolic Learning in the Era of Large Language Models": [
+  "LLMs & Foundation Models",
+  "Reasoning & test-time scaling"
+ ],
+ "Collaborative, Open, and Decentralized Training of Foundation Models": [
+  "Theory & Optimization",
+  "Distributed & federated training"
+ ]
+}
