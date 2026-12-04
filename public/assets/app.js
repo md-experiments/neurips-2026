@@ -128,30 +128,41 @@ dash.calc('slots', {
 });
 
 // ===== Who I am, and saving my picks =====
-window.ME = {uid: null, ready: false};
-(async () => {
-  try {
-    const [db, user] = await Promise.all([NXRT.use('db'), NXRT.use('user')]);
-    if (!db || !user) return;
-    ME.db = db; ME.uid = await user.id(); ME.ready = true;
-    try {
-      const ps = await user.profiles([ME.uid]);
-      ME.profileName = (ps && ps[ME.uid] && ps[ME.uid].name) || '';
-    } catch (e) { ME.profileName = ''; }
-    ['swatches', 'mestatus', 'rows', 'calendar'].forEach((n) => dash.draw(n));
-    window.NX_SYNC && NX_SYNC();
-  } catch (e) { /* picking stays off */ }
-})();
+// ME.ready is true when picks can be saved for someone: signed in (Firebase) or always (local mode).
+window.ME = {uid: null, ready: false, profileName: ''};
+window.NX_SHOW = (id, on) => document.querySelectorAll('#' + id).forEach((p) => { p.hidden = !on; });
 window.NX_MYROW = () => {
   const d = dash.data('picks');
   return (d.status === 'ok' ? d.data : []).find((r) => r.id === ME.uid) || null;
 };
-window.NX_SAVE = async (change) => {
-  const show = (id, on) => document.querySelectorAll('#' + id).forEach((p) => { p.hidden = !on; });
-  if (!ME.ready) { show('unsaved', true); return; }
+// Opens the Google sign-in window. Must run straight from a click. Returns true when signed in.
+window.NX_SIGNIN = async () => {
+  const say = (t) => document.querySelectorAll('#signin-failed').forEach((p) => { p.textContent = t; p.hidden = !t; });
+  try { await NXRT.signIn(); say(''); return true; } catch (e) {
+    const code = (e && e.code) || '';
+    say(code === 'auth/unauthorized-domain' ? "Sign-in is not set up for this address yet: add this site's domain to the Firebase project's authorised domains."
+      : code === 'auth/operation-not-allowed' ? 'Sign-in is not set up yet: enable Google as a sign-in provider in the Firebase project.'
+      : code === 'auth/popup-closed-by-user' || code === 'auth/cancelled-popup-request' ? ''
+      : code === 'auth/popup-blocked' ? 'Your browser blocked the sign-in window. Allow pop-ups for this site and try again.'
+      : code === 'auth/network-request-failed' || code === 'auth/internal-error' ? "Couldn't reach Google to sign in. Check your connection and try again."
+      : "Sign-in didn't work. Please try again.");
+    return false;
+  }
+};
+// The name shown next to my picks and comments.
+window.NX_MYNAME = () => {
   const mine = NX_MYROW();
   const input = document.querySelector('.nx-name');
-  const name = ((input && input.value) || (mine && mine.name) || '').trim();
+  return ((input && input.value) || (mine && mine.name) || ME.profileName || '').trim();
+};
+window.NX_SAVE = async (change) => {
+  if (!ME.ready) {
+    if (NXRT.mode() !== 'firebase') { NX_SHOW('unsaved', true); return; }
+    if (!(await NX_SIGNIN())) return;
+  }
+  const mine = NX_MYROW();
+  const input = document.querySelector('.nx-name');
+  const name = NX_MYNAME();
   const picks = new Set(String((mine && mine.picks) || '').split(',').filter(Boolean));
   let color = mine ? mine.color : null;
   if (color === null || color === undefined || color === '') {
@@ -160,17 +171,15 @@ window.NX_SAVE = async (change) => {
     if (color === '-1') color = String(Math.floor(Math.random() * dash.colors.length));
   }
   if (change.toggle) {
-    if (!name) { show('needname', true); input && input.focus(); return; }
+    if (!name) { NX_SHOW('needname', true); input && input.focus(); return; }
     picks.has(change.toggle) ? picks.delete(change.toggle) : picks.add(change.toggle);
   }
   if (change.color !== undefined) color = String(change.color);
   if (!name && !picks.size) return;
-  show('needname', false);
+  NX_SHOW('needname', false);
   let ok = true;
-  try {
-    await ME.db.doc('data/team/picks/' + ME.uid).set({name, color, picks: Array.from(picks).join(','), updated: new Date().toISOString()});
-  } catch (e) { ok = false; }
-  show('unsaved', !ok);
+  try { await NXRT.savePicks({name, color, picks: Array.from(picks).join(',')}); } catch (e) { ok = false; }
+  NX_SHOW('unsaved', !ok);
 };
 
 // ===== Controls: listeners only; values follow the filters =====
@@ -231,11 +240,28 @@ const goBtn = (id) => {
   const on = !!mine && String(mine.picks || '').split(',').includes(id);
   b.setAttribute('aria-pressed', String(on));
   b.textContent = on ? '✓ Going' : '+ Going';
-  b.disabled = !(window.ME && ME.ready);
-  b.title = b.disabled ? 'Picking needs you to be signed in' : '';
+  // signed out on a shared site: the button still works, and asks you to sign in first
+  b.disabled = !(ME.ready || NXRT.mode() === 'firebase');
+  b.title = b.disabled ? 'Adding yourself is not available right now' : (ME.ready ? '' : 'Sign in to add yourself');
   b.onclick = () => NX_SAVE({toggle: id});
   return b;
 };
+// Opens the comment thread for a paper, event or agenda slot. Shown only when comments are available.
+const talkBtn = (thread) => {
+  const b = document.createElement('button');
+  b.type = 'button'; b.className = 'nx-talk';
+  const n = NXRT.talkCount(thread.id);
+  b.textContent = n ? '💬 ' + NX.fmt(n) : '💬';
+  b.setAttribute('aria-label', 'Paper talk: ' + (n ? n + (n === 1 ? ' comment' : ' comments') : 'no comments yet'));
+  b.title = 'Paper talk: comments and notes';
+  if (n) b.dataset.has = '';
+  b.hidden = NXRT.mode() !== 'firebase';
+  b.onclick = () => NX_TALK.open(thread);
+  return b;
+};
+const slotThread = (box, title, f, n) => ({id: 'slot-' + String(box).replace(/[^\w.-]+/g, '_'), title,
+  sub: [f.day, f.time, f.room, n ? NX.fmt(n) + ' inside' : ''].filter(Boolean).join(' · '), url: '', items: null, box});
+const itemThread = (r) => ({id: r.id, title: r.title, sub: [r.kind, r.day, r.time, r.room].filter(Boolean).join(' · '), url: r.url, items: [r.id]});
 
 dash.draw('swatches', (el) => {
   const mine = window.ME && ME.uid ? NX_MYROW() : null;
@@ -244,14 +270,14 @@ dash.draw('swatches', (el) => {
     b.type = 'button'; b.className = 'nx-sw'; b.style.background = c;
     b.setAttribute('aria-label', 'Colour ' + (i + 1));
     b.setAttribute('aria-pressed', String(!!mine && String(mine.color) === String(i)));
-    b.disabled = !(window.ME && ME.ready);
+    b.disabled = !ME.ready;
     b.onclick = () => NX_SAVE({color: i});
     return b;
   }));
 });
 
 dash.draw('mestatus', (el) => {
-  if (!(window.ME && ME.ready)) { el.textContent = 'Sign in to pick sessions.'; return; }
+  if (!ME.ready) { el.textContent = ''; return; }
   const mine = NX_MYROW();
   const n = mine ? String(mine.picks || '').split(',').filter(Boolean).length : 0;
   el.textContent = n ? 'You have picked ' + NX.fmt(n) + (n === 1 ? ' item.' : ' items.') + ' Filter by your name to see them.' : 'Pick papers and events with “+ Going”.';
@@ -527,6 +553,7 @@ dash.draw('calendar', (el) => {
       }
       const foot = document.createElement('div'); foot.className = 'nx-slot-foot';
       ppl.forEach((w) => foot.append(NX.chip(w, !single && w.n > 0 ? w.n : '')));
+      foot.append(talkBtn(single ? itemThread(f) : slotThread(box, f.boxtitle, f, all.length)));
       if (single) foot.append(goBtn(f.id));
       else {
         const b = document.createElement('button'); b.type = 'button'; b.className = 'nx-link'; b.textContent = 'Pick inside';
@@ -608,6 +635,7 @@ dash.draw('rows', (tb) => {
     const inner = r._group ? groups.get(r.box) : [r];
     NX.people(inner, gm).forEach((w) => g.append(NX.chip(w, r._group && w.n ? w.n : '')));
     if (!r._group) g.append(goBtn(r.id));
+    g.append(talkBtn(r._group ? slotThread(r.box, r.title, r, inner.length) : itemThread(r)));
     const c1 = td(); c1.className = 'nx-t';
     if (/^https?:\/\//.test(r.url || '')) {
       const a = document.createElement('a'); a.href = r.url; a.target = '_blank'; a.rel = 'noopener'; a.textContent = r.title; c1.append(a);
@@ -628,14 +656,89 @@ dash.draw('rows', (tb) => {
   document.querySelectorAll('#more').forEach((b) => { b.hidden = m.length <= lim; });
 });
 
-// ===== Picks mode: shared through the site, or kept in this browser =====
-NXRT.ready.then(() => {
-  const shared = NXRT.mode() === 'shared';
-  document.querySelectorAll('#nx-local').forEach((e) => { e.hidden = shared; });
-  document.querySelectorAll('#nx-mode').forEach((e) => {
-    e.textContent = shared ? 'Picks are shared with everyone who opens this site.' : 'Picks are saved in this browser only.';
-  });
-});
+// ===== Paper talk: a comment thread per paper, event or agenda slot =====
+window.NX_TALK = (function () {
+  let cur = null, stop = null;
+  const $ = (id) => document.getElementById(id);
+  const when = (ms) => new Date(ms).toLocaleString([], {month: 'short', day: 'numeric', hour: '2-digit', minute: '2-digit'});
+  const note = (text) => { const p = document.createElement('p'); p.className = 'nx-note'; p.textContent = text; return p; };
+  const say = (t) => { $('nx-talk-err').textContent = t; $('nx-talk-err').hidden = !t; };
+
+  const render = (comments, err) => {
+    const list = $('nx-talk-list');
+    list.replaceChildren();
+    if (err || !comments) { list.append(note('Comments could not be loaded.')); return; }
+    if (!comments.length) { list.append(note('No comments yet. Add the first note.')); return; }
+    comments.forEach((c) => {
+      const row = document.createElement('div'); row.className = 'nx-comment';
+      const head = document.createElement('div'); head.className = 'nx-comment-head';
+      const t = document.createElement('span'); t.className = 'nx-note'; t.textContent = when(c.at);
+      head.append(NX.chip({name: c.name || 'Someone', color: c.color}), t);
+      if (ME.uid && c.uid === ME.uid) {
+        const del = document.createElement('button'); del.type = 'button'; del.className = 'nx-link'; del.textContent = 'Delete';
+        del.onclick = () => { NXRT.deleteComment(cur.id, c.id).catch(() => say("That wasn't deleted. Please try again.")); };
+        head.append(del);
+      }
+      const body = document.createElement('div'); body.className = 'nx-comment-text'; body.textContent = c.text;
+      row.append(head, body);
+      list.append(row);
+    });
+    list.scrollTop = list.scrollHeight;
+  };
+  const going = () => {
+    const el = $('nx-talk-going');
+    el.replaceChildren();
+    if (!cur) return;
+    const t = dash.data('talks'), pk = dash.data('picks');
+    if (t.status !== 'ok') return;
+    const gm = NX.goingMap(pk.data);
+    const rows = cur.items ? t.data.filter((r) => cur.items.includes(r.id)) : t.data.filter((r) => r.box === cur.box);
+    const ppl = NX.people(rows, gm);
+    if (!ppl.length) return;
+    const l = document.createElement('span'); l.className = 'nx-label'; l.textContent = 'Going:';
+    el.append(l, ...ppl.map((w) => NX.chip(w, !cur.items && w.n > 1 ? w.n : '')));
+  };
+  const userChanged = () => {
+    document.querySelectorAll('#nx-talk-send').forEach((b) => { b.textContent = ME.ready ? 'Post' : 'Sign in to post'; });
+  };
+  const close = () => {
+    if (stop) { try { stop(); } catch (e) {} }
+    stop = null; cur = null;
+    $('nx-talk').hidden = true;
+  };
+  const open = (thread) => {
+    close();
+    cur = thread;
+    $('nx-talk-title').textContent = thread.title;
+    $('nx-talk-sub').textContent = thread.sub || '';
+    const link = $('nx-talk-link');
+    link.hidden = !/^https?:\/\//.test(thread.url || '');
+    if (!link.hidden) link.href = thread.url;
+    say(''); userChanged(); going();
+    $('nx-talk-list').replaceChildren(note('Loading…'));
+    $('nx-talk').hidden = false;
+    try { stop = NXRT.watchComments(thread.id, render); } catch (e) { render(null, e); }
+  };
+  document.querySelectorAll('#nx-talk-close').forEach((b) => b.addEventListener('click', close));
+  document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && cur) close(); });
+  document.querySelectorAll('#nx-talk-form').forEach((f) => f.addEventListener('submit', async (e) => {
+    e.preventDefault();
+    if (!cur) return;
+    const box = $('nx-talk-text');
+    const text = box.value.trim();
+    if (!ME.ready && !(await NX_SIGNIN())) { say('Sign in to post.'); return; }
+    if (!text) { box.focus(); return; }
+    const mine = NX_MYROW();
+    say('');
+    box.value = ''; // the comment shows at once; put the text back if saving fails
+    try { await NXRT.addComment(cur.id, {name: NX_MYNAME() || 'Someone', color: mine ? mine.color : '', text}); }
+    catch (err) { if (!box.value) box.value = text; say("That wasn't posted. Please try again."); }
+  }));
+  dash.onData(going);
+  return {open, close, userChanged};
+})();
+
+// ===== Local mode only: swap picks as files =====
 document.querySelectorAll('#nx-export').forEach((b) => b.addEventListener('click', () => {
   const ok = NXRT.exportPicks();
   document.querySelectorAll('#nx-io').forEach((e) => { e.textContent = ok ? 'Saved a file with your picks.' : 'Pick something first.'; });
@@ -649,3 +752,28 @@ document.querySelectorAll('#nx-clear').forEach((b) => b.addEventListener('click'
   NXRT.removeImported();
   document.querySelectorAll('#nx-io').forEach((e) => { e.textContent = 'Removed imported picks.'; });
 }));
+
+// ===== Account: optional sign-in, and what each mode offers =====
+NXRT.onUser((u) => {
+  const mode = NXRT.mode();
+  ME.uid = u ? u.uid : null; ME.ready = !!u; ME.profileName = u ? (u.name || '') : '';
+  document.querySelectorAll('.nx-name').forEach((i) => { i.value = ''; delete i.dataset.touched; });
+  NX_SHOW('nx-account', mode === 'firebase');
+  NX_SHOW('nx-signin', mode === 'firebase' && !u);
+  NX_SHOW('nx-signout', mode === 'firebase' && !!u);
+  NX_SHOW('nx-mine', !!u);
+  NX_SHOW('nx-local', mode === 'local');
+  NX_SHOW('needname', false); NX_SHOW('unsaved', false);
+  document.querySelectorAll('#nx-who').forEach((e) => {
+    e.textContent = u ? 'Signed in as ' + (u.email || u.name || 'you') + '.' : 'Sign in to add yourself to sessions and to comment. Browsing needs no account.';
+  });
+  document.querySelectorAll('#nx-mode').forEach((e) => {
+    e.textContent = mode === 'firebase' ? '' : mode === 'local' ? 'Picks are saved in this browser only.'
+      : "Couldn't reach the sign-in service, so adding yourself and comments are off. Reload to try again.";
+  });
+  ['swatches', 'mestatus', 'rows', 'calendar'].forEach((n) => dash.draw(n));
+  window.NX_SYNC && NX_SYNC();
+  NX_TALK.userChanged();
+});
+document.querySelectorAll('#nx-signin').forEach((b) => b.addEventListener('click', () => { NX_SIGNIN(); }));
+document.querySelectorAll('#nx-signout').forEach((b) => b.addEventListener('click', () => { NXRT.signOut().catch(() => {}); }));

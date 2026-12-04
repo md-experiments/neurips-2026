@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>NeurIPS 2026 Sydney — Topic Explorer</title>
-<meta name="description" content="Every NeurIPS 2026 Sydney paper, talk, workshop and event, by time, topic and industry, with a shared list of who is going to what.">
+<meta name="description" content="Every NeurIPS 2026 Sydney paper, talk, workshop and event, by time, topic and industry, with a shared list of who is going to what and a comment thread on every item.">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="assets/styles.css">
 </head>
@@ -18,10 +18,18 @@
 
   <div class="nx-me" id="me" role="group" aria-label="Your sessions">
     <span class="nx-label">You</span>
-    <input class="nx-name" type="text" maxlength="40" placeholder="Your name" aria-label="Your name, shown next to sessions you pick">
-    <span class="nx-swatches" data-draw="swatches" aria-label="Your colour"></span>
-    <span class="nx-note" data-draw="mestatus">—</span>
-    <p class="nx-warn" id="unsaved" hidden>That wasn't saved. Check your connection and try again.</p>
+    <span class="nx-group" id="nx-account" hidden>
+      <button class="nx-btn" type="button" id="nx-signin" hidden>Sign in with Google</button>
+      <span class="nx-note" id="nx-who"></span>
+      <button class="nx-btn" type="button" id="nx-signout" hidden>Sign out</button>
+    </span>
+    <span class="nx-group" id="nx-mine" hidden>
+      <input class="nx-name" type="text" maxlength="40" placeholder="Your name" aria-label="Your name, shown next to sessions you pick and comments you post">
+      <span class="nx-swatches" data-draw="swatches" aria-label="Your colour"></span>
+    </span>
+    <span class="nx-note" data-draw="mestatus"></span>
+    <p class="nx-warn" id="signin-failed" hidden></p>
+    <p class="nx-warn" id="unsaved" hidden>That wasn't saved. Please try again.</p>
     <p class="nx-warn" id="needname" hidden>Add your name first, so others know who's going.</p>
     <span class="nx-group" id="nx-local" hidden>
       <button class="nx-btn" type="button" id="nx-export">Export my picks</button>
@@ -138,11 +146,33 @@
     <p class="nx-sub">Authors, track, spotlight status and country come from the public NeurIPS 2026 paper list (Paper Copilot, from OpenReview). 1,734 calendar papers aren't in that list. They show with no authors or country, under the track "Not in paper list", and are labelled from their title only, so they have a higher chance of being misplaced or unclassified.</p>
     <p class="nx-sub">NeurIPS has no official topic label on most 2026 papers. The first two levels are a keyword taxonomy applied to each title (and abstract where known). The third level is an automatic clustering inside each subtopic, named by its most distinctive terms. Non-research events sit under "Community &amp; Events". "Country" is the country of the first listed affiliation.</p>
     <p class="nx-sub">Industry: each item gets one industry tag from keywords in its title (and abstract where known), such as healthcare, robotics or finance. Most papers are general methods with no single industry, so they are tagged "General AI/ML (no specific industry)". The tag is automatic, so expect some misses.</p>
-    <p class="nx-sub">Picks: add your name and colour, then mark papers and events with “+ Going”. When this site has a picks store connected, everyone who opens it sees everyone's picks. Without one, picks stay in your browser, and “Export my picks” / “Import picks” let a team swap them as files. A person is counted in a branch, slot or session if they picked at least one paper or event in it.</p>
+    <p class="nx-sub">Picks and comments: browsing needs no account. Sign in with Google to add yourself to papers and events with “+ Going”, and to post in “Paper talk”, the comment thread that every paper, event and agenda slot has (the 💬 button). Everyone who opens the site sees who is going and what was said. A person is counted in a branch, slot or session if they picked at least one paper or event in it.</p>
   </details>
 </div>
+
+  <aside class="nx-talkpanel" id="nx-talk" aria-label="Paper talk" hidden>
+    <div class="nx-talk-head">
+      <div>
+        <div class="nx-label">Paper talk</div>
+        <h2 class="nx-h" id="nx-talk-title"></h2>
+        <div class="nx-note" id="nx-talk-sub"></div>
+        <a class="nx-note" id="nx-talk-link" target="_blank" rel="noopener" hidden>Open on neurips.cc</a>
+      </div>
+      <button class="nx-btn" type="button" id="nx-talk-close">Close</button>
+    </div>
+    <div class="nx-talk-going" id="nx-talk-going"></div>
+    <div class="nx-talk-list" id="nx-talk-list" aria-live="polite"></div>
+    <form class="nx-talk-form" id="nx-talk-form">
+      <textarea id="nx-talk-text" maxlength="2000" rows="3" placeholder="Add a comment or a note…" aria-label="Your comment"></textarea>
+      <div class="nx-talk-actions">
+        <span class="nx-warn" id="nx-talk-err" hidden></span>
+        <button class="nx-btn" type="submit" id="nx-talk-send">Post</button>
+      </div>
+    </form>
+  </aside>
 </div>
 <script src="assets/d3.min.js"></script>
+<script src="assets/firebase-config.js"></script>
 <script src="assets/runtime.js"></script>
 <script src="assets/app.js"></script>
 </body>

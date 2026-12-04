@@ -1,0 +1,49 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    // ----- NeurIPS 2026 explorer -----
+    // If this Firebase project already has rules for another app, copy the function and the
+    // two "match /neurips2026_..." blocks below into its existing rules. Do not replace them.
+
+    function signedIn() {
+      return request.auth != null;
+    }
+
+    // One document per person: their display name, colour and what they are going to.
+    // Anyone can read; people can only write their own.
+    match /neurips2026_picks/{uid} {
+      allow read: if true;
+      allow create, update: if signedIn() && request.auth.uid == uid
+        && request.resource.data.keys().hasOnly(['name', 'color', 'picks', 'updated'])
+        && request.resource.data.name is string && request.resource.data.name.size() <= 40
+        && request.resource.data.color is string && request.resource.data.color.size() <= 2
+        && request.resource.data.picks is string && request.resource.data.picks.size() <= 40000;
+      allow delete: if signedIn() && request.auth.uid == uid;
+    }
+
+    // One document per comment thread ("Paper talk"), holding the number of comments.
+    match /neurips2026_threads/{threadId} {
+      allow read: if true;
+      allow create: if signedIn()
+        && request.resource.data.keys().hasOnly(['count', 'updated'])
+        && request.resource.data.count == 1;
+      allow update: if signedIn()
+        && request.resource.data.keys().hasOnly(['count', 'updated'])
+        && (request.resource.data.count == resource.data.count + 1
+            || request.resource.data.count == resource.data.count - 1);
+
+      // The comments themselves. Anyone can read; signed-in people can add; only the author can delete.
+      match /comments/{commentId} {
+        allow read: if true;
+        allow create: if signedIn()
+          && request.resource.data.uid == request.auth.uid
+          && request.resource.data.keys().hasOnly(['uid', 'name', 'color', 'text', 'at'])
+          && request.resource.data.name is string && request.resource.data.name.size() <= 40
+          && request.resource.data.text is string
+          && request.resource.data.text.size() > 0 && request.resource.data.text.size() <= 2000;
+        allow delete: if signedIn() && resource.data.uid == request.auth.uid;
+      }
+    }
+  }
+}
