@@ -28,9 +28,28 @@ window.NX = {
     }));
     return Array.from(out.values()).sort((a, b) => b.n - a.n || a.name.localeCompare(b.name));
   },
+  when(ms) { return new Date(ms).toLocaleString([], {month: 'short', day: 'numeric', hour: '2-digit', minute: '2-digit'}); },
+  // id of the comment thread that belongs to an agenda slot (papers and events use their own id)
+  slotId(box) { return 'slot-' + String(box).replace(/[^\w.-]+/g, '_'); },
+  // the 10 Paper talk threads with the most recent comment, newest first
+  latestChats() { return NXRT.latestThreads(10); },
+  // "Latest chats" mode: one entry per recent thread, newest first, after every other filter.
+  // A thread on a paper or event gives {item}; a thread on an agenda slot gives {slot: the items inside}.
+  chatRows(talks, p, gm) {
+    const base = NX.match(talks, p, gm, ['chats']);
+    const byId = new Map(base.map((r) => [r.id, r]));
+    const bySlot = d3.group(base, (r) => NX.slotId(r.box));
+    const out = [];
+    NX.latestChats().forEach((t) => {
+      if (byId.has(t.id)) out.push({thread: t, item: byId.get(t.id)});
+      else if (bySlot.has(t.id)) out.push({thread: t, slot: bySlot.get(t.id)});
+    });
+    return out;
+  },
   // rows matching every filter except the ones named in skip
   match(rows, p, gm, skip) {
     skip = skip || [];
+    const chat = p.chats && !skip.includes('chats') ? new Set(NX.latestChats().map((t) => t.id)) : null;
     const q = (p.q || '').trim().toLowerCase();
     const path = NX.pathOf(p);
     return rows.filter((r) =>
@@ -42,6 +61,7 @@ window.NX = {
       (skip.includes('industry') || !p.industry || r.industry === p.industry) &&
       (skip.includes('path') || ((!path[0] || r.l1 === path[0]) && (!path[1] || r.l2 === path[1]) && (!path[2] || r.l3 === path[2]))) &&
       (!p.going || gm.has(r.id)) &&
+      (!chat || chat.has(r.id)) &&
       (!p.who || (gm.get(r.id) || []).some((w) => w.uid === p.who)) &&
       (!q || (r.title || '').toLowerCase().includes(q) || (r.authors || '').toLowerCase().includes(q)));
   },
@@ -63,7 +83,7 @@ dash.calc('kpis', {
     const p = dash.params(), gm = NX.goingMap(picks);
     const m = NX.match(talks, p, gm);
     const c = (...k) => NX.count(m.filter((r) => k.includes(r.kind)), p);
-    return [{items: NX.count(m, p), papers: c('Poster', 'Spotlight', 'Oral'), orals: c('Oral'), wst: c('Workshop', 'Tutorial'),
+    return [{items: p.chats ? NX.chatRows(talks, p, gm).length : NX.count(m, p), papers: c('Poster', 'Spotlight', 'Oral'), orals: c('Oral'), wst: c('Workshop', 'Tutorial'),
       other: NX.count(m.filter((r) => !['Poster', 'Spotlight', 'Oral', 'Workshop', 'Tutorial'].includes(r.kind)), p),
       people: NX.people(m, gm).length}];
   },
@@ -197,6 +217,8 @@ window.NX_SAVE = async (change) => {
       b.setAttribute('aria-pressed', String((b.dataset.v || '') === cur[b.dataset.p]));
     });
     document.querySelectorAll('#going-only').forEach((c) => { c.checked = !!p.going; });
+    document.querySelectorAll('#nx-chats').forEach((b) => { b.setAttribute('aria-pressed', String(!!p.chats)); b.hidden = NXRT.mode() !== 'firebase'; });
+    document.querySelectorAll('#list-title').forEach((e) => { e.textContent = p.chats ? 'Latest chats' : 'Sessions in this branch'; });
     const cal = cur.view === 'calendar';
     document.querySelectorAll('#hier').forEach((e) => { e.hidden = cal; });
     document.querySelectorAll('#calendar').forEach((e) => { e.hidden = !cal; });
@@ -212,6 +234,13 @@ window.NX_SAVE = async (change) => {
   });
   document.querySelectorAll('.nx-seg').forEach((b) => b.addEventListener('click', () => {
     window.NX_LIMIT = 100; dash.setParams({[b.dataset.p]: b.dataset.v || null});
+  }));
+  document.querySelectorAll('#nx-chats').forEach((b) => b.addEventListener('click', () => {
+    const on = !dash.params().chats;
+    window.NX_LIMIT = 100;
+    dash.setParams({chats: on ? '1' : null});
+    // the sorted list of chats is below the calendar, so bring it into view
+    if (on) setTimeout(() => document.querySelectorAll('#list').forEach((e) => e.scrollIntoView({behavior: 'smooth', block: 'start'})), 250);
   }));
   document.querySelectorAll('#going-only').forEach((c) => c.addEventListener('change', () => {
     window.NX_LIMIT = 100; dash.setParams({going: c.checked ? '1' : null});
@@ -259,7 +288,7 @@ const talkBtn = (thread) => {
   b.onclick = () => NX_TALK.open(thread);
   return b;
 };
-const slotThread = (box, title, f, n) => ({id: 'slot-' + String(box).replace(/[^\w.-]+/g, '_'), title,
+const slotThread = (box, title, f, n) => ({id: NX.slotId(box), title,
   sub: [f.day, f.time, f.room, n ? NX.fmt(n) + ' inside' : ''].filter(Boolean).join(' · '), url: '', items: null, box});
 const itemThread = (r) => ({id: r.id, title: r.title, sub: [r.kind, r.day, r.time, r.room].filter(Boolean).join(' · '), url: r.url, items: [r.id]});
 
@@ -337,6 +366,11 @@ dash.draw('lede', (el) => {
   const where = path.length ? path[path.length - 1] : 'the Sydney program';
   const top = b.data[0];
   const n = k.data[0].items;
+  if (p.chats) {
+    el.textContent = n ? 'Showing the ' + (n === 1 ? 'most recently active Paper talk thread' : n + ' most recently active Paper talk threads') + ', and only the papers and events they are about.'
+      : 'No Paper talk to show yet.';
+    return;
+  }
   const unit = NX.agenda(p) ? ' agenda slots' : ' papers, talks and events';
   let s = NX.fmt(n) + ' of ' + NX.fmt(NX.count(t.data, p)) + unit + ' match in ' + where + (p.industry ? ', industry: ' + p.industry : '') + '.';
   if (top && n) s += ' The largest topic branch is ' + top.branch + ' (' + NX.fmt(top.count) + ', ' + Math.round(100 * top.count / n) + '%).';
@@ -485,7 +519,9 @@ dash.draw('calendar', (el) => {
   if (t.status !== 'ok') return msg('—');
   const p = dash.params(), gm = NX.goingMap(picksRows());
   const m = NX.match(t.data, p, gm);
-  if (!m.length) return msg('Nothing matches these filters.');
+  // in "latest chats" mode, agenda slots that have a thread of their own are shown too
+  const slotChats = p.chats ? NX.chatRows(t.data, p, gm).filter((c) => c.slot) : [];
+  if (!m.length && !slotChats.length) return msg(p.chats ? 'No Paper talk to show yet. Open 💬 on any paper or event to start one.' : 'Nothing matches these filters.');
   const allBy = d3.group(t.data, (r) => r.box);
   const mins = (s) => { const [h, mm] = String(s || '0:0').split(':').map(Number); return h * 60 + (mm || 0); };
   const span = (f) => {
@@ -496,7 +532,9 @@ dash.draw('calendar', (el) => {
     return [s, e];
   };
   const hhmm = (v) => String(Math.floor(v / 60)).padStart(2, '0') + ':' + String(v % 60).padStart(2, '0');
-  const boxes = Array.from(d3.group(m, (r) => r.box), ([box, rs]) => { const f = rs[0]; const [s, e] = span(f); return {box, rs, f, s, e}; });
+  const byBox = d3.group(m, (r) => r.box);
+  slotChats.forEach((c) => { const box = c.slot[0].box; if (!byBox.has(box)) byBox.set(box, c.slot); });
+  const boxes = Array.from(byBox, ([box, rs]) => { const f = rs[0]; const [s, e] = span(f); return {box, rs, f, s, e}; });
   const byDay = d3.group(boxes, (b) => b.f.day);
   const GUT = 46, MINW = 125, TOP = 10;
   NX.DAYS.filter((d) => byDay.has(d)).forEach((day) => {
@@ -596,6 +634,12 @@ dash.draw('listnote', (el) => {
   const t = dash.data('talks');
   if (t.status !== 'ok') { el.textContent = t.status === 'error' ? 'The session list failed to load.' : '—'; return; }
   const p = dash.params(), gm = NX.goingMap(picksRows());
+  if (p.chats) {
+    const k = NX.chatRows(t.data, p, gm).length;
+    el.textContent = k ? 'The ' + (k === 1 ? 'most recently active Paper talk thread' : k + ' most recently active Paper talk threads') + ', newest first. Press “See latest chats” again to show everything.'
+      : 'No Paper talk to show yet. Open 💬 on any paper or event to start one.';
+    return;
+  }
   const n = NX.count(NX.match(t.data, p, gm), p);
   const lim = window.NX_LIMIT || 100;
   el.textContent = n === 0 ? 'Nothing matches. Try widening the filters.' :
@@ -610,22 +654,34 @@ dash.draw('rows', (tb) => {
   if (t.status !== 'ok') return;
   const p = dash.params(), gm = NX.goingMap(picksRows());
   const kindOrder = {Workshop: 0, Tutorial: 0, 'Invited talk': 0, Oral: 1, Spotlight: 2, Poster: 3};
-  let m = NX.match(t.data, p, gm).sort((a, b) =>
-    NX.DAYS.indexOf(a.day) - NX.DAYS.indexOf(b.day) || (a.time || '').localeCompare(b.time || '') ||
-    (kindOrder[a.kind] ?? 1) - (kindOrder[b.kind] ?? 1) || a.title.localeCompare(b.title));
-  let groups = null;
-  if (NX.agenda(p)) {
-    groups = d3.group(m, (r) => r.box);
-    m = Array.from(groups, ([box, rs]) => {
-      const f = rs[0];
-      if (rs.length === 1 && f.boxtitle === f.title) return f;
-      const ls = Array.from(new Set(rs.map((x) => x.l2)));
-      const inds = Array.from(new Set(rs.map((x) => x.industry)));
-      return {...f, industry: inds.length > 1 ? inds.length + ' industries' : inds[0], title: f.boxtitle, authors: NX.fmt(rs.length) + ' matching ' + (rs.length === 1 ? 'item' : 'items') + ' inside',
-        kind: Array.from(new Set(rs.map((x) => x.kind))).join(' / '), oral: '', country: '', _group: true,
-        l3: ls.length > 1 ? ls.length + ' subtopics' : f.l3, l2: ls.length > 1 ? 'mixed topics' : ls[0],
-        url: (f.kind === 'Oral' || /Poster Session/.test(f.boxtitle)) ? 'https://neurips.cc/virtual/2026/session/' + box : f.url};
+  // one row standing for a whole agenda slot
+  const groupRow = (box, rs, label) => {
+    const f = rs[0];
+    const ls = Array.from(new Set(rs.map((x) => x.l2)));
+    const inds = Array.from(new Set(rs.map((x) => x.industry)));
+    return {...f, industry: inds.length > 1 ? inds.length + ' industries' : inds[0], title: f.boxtitle, authors: NX.fmt(rs.length) + label,
+      kind: Array.from(new Set(rs.map((x) => x.kind))).join(' / '), oral: '', country: '', _group: true,
+      l3: ls.length > 1 ? ls.length + ' subtopics' : f.l3, l2: ls.length > 1 ? 'mixed topics' : ls[0],
+      url: (f.kind === 'Oral' || /Poster Session/.test(f.boxtitle)) ? 'https://neurips.cc/virtual/2026/session/' + box : f.url};
+  };
+  let m, groups = null;
+  if (p.chats) {
+    // "Latest chats": one row per thread, most recent comment first
+    groups = new Map();
+    m = NX.chatRows(t.data, p, gm).map((c) => {
+      if (c.item) return {...c.item, _last: c.thread.updated};
+      groups.set(c.slot[0].box, c.slot);
+      return {...groupRow(c.slot[0].box, c.slot, ' inside'), _last: c.thread.updated};
     });
+  } else {
+    m = NX.match(t.data, p, gm).sort((a, b) =>
+      NX.DAYS.indexOf(a.day) - NX.DAYS.indexOf(b.day) || (a.time || '').localeCompare(b.time || '') ||
+      (kindOrder[a.kind] ?? 1) - (kindOrder[b.kind] ?? 1) || a.title.localeCompare(b.title));
+    if (NX.agenda(p)) {
+      groups = d3.group(m, (r) => r.box);
+      m = Array.from(groups, ([box, rs]) => (rs.length === 1 && rs[0].boxtitle === rs[0].title ? rs[0]
+        : groupRow(box, rs, ' matching ' + (rs.length === 1 ? 'item' : 'items') + ' inside')));
+    }
   }
   const lim = window.NX_LIMIT || 100;
   m.slice(0, lim).forEach((r) => {
@@ -641,6 +697,7 @@ dash.draw('rows', (tb) => {
       const a = document.createElement('a'); a.href = r.url; a.target = '_blank'; a.rel = 'noopener'; a.textContent = r.title; c1.append(a);
     } else c1.textContent = r.title;
     if (r.authors) { const s = document.createElement('div'); s.className = 'nx-muted'; s.textContent = r.authors; c1.append(s); }
+    if (r._last) { const s = document.createElement('div'); s.className = 'nx-muted'; s.textContent = 'Latest comment: ' + NX.when(r._last); c1.append(s); }
     const pill = document.createElement('span');
     pill.className = 'nx-pill' + (r.kind === 'Oral' ? ' o' : (r.kind === 'Workshop' || r.kind === 'Tutorial') ? ' w' : '');
     pill.textContent = r.kind; td().append(pill);
@@ -660,7 +717,7 @@ dash.draw('rows', (tb) => {
 window.NX_TALK = (function () {
   let cur = null, stop = null;
   const $ = (id) => document.getElementById(id);
-  const when = (ms) => new Date(ms).toLocaleString([], {month: 'short', day: 'numeric', hour: '2-digit', minute: '2-digit'});
+  const when = NX.when;
   const note = (text) => { const p = document.createElement('p'); p.className = 'nx-note'; p.textContent = text; return p; };
   const say = (t) => { $('nx-talk-err').textContent = t; $('nx-talk-err').hidden = !t; };
 

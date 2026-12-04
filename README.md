@@ -9,6 +9,7 @@ tutorials, Expo sessions and events, with the data stored in this repo.
 - **Other filters**: day, time of day, type, track, first-author country, text search, and "count by paper or by agenda slot".
 - **Picks**: people sign in with Google (optional; browsing needs no account) and mark what they are going to. Names show on calendar slots, tree branches and list rows.
 - **Paper talk**: every paper, event and agenda slot has a comment thread (the 💬 button) that updates live.
+  **See latest chats** shows the 10 threads with the most recent comments, newest first, and filters the page to them.
 
 ## Layout
 

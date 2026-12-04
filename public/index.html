@@ -79,6 +79,7 @@
       <button type="button" class="nx-seg" data-p="unit" data-v="agenda" aria-pressed="false">Agenda slot</button>
     </span>
     <label class="nx-check"><input type="checkbox" id="going-only"> Only what someone is going to</label>
+    <button type="button" class="nx-btn nx-toggle" id="nx-chats" aria-pressed="false" hidden>💬 See latest chats</button>
   </div>
   <p class="nx-note" data-draw="unitnote">—</p>
 
@@ -120,7 +121,7 @@
   </section>
 
   <section class="nx-card" id="list">
-    <h2 class="nx-h">Sessions in this branch</h2>
+    <h2 class="nx-h" id="list-title">Sessions in this branch</h2>
     <p class="nx-sub" data-draw="listnote">—</p>
     <div class="nx-tablewrap">
       <table class="nx-table" data-source="talks" data-row-key="id">
@@ -146,7 +147,7 @@
     <p class="nx-sub">Authors, track, spotlight status and country come from the public NeurIPS 2026 paper list (Paper Copilot, from OpenReview). 1,734 calendar papers aren't in that list. They show with no authors or country, under the track "Not in paper list", and are labelled from their title only, so they have a higher chance of being misplaced or unclassified.</p>
     <p class="nx-sub">NeurIPS has no official topic label on most 2026 papers. The first two levels are a keyword taxonomy applied to each title (and abstract where known). The third level is an automatic clustering inside each subtopic, named by its most distinctive terms. Non-research events sit under "Community &amp; Events". "Country" is the country of the first listed affiliation.</p>
     <p class="nx-sub">Industry: each item gets one industry tag from keywords in its title (and abstract where known), such as healthcare, robotics or finance. Most papers are general methods with no single industry, so they are tagged "General AI/ML (no specific industry)". The tag is automatic, so expect some misses.</p>
-    <p class="nx-sub">Picks and comments: browsing needs no account. Sign in with Google to add yourself to papers and events with “+ Going”, and to post in “Paper talk”, the comment thread that every paper, event and agenda slot has (the 💬 button). Everyone who opens the site sees who is going and what was said. A person is counted in a branch, slot or session if they picked at least one paper or event in it.</p>
+    <p class="nx-sub">Picks and comments: browsing needs no account. Sign in with Google to add yourself to papers and events with “+ Going”, and to post in “Paper talk”, the comment thread that every paper, event and agenda slot has (the 💬 button). “See latest chats” shows the 10 threads with the most recent comments, newest first, and hides everything else. Everyone who opens the site sees who is going and what was said. A person is counted in a branch, slot or session if they picked at least one paper or event in it.</p>
   </details>
 </div>
 
