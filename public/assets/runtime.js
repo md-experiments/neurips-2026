@@ -6,7 +6,7 @@
 // Without a config, picks stay in this browser (with export / import) and comments are off.
 (function () {
   'use strict';
-  const DEFAULTS = {path: '', day: '', part: '', kind: '', track: '', country: '', industry: '', q: '', unit: '', view: 'calendar', going: '', who: ''};
+  const DEFAULTS = {path: '', day: '', part: '', kind: '', track: '', country: '', industry: '', q: '', unit: '', view: 'calendar', going: '', who: '', chats: ''};
   const LS_PICKS = 'nx-neurips26-picks';
   // Firestore collections. The prefix keeps them apart from anything else in the same Firebase project.
   const COL = {picks: 'neurips2026_picks', threads: 'neurips2026_threads'};
@@ -107,7 +107,10 @@
         schedule();
       }, failed('picks')),
       F.onSnapshot(F.collection(db, COL.threads), (snap) => {
-        state.threads = new Map(snap.docs.map((d) => [d.id, Number(d.data().count) || 0]));
+        state.threads = new Map(snap.docs.map((d) => {
+          const v = d.data({serverTimestamps: 'estimate'});
+          return [d.id, {count: Number(v.count) || 0, updated: v.updated && v.updated.toMillis ? v.updated.toMillis() : 0}];
+        }));
         schedule();
       }, failed('comment counts')),
     ];
@@ -178,7 +181,10 @@
     },
 
     // ---- comments ("Paper talk"): one thread per paper, event or agenda slot
-    talkCount: (threadId) => state.threads.get(threadId) || 0,
+    talkCount: (threadId) => (state.threads.get(threadId) || {}).count || 0,
+    // the n threads with the most recent comment, newest first (threads with no comments left are skipped)
+    latestThreads: (n) => Array.from(state.threads, ([id, v]) => ({id, count: v.count, updated: v.updated}))
+      .filter((t) => t.count > 0).sort((a, b) => b.updated - a.updated).slice(0, n),
     // cb(comments, error) runs now and on every change; returns a function that stops it
     watchComments: (threadId, cb) => {
       needFirebase();
@@ -206,7 +212,8 @@
       const {F, db} = fb;
       const batch = F.writeBatch(db);
       batch.delete(F.doc(db, COL.threads, threadId, 'comments', commentId));
-      batch.set(F.doc(db, COL.threads, threadId), {count: F.increment(-1), updated: F.serverTimestamp()}, {merge: true});
+      // "updated" is left alone, so only new comments count as activity
+      batch.set(F.doc(db, COL.threads, threadId), {count: F.increment(-1)}, {merge: true});
       return batch.commit();
     },
 
