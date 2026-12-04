@@ -6,7 +6,7 @@ window.NX = {
   PARTS: ['All day', 'Morning', 'Afternoon', 'Evening'],
   fmt: d3.format(','),
   pathOf(p) { return p.path ? String(p.path).split('|').filter(Boolean) : []; },
-  agenda(p) { return p.unit === 'agenda'; },
+  agenda(p) { return p.unit !== 'paper'; }, // agenda slots are the default; 'paper' counts every paper and talk
   color(i) { const c = dash.colors; return c[((+i || 0) % c.length + c.length) % c.length]; },
   // item id -> [{uid, name, color}] from the saved picks
   goingMap(picks) {
@@ -33,23 +33,35 @@ window.NX = {
   slotId(box) { return 'slot-' + String(box).replace(/[^\w.-]+/g, '_'); },
   // the 10 Paper talk threads with the most recent comment, newest first
   latestChats() { return NXRT.latestThreads(10); },
-  // "Latest chats" mode: one entry per recent thread, newest first, after every other filter.
-  // A thread on a paper or event gives {item}; a thread on an agenda slot gives {slot: the items inside}.
-  chatRows(talks, p, gm) {
-    const base = NX.match(talks, p, gm, ['chats']);
+  // Bring the list into view once the page has been redrawn for the new filters (the calendar above it changes height).
+  toList() {
+    requestAnimationFrame(() => requestAnimationFrame(() => {
+      document.querySelectorAll('#list').forEach((e) => e.scrollIntoView({behavior: 'smooth', block: 'start'}));
+    }));
+  },
+  // Special lists: "Latest chats" (p.chats) and "Most upvoted" (p.top). Ids in the order they are shown.
+  special(p) { return p.chats ? 'chats' : p.top ? 'top' : ''; },
+  specialList(p) {
+    return p.chats ? NX.latestChats().map((t) => ({id: t.id, last: t.updated}))
+      : p.top ? NXRT.topVoted(20).map((v) => ({id: v.id, votes: v.count})) : [];
+  },
+  // One entry per listed id, in that order, after every other filter.
+  // The id of a paper or event gives {item}; the id of an agenda slot gives {slot: the items inside}.
+  specialRows(talks, p, gm) {
+    const base = NX.match(talks, p, gm, ['special']);
     const byId = new Map(base.map((r) => [r.id, r]));
     const bySlot = d3.group(base, (r) => NX.slotId(r.box));
     const out = [];
-    NX.latestChats().forEach((t) => {
-      if (byId.has(t.id)) out.push({thread: t, item: byId.get(t.id)});
-      else if (bySlot.has(t.id)) out.push({thread: t, slot: bySlot.get(t.id)});
+    NX.specialList(p).forEach((t) => {
+      if (byId.has(t.id)) out.push({entry: t, item: byId.get(t.id)});
+      else if (bySlot.has(t.id)) out.push({entry: t, slot: bySlot.get(t.id)});
     });
     return out;
   },
   // rows matching every filter except the ones named in skip
   match(rows, p, gm, skip) {
     skip = skip || [];
-    const chat = p.chats && !skip.includes('chats') ? new Set(NX.latestChats().map((t) => t.id)) : null;
+    const only = NX.special(p) && !skip.includes('special') ? new Set(NX.specialList(p).map((t) => t.id)) : null;
     const q = (p.q || '').trim().toLowerCase();
     const path = NX.pathOf(p);
     return rows.filter((r) =>
@@ -61,7 +73,7 @@ window.NX = {
       (skip.includes('industry') || !p.industry || r.industry === p.industry) &&
       (skip.includes('path') || ((!path[0] || r.l1 === path[0]) && (!path[1] || r.l2 === path[1]) && (!path[2] || r.l3 === path[2]))) &&
       (!p.going || gm.has(r.id)) &&
-      (!chat || chat.has(r.id)) &&
+      (!only || only.has(r.id)) &&
       (!p.who || (gm.get(r.id) || []).some((w) => w.uid === p.who)) &&
       (!q || (r.title || '').toLowerCase().includes(q) || (r.authors || '').toLowerCase().includes(q)));
   },
@@ -83,7 +95,7 @@ dash.calc('kpis', {
     const p = dash.params(), gm = NX.goingMap(picks);
     const m = NX.match(talks, p, gm);
     const c = (...k) => NX.count(m.filter((r) => k.includes(r.kind)), p);
-    return [{items: p.chats ? NX.chatRows(talks, p, gm).length : NX.count(m, p), papers: c('Poster', 'Spotlight', 'Oral'), orals: c('Oral'), wst: c('Workshop', 'Tutorial'),
+    return [{items: NX.special(p) ? NX.specialRows(talks, p, gm).length : NX.count(m, p), papers: c('Poster', 'Spotlight', 'Oral'), orals: c('Oral'), wst: c('Workshop', 'Tutorial'),
       other: NX.count(m.filter((r) => !['Poster', 'Spotlight', 'Oral', 'Workshop', 'Tutorial'].includes(r.kind)), p),
       people: NX.people(m, gm).length}];
   },
@@ -201,6 +213,16 @@ window.NX_SAVE = async (change) => {
   try { await NXRT.savePicks({name, color, picks: Array.from(picks).join(',')}); } catch (e) { ok = false; }
   NX_SHOW('unsaved', !ok);
 };
+// +1 on a paper, event or agenda slot. It only says "interesting", not "going".
+window.NX_VOTE = async (id) => {
+  if (!ME.ready) {
+    if (NXRT.mode() !== 'firebase') return;
+    if (!(await NX_SIGNIN())) return;
+  }
+  let ok = true;
+  try { await NXRT.toggleVote(id); } catch (e) { ok = false; }
+  NX_SHOW('unsaved', !ok);
+};
 
 // ===== Controls: listeners only; values follow the filters =====
 (function () {
@@ -212,13 +234,15 @@ window.NX_SAVE = async (change) => {
     document.querySelectorAll('.nx-search').forEach((i) => {
       if (document.activeElement !== i) i.value = p.q || '';
     });
-    const cur = {view: p.view === 'hierarchy' ? 'hierarchy' : 'calendar', unit: p.unit === 'agenda' ? 'agenda' : ''};
+    const cur = {view: p.view === 'hierarchy' ? 'hierarchy' : 'calendar', unit: p.unit === 'paper' ? 'paper' : 'agenda'};
     document.querySelectorAll('.nx-seg').forEach((b) => {
       b.setAttribute('aria-pressed', String((b.dataset.v || '') === cur[b.dataset.p]));
     });
     document.querySelectorAll('#going-only').forEach((c) => { c.checked = !!p.going; });
     document.querySelectorAll('#nx-chats').forEach((b) => { b.setAttribute('aria-pressed', String(!!p.chats)); b.hidden = NXRT.mode() !== 'firebase'; });
-    document.querySelectorAll('#list-title').forEach((e) => { e.textContent = p.chats ? 'Latest chats' : 'Sessions in this branch'; });
+    document.querySelectorAll('#nx-top').forEach((b) => { b.setAttribute('aria-pressed', String(!!p.top)); b.hidden = NXRT.mode() !== 'firebase'; });
+    document.querySelectorAll('#list-title').forEach((e) => { e.textContent = p.chats ? 'Latest chats' : p.top ? 'Most upvoted' : 'Sessions in this branch'; });
+    document.querySelectorAll('#nx-back').forEach((b) => { b.disabled = !NXRT.canBack(); });
     const cal = cur.view === 'calendar';
     document.querySelectorAll('#hier').forEach((e) => { e.hidden = cal; });
     document.querySelectorAll('#calendar').forEach((e) => { e.hidden = !cal; });
@@ -235,13 +259,17 @@ window.NX_SAVE = async (change) => {
   document.querySelectorAll('.nx-seg').forEach((b) => b.addEventListener('click', () => {
     window.NX_LIMIT = 100; dash.setParams({[b.dataset.p]: b.dataset.v || null});
   }));
-  document.querySelectorAll('#nx-chats').forEach((b) => b.addEventListener('click', () => {
-    const on = !dash.params().chats;
-    window.NX_LIMIT = 100;
-    dash.setParams({chats: on ? '1' : null});
-    // the sorted list of chats is below the calendar, so bring it into view
-    if (on) setTimeout(() => document.querySelectorAll('#list').forEach((e) => e.scrollIntoView({behavior: 'smooth', block: 'start'})), 250);
-  }));
+  // "See latest chats" and "Most upvoted": one at a time
+  [['#nx-chats', 'chats', 'top'], ['#nx-top', 'top', 'chats']].forEach(([sel, key, other]) => {
+    document.querySelectorAll(sel).forEach((b) => b.addEventListener('click', () => {
+      const on = !dash.params()[key];
+      window.NX_LIMIT = 100;
+      dash.setParams({[key]: on ? '1' : null, [other]: null});
+      // the sorted list is below the calendar, so bring it into view
+      if (on) NX.toList();
+    }));
+  });
+  document.querySelectorAll('#nx-back').forEach((b) => b.addEventListener('click', () => NXRT.back()));
   document.querySelectorAll('#going-only').forEach((c) => c.addEventListener('change', () => {
     window.NX_LIMIT = 100; dash.setParams({going: c.checked ? '1' : null});
   }));
@@ -273,6 +301,19 @@ const goBtn = (id) => {
   b.disabled = !(ME.ready || NXRT.mode() === 'firebase');
   b.title = b.disabled ? 'Adding yourself is not available right now' : (ME.ready ? '' : 'Sign in to add yourself');
   b.onclick = () => NX_SAVE({toggle: id});
+  return b;
+};
+// +1 for "interesting". The id is a paper or event id, or an agenda slot id (NX.slotId).
+const voteBtn = (id) => {
+  const b = document.createElement('button');
+  b.type = 'button'; b.className = 'nx-vote';
+  const n = NXRT.voteCount(id), mine = NXRT.hasVoted(id);
+  b.textContent = n ? '▲ ' + NX.fmt(n) : '▲';
+  b.setAttribute('aria-pressed', String(mine));
+  b.setAttribute('aria-label', (mine ? 'Remove your upvote' : 'Upvote') + ' (' + n + (n === 1 ? ' upvote' : ' upvotes') + ')');
+  b.title = mine ? 'You upvoted this. Click to take it back.' : 'Upvote: this looks interesting';
+  b.hidden = NXRT.mode() !== 'firebase';
+  b.onclick = () => NX_VOTE(id);
   return b;
 };
 // Opens the comment thread for a paper, event or agenda slot. Shown only when comments are available.
@@ -369,6 +410,10 @@ dash.draw('lede', (el) => {
   if (p.chats) {
     el.textContent = n ? 'Showing the ' + (n === 1 ? 'most recently active Paper talk thread' : n + ' most recently active Paper talk threads') + ', and only the papers and events they are about.'
       : 'No Paper talk to show yet.';
+    return;
+  }
+  if (p.top) {
+    el.textContent = n ? 'Showing the ' + (n === 1 ? 'most upvoted session' : n + ' most upvoted sessions') + ', highest first.' : 'Nothing has been upvoted yet.';
     return;
   }
   const unit = NX.agenda(p) ? ' agenda slots' : ' papers, talks and events';
@@ -511,7 +556,7 @@ dash.draw('calendar', (el) => {
   const t = dash.data('talks');
   // remember where each day was scrolled sideways, and hold the height so the page doesn't jump while redrawing
   window.NX_CALX = window.NX_CALX || {};
-  el.querySelectorAll('.nx-cscroll').forEach((s) => { if (s.dataset.day) NX_CALX[s.dataset.day] = s.scrollLeft; });
+  if (!window.NX_RESTORING) el.querySelectorAll('.nx-cscroll').forEach((s) => { if (s.dataset.day) NX_CALX[s.dataset.day] = s.scrollLeft; });
   el.style.minHeight = el.offsetHeight ? el.offsetHeight + 'px' : '';
   el.replaceChildren();
   const msg = (txt) => { el.style.minHeight = ''; const q = document.createElement('p'); q.className = 'nx-muted'; q.textContent = txt; el.append(q); };
@@ -519,9 +564,12 @@ dash.draw('calendar', (el) => {
   if (t.status !== 'ok') return msg('—');
   const p = dash.params(), gm = NX.goingMap(picksRows());
   const m = NX.match(t.data, p, gm);
-  // in "latest chats" mode, agenda slots that have a thread of their own are shown too
-  const slotChats = p.chats ? NX.chatRows(t.data, p, gm).filter((c) => c.slot) : [];
-  if (!m.length && !slotChats.length) return msg(p.chats ? 'No Paper talk to show yet. Open 💬 on any paper or event to start one.' : 'Nothing matches these filters.');
+  // in "Latest chats" and "Most upvoted", agenda slots that are listed themselves are shown too
+  const slotChats = NX.special(p) ? NX.specialRows(t.data, p, gm).filter((c) => c.slot) : [];
+  if (!m.length && !slotChats.length) {
+    return msg(p.chats ? 'No Paper talk to show yet. Open 💬 on any paper or event to start one.'
+      : p.top ? 'Nothing has been upvoted yet. Press ▲ on any session to upvote it.' : 'Nothing matches these filters.');
+  }
   const allBy = d3.group(t.data, (r) => r.box);
   const mins = (s) => { const [h, mm] = String(s || '0:0').split(':').map(Number); return h * 60 + (mm || 0); };
   const span = (f) => {
@@ -591,14 +639,16 @@ dash.draw('calendar', (el) => {
       }
       const foot = document.createElement('div'); foot.className = 'nx-slot-foot';
       ppl.forEach((w) => foot.append(NX.chip(w, !single && w.n > 0 ? w.n : '')));
+      foot.append(voteBtn(single ? f.id : NX.slotId(box)));
       foot.append(talkBtn(single ? itemThread(f) : slotThread(box, f.boxtitle, f, all.length)));
       if (single) foot.append(goBtn(f.id));
       else {
         const b = document.createElement('button'); b.type = 'button'; b.className = 'nx-link'; b.textContent = 'Pick inside';
         b.onclick = () => {
           window.NX_LIMIT = 100;
-          dash.setParams({day: f.day, part: f.part, kind: f.kind === 'Oral' ? 'Oral' : null, q: null});
-          document.querySelectorAll('#list').forEach((e) => e.scrollIntoView({behavior: 'smooth', block: 'start'}));
+          // show the individual papers and talks of that slot; Back returns to this place in the calendar
+          dash.setParams({day: f.day, part: f.part, kind: f.kind === 'Oral' ? 'Oral' : null, q: null, unit: 'paper', chats: null, top: null});
+          NX.toList();
         };
         foot.append(b);
       }
@@ -634,10 +684,13 @@ dash.draw('listnote', (el) => {
   const t = dash.data('talks');
   if (t.status !== 'ok') { el.textContent = t.status === 'error' ? 'The session list failed to load.' : '—'; return; }
   const p = dash.params(), gm = NX.goingMap(picksRows());
-  if (p.chats) {
-    const k = NX.chatRows(t.data, p, gm).length;
-    el.textContent = k ? 'The ' + (k === 1 ? 'most recently active Paper talk thread' : k + ' most recently active Paper talk threads') + ', newest first. Press “See latest chats” again to show everything.'
-      : 'No Paper talk to show yet. Open 💬 on any paper or event to start one.';
+  if (NX.special(p)) {
+    const k = NX.specialRows(t.data, p, gm).length;
+    el.textContent = p.chats
+      ? (k ? 'The ' + (k === 1 ? 'most recently active Paper talk thread' : k + ' most recently active Paper talk threads') + ', newest first. Press “See latest chats” again to show everything.'
+        : 'No Paper talk to show yet. Open 💬 on any paper or event to start one.')
+      : (k ? 'The ' + (k === 1 ? 'most upvoted session' : k + ' most upvoted sessions') + ', highest first. Press “Most upvoted” again to show everything.'
+        : 'Nothing has been upvoted yet. Press ▲ on any session to upvote it.');
     return;
   }
   const n = NX.count(NX.match(t.data, p, gm), p);
@@ -665,13 +718,13 @@ dash.draw('rows', (tb) => {
       url: (f.kind === 'Oral' || /Poster Session/.test(f.boxtitle)) ? 'https://neurips.cc/virtual/2026/session/' + box : f.url};
   };
   let m, groups = null;
-  if (p.chats) {
-    // "Latest chats": one row per thread, most recent comment first
+  if (NX.special(p)) {
+    // "Latest chats" (newest comment first) or "Most upvoted" (highest first): one row per listed paper, event or slot
     groups = new Map();
-    m = NX.chatRows(t.data, p, gm).map((c) => {
-      if (c.item) return {...c.item, _last: c.thread.updated};
+    m = NX.specialRows(t.data, p, gm).map((c) => {
+      if (c.item) return {...c.item, _last: c.entry.last};
       groups.set(c.slot[0].box, c.slot);
-      return {...groupRow(c.slot[0].box, c.slot, ' inside'), _last: c.thread.updated};
+      return {...groupRow(c.slot[0].box, c.slot, ' inside'), _last: c.entry.last};
     });
   } else {
     m = NX.match(t.data, p, gm).sort((a, b) =>
@@ -691,6 +744,7 @@ dash.draw('rows', (tb) => {
     const inner = r._group ? groups.get(r.box) : [r];
     NX.people(inner, gm).forEach((w) => g.append(NX.chip(w, r._group && w.n ? w.n : '')));
     if (!r._group) g.append(goBtn(r.id));
+    g.append(voteBtn(r._group ? NX.slotId(r.box) : r.id));
     g.append(talkBtn(r._group ? slotThread(r.box, r.title, r, inner.length) : itemThread(r)));
     const c1 = td(); c1.className = 'nx-t';
     if (/^https?:\/\//.test(r.url || '')) {
@@ -758,13 +812,13 @@ window.NX_TALK = (function () {
   const userChanged = () => {
     document.querySelectorAll('#nx-talk-send').forEach((b) => { b.textContent = ME.ready ? 'Post' : 'Sign in to post'; });
   };
-  const close = () => {
+  const hide = () => {
     if (stop) { try { stop(); } catch (e) {} }
     stop = null; cur = null;
     $('nx-talk').hidden = true;
   };
-  const open = (thread) => {
-    close();
+  const show = (thread) => {
+    hide();
     cur = thread;
     $('nx-talk-title').textContent = thread.title;
     $('nx-talk-sub').textContent = thread.sub || '';
@@ -776,7 +830,13 @@ window.NX_TALK = (function () {
     $('nx-talk').hidden = false;
     try { stop = NXRT.watchComments(thread.id, render); } catch (e) { render(null, e); }
   };
-  document.querySelectorAll('#nx-talk-close').forEach((b) => b.addEventListener('click', close));
+  // Opening the panel is a step in the browser history, so Back closes it.
+  const open = (thread) => { show(thread); NXRT.openOverlay(thread); };
+  const close = () => { if (NXRT.overlayOpen()) NXRT.back(); else hide(); };
+  NXRT.onNav((st) => { if (st && st.talk) show(st.talk); else hide(); });
+  // after a reload with the panel open, open it again (or forget it when comments are unavailable)
+  NXRT.ready.then(() => { const t = NXRT.overlay(); if (!t) return; if (NXRT.mode() === 'firebase') show(t); else NXRT.dropOverlay(); });
+  document.querySelectorAll('#nx-talk-close').forEach((b) => b.addEventListener('click', () => close()));
   document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && cur) close(); });
   document.querySelectorAll('#nx-talk-form').forEach((f) => f.addEventListener('submit', async (e) => {
     e.preventDefault();

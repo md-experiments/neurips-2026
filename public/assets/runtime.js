@@ -6,24 +6,68 @@
 // Without a config, picks stay in this browser (with export / import) and comments are off.
 (function () {
   'use strict';
-  const DEFAULTS = {path: '', day: '', part: '', kind: '', track: '', country: '', industry: '', q: '', unit: '', view: 'calendar', going: '', who: '', chats: ''};
+  const DEFAULTS = {path: '', day: '', part: '', kind: '', track: '', country: '', industry: '', q: '', unit: 'agenda', view: 'calendar', going: '', who: '', chats: '', top: ''};
   const LS_PICKS = 'nx-neurips26-picks';
   // Firestore collections. The prefix keeps them apart from anything else in the same Firebase project.
-  const COL = {picks: 'neurips2026_picks', threads: 'neurips2026_threads'};
+  const COL = {picks: 'neurips2026_picks', threads: 'neurips2026_threads', votes: 'neurips2026_votes'};
   // mode: 'firebase' (shared, sign-in to write), 'local' (this browser only), 'offline' (Firebase set up but unreachable)
-  const state = {talks: [], talksStatus: 'loading', cols: null, picks: [], threads: new Map(), mode: 'local', user: null};
+  const state = {talks: [], talksStatus: 'loading', cols: null, picks: [], threads: new Map(), votes: new Map(), voteCounts: new Map(), mode: 'local', user: null};
 
-  // ---- filters
-  let params = {...DEFAULTS};
-  try { new URLSearchParams(location.hash.slice(1)).forEach((v, k) => { if (k in DEFAULTS) params[k] = v; }); } catch (e) {}
-  const writeHash = () => {
-    try {
-      const q = new URLSearchParams();
-      Object.entries(params).forEach(([k, v]) => { if (v && v !== DEFAULTS[k]) q.set(k, v); });
-      const s = q.toString();
-      history.replaceState(null, '', s ? '#' + s : location.pathname + location.search);
-    } catch (e) {}
+  // ---- filters and history
+  // The filters live in the address bar. Every change is a step in the browser history, so Back
+  // (the button in the page or the browser's own) returns to the previous view and the same place on the page.
+  const fromHash = () => {
+    const o = {...DEFAULTS};
+    try { new URLSearchParams(location.hash.slice(1)).forEach((v, k) => { if (k in DEFAULTS) o[k] = v; }); } catch (e) {}
+    return o;
   };
+  const urlOf = (pr) => {
+    const q = new URLSearchParams();
+    Object.entries(pr).forEach(([k, v]) => { if (v && v !== DEFAULTS[k]) q.set(k, v); });
+    const s = q.toString();
+    return s ? '#' + s : location.pathname + location.search;
+  };
+  let params = fromHash();
+  try { history.scrollRestoration = 'manual'; } catch (e) {}
+  const stateNow = () => { try { return history.state || {}; } catch (e) { return {}; } };
+  let depth = typeof stateNow().nx === 'number' ? stateNow().nx : 0; // how many steps back are ours
+  try { if (typeof stateNow().nx !== 'number') history.replaceState({nx: 0}, ''); } catch (e) {}
+  let lastWasSearch = false;
+  const navSubs = [];
+  // note where the page is scrolled to (and each calendar day sideways) before leaving a step
+  const savePlace = () => {
+    try { history.replaceState({...stateNow(), nx: depth, y: Math.round(window.scrollY), calx: {...(window.NX_CALX || {})}}, ''); } catch (e) {}
+  };
+  // keep the saved place current while scrolling, so Forward and a reload also return to it
+  let scrollT = null;
+  window.addEventListener('scroll', () => { clearTimeout(scrollT); scrollT = setTimeout(savePlace, 200); }, {passive: true});
+  window.NX_CALX = {...(stateNow().calx || {})};
+  const go = (next) => {
+    const changed = Object.keys(DEFAULTS).filter((k) => next[k] !== params[k]);
+    if (!changed.length) return;
+    const search = changed.length === 1 && changed[0] === 'q';
+    try {
+      if (search && lastWasSearch) history.replaceState({...stateNow(), nx: depth}, '', urlOf(next)); // typing is one step, not one per letter
+      else { savePlace(); depth++; history.pushState({nx: depth}, '', urlOf(next)); }
+    } catch (e) {}
+    lastWasSearch = search;
+    params = next;
+    schedule();
+  };
+  window.addEventListener('popstate', (e) => {
+    let st = e.state;
+    if (!st || typeof st.nx !== 'number') { // the address was edited by hand
+      depth++; st = {nx: depth};
+      try { history.replaceState(st, ''); } catch (err) {}
+    } else depth = st.nx;
+    params = fromHash();
+    lastWasSearch = false;
+    window.NX_CALX = {...(st.calx || {})};
+    window.NX_RESTORING = true; // tells the calendar to use the saved sideways positions
+    try { refresh(); } finally { window.NX_RESTORING = false; }
+    navSubs.forEach((f) => { try { f(st); } catch (err) { console.error(err); } });
+    if (typeof st.y === 'number') window.scrollTo(0, st.y);
+  });
 
   // ---- calculations and drawings
   const calcs = {}, draws = {}, onDatas = [];
@@ -53,7 +97,6 @@
     cache = {};
     onDatas.forEach((f) => { try { f(); } catch (e) { console.error(e); } });
     Object.keys(draws).forEach(runDraw);
-    writeHash();
   };
   let pending = false;
   const schedule = () => { if (pending) return; pending = true; requestAnimationFrame(() => { pending = false; refresh(); }); };
@@ -65,14 +108,23 @@
     draw: (name, fn) => { if (fn === undefined) { cache = {}; runDraw(name); return; } draws[name] = fn; },
     onData: (fn) => { onDatas.push(fn); },
     params: () => ({...params}),
-    setParams: (o) => { Object.entries(o).forEach(([k, v]) => { params[k] = v === null || v === undefined ? (DEFAULTS[k] ?? '') : v; }); schedule(); },
-    resetParams: () => { params = {...DEFAULTS}; schedule(); },
+    setParams: (o) => {
+      const next = {...params};
+      Object.entries(o).forEach(([k, v]) => { if (k in DEFAULTS) next[k] = v === null || v === undefined ? DEFAULTS[k] : v; });
+      go(next);
+    },
+    resetParams: () => go({...DEFAULTS}),
   };
 
   // ---- program data
+  // after a reload (or coming back from another site) return to where the page was scrolled to
+  const restorePlace = () => requestAnimationFrame(() => requestAnimationFrame(() => {
+    const y = stateNow().y;
+    if (typeof y === 'number' && y > 0 && window.scrollY < 2) window.scrollTo(0, y);
+  }));
   fetch('data/program.csv')
     .then((r) => { if (!r.ok) throw new Error('HTTP ' + r.status); return r.text(); })
-    .then((text) => { const rows = d3.csvParse(text); state.cols = rows.columns; state.talks = rows; state.talksStatus = 'ok'; schedule(); })
+    .then((text) => { const rows = d3.csvParse(text); state.cols = rows.columns; state.talks = rows; state.talksStatus = 'ok'; schedule(); restorePlace(); })
     .catch((e) => { console.error('program data', e); state.talksStatus = 'error'; schedule(); });
 
   // ---- who is using the page
@@ -113,6 +165,13 @@
         }));
         schedule();
       }, failed('comment counts')),
+      F.onSnapshot(F.collection(db, COL.votes), (snap) => {
+        state.votes = new Map(snap.docs.map((d) => [d.id, String(d.data().votes || '').split(',').filter(Boolean)]));
+        const counts = new Map();
+        state.votes.forEach((ids) => ids.forEach((id) => counts.set(id, (counts.get(id) || 0) + 1)));
+        state.voteCounts = counts;
+        schedule();
+      }, failed('upvotes')),
     ];
   };
   const startFirebase = async (config) => {
@@ -179,6 +238,36 @@
         schedule();
       } else throw new Error('unavailable');
     },
+
+    // ---- history: Back returns to the previous view and place
+    back: () => history.back(),
+    canBack: () => depth > 0,
+    onNav: (fn) => { navSubs.push(fn); }, // fn(state) runs after every Back / Forward
+    // An overlay (the Paper talk panel) is a step too, so Back closes it.
+    openOverlay: (data) => {
+      try {
+        if (stateNow().talk) history.replaceState({...stateNow(), talk: data}, '');
+        else { savePlace(); depth++; history.pushState({nx: depth, talk: data}, ''); }
+      } catch (e) {}
+      schedule();
+    },
+    overlayOpen: () => !!stateNow().talk,
+    overlay: () => stateNow().talk || null,
+    dropOverlay: () => { try { const st = {...stateNow()}; delete st.talk; history.replaceState(st, ''); } catch (e) {} },
+
+    // ---- upvotes: one document per person listing what they upvoted; the counts are added up here
+    voteCount: (id) => state.voteCounts.get(id) || 0,
+    hasVoted: (id) => !!state.user && (state.votes.get(state.user.uid) || []).includes(id),
+    toggleVote: async (id) => {
+      needFirebase();
+      const u = needUser();
+      const mine = new Set(state.votes.get(u.uid) || []);
+      if (mine.has(id)) mine.delete(id); else mine.add(id);
+      await fb.F.setDoc(fb.F.doc(fb.db, COL.votes, u.uid), {votes: Array.from(mine).join(','), updated: fb.F.serverTimestamp()});
+    },
+    // the n ids with the most upvotes, highest first
+    topVoted: (n) => Array.from(state.voteCounts, ([id, count]) => ({id, count}))
+      .filter((v) => v.count > 0).sort((a, b) => b.count - a.count || a.id.localeCompare(b.id)).slice(0, n),
 
     // ---- comments ("Paper talk"): one thread per paper, event or agenda slot
     talkCount: (threadId) => (state.threads.get(threadId) || {}).count || 0,
