@@ -1,8 +1,8 @@
 {
   "name": "neurips-2026-sydney-explorer",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "private": true,
-  "description": "NeurIPS 2026 Sydney program explorer: calendar, topic tree, industry filter and shared picks.",
+  "description": "NeurIPS 2026 Sydney program explorer: calendar, topic tree, industry filter, shared picks and comments.",
   "scripts": {
     "dev": "node scripts/dev-server.js"
   }

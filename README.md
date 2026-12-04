@@ -7,62 +7,94 @@ tutorials, Expo sessions and events, with the data stored in this repo.
 - **Hierarchy view**: a topic tree (area › subtopic › theme) with counts on every branch.
 - **Industry filter**: each item carries one industry tag; click an industry to filter both views and the list.
 - **Other filters**: day, time of day, type, track, first-author country, text search, and "count by paper or by agenda slot".
-- **Picks**: people add their name and colour and mark what they are going to. Names show on calendar slots, tree branches and list rows.
+- **Picks**: people sign in with Google (optional; browsing needs no account) and mark what they are going to. Names show on calendar slots, tree branches and list rows.
+- **Paper talk**: every paper, event and agenda slot has a comment thread (the 💬 button) that updates live.
 
 ## Layout
 
 ```
-public/               the site (plain HTML, CSS and JavaScript, no build step)
+public/                        the site (plain HTML, CSS and JavaScript, no build step)
   index.html
-  assets/app.js       page logic: filters, calendar, topic tree, list
-  assets/runtime.js   loads the data, keeps filters in the URL, stores picks
+  assets/app.js                page logic: filters, calendar, topic tree, list, sign-in, Paper talk
+  assets/runtime.js            loads the data, keeps filters in the URL, talks to Firebase
+  assets/firebase-config.js    which Firebase project to use (set to null to run without one)
   assets/styles.css
-  assets/d3.min.js    D3 v7 (vendored)
-  data/program.csv    the program data (see "Data")
-api/picks.js          serverless function for shared picks
-scripts/dev-server.js local preview server
-pipeline/             the scripts and keyword rules that built data/program.csv
-vercel.json           tells Vercel to serve public/ with no build
+  assets/d3.min.js             D3 v7 (vendored)
+  assets/vendor/               Firebase web SDK 13.4.0 (vendored: app, auth, firestore)
+  data/program.csv             the program data (see "Data")
+firestore.rules                the Firestore rules this site needs
+scripts/dev-server.js          local preview server
+pipeline/                      the scripts and keyword rules that built data/program.csv
+vercel.json                    tells Vercel to serve public/ with no build
 ```
 
 ## Deploy on Vercel
 
-1. Import this repo as a new project in Vercel. There is no framework and no build command; `vercel.json` sets the output folder to `public/`.
-2. Deploy. The site works straight away. Until a picks store is connected (next section), each person's picks stay in their own browser.
+Import this repo as a new project in Vercel. There is no framework, no build command and no environment
+variables; `vercel.json` sets the output folder to `public/`.
 
-### Shared picks (optional)
+## Firebase setup (sign-in, picks and comments)
 
-To let everyone see each other's picks, give the project a Redis store:
+The site uses the Firebase project named in `public/assets/firebase-config.js`. Those values identify the
+project and are meant to be public. Three things have to be switched on in the Firebase console
+(the labels there may differ slightly):
 
-1. Add an **Upstash Redis** database from the Vercel Marketplace and connect it to this project.
-2. Check the project's environment variables. The function reads `KV_REST_API_URL` and `KV_REST_API_TOKEN`
-   (or `UPSTASH_REDIS_REST_URL` and `UPSTASH_REDIS_REST_TOKEN`).
-3. Redeploy so the function picks the variables up.
+1. **Google sign-in**: Authentication → Sign-in method → enable **Google**.
+2. **Authorised domain**: Authentication → Settings → Authorized domains → add the domain the site is served
+   from (for example `your-project.vercel.app`, plus any custom domain). Preview deployments have their own
+   domains and need adding too if you want to sign in there.
+3. **Firestore and its rules**: create a Firestore database if the project has none, then add the rules from
+   `firestore.rules` and publish them.
+   **If the project already has rules for another app, do not replace them.** Copy the `signedIn` function
+   and the two `match /neurips2026_...` blocks into the existing rules.
 
-The page asks `/api/picks` on load. If a store is connected it switches to shared picks and refreshes them
-every 30 seconds. If not, it keeps picks in the browser and shows **Export my picks** / **Import picks**
-so a team can swap them as files.
+Until these are done the site still works for browsing, but sign-in fails with a message saying what is missing,
+and saving shows "That wasn't saved".
 
-Things to know about shared picks:
+### What is stored
 
-- There are no accounts. Each browser holds a private random key, and the server stores that browser's picks
-  under a hash of the key, so people cannot overwrite each other. Clearing site data, or using another
-  device, starts a new person.
-- Anyone who can open the site can read the names and picks and add their own. Put the deployment behind
-  Vercel's access protection if that should be limited to your team.
-- Limits: 500 people, 3,000 picks per person, names up to 40 characters.
-- All picks live in one Redis hash (`neurips2026:picks`; change it with the `PICKS_KEY` variable). Delete that key to clear everyone's picks.
+| Collection | One document per | Fields |
+|---|---|---|
+| `neurips2026_picks` | person (their Firebase user id) | `name`, `color`, `picks` (comma-separated item ids), `updated` |
+| `neurips2026_threads` | comment thread (item id, or `slot-<agenda slot id>`) | `count`, `updated` |
+| `neurips2026_threads/{thread}/comments` | comment | `uid`, `name`, `color`, `text`, `at` |
+
+The `neurips2026_` prefix keeps these apart from anything else in the same Firebase project.
+
+### Who can do what
+
+With the rules as written:
+
+- Anyone who opens the site can read who is going where and every comment, without signing in.
+- Anyone with a Google account can sign in, add themselves and comment. People can only change their own
+  picks and delete their own comments.
+
+To limit reading to signed-in people, change `allow read: if true;` to `allow read: if signedIn();` in the
+three places it appears. To limit the site to one organisation, also require an email domain, for example
+`request.auth.token.email.matches('.*@example[.]com')`.
+
+### Running without Firebase
+
+Set `window.NX_FIREBASE = null` in `public/assets/firebase-config.js`. Picks then stay in each person's
+browser, with **Export my picks** / **Import picks** to swap them as files, and Paper talk is switched off.
 
 ## Run it locally
 
 Needs Node 18 or later. There is nothing to install.
 
 ```
-npm run dev                      # http://localhost:3000, shared picks kept in memory
-PICKS_STORE=none npm run dev     # no picks store: per-browser picks with export / import
+npm run dev      # http://localhost:3000
 ```
 
 Opening `public/index.html` straight from disk does not work, because the page fetches the data file.
+Signing in on `localhost` works if `localhost` is in the Firebase project's authorised domains.
+
+To test against the Firebase emulators instead of the real project, add this line to `firebase-config.js`
+while testing (do not commit it):
+
+```js
+window.NX_FIREBASE_EMULATORS = {auth: 'http://127.0.0.1:9099', firestore: {host: '127.0.0.1', port: 8080}};
+```
 
 ## Data
 
@@ -70,7 +102,7 @@ Opening `public/index.html` straight from disk does not work, because the page f
 
 | Column | Meaning |
 |---|---|
-| `id` | NeurIPS id of the paper or event (used to store picks) |
+| `id` | NeurIPS id of the paper or event (used to store picks and comment threads) |
 | `kind` | Poster, Spotlight, Oral, Workshop, Tutorial, Expo talk panel, Expo demo, Expo workshop, Invited talk, Competition, Creative AI, Education track, Reproducibility (MLRC), Community |
 | `track` | Main, Evaluations & Datasets, Position, "Not in paper list", or the kind for non-papers |
 | `day`, `time`, `part` | Day, start–end time (AEDT), and Morning / Afternoon / Evening / All day |
@@ -97,3 +129,9 @@ Both sets of tags are automatic, so expect some items in the wrong place.
 ### Rebuilding the data
 
 See `pipeline/README.md`. The raw inputs are not committed.
+
+## Third-party code
+
+- `public/assets/d3.min.js`: D3 v7, ISC licence.
+- `public/assets/vendor/firebase-*.js`: Firebase JavaScript SDK 13.4.0, Apache-2.0 licence. The only change is that
+  the files import each other by relative path instead of from Google's CDN.

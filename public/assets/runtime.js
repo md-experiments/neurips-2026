@@ -1,13 +1,17 @@
 // Small runtime for the explorer: loads the program data, keeps the filters in the
-// address bar, runs the page's calculations and drawings, and stores picks.
-// Picks are shared through /api/picks when the deployment has a store connected;
-// otherwise they stay in this browser (with export / import to swap them by file).
+// address bar, runs the page's calculations and drawings, and talks to the backend.
+//
+// Backend: Firebase (Google sign-in and Firestore) when assets/firebase-config.js holds a
+// config. Picks and comments are then shared live between everyone who opens the site.
+// Without a config, picks stay in this browser (with export / import) and comments are off.
 (function () {
   'use strict';
   const DEFAULTS = {path: '', day: '', part: '', kind: '', track: '', country: '', industry: '', q: '', unit: '', view: 'calendar', going: '', who: ''};
   const LS_PICKS = 'nx-neurips26-picks';
-  const LS_KEY = 'nx-neurips26-key';
-  const state = {talks: [], talksStatus: 'loading', cols: null, picks: [], shared: false, myId: 'me', key: null};
+  // Firestore collections. The prefix keeps them apart from anything else in the same Firebase project.
+  const COL = {picks: 'neurips2026_picks', threads: 'neurips2026_threads'};
+  // mode: 'firebase' (shared, sign-in to write), 'local' (this browser only), 'offline' (Firebase set up but unreachable)
+  const state = {talks: [], talksStatus: 'loading', cols: null, picks: [], threads: new Map(), mode: 'local', user: null};
 
   // ---- filters
   let params = {...DEFAULTS};
@@ -71,68 +75,144 @@
     .then((text) => { const rows = d3.csvParse(text); state.cols = rows.columns; state.talks = rows; state.talksStatus = 'ok'; schedule(); })
     .catch((e) => { console.error('program data', e); state.talksStatus = 'error'; schedule(); });
 
-  // ---- picks
+  // ---- who is using the page
+  const userSubs = [];
+  let userKnown = false;
+  const setUser = (u) => {
+    state.user = u; userKnown = true;
+    userSubs.forEach((f) => { try { f(u); } catch (e) { console.error(e); } });
+    schedule();
+  };
+  const toUser = (u) => (u ? {uid: u.uid, name: u.displayName || '', email: u.email || ''} : null);
+
+  // ---- local mode: picks in this browser
   const loadLocal = () => { try { const v = JSON.parse(localStorage.getItem(LS_PICKS) || '[]'); return Array.isArray(v) ? v : []; } catch (e) { return []; } };
   const saveLocal = () => { try { localStorage.setItem(LS_PICKS, JSON.stringify(state.picks)); return true; } catch (e) { return false; } };
-  const hex = (buf) => Array.from(new Uint8Array(buf)).map((b) => b.toString(16).padStart(2, '0')).join('');
-  // the server stores picks under a hash of a key that only this browser holds, so nobody else can overwrite them
-  const publicId = async (key) => hex(await crypto.subtle.digest('SHA-256', new TextEncoder().encode('nx:' + key))).slice(0, 20);
-  const fetchShared = async () => {
-    const r = await fetch('api/picks', {cache: 'no-store', headers: {Accept: 'application/json'}});
-    if (!r.ok) return null;
-    const j = await r.json();
-    return j && j.shared && Array.isArray(j.people) ? j.people : null;
+
+  // ---- Firebase mode: everyone's picks and the comment counts arrive live
+  let fb = null; // {A: auth module, F: firestore module, auth, db}
+  let unsubs = [];
+  let listenFailed = false;
+  const listen = () => {
+    unsubs.forEach((u) => { try { u(); } catch (e) {} });
+    listenFailed = false;
+    const {F, db} = fb;
+    const failed = (what) => (e) => { listenFailed = true; console.warn(what + ' unavailable:', (e && e.code) || e); };
+    unsubs = [
+      F.onSnapshot(F.collection(db, COL.picks), (snap) => {
+        state.picks = snap.docs.map((d) => {
+          const v = d.data();
+          return {id: d.id, name: String(v.name || ''), color: String(v.color ?? ''), picks: String(v.picks || '')};
+        });
+        schedule();
+      }, failed('picks')),
+      F.onSnapshot(F.collection(db, COL.threads), (snap) => {
+        state.threads = new Map(snap.docs.map((d) => [d.id, Number(d.data().count) || 0]));
+        schedule();
+      }, failed('comment counts')),
+    ];
   };
-  const poll = async () => {
-    if (document.hidden || !state.shared) return;
-    try {
-      const people = await fetchShared();
-      if (people && JSON.stringify(people) !== JSON.stringify(state.picks)) { state.picks = people; schedule(); }
-    } catch (e) {}
+  const startFirebase = async (config) => {
+    const base = new URL('assets/vendor/', document.baseURI).href;
+    const [appM, A, F] = await Promise.all([
+      import(base + 'firebase-app.js'), import(base + 'firebase-auth.js'), import(base + 'firebase-firestore.js')]);
+    const app = appM.initializeApp(config);
+    const auth = A.getAuth(app);
+    const db = F.getFirestore(app);
+    const emu = window.NX_FIREBASE_EMULATORS; // local testing only, see README
+    if (emu && emu.auth) A.connectAuthEmulator(auth, emu.auth, {disableWarnings: true});
+    if (emu && emu.firestore) F.connectFirestoreEmulator(db, emu.firestore.host, emu.firestore.port);
+    fb = {A, F, auth, db};
+    state.mode = 'firebase';
+    listen();
+    // wait until we know whether someone is already signed in (kept from the last visit)
+    await new Promise((resolve) => {
+      const timer = setTimeout(resolve, 5000);
+      A.onAuthStateChanged(auth, (u) => {
+        setUser(toUser(u));
+        if (listenFailed) listen(); // reads may need sign-in, depending on the Firestore rules
+        clearTimeout(timer); resolve();
+      }, () => { clearTimeout(timer); resolve(); });
+    });
   };
+
   const ready = (async () => {
-    let people = null;
-    try { if (window.crypto && crypto.subtle && location.protocol !== 'file:') people = await fetchShared(); } catch (e) {}
-    if (people) {
-      let key = null;
-      try { key = localStorage.getItem(LS_KEY); } catch (e) {}
-      if (!key) { key = hex(crypto.getRandomValues(new Uint8Array(24))); try { localStorage.setItem(LS_KEY, key); } catch (e) {} }
-      state.key = key; state.myId = await publicId(key); state.shared = true; state.picks = people;
-      setInterval(poll, 30000);
-      document.addEventListener('visibilitychange', poll);
+    const config = window.NX_FIREBASE;
+    if (config && config.apiKey && location.protocol !== 'file:') {
+      try { await startFirebase(config); if (!userKnown) setUser(null); }
+      catch (e) { console.error('Firebase could not start', e); state.mode = 'offline'; fb = null; setUser(null); }
     } else {
+      state.mode = 'local';
       state.picks = loadLocal();
+      setUser({uid: 'me', name: '', email: ''});
     }
     schedule();
   })();
 
-  const db = {
-    doc: () => ({
-      set: async (obj) => {
-        await ready;
-        if (state.shared) {
-          const r = await fetch('api/picks', {method: 'POST', headers: {'Content-Type': 'application/json'},
-            body: JSON.stringify({key: state.key, name: obj.name, color: obj.color, picks: obj.picks})});
-          if (!r.ok) throw new Error('not saved');
-          const j = await r.json();
-          if (j && Array.isArray(j.people)) state.picks = j.people;
-        } else {
-          state.picks = state.picks.filter((r) => r.id !== state.myId).concat([{id: state.myId, ...obj}]);
-          if (!saveLocal()) throw new Error('not saved');
-        }
-        schedule();
-      },
-    }),
-  };
-  const user = {id: async () => { await ready; return state.myId; }, profiles: async () => ({})};
+  const needFirebase = () => { if (state.mode !== 'firebase' || !fb) throw new Error('unavailable'); };
+  const needUser = () => { if (!state.user) throw new Error('signed out'); return state.user; };
 
   window.NXRT = {
     ready,
-    mode: () => (state.shared ? 'shared' : 'local'),
-    use: async (name) => { await ready; return name === 'db' ? db : name === 'user' ? user : null; },
-    // local mode only: swap picks with colleagues as small files
+    mode: () => state.mode,
+    user: () => state.user,
+    // fn(user) runs once the user is known and again on every sign-in or sign-out
+    onUser: (fn) => { userSubs.push(fn); if (userKnown) { try { fn(state.user); } catch (e) { console.error(e); } } },
+    // Must be called straight from a click, so the browser allows the sign-in window.
+    signIn: () => {
+      needFirebase();
+      return fb.A.signInWithPopup(fb.auth, new fb.A.GoogleAuthProvider()).then((cred) => { setUser(toUser(cred.user)); return state.user; });
+    },
+    signOut: () => { needFirebase(); return fb.A.signOut(fb.auth); },
+
+    savePicks: async (obj) => {
+      const u = needUser();
+      const row = {name: String(obj.name || '').slice(0, 40), color: String(obj.color ?? ''), picks: String(obj.picks || '')};
+      if (state.mode === 'firebase') {
+        await fb.F.setDoc(fb.F.doc(fb.db, COL.picks, u.uid), {...row, updated: fb.F.serverTimestamp()});
+      } else if (state.mode === 'local') {
+        state.picks = state.picks.filter((r) => r.id !== u.uid).concat([{id: u.uid, ...row}]);
+        if (!saveLocal()) throw new Error('not saved');
+        schedule();
+      } else throw new Error('unavailable');
+    },
+
+    // ---- comments ("Paper talk"): one thread per paper, event or agenda slot
+    talkCount: (threadId) => state.threads.get(threadId) || 0,
+    // cb(comments, error) runs now and on every change; returns a function that stops it
+    watchComments: (threadId, cb) => {
+      needFirebase();
+      const {F, db} = fb;
+      const q = F.query(F.collection(db, COL.threads, threadId, 'comments'), F.orderBy('at'));
+      return F.onSnapshot(q, (snap) => cb(snap.docs.map((d) => {
+        const v = d.data({serverTimestamps: 'estimate'});
+        return {id: d.id, uid: String(v.uid || ''), name: String(v.name || ''), color: String(v.color ?? ''), text: String(v.text || ''),
+          at: v.at && v.at.toMillis ? v.at.toMillis() : Date.now()};
+      }), null), (e) => cb(null, e));
+    },
+    addComment: (threadId, c) => {
+      needFirebase();
+      const u = needUser();
+      const {F, db} = fb;
+      const batch = F.writeBatch(db);
+      batch.set(F.doc(F.collection(db, COL.threads, threadId, 'comments')),
+        {uid: u.uid, name: String(c.name || '').slice(0, 40), color: String(c.color ?? ''), text: String(c.text || '').slice(0, 2000), at: F.serverTimestamp()});
+      batch.set(F.doc(db, COL.threads, threadId), {count: F.increment(1), updated: F.serverTimestamp()}, {merge: true});
+      return batch.commit();
+    },
+    deleteComment: (threadId, commentId) => {
+      needFirebase();
+      needUser();
+      const {F, db} = fb;
+      const batch = F.writeBatch(db);
+      batch.delete(F.doc(db, COL.threads, threadId, 'comments', commentId));
+      batch.set(F.doc(db, COL.threads, threadId), {count: F.increment(-1), updated: F.serverTimestamp()}, {merge: true});
+      return batch.commit();
+    },
+
+    // ---- local mode only: swap picks with colleagues as small files
     exportPicks: () => {
-      const me = state.picks.find((r) => r.id === state.myId);
+      const me = state.user && state.picks.find((r) => r.id === state.user.uid);
       if (!me) return false;
       const blob = new Blob([JSON.stringify({neuripsPicks: 1, name: me.name, color: me.color, picks: me.picks}, null, 1)], {type: 'application/json'});
       const a = document.createElement('a');
@@ -155,7 +235,7 @@
       saveLocal(); schedule();
       return n;
     },
-    removeImported: () => { state.picks = state.picks.filter((r) => r.id === state.myId); saveLocal(); schedule(); },
+    removeImported: () => { state.picks = state.picks.filter((r) => r.id === 'me'); saveLocal(); schedule(); },
   };
 
   let resizeTimer;
