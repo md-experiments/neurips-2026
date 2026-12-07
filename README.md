@@ -4,6 +4,7 @@ A single-page explorer for the NeurIPS 2026 Sydney program: 6,388 papers, oral t
 tutorials, Expo sessions and events, with the data stored in this repo.
 
 - **Calendar view** (the opening view, counting by agenda slot): every agenda slot placed by the hour, one day under another, so overlaps are visible.
+- **Past days drop off**: a day that has ended in Sydney is left out of the calendar, the day filter and the list. After the last day (Sat Dec 12) the whole program shows again.
 - **Back**: a bar fixed at the top has a Back button. Every filter, view change and opened panel is a step in the browser
   history, so Back (in the page or the browser's own) returns to the previous view at the same scroll position.
 - **Hierarchy view**: a topic tree (area › subtopic › theme) with counts on every branch.

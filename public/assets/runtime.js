@@ -13,12 +13,26 @@
   // mode: 'firebase' (shared, sign-in to write), 'local' (this browser only), 'offline' (Firebase set up but unreachable)
   const state = {talks: [], talksStatus: 'loading', cols: null, picks: [], threads: new Map(), votes: new Map(), voteCounts: new Map(), mode: 'local', user: null};
 
+  // ---- days that are over
+  // A day that has ended in Sydney is left out: its rows are dropped when the program loads, and its
+  // filter option and calendar row go with them. Once the whole conference is over, everything shows again.
+  const sydneyToday = () => {
+    try { return new Intl.DateTimeFormat('en-CA', {timeZone: 'Australia/Sydney', year: 'numeric', month: '2-digit', day: '2-digit'}).format(new Date()); }
+    catch (e) { return ''; }
+  };
+  const TODAY = sydneyToday(), LAST_DAY = '2026-12-12';
+  const isPast = (day) => {
+    const m = /Dec (\d+)/.exec(day || '');
+    return !!m && !!TODAY && TODAY <= LAST_DAY && '2026-12-' + m[1].padStart(2, '0') < TODAY;
+  };
+
   // ---- filters and history
   // The filters live in the address bar. Every change is a step in the browser history, so Back
   // (the button in the page or the browser's own) returns to the previous view and the same place on the page.
   const fromHash = () => {
     const o = {...DEFAULTS};
     try { new URLSearchParams(location.hash.slice(1)).forEach((v, k) => { if (k in DEFAULTS) o[k] = v; }); } catch (e) {}
+    if (isPast(o.day)) o.day = ''; // an old link to a day that is over
     return o;
   };
   const urlOf = (pr) => {
@@ -124,7 +138,7 @@
   }));
   fetch('data/program.csv')
     .then((r) => { if (!r.ok) throw new Error('HTTP ' + r.status); return r.text(); })
-    .then((text) => { const rows = d3.csvParse(text); state.cols = rows.columns; state.talks = rows; state.talksStatus = 'ok'; schedule(); restorePlace(); })
+    .then((text) => { const all = d3.csvParse(text); const rows = all.filter((r) => !isPast(r.day)); state.cols = all.columns; state.talks = rows; state.talksStatus = 'ok'; schedule(); restorePlace(); })
     .catch((e) => { console.error('program data', e); state.talksStatus = 'error'; schedule(); });
 
   // ---- who is using the page
@@ -215,6 +229,7 @@
   const needUser = () => { if (!state.user) throw new Error('signed out'); return state.user; };
 
   window.NXRT = {
+    isPast,
     ready,
     mode: () => state.mode,
     user: () => state.user,
