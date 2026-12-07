@@ -2,7 +2,7 @@
 
 // ===== Shared helpers and calculations =====
 window.NX = {
-  DAYS: ['Sun Dec 6', 'Mon Dec 7', 'Tue Dec 8', 'Wed Dec 9', 'Thu Dec 10', 'Fri Dec 11', 'Sat Dec 12'],
+  DAYS: ['Sun Dec 6', 'Mon Dec 7', 'Tue Dec 8', 'Wed Dec 9', 'Thu Dec 10', 'Fri Dec 11', 'Sat Dec 12'].filter((d) => !NXRT.isPast(d)), // days that are over are left out
   PARTS: ['All day', 'Morning', 'Afternoon', 'Evening'],
   fmt: d3.format(','),
   pathOf(p) { return p.path ? String(p.path).split('|').filter(Boolean) : []; },
@@ -252,6 +252,7 @@ window.NX_VOTE = async (id) => {
     });
   };
   window.NX_SYNC = sync;
+  document.querySelectorAll('.nx-filters select[data-f="day"] option').forEach((o) => { if (NXRT.isPast(o.value)) o.remove(); });
   document.querySelectorAll('.nx-filters select[data-f]').forEach((s) => {
     if (s.dataset.draw) return;
     s.addEventListener('change', () => { window.NX_LIMIT = 100; dash.setParams({[s.dataset.f]: s.value || null}); });
