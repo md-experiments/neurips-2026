@@ -2,7 +2,9 @@
 
 // ===== Shared helpers and calculations =====
 window.NX = {
-  DAYS: ['Sun Dec 6', 'Mon Dec 7', 'Tue Dec 8', 'Wed Dec 9', 'Thu Dec 10', 'Fri Dec 11', 'Sat Dec 12'].filter((d) => !NXRT.isPast(d)), // days that are over are left out
+  ALL_DAYS: ['Sun Dec 6', 'Mon Dec 7', 'Tue Dec 8', 'Wed Dec 9', 'Thu Dec 10', 'Fri Dec 11', 'Sat Dec 12'],
+  // days that are over are left out unless "Show past days" is on
+  get DAYS() { return dash.params().past ? NX.ALL_DAYS : NX.COMING_DAYS; },
   PARTS: ['All day', 'Morning', 'Afternoon', 'Evening'],
   fmt: d3.format(','),
   pathOf(p) { return p.path ? String(p.path).split('|').filter(Boolean) : []; },
@@ -224,10 +226,20 @@ window.NX_VOTE = async (id) => {
   NX_SHOW('unsaved', !ok);
 };
 
+NX.COMING_DAYS = NX.ALL_DAYS.filter((d) => !NXRT.isPast(d));
+
 // ===== Controls: listeners only; values follow the filters =====
 (function () {
+  const dayOptions = Array.from(document.querySelectorAll('.nx-filters select[data-f="day"] option'));
   const sync = () => {
     const p = dash.params();
+    // the day filter lists past days only while they are shown
+    const sel = document.querySelector('.nx-filters select[data-f="day"]');
+    if (sel && sel.dataset.past !== String(!!p.past)) {
+      sel.dataset.past = String(!!p.past);
+      sel.replaceChildren(...dayOptions.filter((o) => p.past || !NXRT.isPast(o.value)));
+    }
+    document.querySelectorAll('#nx-past').forEach((b) => { b.setAttribute('aria-pressed', String(!!p.past)); b.hidden = NX.COMING_DAYS.length === NX.ALL_DAYS.length; });
     document.querySelectorAll('.nx-filters select[data-f]').forEach((s) => {
       if (document.activeElement !== s) s.value = p[s.dataset.f] || '';
     });
@@ -252,7 +264,6 @@ window.NX_VOTE = async (id) => {
     });
   };
   window.NX_SYNC = sync;
-  document.querySelectorAll('.nx-filters select[data-f="day"] option').forEach((o) => { if (NXRT.isPast(o.value)) o.remove(); });
   document.querySelectorAll('.nx-filters select[data-f]').forEach((s) => {
     if (s.dataset.draw) return;
     s.addEventListener('change', () => { window.NX_LIMIT = 100; dash.setParams({[s.dataset.f]: s.value || null}); });
@@ -270,6 +281,12 @@ window.NX_VOTE = async (id) => {
       if (on) NX.toList();
     }));
   });
+  // "Show past days": off by default; turning it off also drops a filter on a past day
+  document.querySelectorAll('#nx-past').forEach((b) => b.addEventListener('click', () => {
+    const p = dash.params();
+    window.NX_LIMIT = 100;
+    dash.setParams(p.past ? {past: null, day: NXRT.isPast(p.day) ? null : p.day} : {past: '1'});
+  }));
   document.querySelectorAll('#nx-back').forEach((b) => b.addEventListener('click', () => NXRT.back()));
   document.querySelectorAll('#going-only').forEach((c) => c.addEventListener('change', () => {
     window.NX_LIMIT = 100; dash.setParams({going: c.checked ? '1' : null});
@@ -729,7 +746,7 @@ dash.draw('rows', (tb) => {
     });
   } else {
     m = NX.match(t.data, p, gm).sort((a, b) =>
-      NX.DAYS.indexOf(a.day) - NX.DAYS.indexOf(b.day) || (a.time || '').localeCompare(b.time || '') ||
+      NX.ALL_DAYS.indexOf(a.day) - NX.ALL_DAYS.indexOf(b.day) || (a.time || '').localeCompare(b.time || '') ||
       (kindOrder[a.kind] ?? 1) - (kindOrder[b.kind] ?? 1) || a.title.localeCompare(b.title));
     if (NX.agenda(p)) {
       groups = d3.group(m, (r) => r.box);
