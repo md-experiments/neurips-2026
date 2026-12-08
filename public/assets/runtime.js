@@ -6,16 +6,16 @@
 // Without a config, picks stay in this browser (with export / import) and comments are off.
 (function () {
   'use strict';
-  const DEFAULTS = {path: '', day: '', part: '', kind: '', track: '', country: '', industry: '', q: '', unit: 'agenda', view: 'calendar', going: '', who: '', chats: '', top: ''};
+  const DEFAULTS = {path: '', day: '', part: '', kind: '', track: '', country: '', industry: '', q: '', unit: 'agenda', view: 'calendar', past: '', going: '', who: '', chats: '', top: ''};
   const LS_PICKS = 'nx-neurips26-picks';
   // Firestore collections. The prefix keeps them apart from anything else in the same Firebase project.
   const COL = {picks: 'neurips2026_picks', threads: 'neurips2026_threads', votes: 'neurips2026_votes'};
   // mode: 'firebase' (shared, sign-in to write), 'local' (this browser only), 'offline' (Firebase set up but unreachable)
-  const state = {talks: [], talksStatus: 'loading', cols: null, picks: [], threads: new Map(), votes: new Map(), voteCounts: new Map(), mode: 'local', user: null};
+  const state = {talks: [], allTalks: [], talksStatus: 'loading', cols: null, picks: [], threads: new Map(), votes: new Map(), voteCounts: new Map(), mode: 'local', user: null};
 
   // ---- days that are over
-  // A day that has ended in Sydney is left out: its rows are dropped when the program loads, and its
-  // filter option and calendar row go with them. Once the whole conference is over, everything shows again.
+  // A day that has ended in Sydney is left out unless "Show past days" (past=1) is on: its rows, its
+  // filter option and its calendar row. Once the whole conference is over, everything shows again.
   const sydneyToday = () => {
     try { return new Intl.DateTimeFormat('en-CA', {timeZone: 'Australia/Sydney', year: 'numeric', month: '2-digit', day: '2-digit'}).format(new Date()); }
     catch (e) { return ''; }
@@ -32,7 +32,7 @@
   const fromHash = () => {
     const o = {...DEFAULTS};
     try { new URLSearchParams(location.hash.slice(1)).forEach((v, k) => { if (k in DEFAULTS) o[k] = v; }); } catch (e) {}
-    if (isPast(o.day)) o.day = ''; // an old link to a day that is over
+    if (isPast(o.day)) o.past = '1'; // a link to a day that is over opens with past days shown
     return o;
   };
   const urlOf = (pr) => {
@@ -87,7 +87,7 @@
   const calcs = {}, draws = {}, onDatas = [];
   let cache = {};
   const data = (id) => {
-    if (id === 'talks') return {status: state.talksStatus, data: state.talks, columns: state.cols};
+    if (id === 'talks') return {status: state.talksStatus, data: params.past ? state.allTalks : state.talks, columns: state.cols};
     if (id === 'picks') return {status: 'ok', data: state.picks};
     if (calcs[id]) {
       if (state.talksStatus !== 'ok') return {status: state.talksStatus, data: null};
@@ -138,7 +138,7 @@
   }));
   fetch('data/program.csv')
     .then((r) => { if (!r.ok) throw new Error('HTTP ' + r.status); return r.text(); })
-    .then((text) => { const all = d3.csvParse(text); const rows = all.filter((r) => !isPast(r.day)); state.cols = all.columns; state.talks = rows; state.talksStatus = 'ok'; schedule(); restorePlace(); })
+    .then((text) => { const all = d3.csvParse(text); const rows = all.filter((r) => !isPast(r.day)); state.cols = all.columns; state.allTalks = all; state.talks = rows; state.talksStatus = 'ok'; schedule(); restorePlace(); })
     .catch((e) => { console.error('program data', e); state.talksStatus = 'error'; schedule(); });
 
   // ---- who is using the page
