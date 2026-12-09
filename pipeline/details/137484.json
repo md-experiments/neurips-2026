@@ -1,0 +1,458 @@
+{
+ "id": "137484",
+ "title": "2nd Embodied Spatial Reasoning (ESR) Workshop",
+ "website": "https://embodiedsr.github.io/",
+ "organizers": [
+  "Wufei Ma",
+  "Haoyu Chen",
+  "Hunar Batra",
+  "Tommie Kerssies",
+  "Adam Kortylewski",
+  "Yilun Du",
+  "Alan Yuille"
+ ],
+ "source": "workshop website",
+ "schedule_source": "https://embodiedsr.github.io/#schedule",
+ "papers_source": "https://embodiedsr.github.io/#papers",
+ "retrieved": "2026-12-09",
+ "notes": "Site found by web search (NeurIPS links none); it is the 2026 edition (Dec 12, Sydney, same organisers), times stated as local Sydney time. Invited talks have no titles. The schedule names orals and demos by short name only (4MT-VLM, SpatialClaw, WOVEN, WeaveRL; WCM, CROSS, ARROW); these were matched to the full titles in the site's accepted lists, with \"CROSS\" assumed to be \"Change-Robust Online Topological Memory…\" (the only remaining accepted demo; link jiaming.im/CROSS). Papers: 36 accepted papers plus 3 accepted demos (session \"Demo Session N\", no award); the site does not assign papers to poster sessions, and links are only given for the 7 scheduled ones.",
+ "items": [
+  {
+   "start": "08:30",
+   "end": "08:40",
+   "type": "other",
+   "session": "Opening Remarks",
+   "title": "Opening Remarks",
+   "speakers": "",
+   "url": ""
+  },
+  {
+   "start": "08:40",
+   "end": "09:20",
+   "type": "talk",
+   "session": "Invited Talk",
+   "title": "Invited talk: Jiajun Wu",
+   "speakers": "Jiajun Wu (Stanford University)",
+   "url": ""
+  },
+  {
+   "start": "09:20",
+   "end": "10:00",
+   "type": "talk",
+   "session": "Invited Talk",
+   "title": "Invited talk: Sifei Liu",
+   "speakers": "Sifei Liu (NVIDIA)",
+   "url": ""
+  },
+  {
+   "start": "10:00",
+   "end": "10:30",
+   "type": "talk",
+   "session": "Oral Session 1",
+   "title": "4MT-VLM: How Coarse Is a VLM’s Cognitive Map?",
+   "speakers": "Markus Frey",
+   "url": "https://arxiv.org/abs/2609.39238v1"
+  },
+  {
+   "start": "10:00",
+   "end": "10:30",
+   "type": "talk",
+   "session": "Oral Session 1",
+   "title": "SpatialClaw: Rethinking Action Interface for Agentic Spatial Reasoning",
+   "speakers": "Seokju Cho, Ryo Hachiuma, Abhishek Badki, Hang Su, Byung-Kwan Lee, Chan Hee Song, Sifei Liu, Subhashree Radhakrishnan, Seungryong Kim, Yu-Chiang Frank Wang, Min-Hung Chen",
+   "url": "https://spatialclaw.github.io/"
+  },
+  {
+   "start": "10:30",
+   "end": "10:50",
+   "type": "posters",
+   "session": "Poster Session 1",
+   "title": "Poster Session 1",
+   "speakers": "",
+   "url": ""
+  },
+  {
+   "start": "10:50",
+   "end": "11:20",
+   "type": "other",
+   "session": "Demo Session 1",
+   "title": "WCM: World-Cognition Model for Generalizable Human–Robot Interaction Demo",
+   "speakers": "Yuzhen Chen, Kc Alex Zhou",
+   "url": "https://arxiv.org/abs/2607.22999"
+  },
+  {
+   "start": "10:50",
+   "end": "11:20",
+   "type": "other",
+   "session": "Demo Session 1",
+   "title": "Change-Robust Online Topological Memory for Long-Term Relocalization and Semantic Navigation",
+   "speakers": "Jiaming Wang, Jizhuo Chen, Diwen Liu, Atharva Ajay Ghotavadekar, Jiaxuan Da, Linh Kästner, Harold Soh",
+   "url": "https://jiaming.im/CROSS/"
+  },
+  {
+   "start": "11:20",
+   "end": "12:00",
+   "type": "talk",
+   "session": "Invited Talk",
+   "title": "Invited talk: Manling Li",
+   "speakers": "Manling Li (Northwestern University)",
+   "url": ""
+  },
+  {
+   "start": "12:00",
+   "end": "13:00",
+   "type": "break",
+   "session": "Lunch Break",
+   "title": "Lunch Break",
+   "speakers": "",
+   "url": ""
+  },
+  {
+   "start": "13:00",
+   "end": "13:40",
+   "type": "talk",
+   "session": "Invited Talk",
+   "title": "Invited talk: Katerina Fragkiadaki",
+   "speakers": "Katerina Fragkiadaki (Carnegie Mellon University)",
+   "url": ""
+  },
+  {
+   "start": "13:40",
+   "end": "14:20",
+   "type": "talk",
+   "session": "Invited Talk",
+   "title": "Invited talk: Kaichen Zhou",
+   "speakers": "Kaichen Zhou (MIT & Harvard)",
+   "url": ""
+  },
+  {
+   "start": "14:20",
+   "end": "14:50",
+   "type": "talk",
+   "session": "Oral Session 2",
+   "title": "WOVEN: Weaving Visual World Modeling into Multimodal LLMs",
+   "speakers": "Zheyu Fan, Yue Zhang, Mingkai Deng, Kangrui Wang, Qineng Wang, Canyu Chen, Jie Hao, Xing Fan, Chenlei Guo, Eric P. Xing, Mohit Bansal, Manling Li",
+   "url": "https://woven-ai.github.io/"
+  },
+  {
+   "start": "14:20",
+   "end": "14:50",
+   "type": "talk",
+   "session": "Oral Session 2",
+   "title": "WeaveRL: Weaving Reconstruction into Scene-Aware Fabrics for Perceptive Reinforcement Learning",
+   "speakers": "Remo Steiner, Vikram Ramasamy, David Tingdahl, Sam Mady, Karl Van Wyk, Nathan D. Ratliff, David Recasens, Soha Pouya, Tuur Stuyck, Alexander Millane",
+   "url": "https://weave-rl.github.io/"
+  },
+  {
+   "start": "14:50",
+   "end": "15:05",
+   "type": "other",
+   "session": "Demo Session 2",
+   "title": "ARROW: Arbitrary Reconstruction and Tracking of 4D Observations in the Wild",
+   "speakers": "Ilya Fradlin, Christian Schmidt, Jens Piekenbrinck, Karim Knaebel, Gonzalo Martin Garcia, Bastian Leibe",
+   "url": "https://ifradlin.github.io/arrow/"
+  },
+  {
+   "start": "15:05",
+   "end": "15:40",
+   "type": "posters",
+   "session": "Coffee Break & Poster Session 2",
+   "title": "Coffee Break & Poster Session 2",
+   "speakers": "",
+   "url": ""
+  },
+  {
+   "start": "15:40",
+   "end": "16:20",
+   "type": "talk",
+   "session": "Invited Talk",
+   "title": "Invited talk: Jialong Wu",
+   "speakers": "Jialong Wu (Tsinghua University)",
+   "url": ""
+  },
+  {
+   "start": "16:20",
+   "end": "17:00",
+   "type": "talk",
+   "session": "Invited Talk",
+   "title": "Invited talk: Yilun Du",
+   "speakers": "Yilun Du (Harvard University)",
+   "url": ""
+  }
+ ],
+ "papers": [
+  {
+   "title": "SpatialClaw: Rethinking Action Interface for Agentic Spatial Reasoning",
+   "authors": "Seokju Cho, Ryo Hachiuma, Abhishek Badki, Hang Su, Byung-Kwan Lee, Chan Hee Song, Sifei Liu, Subhashree Radhakrishnan, Seungryong Kim, Yu-Chiang Frank Wang, Min-Hung Chen",
+   "url": "https://spatialclaw.github.io/",
+   "session": "Oral Session 1",
+   "award": "oral"
+  },
+  {
+   "title": "Benchmarking and Advancing Physical Reasoning in Large Language Models Through Agents",
+   "authors": "Raghavendra Thakur, Bhavya Thakur",
+   "url": "",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "ROAMing: Real-Time Occlusion-Aware 4D Surfel Mapping via Neural Scene Flow",
+   "authors": "David Recasens, David Tingdahl, Remo Steiner, Vikram Ramasamy, Alexander Millane, Clemens Volk, Tuur Stuyck, Soha Pouya",
+   "url": "",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "Aligning Policy Encoders with a Shape Teacher",
+   "authors": "Madelon Bernardy, Mohammad Mahdi Derakhshani, David M Knigge, Riccardo Valperga, Artem Moskalev",
+   "url": "",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "OrbitRIR: Frame-Averaged Few-Shot RIR Synthesis for 3D Sound Source Localization",
+   "authors": "Yixun Hu, Zhixuan Zhao, Tao Zhong, Christine Allen-Blanchette",
+   "url": "",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "Remembering Where Things Are: Measuring What Persistent Spatial Memory Is Worth — and What It Costs — on a Physical Robot",
+   "authors": "Chi Feng Chang",
+   "url": "",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "WeaveRL: Weaving Reconstruction into Scene-Aware Fabrics for Perceptive Reinforcement Learning",
+   "authors": "Remo Steiner, Vikram Ramasamy, David Tingdahl, Sam Mady, Karl Van Wyk, Nathan D. Ratliff, David Recasens, Soha Pouya, Tuur Stuyck, Alexander Millane",
+   "url": "https://weave-rl.github.io/",
+   "session": "Oral Session 2",
+   "award": "oral"
+  },
+  {
+   "title": "Decoupling Physical Safety from Robot Foundation Models: A Review and Case Study",
+   "authors": "Elisha Komolafe, Josue Romaric Edou",
+   "url": "",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "MindTopo: Can Foundation Models Reason in Topological Space?",
+   "authors": "Yunfei Ge, Anbang Liu, Qineng Wang, Johnalbert Garnica, Jianwen Lyu, Zihan Wang, Reuben Tan, Jianfeng Gao, Ruohan Zhang, Yining Hong, Jiajun Wu, Manling Li",
+   "url": "",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "Evaluating Egocentric Cues in Humanoid Collaboration",
+   "authors": "Nihar Mudigonda, Feolu Kolawole",
+   "url": "",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "Predicted Clearance and Realized Safety in Humanoid Hazard Avoidance",
+   "authors": "Nihar Mudigonda, Karn Kaura",
+   "url": "",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "How Do World Action Models Use Their Imagined Futures? Evidence from Mechanistic Interventions",
+   "authors": "Nicole H. Ma, Harsh Singh",
+   "url": "",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "OmniWhere: Agentic Audio-Visual Perception for Embodied Spatial Reasoning",
+   "authors": "Sunchan Park, Kyeongbo Kong",
+   "url": "",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "SpatialChain: A Benchmark for Auditing Spatial Reasoning Faithfulness in VLMs",
+   "authors": "Rafael Teixeira Sousa, Vinícius Paulo Lopes de Oliveira, Elisa Ayumi Masasi de Oliveira, Luiza Martins de Freitas Cintra, Fernanda Bufon Färber, Igor Dias Aguiar, Julia Yasmim de Almeida Nobre, Arlindo Rodrigues Galvão Filho",
+   "url": "",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "When Does Latent Prediction Error Support Physical Surprise Claims in Video World Models?",
+   "authors": "Anton Ivanov Hristov, Aleksandar Slavov, Vasil Vasilev",
+   "url": "",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "Near Does Not Mean Easier to Reach: A Matched Diagnostic of Accessibility Ranking",
+   "authors": "Swarit Agrawal",
+   "url": "",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "Spatiotemporally Integrated World Model for Physically Consistent Embodied Planning and Control",
+   "authors": "Chong Yu, Junyan Duan",
+   "url": "",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "Is Temporal Order Load-Bearing? A Shuffle-and-Blind Audit of Multi-Frame Driving VQA",
+   "authors": "T N Rickesh, Sowmya Kamath S.",
+   "url": "",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "SpaceMCP: Vision Language Model Spatial Reasoning via Model Context Protocol",
+   "authors": "Ameen Izhac, Nobuko Yoshida, Ronald Clark",
+   "url": "",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "Language-Grounded into Model-Free 6D Pose Estimation for unseen Object Grasping",
+   "authors": "Josue Romaric Edou, Elisha Komolafe",
+   "url": "",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "A Safe Action Is Not Enough: Feasible-Future Decoding for Vision-Language-Action Policies",
+   "authors": "Tu Nguyen, Matthieu Zimmer, Vu Anh Vu, Ziyi Wang, Jannik Hammel Nielsen, Xuebing Zhou, Haitham Bou Ammar",
+   "url": "",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "OCC4M: Object-Centric 4D Memory for Spatiotemporal Reasoning in Long-Horizon Manipulation",
+   "authors": "Jack B. Jedlicki, Tanguy Dieudonné, Heng Yang",
+   "url": "",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "Answers Expire: Delivery-Time Evaluation of Spatial Reasoning in Egocentric Assistants",
+   "authors": "Avilash Angirekula, Ekansh Arora",
+   "url": "",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "What Teacher-Forced Loss Misses: Stopping at the Goal in Fine-Tuned Vision–Language Navigation Policies",
+   "authors": "Vivek Mattam",
+   "url": "",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "Shelter and Access: One-Sided, Falsifiable Interior Measures for Generated Voxel Buildings",
+   "authors": "Jen-Kai Lin",
+   "url": "",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "BAGEL-RL: Low-Rank Reinforcement Learning for Interleaved Visual Reasoning",
+   "authors": "Bhuvan Sachdeva, Vineeth N. Balasubramanian",
+   "url": "",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "Kernel-VEC: Autonomous Scanning via Kernelized Ergodic Search",
+   "authors": "Kunal Ostwal, Integrity Mchechesi, Rafael Oliveira, Ian Abraham, Fabio Ramos",
+   "url": "",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "Rolling Geometry, Persistent Semantics: Structured Reasoning for Driving Risk Evolution",
+   "authors": "Weiyang Kong, Wenbo Zhang, Hao Tang, Siao Wang",
+   "url": "",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "Planning with the Views",
+   "authors": "Kangrui Wang, Linjie Li, Zhengyuan Yang, Shiqi Chen, Li Fei-Fei, Jiajun Wu, Leonidas Guibas, Lijuan Wang, Manling Li, Zihan Wang",
+   "url": "",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "Perception Is Not the Bottleneck for Predicting Human Motion",
+   "authors": "Sean Hardesty Lewis",
+   "url": "",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "Online Open-Vocabulary 3D Segmentation by Separating Recognition from Association",
+   "authors": "Jaehun Bang, Junhee Lee, Sungjune Park, Sejong Yang, Kyungdon Joo",
+   "url": "",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "WOVEN: Weaving Visual World Modeling into Multimodal LLMs",
+   "authors": "Zheyu Fan, Yue Zhang, Mingkai Deng, Kangrui Wang, Qineng Wang, Canyu Chen, Jie Hao, Xing Fan, Chenlei Guo, Eric P. Xing, Mohit Bansal, Manling Li",
+   "url": "https://woven-ai.github.io/",
+   "session": "Oral Session 2",
+   "award": "oral"
+  },
+  {
+   "title": "Agreement versus Softmax under Spatial Disambiguation",
+   "authors": "Michal Zakrzewski, Mariia Shpir, Taras Rumezhak, Volodymyr Karpiv",
+   "url": "",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "Where Memory Belongs: LEDGER, an Object Ledger for Memory-Augmented VLAs",
+   "authors": "Tanguy Dieudonné, Jack B. Jedlicki, Heng Yang",
+   "url": "",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "4MT-VLM: How Coarse Is a VLM’s Cognitive Map?",
+   "authors": "Markus Frey",
+   "url": "https://arxiv.org/abs/2609.39238v1",
+   "session": "Oral Session 1",
+   "award": "oral"
+  },
+  {
+   "title": "Scale2Real: Dimensionless Physical Representations for Cross-Scale Embodied Locomotion",
+   "authors": "Haipei Liu, Bingyi Zhao",
+   "url": "",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "WCM: World-Cognition Model for Generalizable Human–Robot Interaction Demo",
+   "authors": "Yuzhen Chen, Kc Alex Zhou",
+   "url": "https://arxiv.org/abs/2607.22999",
+   "session": "Demo Session 1",
+   "award": ""
+  },
+  {
+   "title": "ARROW: Arbitrary Reconstruction and Tracking of 4D Observations in the Wild",
+   "authors": "Ilya Fradlin, Christian Schmidt, Jens Piekenbrinck, Karim Knaebel, Gonzalo Martin Garcia, Bastian Leibe",
+   "url": "https://ifradlin.github.io/arrow/",
+   "session": "Demo Session 2",
+   "award": ""
+  },
+  {
+   "title": "Change-Robust Online Topological Memory for Long-Term Relocalization and Semantic Navigation",
+   "authors": "Jiaming Wang, Jizhuo Chen, Diwen Liu, Atharva Ajay Ghotavadekar, Jiaxuan Da, Linh Kästner, Harold Soh",
+   "url": "https://jiaming.im/CROSS/",
+   "session": "Demo Session 1",
+   "award": ""
+  }
+ ]
+}

@@ -1,0 +1,764 @@
+{
+ "id": "137486",
+ "title": "PTA: From Pretrained Representations to Acting Agents -- Bridging Pretraining, Planning, and Test-Time Decision Making",
+ "website": "https://ptaworkshop.github.io/",
+ "organizers": [
+  "Ping-Chun Hsieh",
+  "Kuang-Huei Lee",
+  "Yen-Ling Kuo",
+  "Bo Dai",
+  "Georgia Chalvatzaki",
+  "Karen Leung",
+  "Co Yong",
+  "Claas A. Voelcker"
+ ],
+ "source": "workshop website",
+ "schedule_source": "https://ptaworkshop.github.io/schedule.html",
+ "papers_source": "https://ptaworkshop.github.io/accepted-papers.html",
+ "retrieved": "2026-12-09",
+ "notes": "Schedule is labelled \"Draft schedule — subject to change\"; site is Sydney-only (Dec 12, ICC Parkside 2). Invited talk titles are not published. Panelists are from the separate panelists page (no moderator named). Oral papers carry the poster session the site says they are also presented in.",
+ "items": [
+  {
+   "start": "08:30",
+   "end": "08:40",
+   "type": "other",
+   "session": "Opening remarks",
+   "title": "Opening remarks",
+   "speakers": "",
+   "url": ""
+  },
+  {
+   "start": "08:40",
+   "end": "09:10",
+   "type": "talk",
+   "session": "Invited talk",
+   "title": "Invited talk: Sherry Yang",
+   "speakers": "Sherry Yang (NYU Courant / Google DeepMind)",
+   "url": ""
+  },
+  {
+   "start": "09:10",
+   "end": "09:40",
+   "type": "talk",
+   "session": "Invited talk",
+   "title": "Invited talk: Adam White",
+   "speakers": "Adam White (University of Alberta / RL Core Technologies)",
+   "url": ""
+  },
+  {
+   "start": "09:40",
+   "end": "10:10",
+   "type": "talk",
+   "session": "Oral presentation 1",
+   "title": "Task Inference Beyond Least Squares in Behavioral Foundation Model",
+   "speakers": "Kuan-Hsun Tu, Chien-Sheng Chiang, Hsin-Wei Chen, Tsung-Wei Ke",
+   "url": "https://openreview.net/forum?id=dftEqlt7a6"
+  },
+  {
+   "start": "09:40",
+   "end": "10:10",
+   "type": "talk",
+   "session": "Oral presentation 1",
+   "title": "Adaptive Behavioral Foundation Models: Continual Training from Reward-Free Experience",
+   "speakers": "Akash Karthikeyan, Tianwei Ni, Pierre-Luc Bacon",
+   "url": "https://openreview.net/forum?id=lLKfab1jom"
+  },
+  {
+   "start": "10:10",
+   "end": "10:30",
+   "type": "break",
+   "session": "Coffee break",
+   "title": "Coffee break",
+   "speakers": "",
+   "url": ""
+  },
+  {
+   "start": "10:30",
+   "end": "11:00",
+   "type": "talk",
+   "session": "Invited talk",
+   "title": "Invited talk: Benjamin Eysenbach",
+   "speakers": "Benjamin Eysenbach (Princeton) (virtual)",
+   "url": ""
+  },
+  {
+   "start": "11:00",
+   "end": "11:30",
+   "type": "talk",
+   "session": "Invited talk",
+   "title": "Invited talk: Fabio Ramos",
+   "speakers": "Fabio Ramos (University of Sydney / NVIDIA)",
+   "url": ""
+  },
+  {
+   "start": "11:30",
+   "end": "12:15",
+   "type": "posters",
+   "session": "Poster session 1",
+   "title": "Poster session 1 + coffee break",
+   "speakers": "",
+   "url": ""
+  },
+  {
+   "start": "12:15",
+   "end": "13:00",
+   "type": "break",
+   "session": "Lunch break",
+   "title": "Lunch break",
+   "speakers": "",
+   "url": ""
+  },
+  {
+   "start": "13:00",
+   "end": "13:30",
+   "type": "talk",
+   "session": "Invited talk",
+   "title": "Invited talk: Aviral Kumar",
+   "speakers": "Aviral Kumar (CMU) (virtual)",
+   "url": ""
+  },
+  {
+   "start": "13:30",
+   "end": "14:00",
+   "type": "talk",
+   "session": "Invited talk",
+   "title": "Invited talk: Yujin Tang",
+   "speakers": "Yujin Tang (Sakana AI)",
+   "url": ""
+  },
+  {
+   "start": "14:00",
+   "end": "14:30",
+   "type": "talk",
+   "session": "Invited talk",
+   "title": "Invited talk: Na (Lina) Li",
+   "speakers": "Na (Lina) Li (Harvard University) (virtual)",
+   "url": ""
+  },
+  {
+   "start": "14:30",
+   "end": "14:45",
+   "type": "break",
+   "session": "Coffee break",
+   "title": "Coffee break",
+   "speakers": "",
+   "url": ""
+  },
+  {
+   "start": "14:45",
+   "end": "15:30",
+   "type": "panel",
+   "session": "Panel discussion",
+   "title": "Panel discussion",
+   "speakers": "Yujin Tang (Sakana AI), Martha White (University of Alberta / RLCore), Yilun Du (Harvard University)",
+   "url": ""
+  },
+  {
+   "start": "15:30",
+   "end": "16:00",
+   "type": "talk",
+   "session": "Oral presentation 2",
+   "title": "Asymmetric On-Policy Distillation Learns In-Context Exploration",
+   "speakers": "Sriyash Poddar, Yanda Bao, Jacob Krantz, Matthew Chang, Xavier Puig, Roozbeh Mottaghi, Natasha Jaques, Abhishek Gupta",
+   "url": "https://openreview.net/forum?id=KsTcTRgb8d"
+  },
+  {
+   "start": "15:30",
+   "end": "16:00",
+   "type": "talk",
+   "session": "Oral presentation 2",
+   "title": "Why Do LLM Agents Fail to Explore New Environments? A World-Modeling Perspective",
+   "speakers": "Shiqi Chen, Tongyao Zhu, Zian Wang, Jinghan Zhang, Kangrui Wang, Siyang Gao, Teng Xiao, Yee Whye Teh, Junxian He, Manling Li",
+   "url": "https://openreview.net/forum?id=7ebKuWePGh"
+  },
+  {
+   "start": "16:00",
+   "end": "16:05",
+   "type": "other",
+   "session": "Best paper awards",
+   "title": "Best paper awards",
+   "speakers": "",
+   "url": ""
+  },
+  {
+   "start": "16:05",
+   "end": "16:50",
+   "type": "posters",
+   "session": "Poster session 2",
+   "title": "Poster session 2",
+   "speakers": "",
+   "url": ""
+  },
+  {
+   "start": "16:50",
+   "end": "17:00",
+   "type": "other",
+   "session": "Closing remarks",
+   "title": "Closing remarks & best poster awards",
+   "speakers": "",
+   "url": ""
+  }
+ ],
+ "papers": [
+  {
+   "title": "Task Inference Beyond Least Squares in Behavioral Foundation Model",
+   "authors": "Kuan-Hsun Tu, Chien-Sheng Chiang, Hsin-Wei Chen, Tsung-Wei Ke",
+   "url": "https://openreview.net/forum?id=dftEqlt7a6",
+   "session": "Poster session 1",
+   "award": "oral"
+  },
+  {
+   "title": "Adaptive Behavioral Foundation Models: Continual Training from Reward-Free Experience",
+   "authors": "Akash Karthikeyan, Tianwei Ni, Pierre-Luc Bacon",
+   "url": "https://openreview.net/forum?id=lLKfab1jom",
+   "session": "Poster session 2",
+   "award": "oral"
+  },
+  {
+   "title": "Asymmetric On-Policy Distillation Learns In-Context Exploration",
+   "authors": "Sriyash Poddar, Yanda Bao, Jacob Krantz, Matthew Chang, Xavier Puig, Roozbeh Mottaghi, Natasha Jaques, Abhishek Gupta",
+   "url": "https://openreview.net/forum?id=KsTcTRgb8d",
+   "session": "Poster session 2",
+   "award": "oral"
+  },
+  {
+   "title": "Why Do LLM Agents Fail to Explore New Environments? A World-Modeling Perspective",
+   "authors": "Shiqi Chen, Tongyao Zhu, Zian Wang, Jinghan Zhang, Kangrui Wang, Siyang Gao, Teng Xiao, Yee Whye Teh, Junxian He, Manling Li",
+   "url": "https://openreview.net/forum?id=7ebKuWePGh",
+   "session": "Poster session 2",
+   "award": "oral"
+  },
+  {
+   "title": "Goal Retrieval versus Action-Value Ordering: Contrastive Critics under Best-of-K Selection",
+   "authors": "Ayushman Singh, Siddharth Aphale",
+   "url": "https://openreview.net/forum?id=GvQygWeOsY",
+   "session": "Poster session 1",
+   "award": ""
+  },
+  {
+   "title": "Adaptive Pairwise-Feedback Sampling for Multi-Prompt KL-Regularized Policies",
+   "authors": "Yu-Chien Wu, Po-An Wang",
+   "url": "https://openreview.net/forum?id=ovfCp4RYkB",
+   "session": "Poster session 1",
+   "award": ""
+  },
+  {
+   "title": "From Textbooks to Proactive Agentic Systems: Scaling Long-Horizon Planning via Automated Agentic System Construction",
+   "authors": "Mohamed Khelifi, Saif Daoud, Leena Babiker, Sami Ouanes, Mohammad Raza, Safa Messaoud",
+   "url": "https://openreview.net/forum?id=5snXON78Ds",
+   "session": "Poster session 1",
+   "award": ""
+  },
+  {
+   "title": "Looped Language Models Improve Compositional Tool Calling",
+   "authors": "Andrei Cristian Popescu, Haitz Sáez de Ocáriz Borde, Pietro Lio",
+   "url": "https://openreview.net/forum?id=5o9IEfoDDu",
+   "session": "Poster session 1",
+   "award": ""
+  },
+  {
+   "title": "Understanding and Mitigating the Video-Action Generalization Gap via Temporal Ratio",
+   "authors": "Utkarsh Aashu Mishra, Yongxin Chen, Danfei Xu, Yang Liu, Xi Chen, Jiayuan Mao",
+   "url": "https://openreview.net/forum?id=A19qhOtGZN",
+   "session": "Poster session 1",
+   "award": ""
+  },
+  {
+   "title": "Belief-Conditioned Multi-Agent Actor Critic for Decentralized LLM Collaboration",
+   "authors": "Tianle Chen, Shuo Liu, Christopher Amato",
+   "url": "https://openreview.net/forum?id=az4kbwdYyi",
+   "session": "Poster session 1",
+   "award": ""
+  },
+  {
+   "title": "DashVMC: Real-Time Discrete World Model Control in Geometry Dash",
+   "authors": "Florent Tariolle, Florian Yger",
+   "url": "https://openreview.net/forum?id=MsAu0JtSXy",
+   "session": "Poster session 1",
+   "award": ""
+  },
+  {
+   "title": "ThinkWorld: World Imagination Reinforces Embodied Action Reasoning",
+   "authors": "Chaehyun Kim, Chi-Pin Huang, Jisoo Kim, Min-Hung Chen, Yu-Chiang Frank Wang, Seungryong Kim, Fu-En Yang",
+   "url": "https://openreview.net/forum?id=PJNXtFkbcm",
+   "session": "Poster session 1",
+   "award": ""
+  },
+  {
+   "title": "DiVeR: Decision-Critical Verifier Learning for VLA Test-Time Scaling",
+   "authors": "Seongheon Park, Heecheol Kim, Shulin Tian, Lilika Makabe, Namiko Saito, Katsushi Ikeuchi, Sharon Li, Yasuyuki Matsushita",
+   "url": "https://openreview.net/forum?id=sUHrmcmyhp",
+   "session": "Poster session 1",
+   "award": ""
+  },
+  {
+   "title": "LeVLWM: Text-Goal Control with a Single Vision-Language World Model",
+   "authors": "Qiuyi Hua, Ahitagni Das, Vivek Boominathan, Randall Balestriero",
+   "url": "https://openreview.net/forum?id=hbEUndAm0D",
+   "session": "Poster session 1",
+   "award": ""
+  },
+  {
+   "title": "From Skill Representations to Coaching Decisions: A Skill-Conditioned Policy for Real-Time Instruction",
+   "authors": "Mariah L Schrum, Deepak Edakkattil Gopinath, Zixuan Lao, Srijan Srivatsa, Guy Rosman, Tiffany L. Chen",
+   "url": "https://openreview.net/forum?id=K0z6I9aku1",
+   "session": "Poster session 1",
+   "award": ""
+  },
+  {
+   "title": "Partner as Task: Belief-conditioned Successor Features for Zero-shot Coordination",
+   "authors": "Dongsu Lee, Lucas Maes, Quentin Le Lidec, Randall Balestriero, Amy Zhang",
+   "url": "https://openreview.net/forum?id=JC9Oo39HFP",
+   "session": "Poster session 1",
+   "award": ""
+  },
+  {
+   "title": "Three Steps at a Time: Learning Representations from Action Sequences in Contrastive RL",
+   "authors": "Michal Korniak, Kamil Dybek, Benjamin Eysenbach, Marco Bagatella, Michał Bortkiewicz",
+   "url": "https://openreview.net/forum?id=Y6B7IwbOKH",
+   "session": "Poster session 1",
+   "award": ""
+  },
+  {
+   "title": "When Does Retrieval Help? A Study of In-Context Adaptation in Vision-Language-Action Models",
+   "authors": "Zixuan Liu, Joris Köster, Zizhan Zheng, Siavash H. Khajavi",
+   "url": "https://openreview.net/forum?id=iKYQg7eUJb",
+   "session": "Poster session 1",
+   "award": ""
+  },
+  {
+   "title": "Test-Time Scaling for Quantum Code Assistants",
+   "authors": "Francesco S. Carzaniga, Nicolas Menet, Abbas Rahimi",
+   "url": "https://openreview.net/forum?id=4JbuBLupym",
+   "session": "Poster session 1",
+   "award": ""
+  },
+  {
+   "title": "Collective Intelligence or Collective Error? Social-Epistemic Dynamics in Diverse Multi-Agent Societies",
+   "authors": "Akash Das, Ishan Roy",
+   "url": "https://openreview.net/forum?id=EVwJdtr9vC",
+   "session": "Poster session 1",
+   "award": ""
+  },
+  {
+   "title": "Interpretability-Conditioned Value Priors for Evaluation-Efficient Intervention Search",
+   "authors": "Shervin Goudarzi, Parshawn Gerafian",
+   "url": "https://openreview.net/forum?id=CkD0V7xKSM",
+   "session": "Poster session 1",
+   "award": ""
+  },
+  {
+   "title": "SAM3RL: Memory Control via Reinforcement Learning for Visual Object Tracking",
+   "authors": "Tomáš Čížek, Matej Straka, Illia Volkov, Matěj Kripner, Ervin Macić, Jiri Matas, Klara Janouskova, Martin Schmid",
+   "url": "https://openreview.net/forum?id=ZsrTeILzg7",
+   "session": "Poster session 1",
+   "award": ""
+  },
+  {
+   "title": "Adaptive Action Chunking via Multi-Chunk Q Value Estimation",
+   "authors": "Yongjae Shin, Jongseong Chae, Seongmin Kim, Jongeui Park, Youngchul Sung",
+   "url": "https://openreview.net/forum?id=lnrDnHYwGS",
+   "session": "Poster session 1",
+   "award": ""
+  },
+  {
+   "title": "Task-Aware Conformal State Estimation for Reliable Robotic Planning",
+   "authors": "Guy Azran, David Dovrat, Sarah Keren",
+   "url": "https://openreview.net/forum?id=A47WEEozej",
+   "session": "Poster session 1",
+   "award": ""
+  },
+  {
+   "title": "MemXD: Transferring Latent Behavioral Traits Across Domains for LLM Personalization",
+   "authors": "Devesh Tiwari",
+   "url": "https://openreview.net/forum?id=pyACcMK1Lh",
+   "session": "Poster session 1",
+   "award": ""
+  },
+  {
+   "title": "Imitation from Heterogeneous Demonstrations using Grounded Latent-Action World Models",
+   "authors": "Tianyou Wang, Anson Lei, Joe Watson, Ingmar Posner",
+   "url": "https://openreview.net/forum?id=eqbzxtqz8o",
+   "session": "Poster session 1",
+   "award": ""
+  },
+  {
+   "title": "PolicyAttention: When Softmax Attention Becomes Policy Improvement",
+   "authors": "Yuhe Sui",
+   "url": "https://openreview.net/forum?id=zbGWnk0kY3",
+   "session": "Poster session 1",
+   "award": ""
+  },
+  {
+   "title": "REGPO: Leveraging Regret-Based Feedback for Agentic Post-Training with Tree-Structured Sampling",
+   "authors": "Chanwoo Park, Ziyang Chen, Asuman E. Ozdaglar, Kaiqing Zhang",
+   "url": "https://openreview.net/forum?id=sN7UURLPmx",
+   "session": "Poster session 1",
+   "award": ""
+  },
+  {
+   "title": "Probing Physical Readability Under Temporal Straightening in Visual World Models",
+   "authors": "Daniel Hacobian*, Erin F. Lee*, Utsav Sharma†, Eeshan G Dandamudi†, Mohammed Mahfoud, Anusha Mujumdar",
+   "url": "https://openreview.net/forum?id=8OMSCDjxbE",
+   "session": "Poster session 1",
+   "award": ""
+  },
+  {
+   "title": "One Loss Is Not Enough: Cross-Objective Structured Pruning for Reasoning Vision–Language–Action Models",
+   "authors": "Seongchan Kim, Soowon Son, Sangoh Kim, Hyunah Ko, Eunbeen Hong, Hyunkoo Lee, Sanghyun Lee, WonJun Moon, Kihong Kim, Dongyeon Son, Woongchan Nam, Seungryong Kim",
+   "url": "https://openreview.net/forum?id=EwPEuZU7Wn",
+   "session": "Poster session 1",
+   "award": ""
+  },
+  {
+   "title": "My Graph Doesn’t Help! Analyzing Causal Graph Construction, Representation, and Utility in LLMs",
+   "authors": "Aman Syed, Benjamin Li",
+   "url": "https://openreview.net/forum?id=6zSVkxAPvg",
+   "session": "Poster session 1",
+   "award": ""
+  },
+  {
+   "title": "Steering to Persuade: A Learned Policy over an LLM's Internal Emotion Representations",
+   "authors": "Vignesh Senthilnathan, Thommen George Karimpanal, Santu Rana",
+   "url": "https://openreview.net/forum?id=Z6e1Sszslr",
+   "session": "Poster session 1",
+   "award": ""
+  },
+  {
+   "title": "SayWhen: Set-Valued Semantic Commitment for Low-Regret Early Speech",
+   "authors": "Tianyi Huang, Lucas Su, Fred Zhang, Andy Liang, Gordon Li",
+   "url": "https://openreview.net/forum?id=SkYy6DJluE",
+   "session": "Poster session 1",
+   "award": ""
+  },
+  {
+   "title": "Mind the Gap: Promises and Pitfalls of Hierarchical Planning in LeWorldModel",
+   "authors": "Niccolò Caselli, Francesco Massafra, Samuele Punzo, Salvatore Lo Sardo, Ippokratis Pantelidis, Sathya Kamesh Bhethanabhotla",
+   "url": "https://openreview.net/forum?id=YvoO4iBC6W",
+   "session": "Poster session 1",
+   "award": ""
+  },
+  {
+   "title": "Tunable Tool-Call Rates in LLM Agents via Representation Steering",
+   "authors": "Yuqi Chen, Vincent Siu, Yang Liu, Dawn Song, Chenguang Wang",
+   "url": "https://openreview.net/forum?id=dsqKb6Obea",
+   "session": "Poster session 1",
+   "award": ""
+  },
+  {
+   "title": "Non-Stationary Multi-Armed Bandit Algorithms with Time Series Foundation Models",
+   "authors": "Sofia Gilardini, Kelly W. Zhang",
+   "url": "https://openreview.net/forum?id=3eSmEzTBN9",
+   "session": "Poster session 1",
+   "award": ""
+  },
+  {
+   "title": "Wild-World: Spatially Grounded Action-Conditioned RGB-D-Semantic World Modeling for Field Robotics",
+   "authors": "Zihang Wang, Yuhang Chu, Wenkai Zhu, shuyuan Li, Peizhou Ni, Dong Kong",
+   "url": "https://openreview.net/forum?id=mpJDiBxoH9",
+   "session": "Poster session 1",
+   "award": ""
+  },
+  {
+   "title": "LePlanner: An Iterative Amortized Controller For World Models",
+   "authors": "Saksham Bansal, Om Naphade, Chayan aggarwal, Vrishin M",
+   "url": "https://openreview.net/forum?id=Faoeg7EAq4",
+   "session": "Poster session 1",
+   "award": ""
+  },
+  {
+   "title": "PrecisionCUA: Iterative Visual Feedback for Verifying Pixel-Precise Cursor Grounding in Code Editors",
+   "authors": "Himangi Mittal, Gaurav Mittal, Nelson Daniel Troncoso, Yu Hu",
+   "url": "https://openreview.net/forum?id=QxB5Hxfm7t",
+   "session": "Poster session 1",
+   "award": ""
+  },
+  {
+   "title": "Learning to Undo: Transfer Reinforcement Learning under State Space Transformations",
+   "authors": "Mridul Mahajan, Aldo Pacchiano, Xuezhou Zhang",
+   "url": "https://openreview.net/forum?id=Rw9HgrdNxX",
+   "session": "Poster session 1",
+   "award": ""
+  },
+  {
+   "title": "Learning Counterfactual World Models for Embodied Reasoning under Partial Observability",
+   "authors": "Todd Y. Zhou, Daniel Zhang",
+   "url": "https://openreview.net/forum?id=4G1OiXIEmY",
+   "session": "Poster session 1",
+   "award": ""
+  },
+  {
+   "title": "Start-Controlled Evaluation of JEPA Controllers: Test-Time Search Collapses on Manipulation, and Amortization Needs a Horizon It Should Infer",
+   "authors": "Milo Carroll, Zhibin Li",
+   "url": "https://openreview.net/forum?id=JbBZYd0r4j",
+   "session": "Poster session 1",
+   "award": ""
+  },
+  {
+   "title": "Reconstruction vs. Prediction Pre-Training of Discrete Video Representations for Continuous Control",
+   "authors": "Ron Kosova, Francesco Croce",
+   "url": "https://openreview.net/forum?id=fJXY7OwZml",
+   "session": "Poster session 1",
+   "award": ""
+  },
+  {
+   "title": "Cross-Domain Energy-Guided Diffusion Generation for Off-Dynamics Reinforcement Learning",
+   "authors": "Yu Yang, Yihong Guo, Anqi Liu, Pan Xu",
+   "url": "https://openreview.net/forum?id=ZNlmkV5R23",
+   "session": "Poster session 2",
+   "award": ""
+  },
+  {
+   "title": "Localized Dynamics-Aware Domain Adaption for Off-Dynamics Offline Reinforcement Learning",
+   "authors": "Zhangjie Xia, Yu Yang, Pan Xu",
+   "url": "https://openreview.net/forum?id=RznUVbrhG9",
+   "session": "Poster session 2",
+   "award": ""
+  },
+  {
+   "title": "Progress Is Not Prognosis: Local State and Eventual Outcome in Long-Horizon Agents",
+   "authors": "Abdelmageed Abdelmagid, Justin Salvatore Sidharta, Ryan Xing, jeff sun, Jonas Rohweder",
+   "url": "https://openreview.net/forum?id=d7MB86hcEe",
+   "session": "Poster session 2",
+   "award": ""
+  },
+  {
+   "title": "The Linear Representation Hypothesis for Vision-Language-Action Models",
+   "authors": "Minseok Jeong, Hyewon Choi, Hiroyasu Tsukamoto, SooJean Han",
+   "url": "https://openreview.net/forum?id=zBN8WHO78A",
+   "session": "Poster session 2",
+   "award": ""
+  },
+  {
+   "title": "Rubrics Before Rollouts: Grounded Verifiers for Test-Time Scaling of Computer-Use Agents",
+   "authors": "Manasi Sharma, Daniel Yue Zhang, Bing Liu",
+   "url": "https://openreview.net/forum?id=MQsdrxQh0t",
+   "session": "Poster session 2",
+   "award": ""
+  },
+  {
+   "title": "From Verified Rewards to Acting Agents: Diagnosing Transition Knowledge in Physical Control",
+   "authors": "Takumi Shioda, Tatsuo Nagai",
+   "url": "https://openreview.net/forum?id=UUBNBMYpWn",
+   "session": "Poster session 2",
+   "award": ""
+  },
+  {
+   "title": "Goal Conditioned RL to Abstract Solved States via Relative Contrastive Reinforcement Learning",
+   "authors": "Jan Kwiecinski, Alicja Ziarko, Piotr Miłoś, Benjamin Eysenbach",
+   "url": "https://openreview.net/forum?id=gi9GYOmUfQ",
+   "session": "Poster session 2",
+   "award": ""
+  },
+  {
+   "title": "Discovering Compositional Primitives Invariant to Context Shift",
+   "authors": "Hochan Bang, Ganghun Lee, Min Whoo Lee, Minsu Lee, Byoung-Tak Zhang",
+   "url": "https://openreview.net/forum?id=HWfL3pIm1m",
+   "session": "Poster session 2",
+   "award": ""
+  },
+  {
+   "title": "Control-centric Representation Learning using Action-free Datasets with Distinct Policies",
+   "authors": "Max Rudolph, Rohan Patel, Alexander Levine, Peter Stone, Amy Zhang",
+   "url": "https://openreview.net/forum?id=LSicmd8bG7",
+   "session": "Poster session 2",
+   "award": ""
+  },
+  {
+   "title": "ALRA: Action-Latent Residual Adaptation for World Models",
+   "authors": "Krishnam Soni, Aditya Sehgal, Vedant Dave, Elmar Rueckert",
+   "url": "https://openreview.net/forum?id=r5DF75OXlT",
+   "session": "Poster session 2",
+   "award": ""
+  },
+  {
+   "title": "Making Pretrained CFD Surrogates Steerable: Sparse Representations for Test-Time Phase Synchronization",
+   "authors": "Yeping Hu, Ruben Glatt, Shusen Liu",
+   "url": "https://openreview.net/forum?id=b3BEwV8ymw",
+   "session": "Poster session 2",
+   "award": ""
+  },
+  {
+   "title": "Three Domains, One Direction: Reasoning-Calibration Steering Transfers Across Domains",
+   "authors": "Yung-Hsuan Yang, Wenyu Wang, Justin Tandon, Akhilesh Bitla, Kevin Zhu, Madhur Panwar, Anusha Mujumdar",
+   "url": "https://openreview.net/forum?id=nhKPwQEezF",
+   "session": "Poster session 2",
+   "award": ""
+  },
+  {
+   "title": "Sparse2Act: Learning Action-Aligned Sparse 3D Representations for Cross-Domain Robot Manipulation",
+   "authors": "Yu Guo, Chang Yu, Siyu Ma, Yunuo Chen, Yin Yang, Ying Nian Wu, Chenfanfu Jiang",
+   "url": "https://openreview.net/forum?id=vIOxjoQGkU",
+   "session": "Poster session 2",
+   "award": ""
+  },
+  {
+   "title": "Spectral Representations for Provably Robust Offline Meta-Reinforcement Learning from Bagged Rewards",
+   "authors": "Yashas Vaidya, Bo Dai",
+   "url": "https://openreview.net/forum?id=iDSD7xGMUv",
+   "session": "Poster session 2",
+   "award": ""
+  },
+  {
+   "title": "Offline Empowerment Enables Diverse Skill Discovery",
+   "authors": "Ishir Garg, Vivek Myers, Qiyang Li, Sergey Levine",
+   "url": "https://openreview.net/forum?id=6iRy1NznpY",
+   "session": "Poster session 2",
+   "award": ""
+  },
+  {
+   "title": "Tunnel Room: Probing What JEPA World Models Preserve",
+   "authors": "Yash Dagade, Taj Gillin",
+   "url": "https://openreview.net/forum?id=ujszglNZIV",
+   "session": "Poster session 2",
+   "award": ""
+  },
+  {
+   "title": "Sparse Value of Continued Inference: Learning Adaptive LLM Computation",
+   "authors": "Ansh Kumar",
+   "url": "https://openreview.net/forum?id=WQl3O2tMzW",
+   "session": "Poster session 2",
+   "award": ""
+  },
+  {
+   "title": "Beyond Action Repeat: Characterizing the Precision-Horizon Tradeoff and Internalizing Temporal Resolution in Skill Discover",
+   "authors": "Nathan Li, Daniel Yang, Charles Y. Zhang",
+   "url": "https://openreview.net/forum?id=CyI69aPqdB",
+   "session": "Poster session 2",
+   "award": ""
+  },
+  {
+   "title": "HydraMARL: Isolating the Parameter-Sharing Spectrum in Multi-Agent RL",
+   "authors": "Robin Holzinger, Riccardo Colletti",
+   "url": "https://openreview.net/forum?id=1eJH5gS9lu",
+   "session": "Poster session 2",
+   "award": ""
+  },
+  {
+   "title": "Hierarchical Experimentalist Agents",
+   "authors": "Abhranil Chandra, Sankaran Vaidyanathan, Utsav Dhanuka, Varun Gandhi, Scott Niekum",
+   "url": "https://openreview.net/forum?id=oGkYW6grIS",
+   "session": "Poster session 2",
+   "award": ""
+  },
+  {
+   "title": "Benchmarking Long-Horizon Agents with Checkpointed Exploration in NetHack",
+   "authors": "Jonathan Liu, Sebastian Nicolas Mueller, Alex L Zhang, Seth Karten",
+   "url": "https://openreview.net/forum?id=ogbgPjIIWl",
+   "session": "Poster session 2",
+   "award": ""
+  },
+  {
+   "title": "Multimodality as Supervision: Self-Supervised Specialization to the Test Environment via Multimodality",
+   "authors": "Kunal Pratap Singh, Ali Garjani, Rishubh Singh, Muhammad Uzair Khattak, Efe Tarhan, Jason Toskov, Andrei Atanov, Oğuzhan Fatih Kar, Amir Zamir",
+   "url": "https://openreview.net/forum?id=eJY6i3Lc6V",
+   "session": "Poster session 2",
+   "award": ""
+  },
+  {
+   "title": "From Mixed Futures to Closed-Loop Cycles: Prediction and Policy Extraction in Offline Goal-Conditioned Reinforcement Learning",
+   "authors": "Isaac Akanho",
+   "url": "https://openreview.net/forum?id=mVjMEe0U6o",
+   "session": "Poster session 2",
+   "award": ""
+  },
+  {
+   "title": "Predicting Symbolic Propositions in World-Model Latents for Temporally Structured Tasks",
+   "authors": "Pranav Tiwari, Dominik Wagner, Debraj Chakraborty, Franka van Jaarsveld, Luke Ong",
+   "url": "https://openreview.net/forum?id=lgCeNtkBhC",
+   "session": "Poster session 2",
+   "award": ""
+  },
+  {
+   "title": "Put Your Skills To Work: Chaining Unsupervised Skills as a Random Walk for Exploration",
+   "authors": "Jeric Lew, Keunhyuk Yang, Tanishq Duhan, Collister Chua, Guillaume Adrien Sartoretti",
+   "url": "https://openreview.net/forum?id=4nP2Xq2rgY",
+   "session": "Poster session 2",
+   "award": ""
+  },
+  {
+   "title": "PULSE: Surprise-Based Online Unsupervised Keyframe Detection",
+   "authors": "Aditya Sehgal, Krishnam Soni, Elmar Rueckert, Vedant Dave",
+   "url": "https://openreview.net/forum?id=apZ2hcTWES",
+   "session": "Poster session 2",
+   "award": ""
+  },
+  {
+   "title": "Predictable Before Action, Resistant to Correction: Failure Signals in Vision-Language-Action Models",
+   "authors": "Michael Soddy, Karthikeyan Ganesan, Roman Stemp, Ved Deo, Nicholas Babey",
+   "url": "https://openreview.net/forum?id=h7Dn4aSBX7",
+   "session": "Poster session 2",
+   "award": ""
+  },
+  {
+   "title": "Towards Semantically Diverse Skill Discovery through Contrastive Learning",
+   "authors": "Keunhyuk Yang, Brian Kenji Iwana",
+   "url": "https://openreview.net/forum?id=aRYp32NVrV",
+   "session": "Poster session 2",
+   "award": ""
+  },
+  {
+   "title": "Rethinking Tabular Foundation Models for Decision Making with Enterprise Data: Ontology Renormalization for Transferable Representations",
+   "authors": "Joongyeub Yeo, Christopher T. Symons",
+   "url": "https://openreview.net/forum?id=7GsaW3fB1p",
+   "session": "Poster session 2",
+   "award": ""
+  },
+  {
+   "title": "ToolGraph as a Q-Function for Test-Time Scaling of Tool-Use Agents",
+   "authors": "Ke Shen, Ankita Bhaumik, Li Dong, Shengjie Liu, Shuzhen Li, Naveed Ahmed Janvekar",
+   "url": "https://openreview.net/forum?id=polcoJMX58",
+   "session": "Poster session 2",
+   "award": ""
+  },
+  {
+   "title": "Decodable, Not Transferable: Latent Actions Across Worlds",
+   "authors": "Alessio Colombo, May Lee, Elyanne Oey, Isabelle A Kampono, Stipe Frkovic, Dheeraj Varghese, Cees G. M. Snoek",
+   "url": "https://openreview.net/forum?id=xm1HUPnL4w",
+   "session": "Poster session 2",
+   "award": ""
+  },
+  {
+   "title": "Learning World Models with Joint-Embedding Prediction for Single- and Multi-Agent Reinforcement Learning",
+   "authors": "Brandon Gary Kaplowitz, Osaze James Obahor, Christian Schroeder de Witt",
+   "url": "https://openreview.net/forum?id=aHUHmiZPOP",
+   "session": "Poster session 2",
+   "award": ""
+  },
+  {
+   "title": "WM-LAN: Test-Time Adaptation of World Models through Latent Refinement",
+   "authors": "Ankit Bhattarai, Matthew Macfarlane, Clément Bonnet, Florian Fischer, Per Ola Kristensson",
+   "url": "https://openreview.net/forum?id=67FKamKKrr",
+   "session": "Poster session 2",
+   "award": ""
+  },
+  {
+   "title": "Can We Tell What GRPO Post-Training Added? A Cross-Scorer Audit Across Math and Code",
+   "authors": "Masoud Fetanat",
+   "url": "https://openreview.net/forum?id=cxDw0En8jX",
+   "session": "Poster session 2",
+   "award": ""
+  },
+  {
+   "title": "LEGR: Latent Execution-Graph Retrieval for Multi-Tool Tasks",
+   "authors": "Tanay Kadam, Daniel Omeiza, John Weldon Nicholson, Joe Webb, Fijoy Vadakkumpadan",
+   "url": "https://openreview.net/forum?id=F4qBFrRRwH",
+   "session": "Poster session 2",
+   "award": ""
+  },
+  {
+   "title": "Structure over Pixels: Learning Variable-Length Visual Programs",
+   "authors": "Piotr Wyrwinski, Kacper Dobek, Krzysztof Krawiec",
+   "url": "https://openreview.net/forum?id=puRfoI4xLK",
+   "session": "Poster session 2",
+   "award": ""
+  },
+  {
+   "title": "Test-Time Scaling via Error Localization",
+   "authors": "Rajiv Shailesh Chitale, Rahul Madhavan, Taneesh Gupta, Deepanway Ghosal, Aravindan Raghuveer",
+   "url": "https://openreview.net/forum?id=WJ8Uk8HlsQ",
+   "session": "Poster session 2",
+   "award": ""
+  }
+ ]
+}

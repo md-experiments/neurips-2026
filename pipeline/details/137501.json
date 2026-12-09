@@ -1,0 +1,252 @@
+{
+ "id": "137501",
+ "title": "Continual Learning in the Era of Foundation Models and Embodied Agents",
+ "website": "https://neurips26-cl4fmagents.github.io/",
+ "organizers": [
+  "Jonghyun Choi",
+  "Xiao-Ming Wu",
+  "Rahaf Aljundi",
+  "Jorge Mendez-Mendez",
+  "Liyuan Wang",
+  "Yujie Feng",
+  "Yuankai Luo"
+ ],
+ "source": "workshop website",
+ "schedule_source": "https://neurips26-cl4fmagents.github.io/#schedule",
+ "papers_source": "https://neurips26-cl4fmagents.github.io/#schedule",
+ "retrieved": "2026-12-09",
+ "notes": "Single schedule on the home page, no time zone printed; the workshop is Sydney-only (Dec 12, in-person), so times are taken as Sydney local. Oral blocks give no per-talk times (4 × 15 min and 3 × 15 min), so each oral carries its block's start and end; the site lists oral titles with submission numbers (#36, #107, #39, #84; #47, #96, #117) but no authors. Talk titles are published for Clune, Zheng, White and Ramos only; lunch is printed as starting 12:10 (5-minute gap after 12:05). No full accepted-paper list is published; papers holds only the 7 orals.",
+ "items": [
+  {
+   "start": "08:30",
+   "end": "08:40",
+   "type": "other",
+   "session": "Welcome & Opening Remarks",
+   "title": "Welcome & Opening Remarks",
+   "speakers": "",
+   "url": ""
+  },
+  {
+   "start": "08:40",
+   "end": "09:10",
+   "type": "talk",
+   "session": "Invited Talk",
+   "title": "Recursive Self-Improvement Including Continual Learning via Open-Ended and AI-Generating Algorithms",
+   "speakers": "Jeff Clune (University of British Columbia / Vector Institute), remote",
+   "url": ""
+  },
+  {
+   "start": "09:10",
+   "end": "09:40",
+   "type": "talk",
+   "session": "Invited Talk",
+   "title": "Invited talk: Sherry Yang",
+   "speakers": "Sherry Yang (New York University / Google DeepMind), in-person",
+   "url": ""
+  },
+  {
+   "start": "09:40",
+   "end": "10:10",
+   "type": "talk",
+   "session": "Invited Talk",
+   "title": "Exploring capability boundaries of image generation towards self-improvement",
+   "speakers": "Liang Zheng (University of Sydney), in-person",
+   "url": ""
+  },
+  {
+   "start": "10:10",
+   "end": "10:35",
+   "type": "posters",
+   "session": "Coffee Break & Poster Session I",
+   "title": "Coffee Break & Poster Session I",
+   "speakers": "",
+   "url": ""
+  },
+  {
+   "start": "10:35",
+   "end": "11:35",
+   "type": "talk",
+   "session": "Morning Oral Session: Continual Learning Mechanisms and Self-Evolving Agents",
+   "title": "Implicit Assumptions About Tasks in Continual Learning",
+   "speakers": "",
+   "url": ""
+  },
+  {
+   "start": "10:35",
+   "end": "11:35",
+   "type": "talk",
+   "session": "Morning Oral Session: Continual Learning Mechanisms and Self-Evolving Agents",
+   "title": "Eliciting Weak-to-Strong Generalization with On-Policy Reverse Distillation",
+   "speakers": "",
+   "url": ""
+  },
+  {
+   "start": "10:35",
+   "end": "11:35",
+   "type": "talk",
+   "session": "Morning Oral Session: Continual Learning Mechanisms and Self-Evolving Agents",
+   "title": "Adapt, Merge, Validate: Zero-Replay Continual Learning for Multi-Policy Safety Classifiers",
+   "speakers": "",
+   "url": ""
+  },
+  {
+   "start": "10:35",
+   "end": "11:35",
+   "type": "talk",
+   "session": "Morning Oral Session: Continual Learning Mechanisms and Self-Evolving Agents",
+   "title": "APEX: Sustaining Exploration in Self-Evolving LLM Agents",
+   "speakers": "",
+   "url": ""
+  },
+  {
+   "start": "11:35",
+   "end": "12:05",
+   "type": "talk",
+   "session": "Invited Talk",
+   "title": "Invited talk: Kianté Brantley",
+   "speakers": "Kianté Brantley (Harvard University), in-person",
+   "url": ""
+  },
+  {
+   "start": "12:10",
+   "end": "13:30",
+   "type": "break",
+   "session": "Lunch",
+   "title": "Lunch",
+   "speakers": "",
+   "url": ""
+  },
+  {
+   "start": "13:30",
+   "end": "14:00",
+   "type": "talk",
+   "session": "Invited Talk",
+   "title": "Embodied, continual reinforcement learning in the real world",
+   "speakers": "Adam White (University of Alberta / Amii), in-person",
+   "url": ""
+  },
+  {
+   "start": "14:00",
+   "end": "14:30",
+   "type": "talk",
+   "session": "Invited Talk",
+   "title": "Invited talk: Chelsea Finn",
+   "speakers": "Chelsea Finn (Stanford University), remote",
+   "url": ""
+  },
+  {
+   "start": "14:30",
+   "end": "15:00",
+   "type": "talk",
+   "session": "Invited Talk",
+   "title": "The Ingredients for Building World-Class Robotics Foundation Models",
+   "speakers": "Fabio Ramos (University of Sydney / NVIDIA), in-person",
+   "url": ""
+  },
+  {
+   "start": "15:00",
+   "end": "15:30",
+   "type": "posters",
+   "session": "Coffee Break & Poster Session II",
+   "title": "Coffee Break & Poster Session II",
+   "speakers": "",
+   "url": ""
+  },
+  {
+   "start": "15:30",
+   "end": "16:15",
+   "type": "talk",
+   "session": "Afternoon Oral Session: Agent Memory, Experience Reuse, and Multimodal Adaptation",
+   "title": "PRO-LONG: Programmatic Memory Enables Long-Horizon Reasoning",
+   "speakers": "",
+   "url": ""
+  },
+  {
+   "start": "15:30",
+   "end": "16:15",
+   "type": "talk",
+   "session": "Afternoon Oral Session: Agent Memory, Experience Reuse, and Multimodal Adaptation",
+   "title": "Tracing the Thoughts of a Coding Agent Playing ARC-AGI-3",
+   "speakers": "",
+   "url": ""
+  },
+  {
+   "start": "15:30",
+   "end": "16:15",
+   "type": "talk",
+   "session": "Afternoon Oral Session: Agent Memory, Experience Reuse, and Multimodal Adaptation",
+   "title": "Jagged Competence, Jagged Adaptation: What In-Context Experience Reuse Adds to Frontier Multimodal Agents",
+   "speakers": "",
+   "url": ""
+  },
+  {
+   "start": "16:15",
+   "end": "16:55",
+   "type": "panel",
+   "session": "Panel Discussion",
+   "title": "Panel Discussion",
+   "speakers": "Kianté Brantley, Reza Haffari, Adam White, Liang Zheng",
+   "url": ""
+  },
+  {
+   "start": "16:55",
+   "end": "17:00",
+   "type": "other",
+   "session": "Closing",
+   "title": "Closing",
+   "speakers": "",
+   "url": ""
+  }
+ ],
+ "papers": [
+  {
+   "title": "Implicit Assumptions About Tasks in Continual Learning",
+   "authors": "",
+   "url": "",
+   "session": "Morning Oral Session: Continual Learning Mechanisms and Self-Evolving Agents",
+   "award": "oral"
+  },
+  {
+   "title": "Eliciting Weak-to-Strong Generalization with On-Policy Reverse Distillation",
+   "authors": "",
+   "url": "",
+   "session": "Morning Oral Session: Continual Learning Mechanisms and Self-Evolving Agents",
+   "award": "oral"
+  },
+  {
+   "title": "Adapt, Merge, Validate: Zero-Replay Continual Learning for Multi-Policy Safety Classifiers",
+   "authors": "",
+   "url": "",
+   "session": "Morning Oral Session: Continual Learning Mechanisms and Self-Evolving Agents",
+   "award": "oral"
+  },
+  {
+   "title": "APEX: Sustaining Exploration in Self-Evolving LLM Agents",
+   "authors": "",
+   "url": "",
+   "session": "Morning Oral Session: Continual Learning Mechanisms and Self-Evolving Agents",
+   "award": "oral"
+  },
+  {
+   "title": "PRO-LONG: Programmatic Memory Enables Long-Horizon Reasoning",
+   "authors": "",
+   "url": "",
+   "session": "Afternoon Oral Session: Agent Memory, Experience Reuse, and Multimodal Adaptation",
+   "award": "oral"
+  },
+  {
+   "title": "Tracing the Thoughts of a Coding Agent Playing ARC-AGI-3",
+   "authors": "",
+   "url": "",
+   "session": "Afternoon Oral Session: Agent Memory, Experience Reuse, and Multimodal Adaptation",
+   "award": "oral"
+  },
+  {
+   "title": "Jagged Competence, Jagged Adaptation: What In-Context Experience Reuse Adds to Frontier Multimodal Agents",
+   "authors": "",
+   "url": "",
+   "session": "Afternoon Oral Session: Agent Memory, Experience Reuse, and Multimodal Adaptation",
+   "award": "oral"
+  }
+ ]
+}

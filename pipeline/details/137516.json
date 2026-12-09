@@ -1,0 +1,1217 @@
+{
+ "id": "137516",
+ "title": "NeurIPS 2026 Workshop on Tackling Climate Change with Machine Learning",
+ "website": "https://www.climatechange.ai/events/neurips2026",
+ "organizers": [
+  "Utkarsha Agwan",
+  "John Duncan",
+  "Kim Bente",
+  "Rajanie Prabha",
+  "Jonathan Richetti",
+  "Chen Chen",
+  "Yuanyuan Shi",
+  "David Rolnick",
+  "Utkarsha Agwan"
+ ],
+ "source": "workshop website",
+ "schedule_source": "https://www.climatechange.ai/events/neurips2026#schedule",
+ "papers_source": "https://www.climatechange.ai/events/neurips2026#accepted-works",
+ "retrieved": "2026-12-09",
+ "notes": "Times are stored on the page as UTC timestamps that its script renders in Australia/Sydney time; converted here to AEDT (UTC+11). Registration (08:00–08:30) and Introduction (08:15–08:30) overlap as published. The 07:00–08:00 slot is a virtual Gather Town poster session before the in-person day. 142 accepted works (122 papers, 17 proposals, 3 tutorials); each is assigned to Poster Session I or II from the schedule details; the 10 spotlight talks are marked. Submission numbers \"(N)\" were stripped from titles. Sponsor talk has no speaker listed; panel has no moderator listed.",
+ "items": [
+  {
+   "start": "07:00",
+   "end": "08:00",
+   "type": "posters",
+   "session": "Virtual Poster Session (Gather Town)",
+   "title": "Virtual Poster Session (Gather Town)",
+   "speakers": "",
+   "url": ""
+  },
+  {
+   "start": "08:00",
+   "end": "08:30",
+   "type": "other",
+   "session": "Registration",
+   "title": "Registration",
+   "speakers": "",
+   "url": ""
+  },
+  {
+   "start": "08:15",
+   "end": "08:30",
+   "type": "other",
+   "session": "Introduction",
+   "title": "Introduction",
+   "speakers": "",
+   "url": ""
+  },
+  {
+   "start": "08:30",
+   "end": "09:15",
+   "type": "talk",
+   "session": "Keynote Talk",
+   "title": "AI for urban climate: from describing cities to predicting wind and heat across scales",
+   "speakers": "Prof. Negin Nazarian",
+   "url": ""
+  },
+  {
+   "start": "09:15",
+   "end": "10:00",
+   "type": "talk",
+   "session": "Spotlight Talks I",
+   "title": "Learning to Harness Data Center Flexibility with Adaptive Bandits for Sustainable AI",
+   "speakers": "Yifu Ding (Massachusetts Institute of Technology); Zixi Chen (Peking University); Ruicheng Ao (Massachusetts Institute of Technology); David Simchi-Levi (Massachusetts Institute of Technology); Thomas Lee Magnanti (Massachusetts Institute of Technology)",
+   "url": "https://www.climatechange.ai/papers/neurips2026/40"
+  },
+  {
+   "start": "09:15",
+   "end": "10:00",
+   "type": "talk",
+   "session": "Spotlight Talks I",
+   "title": "Integrating Open Government Data and Causal Machine Learning to Estimate Historical Responses to Four FEMA Flood-Mitigation Investments Across County Contexts",
+   "speakers": "Kavya Kumar (Academies of Loudoun)",
+   "url": "https://www.climatechange.ai/papers/neurips2026/36"
+  },
+  {
+   "start": "09:15",
+   "end": "10:00",
+   "type": "talk",
+   "session": "Spotlight Talks I",
+   "title": "In-context learning of tipping points",
+   "speakers": "Juan Nathaniel (Columbia University); Yunus Sevinchan (kausable); Kai Ueltzhöffer (kausable); Carla Roesch (University of Edinburgh, University of Edinburgh); Vaios Laschos (Kausable); Tobias Weber (kausable); Hang Fan (Nanjing University of Information Science and Technology); Gregor Ramien (kausable GmbH); Johannes Haux (kausable GmbH); Pierre Gentine (Columbia University); Benjamin Herdeanu (kausable)",
+   "url": "https://www.climatechange.ai/papers/neurips2026/19"
+  },
+  {
+   "start": "09:15",
+   "end": "10:00",
+   "type": "talk",
+   "session": "Spotlight Talks I",
+   "title": "Monitoring Coastal Water Quality and Marine Ecosystem Change Using Satellite Remote Sensing and Machine Learning",
+   "speakers": "Tedi Yankov (University of Oxford)",
+   "url": "https://www.climatechange.ai/papers/neurips2026/140"
+  },
+  {
+   "start": "10:00",
+   "end": "11:00",
+   "type": "posters",
+   "session": "Poster Session I",
+   "title": "Poster Session I",
+   "speakers": "",
+   "url": ""
+  },
+  {
+   "start": "11:00",
+   "end": "12:00",
+   "type": "panel",
+   "session": "Panel",
+   "title": "Fostering Ground-Up Innovation in AI and Climate",
+   "speakers": "Pia Faustino, Nicholas Wright, Christopher Yeh",
+   "url": ""
+  },
+  {
+   "start": "12:00",
+   "end": "13:00",
+   "type": "break",
+   "session": "Lunch",
+   "title": "Lunch",
+   "speakers": "",
+   "url": ""
+  },
+  {
+   "start": "13:00",
+   "end": "13:45",
+   "type": "talk",
+   "session": "Keynote Talk",
+   "title": "Aerial Imagery and AI: Harnessing a hundred-petabyte archive to manage disasters, map cities and monitor tree canopy",
+   "speakers": "Dr. Michael Bewley",
+   "url": ""
+  },
+  {
+   "start": "13:45",
+   "end": "14:45",
+   "type": "talk",
+   "session": "Spotlight Talks II",
+   "title": "Benchmarking systemic climate-policy reasoning against the En-ROADS simulator",
+   "speakers": "Byambaa Bayarmandakh (University College London, University of London); Zekun Wu (Department of Computer Science, University College London, University of London); Ivana Drobnjak (University College London); Maria Perez-Ortiz (University College London, University of London)",
+   "url": "https://www.climatechange.ai/papers/neurips2026/68"
+  },
+  {
+   "start": "13:45",
+   "end": "14:45",
+   "type": "talk",
+   "session": "Spotlight Talks II",
+   "title": "On-Orbit Demonstration of Backpropagation-Free Neural Compression for Earth Observation",
+   "speakers": "Woojin Cho (Telepix); Junghwan Park (TelePIX); Sangcheol Sim (Telepix); Darongsae Kwon (TelePIX Co., Ltd.)",
+   "url": "https://www.climatechange.ai/papers/neurips2026/59"
+  },
+  {
+   "start": "13:45",
+   "end": "14:45",
+   "type": "talk",
+   "session": "Spotlight Talks II",
+   "title": "Global Solar Siting from Geospatial Embeddings",
+   "speakers": "Abdullah Rehman (University of Oxford, King's College London, University of London); Quentin Paletta (Wematics); Rui Song (University of Oxford)",
+   "url": "https://www.climatechange.ai/papers/neurips2026/74"
+  },
+  {
+   "start": "13:45",
+   "end": "14:45",
+   "type": "talk",
+   "session": "Spotlight Talks II",
+   "title": "Xaurora: Finetuning an Atmospheric Foundation Model for Generative Weather Forecasting",
+   "speakers": "Eliot Walt (Vrije Universiteit Amsterdam); Miltiadis Kofinas (Vrije Universiteit Amsterdam); Nikolaj T. Mücke (Centrum voor Wiskunde en Informatica); Stratis Gavves (University of Amsterdam); Dim Coumou (Vrije Universiteit Amsterdam)",
+   "url": "https://www.climatechange.ai/papers/neurips2026/102"
+  },
+  {
+   "start": "13:45",
+   "end": "14:45",
+   "type": "talk",
+   "session": "Spotlight Talks II",
+   "title": "HybridCT: ML Accelerated Tomography for Climate Relevant 3D Cloud Observations",
+   "speakers": "Linda Forster (Jet Propulsion Laboratory); Nicholas LaHaye (Jet Propulsion Laboratory, National Aeronautics and Space Administration (NASA), Spatial Informatics Group); Marcin J. Kurowski (Jet Propulsion Laboratory, National Aeronautics and Space Administration (NASA)); Anna Jungbluth (Imperial College London); Bernhard Mayer (Ludwig-Maximilians-Universität München); Anthony B Davis (Independent)",
+   "url": "https://www.climatechange.ai/papers/neurips2026/101"
+  },
+  {
+   "start": "13:45",
+   "end": "14:45",
+   "type": "talk",
+   "session": "Spotlight Talks II",
+   "title": "FASST: A Compact Stateless Atmosphere Model for Long-Term Ocean Coupling",
+   "speakers": "Pratham Aggarwal (University of California, San Diego); Duncan Watson-Parris (University of California, San Diego); William Chapman (University of Colorado at Boulder)",
+   "url": "https://www.climatechange.ai/papers/neurips2026/54"
+  },
+  {
+   "start": "14:45",
+   "end": "15:00",
+   "type": "talk",
+   "session": "Sponsor Talk",
+   "title": "Sponsor Talk: Gigaton",
+   "speakers": "",
+   "url": ""
+  },
+  {
+   "start": "15:00",
+   "end": "16:00",
+   "type": "posters",
+   "session": "Poster Session II",
+   "title": "Poster Session II",
+   "speakers": "",
+   "url": ""
+  },
+  {
+   "start": "16:00",
+   "end": "16:45",
+   "type": "talk",
+   "session": "Keynote Talk",
+   "title": "From Data to Decisions: Building the Foundations for AI in Africa’s Energy Planning",
+   "speakers": "Prof. June Lukuyu",
+   "url": ""
+  },
+  {
+   "start": "16:45",
+   "end": "17:00",
+   "type": "other",
+   "session": "Closing Remarks and Awards",
+   "title": "Closing Remarks and Awards",
+   "speakers": "",
+   "url": ""
+  }
+ ],
+ "papers": [
+  {
+   "title": "Prune Before You Adapt: Efficient Earth Observation Foundation Models for Climate Monitoring",
+   "authors": "Mengting Ai (University of Illinois at Urbana-Champaign); Alice L. Fan (University of Illinois at Urbana-Champaign); Xinrui He (University of Illinois, Urbana-Champaign); Xinyu He (University of Illinois at Urbana-Champaign); Sirui Chen (University of Illinois at Urbana-Champaign); Yikun Han (University of Illinois at Urbana-Champaign); Hanghang Tong (University of Illinois at Urbana-Champaign); Jingrui He (University of Illinois at Urbana-Champaign)",
+   "url": "https://www.climatechange.ai/papers/neurips2026/1",
+   "session": "Poster Session I",
+   "award": ""
+  },
+  {
+   "title": "Tracing Cross-Field Responses to Input Perturbations in Transformer-Based Weather Forecasting Models",
+   "authors": "Daniil Sukhorukov (Industrial AI Lab, ITMO University); Irina Kopnina (Lomonosov Moscow State University); Prokhor Mironenkov (Lomonosov Moscow State University); Dmitry Zhevnenko (Applied AI Institute); Yury Maximov (International Center for Corporate Data Analysis); Ilya Makarov (ISPRAS)",
+   "url": "https://www.climatechange.ai/papers/neurips2026/2",
+   "session": "Poster Session I",
+   "award": ""
+  },
+  {
+   "title": "What Makes Diffusion-Based Weather Downscaling Work? A Controlled Comparison of CorrDiff- and Patch-DM-Style Models",
+   "authors": "Kaikwan LAU (The Chinese University of Hong Kong); Gary P. T. Choi (The Chinese University of Hong Kong)",
+   "url": "https://www.climatechange.ai/papers/neurips2026/3",
+   "session": "Poster Session II",
+   "award": ""
+  },
+  {
+   "title": "FM-ChangeNet++: Learned Nonlinear Feature Transport for Change Detection",
+   "authors": "Roie Kazoom (Ben Gurion University of the Negev); George Leifman (Research, Google); Genady Beryozkin (Google)",
+   "url": "https://www.climatechange.ai/papers/neurips2026/4",
+   "session": "Poster Session II",
+   "award": ""
+  },
+  {
+   "title": "Climate-Informed Renewable Resource–Demand Screening with Constraint-Aware Geospatial Graphs",
+   "authors": "Jiaming Zhang (Beijing University of Chemical Technology); Hailin Wu (Jilin University); Guohao Luo (Beijing University of Chemical Technology)",
+   "url": "https://www.climatechange.ai/papers/neurips2026/5",
+   "session": "Poster Session I",
+   "award": ""
+  },
+  {
+   "title": "Bridging Annotation Granularity in Synthetic-to-Real Forest Tree Segmentation: The MGTD Dataset",
+   "authors": "Pankaj Deoli (Rheinland-Pfälzische Technische Universität); Atef Tej (Rheinland-Pfälzische Technische Universität); Anmol Ashri (Rheinland-Pfälzische Technische Universität); Anandatirtha JS (Rheinland-Pfälzische Technische Universität); Karsten Berns (Universität Kaiserslautern)",
+   "url": "https://www.climatechange.ai/papers/neurips2026/6",
+   "session": "Poster Session I",
+   "award": ""
+  },
+  {
+   "title": "Ranking Is Not Valuation: Selection-Aware Carbon Claims under Supplier Shift",
+   "authors": "Vatsal Jha (Vellore Institute of Technology); Anupam Srivastava (University College Dublin); Ashok Bragadeshwaran (Vellore Institute of Technology)",
+   "url": "https://www.climatechange.ai/papers/neurips2026/7",
+   "session": "Poster Session II",
+   "award": ""
+  },
+  {
+   "title": "High-Resolution Land-Use Reconstruction Using Swin Transformers",
+   "authors": "Marina Castano (Barcelona Supercomputing Center); Amirpasha Mozaffari (Barcelona Supercomputing Center); Stefano Materia (Barcelona Supercomputing Center); Jordi Varela-Agrelo (Barcelona Supercomputing Center); Dario Garcia-Gasulla (Barcelona Supercomputing Center); Amanda Duarte (Barcelona Supercomputing Center)",
+   "url": "https://www.climatechange.ai/papers/neurips2026/8",
+   "session": "Poster Session II",
+   "award": ""
+  },
+  {
+   "title": "An Improved Neural Network for Shortwave Radiative Feedback Quantification",
+   "authors": "Ezra Huang (McGill University); Han Huang (McGill University); Yi Huang (McGill University)",
+   "url": "https://www.climatechange.ai/papers/neurips2026/9",
+   "session": "Poster Session II",
+   "award": ""
+  },
+  {
+   "title": "When Context Matters: State-Correction Forecasting for Tropical Cyclone Intensity",
+   "authors": "Cléa Mehnia Laouar (Okinawa Institute of Science and Technology (OIST)); Makoto Yamada (Okinawa Institute of Science and Technology (OIST))",
+   "url": "https://www.climatechange.ai/papers/neurips2026/10",
+   "session": "Poster Session I",
+   "award": ""
+  },
+  {
+   "title": "Evaluating the Effectiveness of Location Encoding Methods for Species Distribution Modelling",
+   "authors": "Christian Lange (University of Edinburgh, University of Edinburgh); Oisin Mac Aodha (University of Edinburgh, University of Edinburgh)",
+   "url": "https://www.climatechange.ai/papers/neurips2026/11",
+   "session": "Poster Session II",
+   "award": ""
+  },
+  {
+   "title": "Data-driven Optimal Sensor Placement for Aerosol Monitoring in the UK",
+   "authors": "Talha Ansar (University of Engineering and Technology Lahore); Waqar Muhammad Ashraf (University of Cambridge); Alejandro Coca-Castro (Alan Turing Institute); Manvendra Janmaijaya (Alan Turing Institute); Ramit Debnath (University of Cambridge); Scott Hosking (Alan Turing Institute)",
+   "url": "https://www.climatechange.ai/papers/neurips2026/12",
+   "session": "Poster Session I",
+   "award": ""
+  },
+  {
+   "title": "Closing the Loop on Contrail Avoidance with Satellite Verification",
+   "authors": "Spandan Ghose Chowdhury (Georgia Institute of Technology)",
+   "url": "https://www.climatechange.ai/papers/neurips2026/13",
+   "session": "Poster Session II",
+   "award": ""
+  },
+  {
+   "title": "Ranked Right, Sized Wrong: Ensemble Spread Fails Silently at Streamflow Extremes",
+   "authors": "Justin Gallant (University of British Columbia); Tyler Wilson (University of British Columbia)",
+   "url": "https://www.climatechange.ai/papers/neurips2026/14",
+   "session": "Poster Session I",
+   "award": ""
+  },
+  {
+   "title": "Tracking Gold Mining Activity Behind Tropical Deforestation with Satellite Time Series",
+   "authors": "Ryota Okumura (The University of Tokyo, Tokyo Institute of Technology); Kazuyo Hirose (JOGMEC); Binze Wang (Tohoku University); Kazuyo Matsubae (Tohoku University); Yoko Yamakata (The University of Tokyo.)",
+   "url": "https://www.climatechange.ai/papers/neurips2026/15",
+   "session": "Poster Session II",
+   "award": ""
+  },
+  {
+   "title": "Unmasking Compensating Errors in Numerical Weather Models: A Process-Additive Neural Network Approach",
+   "authors": "Yuiko Ichikawa (University of Oxford); Edward Groot (University of Oxford); Jack W. Atkinson (University of Cambridge)",
+   "url": "https://www.climatechange.ai/papers/neurips2026/16",
+   "session": "Poster Session II",
+   "award": ""
+  },
+  {
+   "title": "LeakGFM: Towards Graph Foundation Models for Water Leakage Detection",
+   "authors": "Elif Hucumenoglu (Imperial College London); Dali Wang (Oak Ridge National Laboratory); Danilo Mandic (Imperial College London)",
+   "url": "https://www.climatechange.ai/papers/neurips2026/17",
+   "session": "Poster Session II",
+   "award": ""
+  },
+  {
+   "title": "Does Confidence Track Visibility? Diagnosing Blind Confidence in Cloud-Occluded Flood Segmentation",
+   "authors": "Md Muntaqim Meherab (Daffodil International University); Tazim Hossen (Daffodil International University); MAHFUZUR RAHMAN MAHFUZ (Daffodil International University); Md Sajedul Islam Tanim (Victorian Institute Of Technology); Md Abdullah Al Maruf (Daffodil International University); Mirza Abrar Mahir Akif (Daffodil International University); SALMAN (Daffodil International University)",
+   "url": "https://www.climatechange.ai/papers/neurips2026/18",
+   "session": "Poster Session II",
+   "award": ""
+  },
+  {
+   "title": "In-context learning of tipping points",
+   "authors": "Juan Nathaniel (Columbia University); Yunus Sevinchan (kausable); Kai Ueltzhöffer (kausable); Carla Roesch (University of Edinburgh, University of Edinburgh); Vaios Laschos (Kausable); Tobias Weber (kausable); Hang Fan (Nanjing University of Information Science and Technology); Gregor Ramien (kausable GmbH); Johannes Haux (kausable GmbH); Pierre Gentine (Columbia University); Benjamin Herdeanu (kausable)",
+   "url": "https://www.climatechange.ai/papers/neurips2026/19",
+   "session": "Poster Session I",
+   "award": "spotlight"
+  },
+  {
+   "title": "How Much Can Intelligent Control Decarbonize Liquid-Cooled AI Data Centers?",
+   "authors": "Avisek Naug (Hewlett Packard Enterprise); Soumyendu Sarkar (Hewlett Packard Labs @ Hewlett Packard Enterprise)",
+   "url": "https://www.climatechange.ai/papers/neurips2026/20",
+   "session": "Poster Session I",
+   "award": ""
+  },
+  {
+   "title": "CNN-Surrogate Inverse Design of Disordered Photonic Crystals for Broadband Light Trapping in Thin-Film Silicon Photovoltaics",
+   "authors": "Joseph Kopel (Boston University, Boston University); Taiki Shinokawa (Boston University, Boston University); Marcus Cheung (Boston University, Boston University); Ankit Jha (The LNM Institute of Information Technology)",
+   "url": "https://www.climatechange.ai/papers/neurips2026/21",
+   "session": "Poster Session I",
+   "award": ""
+  },
+  {
+   "title": "Rice ponding date estimation for greenhouse gas MRV - comparing earth observation foundation models to satellite image time series",
+   "authors": "James Brinkhoff (University of New England); Wendy C. Quayle (Deakin University); Chris Quirk (SunRice)",
+   "url": "https://www.climatechange.ai/papers/neurips2026/22",
+   "session": "Poster Session I",
+   "award": ""
+  },
+  {
+   "title": "Flow-Matched Data Assimilation for Historical Ocean-Current Reconstruction",
+   "authors": "Steefan Contractor (University of New South Wales); Shane R. Keating (University of New South Wales); Elliott Vercoe (CounterCurrent); Jeffrey C. F. Yao (CounterCurrent); James Keith Goldie (CounterCurrent)",
+   "url": "https://www.climatechange.ai/papers/neurips2026/23",
+   "session": "Poster Session II",
+   "award": ""
+  },
+  {
+   "title": "AlphaEarth Embeddings Improve Malaria Forecasting in Low-Resource Settings",
+   "authors": "Usman Nazir (University of Oxford); Laís Azevedo Soares (Universidade Estadual de Campinas); Faisal Yaseen (University of Washington); Arundhati Siddhartha Wuppalapati (University of Oxford); Dylan Scanlan (University of Oxford); Jessica Mendes (University of Oxford); Sara Khalid (University of Oxford)",
+   "url": "https://www.climatechange.ai/papers/neurips2026/24",
+   "session": "Poster Session II",
+   "award": ""
+  },
+  {
+   "title": "Improving Childhood Respiratory Infection Risk Mapping with AlphaEarth Embeddings",
+   "authors": "Usman Nazir (University of Oxford); Faisal Yaseen (University of Washington); Hafiz Muhammad Abubakar (University of Oxford); Mujadid Sana (Beaconhouse National University); Sara Khalid (University of Oxford)",
+   "url": "https://www.climatechange.ai/papers/neurips2026/25",
+   "session": "Poster Session I",
+   "award": ""
+  },
+  {
+   "title": "GIST-Grid in the Field: A Graph-Informed Spatiotemporal Transformer for Load Forecasting on Real Distribution Networks with Informative Gaps",
+   "authors": "Salim Oyinlola (University of Lagos); Prof Peter O. Oluseyi (University of Lagos)",
+   "url": "https://www.climatechange.ai/papers/neurips2026/26",
+   "session": "Poster Session I",
+   "award": ""
+  },
+  {
+   "title": "Evaluating Foundation Models in Support of Climate-Resilient Plant Breeding",
+   "authors": "Jean Michel Amath Sarr (Google); Sekou Remy (Google); David Guerena (International Center for Tropical Agriculture (CIAT)); Paul Amayo (University of Cape Town); Tavonga Siyavora (Research, Google); Nasha Meoli (Google); Perry Nelson (Research, Google); Yossi Matias (Google); Abigail Annkah (Research, Google); Mercy Nyamewaa Asiedu (Research, Google); Stephen Mutuvi; Patricia Strachan (London School of Economics and Political Science, University of London); Lorna Ogolla Omondi (Google); Aisha Walcott-Bryant (Research, Google); Reuven Sayag (Google); Avinatan Hassidim; Kaleab Girma (Research, Google)",
+   "url": "https://www.climatechange.ai/papers/neurips2026/27",
+   "session": "Poster Session I",
+   "award": ""
+  },
+  {
+   "title": "Position Dependence and Zonal Equivariance in Weather Foundation Models",
+   "authors": "Putri A Van der Linden (University of Amsterdam, University of Amsterdam)",
+   "url": "https://www.climatechange.ai/papers/neurips2026/28",
+   "session": "Poster Session II",
+   "award": ""
+  },
+  {
+   "title": "Reinforcement Learning with Verifiable Rewards for HVAC Control",
+   "authors": "Takumi Shioda (The University of Tokyo); Tatsuo Nagai (Tokyo University of Science)",
+   "url": "https://www.climatechange.ai/papers/neurips2026/29",
+   "session": "Poster Session II",
+   "award": ""
+  },
+  {
+   "title": "Sim-to-real for Inertial Confinement Fusion: a step toward faster zero-carbon energy",
+   "authors": "Ricardo Luna Gutierrez (Hewlett Packard Enterprise); Vineet Gundecha (Hewlett Packard Enterprise); Rahman Ejaz (University of Rochester); Varchas Gopalaswamy (Laboratory for Laser Energetics); Riccardo Betti (University of Rochester); Sahand Ghorbanpour (Hewlett Packard Enterprise,AI Lab); Aarne Lees (University of Rochester); Soumyendu Sarkar (Hewlett Packard Labs @ Hewlett Packard Enterprise)",
+   "url": "https://www.climatechange.ai/papers/neurips2026/30",
+   "session": "Poster Session II",
+   "award": ""
+  },
+  {
+   "title": "DROP: Diffusion-based Rainfall down-scaling with Observational and Prior guidance across scales",
+   "authors": "Haoran Li (Monash University); Shixue Li (Monash University); Dangfeng Pan (Monash University); Richard Scalzo (CSIRO); Ailie J. E. Gallant; Julie M. Arblaster; Iadine Chades (Monash University)",
+   "url": "https://www.climatechange.ai/papers/neurips2026/31",
+   "session": "Poster Session I",
+   "award": ""
+  },
+  {
+   "title": "Learning Spatial Ecological Networks from Geolocated Molecular and Earth Observation Data",
+   "authors": "Victor Boussange (EPFL); Guillaume Dalle (Ecole Nationale des Ponts et Chausees); Fanny Marie Missillier (EPFL); Patrick Thiran (EPFL)",
+   "url": "https://www.climatechange.ai/papers/neurips2026/32",
+   "session": "Poster Session II",
+   "award": ""
+  },
+  {
+   "title": "Rescene: stable century-long climate emulation from a frozen weather model",
+   "authors": "Minjong Cheon (Korea National Open University)",
+   "url": "https://www.climatechange.ai/papers/neurips2026/33",
+   "session": "Poster Session I",
+   "award": ""
+  },
+  {
+   "title": "Every Percentage Point Counts: Production-Scale Visual Assessment of Scrap Quality for Low-Carbon Steelm",
+   "authors": "Daniil Storonkin (ITMO University); Maksim Golyadkin (iMak lab); Ilya Makarov (ISPRAS)",
+   "url": "https://www.climatechange.ai/papers/neurips2026/34",
+   "session": "Poster Session II",
+   "award": ""
+  },
+  {
+   "title": "Multi-Agent Reinforcement Learning for Global Climate Policy Cooperation",
+   "authors": "Anne Moll-Elsborg (Technical University of Denmark); Oskar Bohn Lassen (Technical University of Denmark); Francisco C. Pereira (Technical University of Denmark)",
+   "url": "https://www.climatechange.ai/papers/neurips2026/35",
+   "session": "Poster Session II",
+   "award": ""
+  },
+  {
+   "title": "Integrating Open Government Data and Causal Machine Learning to Estimate Historical Responses to Four FEMA Flood-Mitigation Investments Across County Contexts",
+   "authors": "Kavya Kumar (Academies of Loudoun)",
+   "url": "https://www.climatechange.ai/papers/neurips2026/36",
+   "session": "Poster Session I",
+   "award": "spotlight"
+  },
+  {
+   "title": "Marchuk-S2S: Efficient Latent Flow Matching for Subseasonal Ensemble Weather Forecasting",
+   "authors": "Arsen Kuzhamuratov (FusionBrain Lab); Mikhail Zhirnov (FusionBrain Lab); Konstantin Sobolev (Lomonosov Moscow State University, FusionBrain Lab)",
+   "url": "https://www.climatechange.ai/papers/neurips2026/37",
+   "session": "Poster Session I",
+   "award": ""
+  },
+  {
+   "title": "Water Quality Prediction under Changing Climate: An Uncertainty Quantification Approach for River Network Graphs",
+   "authors": "Diep Ngoc Nguyen (University of Venice); Soroush H. Zargarbashi (CISPA, saarland university, saarland informatics campus); Majid Niazkar (University of Venice); Jacopo Furlanetto (Centro Euro-Mediterraneo sui Cambiamenti Climatici, Ca' Foscari University of Venice); Davide Mauro Ferrario (University of Venice); Silvia Torresan; Andrea Critto (University of Venice); Aleksandar Bojchevski (University of Cologne)",
+   "url": "https://www.climatechange.ai/papers/neurips2026/38",
+   "session": "Poster Session I",
+   "award": ""
+  },
+  {
+   "title": "Heat Resilience in Sight: Climate-Conditioned Thermal Affordance of Streetscapes Across Cities and Seasons",
+   "authors": "Sijie Yang (national university of singaore, National University of Singapore); Adrian Chong (National University of Singapore); Pengyuan Liu (Singapore-ETH Centre); WENPEI LI (National University of Singapore); Xiaobing Wei; Jiatong Li (Tsinghua University); Hongping Sun (NYU shanghai, East China Normal University); Daniela Reséndiz García (national university of singaore, National University of Singapore); Filip Biljecki (National University of Singapore)",
+   "url": "https://www.climatechange.ai/papers/neurips2026/39",
+   "session": "Poster Session I",
+   "award": ""
+  },
+  {
+   "title": "Learning to Harness Data Center Flexibility with Adaptive Bandits for Sustainable AI",
+   "authors": "Yifu Ding (Massachusetts Institute of Technology); Zixi Chen (Peking University); Ruicheng Ao (Massachusetts Institute of Technology); David Simchi-Levi (Massachusetts Institute of Technology); Thomas Lee Magnanti (Massachusetts Institute of Technology)",
+   "url": "https://www.climatechange.ai/papers/neurips2026/40",
+   "session": "Poster Session II",
+   "award": "spotlight"
+  },
+  {
+   "title": "From Digital Twin to Real Building: Training Adaptive Agents for HVAC Control",
+   "authors": "Anaïs Berkes (University of Cambridge); John Sipple (George Washington University)",
+   "url": "https://www.climatechange.ai/papers/neurips2026/41",
+   "session": "Poster Session I",
+   "award": ""
+  },
+  {
+   "title": "Detection-Aware Sparse Network Recovery for Climate-Relevant Ecosystem Monitoring",
+   "authors": "Aoran Zhang (Rice University)",
+   "url": "https://www.climatechange.ai/papers/neurips2026/42",
+   "session": "Poster Session II",
+   "award": ""
+  },
+  {
+   "title": "Spatio-temporal precipitation downscaling at hourly resolution based on km-scale regional simulations",
+   "authors": "Henry Addison (University of Bristol); Elizabeth J. Kendon (University of Bristol); Peter AG Watson (University of Bristol)",
+   "url": "https://www.climatechange.ai/papers/neurips2026/43",
+   "session": "Poster Session I",
+   "award": ""
+  },
+  {
+   "title": "MUNDO: Temporal Downscaling by Recursive Conditional Sampling",
+   "authors": "Aymeric Delefosse (INRIA); Manon Tavernier (INRIA); Julie Keisler (INRIA); Anastase Alexandre Charantonis (INRIA); Dominique Bereziat (Sorbonne Université - Faculté des Sciences (Paris VI))",
+   "url": "https://www.climatechange.ai/papers/neurips2026/44",
+   "session": "Poster Session II",
+   "award": ""
+  },
+  {
+   "title": "Who’s Who in the Anemone? A Benchmark for Clownfish Tracking in the Wild",
+   "authors": "Owen Chau (Boston University, Boston University); Alexander Gou (Boston University, Boston University); Ruta Sirdeshmukh (Boston University, Boston University); Sarah Z. Zhou (Boston University, Boston University); Michael Wakeham (Boston University); Quang Tuan Truong (Boston University, Boston University); Logan Lawrence (University of Massachusetts at Amherst); Andy Zhang (Boston University, Boston University); Veronika Tio (Boston University, Boston University); Jaahnavi Tirumala (Boston University, Boston University); Arjun Chandra (Boston University); Fritz Alexander Francisco (Boston University, Boston University); Peter Buston (Trustees of Boston University); Boqing Gong (Boston University, Boston University)",
+   "url": "https://www.climatechange.ai/papers/neurips2026/45",
+   "session": "Poster Session I",
+   "award": ""
+  },
+  {
+   "title": "WildfireSpreadBench: The Metric Decides the Model in Wildfire Spread Prediction",
+   "authors": "Arin Gopakumar (University of California, Berkeley); Marco Pannozzo (Purdue University)",
+   "url": "https://www.climatechange.ai/papers/neurips2026/46",
+   "session": "Poster Session II",
+   "award": ""
+  },
+  {
+   "title": "TC-Next: Zero-Shot Multimodal Cyclone Forecasting",
+   "authors": "Zhe Wang (Durham University); Sijie Chen (Durham University); Yiming Luo (Datadog); Daehyun Kim (Seoul National University); Chien-Yi Chang (Durham University)",
+   "url": "https://www.climatechange.ai/papers/neurips2026/47",
+   "session": "Poster Session II",
+   "award": ""
+  },
+  {
+   "title": "Online Reinforcement Learning in the Met Office Unified Model through Distributed Model-Agent Coupling",
+   "authors": "Pritthijit Nath (University of Cambridge); Sebastian Schemm (University of Cambridge); Peter H. Haynes (University of Cambridge); Emily Shuckburgh (University of Cambridge); Mark J. Webb (Met Office Hadley Centre)",
+   "url": "https://www.climatechange.ai/papers/neurips2026/48",
+   "session": "Poster Session I",
+   "award": ""
+  },
+  {
+   "title": "A Novel Data Mining Approach for Building-Level Storm Damage Repairs from Municipal Permits",
+   "authors": "Isaiah Lyons-Galante (Google); Virendra Dhakhada (Infocusp Innovations); Luc Houriez (Google); Behzad Vahedi (Bellwether, Google X); Taha Shafiei (Bellwether, Google X); Nicholas Aflitto (Bellwether, Google X); Munira Fatima (Infocusp Innovations); Falak Shah (Infocusp Innovations); Divya Sharma (Bellwether, Google X)",
+   "url": "https://www.climatechange.ai/papers/neurips2026/49",
+   "session": "Poster Session I",
+   "award": ""
+  },
+  {
+   "title": "Tabular In-Context Learning for Amortized Species Distribution Modeling",
+   "authors": "Peter Saba (Lebanese American University); Rita Menhem (Lebanese American University); Chadi Helwe (Lebanese American University)",
+   "url": "https://www.climatechange.ai/papers/neurips2026/50",
+   "session": "Poster Session II",
+   "award": ""
+  },
+  {
+   "title": "Variable Masking for Climate Emulation in ACE",
+   "authors": "Alexey Yermakov (University of Washington); Troy Arcomano (Allen Institute for Artificial Intelligence); Jeremy J McGibbon (Allen Institute for Artificial Intelligence); Brian Henn (Allen Institute for Artificial Intelligence); Oliver Watt-Meyer (Allen Institute for Artificial Intelligence)",
+   "url": "https://www.climatechange.ai/papers/neurips2026/51",
+   "session": "Poster Session I",
+   "award": ""
+  },
+  {
+   "title": "AIFS-TCSAT: Causal Forecast Corrections from Intermittent Satellite Observations",
+   "authors": "Pritthijit Nath (University of Cambridge)",
+   "url": "https://www.climatechange.ai/papers/neurips2026/52",
+   "session": "Poster Session II",
+   "award": ""
+  },
+  {
+   "title": "Auditing Causal Teleconnections: An Identification-First Framework for Regional SST and Extreme Precipitation in ERA5",
+   "authors": "Pradyumna Sripada (University of California, San Diego); Tiffany Soerianto (University of California, San Diego); Nate Sheibley (University of California, San Diego); Suditi Singh (University of California, San Diego); Anirudh Sai Yetikuri (University of California, San Diego)",
+   "url": "https://www.climatechange.ai/papers/neurips2026/53",
+   "session": "Poster Session II",
+   "award": ""
+  },
+  {
+   "title": "FASST: A Compact Stateless Atmosphere Model for Long-Term Ocean Coupling",
+   "authors": "Pratham Aggarwal (University of California, San Diego); Duncan Watson-Parris (University of California, San Diego); William Chapman (University of Colorado at Boulder)",
+   "url": "https://www.climatechange.ai/papers/neurips2026/54",
+   "session": "Poster Session I",
+   "award": "spotlight"
+  },
+  {
+   "title": "L2R-EV: Learning What to Repair in Electric Ride-Pooling with Finite Charger Queues",
+   "authors": "Mai Pham (Dartmouth College); Vikrant Vaze (Dartmouth College); Peter Chin (Dartmouth College)",
+   "url": "https://www.climatechange.ai/papers/neurips2026/55",
+   "session": "Poster Session I",
+   "award": ""
+  },
+  {
+   "title": "Distributional Bias Correction for Madden--Julian Oscillation Forecast",
+   "authors": "Yiyi Guo (University of Melbourne); Zesheng Ye (University of Melbourne); Jing Zhao (Institute of Atmospheric Physics, Chinese Academy of Sciences); Liuhua Peng (University of Melbourne); Feng Liu (University of Melbourne); Vassili Kitsios (CSIRO)",
+   "url": "https://www.climatechange.ai/papers/neurips2026/56",
+   "session": "Poster Session I",
+   "award": ""
+  },
+  {
+   "title": "Your training target lives in the wrong solver: a silent train–deploy mismatch in learned subgrid closures",
+   "authors": "Jun Hyun Park (Sung Kyun Kwan University)",
+   "url": "https://www.climatechange.ai/papers/neurips2026/57",
+   "session": "Poster Session II",
+   "award": ""
+  },
+  {
+   "title": "Generative climate emulation on CPU with consistency models",
+   "authors": "Angela Liu (Massachusetts Institute of Technology); Shahine Bouabid (Massachusetts Institute of Technology)",
+   "url": "https://www.climatechange.ai/papers/neurips2026/58",
+   "session": "Poster Session I",
+   "award": ""
+  },
+  {
+   "title": "On-Orbit Demonstration of Backpropagation-Free Neural Compression for Earth Observation",
+   "authors": "Woojin Cho (Telepix); Junghwan Park (TelePIX); Sangcheol Sim (Telepix); Darongsae Kwon (TelePIX Co., Ltd.)",
+   "url": "https://www.climatechange.ai/papers/neurips2026/59",
+   "session": "Poster Session I",
+   "award": "spotlight"
+  },
+  {
+   "title": "Age is not Habitat Persistence: Forecasting Forest-Habitat Support to Prioritize Biodiversity Resurveys in the Atlantic Forest",
+   "authors": "Gabriela Morales Soto (Universidade Estadual de Campinas); Sandra Avila (Universidade Estadual de Campinas); Helio Pedrini (Universidade Estadual de Campinas)",
+   "url": "https://www.climatechange.ai/papers/neurips2026/60",
+   "session": "Poster Session II",
+   "award": ""
+  },
+  {
+   "title": "Active Data Acquisition for Learning Optimal Power Flow",
+   "authors": "Arbel Yaniv (Technical University of Munich); Christoph Goebel (Technical University of Munich)",
+   "url": "https://www.climatechange.ai/papers/neurips2026/61",
+   "session": "Poster Session I",
+   "award": ""
+  },
+  {
+   "title": "Mixture of Earths: Leveraging the Complementary Strengths of Geospatial Foundation Models",
+   "authors": "Christian Lange (University of Edinburgh, University of Edinburgh); Carmen Oliver Huidobro (Universidad de Valencia); Georgios Athanasiou (National Technical University of Athens); Choukouriyah Arinloye (AIMS Research and Innovation Center (AIMS RIC)); Bill Psomas (Czech Technical University in Prague); Nikolaos Ioannis Bountos (European Space Agency); Shruti Nath (University of Oxford); Kai-Hendrik Cohrs (Universidad de Valencia)",
+   "url": "https://www.climatechange.ai/papers/neurips2026/62",
+   "session": "Poster Session I",
+   "award": ""
+  },
+  {
+   "title": "Nowcasting of Tropical Cyclone Wind Fields and Intensity from Geostationary Imagery",
+   "authors": "Simon Donike (Universidad de Valencia); Pritthijit Nath (University of Cambridge); Cristina Radin (Universität Hamburg); Arthur Avenas (European Space Agency); Ruben Cartuyvels (European Space Agency); Emiliano Diaz (Universidad de Valencia); William K Jones (European Space Agency); Anna Jungbluth (Imperial College London)",
+   "url": "https://www.climatechange.ai/papers/neurips2026/63",
+   "session": "Poster Session II",
+   "award": ""
+  },
+  {
+   "title": "Benchmarking Segmentation Models for Scalable Mangrove Mapping with Sentinel-1/2 Imagery",
+   "authors": "Damba KONE (IRD); Sara MOBSITE (IRD); Joris Guerin (IRD); Elodie Blanchard (IRD); Thibault Catry (IRD)",
+   "url": "https://www.climatechange.ai/papers/neurips2026/64",
+   "session": "Poster Session I",
+   "award": ""
+  },
+  {
+   "title": "Run it back: Autoregression vs. Video Diffusion for End-Conditioned Weather Trajectories",
+   "authors": "Jerry Lin (Boston University, Boston University); Elizabeth A. Barnes (Boston University, Boston University)",
+   "url": "https://www.climatechange.ai/papers/neurips2026/65",
+   "session": "Poster Session I",
+   "award": ""
+  },
+  {
+   "title": "Turning the Open ECMWF Ensemble into Admin-Level Flood Risk at Metadata Cost: A Deployed Anticipatory-Action System for East Africa",
+   "authors": "Vincess DONGMO (SYNTHI AI)",
+   "url": "https://www.climatechange.ai/papers/neurips2026/66",
+   "session": "Poster Session I",
+   "award": ""
+  },
+  {
+   "title": "Mechanistic Interpretability of Atmospheric Rivers in GraphCast",
+   "authors": "Madelyn Mathai (University of Virginia, Charlottesville); Timothy Higgins (University of Virginia, Charlottesville); Kevin Grise (University of Virginia, Charlottesville); Chirag Agarwal (University of Virginia, Charlottesville); Antonios Mamalakis (University of Virginia, Charlottesville)",
+   "url": "https://www.climatechange.ai/papers/neurips2026/67",
+   "session": "Poster Session I",
+   "award": ""
+  },
+  {
+   "title": "Benchmarking systemic climate-policy reasoning against the En-ROADS simulator",
+   "authors": "Byambaa Bayarmandakh (University College London, University of London); Zekun Wu (Department of Computer Science, University College London, University of London); Ivana Drobnjak (University College London); Maria Perez-Ortiz (University College London, University of London)",
+   "url": "https://www.climatechange.ai/papers/neurips2026/68",
+   "session": "Poster Session I",
+   "award": "spotlight"
+  },
+  {
+   "title": "Sensor Diagnosis for Fuel and Emissions Monitoring in Heavy-Duty Diesel Vehicles",
+   "authors": "Tejas Dahiya (University of Chicago); Saurabh Kumar Gupta (University of Wisconsin - Madison)",
+   "url": "https://www.climatechange.ai/papers/neurips2026/69",
+   "session": "Poster Session I",
+   "award": ""
+  },
+  {
+   "title": "Beyond Expected Value: PPO with Distributional Critics for Systematic Conservation Planning",
+   "authors": "Ana María Quintero-Ossa (University College London, University of London); Daniele Silvestro (ETHZ - ETH Zurich); Maria Perez-Ortiz (University College London, University of London); James Rudd-Jones (University College London)",
+   "url": "https://www.climatechange.ai/papers/neurips2026/70",
+   "session": "Poster Session I",
+   "award": ""
+  },
+  {
+   "title": "Operator-Aware Posterior Sampling for Multivariate Weather Downscaling",
+   "authors": "Carlo Saccardi (Delft University of Technology); Rudolf Saathof (Delft University of Technology); Geethu Joseph (Delft University of Technology); Justin Dauwels (Delft University of Technology)",
+   "url": "https://www.climatechange.ai/papers/neurips2026/71",
+   "session": "Poster Session I",
+   "award": ""
+  },
+  {
+   "title": "VitisGP: Multi-Task Benchmark for Genotype to Phenotype Grapevine Prediction",
+   "authors": "Chiara D'Ercoli (University of Roma \"La Sapienza\"); May Levin (University of Cambridge); Pietro Lio (University of Cambridge)",
+   "url": "https://www.climatechange.ai/papers/neurips2026/72",
+   "session": "Poster Session II",
+   "award": ""
+  },
+  {
+   "title": "Concentration Beats Coverage: Impact-Aware Expert Review for AI-Assisted Carbon Footprint Estimation",
+   "authors": "Lin Shi (Amazon); Jonathan Pugh (Amazon); Yuwei Qin (Amazon); Nathanael Teissier (Illinois Institute of Technology); Oluwaseyi Feyisetan (Amazon); Mario Berges (Amazon); Michael Taptich (Amazon); Vikram Iyer (Amazon)",
+   "url": "https://www.climatechange.ai/papers/neurips2026/73",
+   "session": "Poster Session I",
+   "award": ""
+  },
+  {
+   "title": "Global Solar Siting from Geospatial Embeddings",
+   "authors": "Abdullah Rehman (University of Oxford, King's College London, University of London); Quentin Paletta (Wematics); Rui Song (University of Oxford)",
+   "url": "https://www.climatechange.ai/papers/neurips2026/74",
+   "session": "Poster Session II",
+   "award": "spotlight"
+  },
+  {
+   "title": "Probabilistic Latent Diffusion for Downscaling Fire Emissions in NASA GISS Earth System Models",
+   "authors": "Hudson Miller (Columbia University); Mohammad Erfani (University of California, San Diego); Sophie Duan (Columbia University); Keren Mezuman (Columbia University)",
+   "url": "https://www.climatechange.ai/papers/neurips2026/75",
+   "session": "Poster Session II",
+   "award": ""
+  },
+  {
+   "title": "Growth Before Differencing: Direct Transition Learning for Forest Biomass Monitoring",
+   "authors": "Shreyas Chatterjee (University of California, Los Angeles); Rohit Ramachandran (Fremont Union High School District); Roshan Saxena (Stanford University)",
+   "url": "https://www.climatechange.ai/papers/neurips2026/76",
+   "session": "Poster Session II",
+   "award": ""
+  },
+  {
+   "title": "Separating Bandwidth from Windowing in Spectral-Shift Evaluation of Power-Quality Waveforms",
+   "authors": "Jada Lin (Einsteinmed); Asher Ader (the browning school); Eric Zhuo (The Bronx High School of Science)",
+   "url": "https://www.climatechange.ai/papers/neurips2026/77",
+   "session": "Poster Session I",
+   "award": ""
+  },
+  {
+   "title": "Specialize, Don't Pretrain: Lightweight Adaptation of Vision Foundation Models for Climate Monitoring",
+   "authors": "Junghwan Park (TelePIX); Sooyoung Yang (Seoul National University); JaeWan Park (TelePIX); Darongsae Kwon (TelePIX Co., Ltd.)",
+   "url": "https://www.climatechange.ai/papers/neurips2026/78",
+   "session": "Poster Session II",
+   "award": ""
+  },
+  {
+   "title": "Subseasonal monsoon dynamics over South Asia revealed by the Prithvi WxC foundation model",
+   "authors": "Haoxi Li (Columbia University); Mohammad Erfani (University of California, San Diego); Muhammad Azhar Ehsan (Columbia University); Vaishnavi Kannan (Columbia University); Emile Esmaili (Princeton University); AVIJIT DEY (IITM Pune); Andrew W. Robertson (Columbia University)",
+   "url": "https://www.climatechange.ai/papers/neurips2026/79",
+   "session": "Poster Session I",
+   "award": ""
+  },
+  {
+   "title": "Development of the Differentiable Ice Sheet Model JAX-MALI",
+   "authors": "Brian L. White (Arete Glacier Initiative); Tobias Tiecke (Arête Glacier Initiative); Brent Minchew (Arête Glacier Initiative, California Institute of Technology); Colin Meyer (Arête Glacier Initiative, Dartmouth College); Andi Gros (Arête Glacier Initiative); Lucas Johnson (Arête Glacier Initiative); Matthew Hoffman (Los Alamos National Laboratory); Trevor Hillebrand (Los Alamos National Laboratory); Mauro Perego (Sandia National Laboratories); Luca Bertagna (Sandia National Laboratories); Jerry Watkins (Sandia National Laboratories); Holly Han (Dartmouth College)",
+   "url": "https://www.climatechange.ai/papers/neurips2026/80",
+   "session": "Poster Session II",
+   "award": ""
+  },
+  {
+   "title": "Trivial baselines catch label leakage that cross-validation misses: a flood-mapping case study on a data-scarce West African coast",
+   "authors": "Jerry Etornam Kudaya (Independent)",
+   "url": "https://www.climatechange.ai/papers/neurips2026/81",
+   "session": "Poster Session II",
+   "award": ""
+  },
+  {
+   "title": "The Downstream Cost of Binarizing Forest-Loss Forecasts for Conservation Prioritization",
+   "authors": "Edward Yang (Chappaqua Central School District)",
+   "url": "https://www.climatechange.ai/papers/neurips2026/82",
+   "session": "Poster Session I",
+   "award": ""
+  },
+  {
+   "title": "WEAVE: Weather-field Exchange for Atmospheric Variable Estimation",
+   "authors": "Anurup Naskar (New York University); Pritthijit Nath (University of Cambridge)",
+   "url": "https://www.climatechange.ai/papers/neurips2026/83",
+   "session": "Poster Session I",
+   "award": ""
+  },
+  {
+   "title": "IN-CONTEXT LEARNING WITH TABULAR FOUNDATION MODELS FOR METHANE EMISSION CLASSIFICATION",
+   "authors": "Anju Gopinath (Colorado State University); Prajay Vora (Colorado State University); Stuart N. Riddick (The University of the Highlands and Islands Perth); Nikhil Krishnaswamy (Colorado State University); Pandarasamy Arjunan (Indian Institute of Science); Gerald P. Duggan (Colorado State University)",
+   "url": "https://www.climatechange.ai/papers/neurips2026/84",
+   "session": "Poster Session I",
+   "award": ""
+  },
+  {
+   "title": "Machine Learning for Global Drought Onset Forecasting",
+   "authors": "Cynthia Zeng (Meteorologica Technologies); Luca Sipoteanu (New York University Abu Dhabi)",
+   "url": "https://www.climatechange.ai/papers/neurips2026/85",
+   "session": "Poster Session II",
+   "award": ""
+  },
+  {
+   "title": "The Split Decides the Score: Partition Instability in Cross-Region Crop Yield Benchmarks",
+   "authors": "Shourya Viren Mehta (Cornell University)",
+   "url": "https://www.climatechange.ai/papers/neurips2026/86",
+   "session": "Poster Session II",
+   "award": ""
+  },
+  {
+   "title": "Latent Dissipative Neural ODEs for Probabilistic Projection of the Forced Climate Response",
+   "authors": "Shangshu Zhao (University of Connecticut); Trevor Harris",
+   "url": "https://www.climatechange.ai/papers/neurips2026/87",
+   "session": "Poster Session I",
+   "award": ""
+  },
+  {
+   "title": "Steering Diffusion Priors with Sparse Observations for 1-km, 1-hour Temperature Reconstruction",
+   "authors": "Anirudh Avireddy (Shiv Nadar University); Manmeet Singh (Western Kentucky University); Shivanshi Singh (Ashoka University); AYUSH RAJ (Ashoka University); Saptarishi Dhanuka (Safexpress Centre @ Ashoka); PARTHASARATHI MUKHOPADHYAY (Ashoka University); Sandeep Kumar Juneja (Ashoka University)",
+   "url": "https://www.climatechange.ai/papers/neurips2026/88",
+   "session": "Poster Session II",
+   "award": ""
+  },
+  {
+   "title": "Learning When to Transfer: Reinforcement Learning for Carbon-Footprint Modeling in New Manufacturing Domains",
+   "authors": "Muhammad Umar Farooq (University of Michigan - Ann Arbor); Daniel R. Cooper (University of Michigan - Ann Arbor)",
+   "url": "https://www.climatechange.ai/papers/neurips2026/89",
+   "session": "Poster Session I",
+   "award": ""
+  },
+  {
+   "title": "Locked In: Multi-Objective RL for the AI Data Center Build-Out",
+   "authors": "Satyapragnya Kar (New York University); Rajarshi Das (Independent); PR Panigrahi (Independent)",
+   "url": "https://www.climatechange.ai/papers/neurips2026/90",
+   "session": "Poster Session II",
+   "award": ""
+  },
+  {
+   "title": "Physics-informed Machine Learning to Constrain Anthropogenic SO$_2$ Emission",
+   "authors": "Aaron Simpson (Imperial College London); Carla Roesch (University of Edinburgh, University of Edinburgh); Hyoji Kang (Imperial College London); Colleen M. Golja (Imperial College London)",
+   "url": "https://www.climatechange.ai/papers/neurips2026/91",
+   "session": "Poster Session II",
+   "award": ""
+  },
+  {
+   "title": "FloodSight: Physics-Guided Machine Learning for Monthly Pluvial Flood Risk Forecasting in the Northeast US",
+   "authors": "Suvid Bordia (The Pingry School); Varsha Gopalakrishnan (Georgia Institute of Technology)",
+   "url": "https://www.climatechange.ai/papers/neurips2026/92",
+   "session": "Poster Session I",
+   "award": ""
+  },
+  {
+   "title": "Climate Field Reconstruction Under Station Sparsity and Geographic Shift",
+   "authors": "Matthew Shell (University of Washington); Varun Panuganti (University of Washington)",
+   "url": "https://www.climatechange.ai/papers/neurips2026/93",
+   "session": "Poster Session II",
+   "award": ""
+  },
+  {
+   "title": "Learning Lyapunov Functions for Power System Transient Stability: Neural Verification and Retraining",
+   "authors": "Sehaj Randhir Singh (Queens High School For The Sciences); Wenqi Cui (New York University)",
+   "url": "https://www.climatechange.ai/papers/neurips2026/94",
+   "session": "Poster Session II",
+   "award": ""
+  },
+  {
+   "title": "Multi-Horizon Forecasting of Surface Water Across Australian Waterbodies",
+   "authors": "Mourya Reddy Polaka (University of Technology Sydney); Michael Sean Tucker (University of Technology Sydney); Mukesh Prasad (University of Technology Sydney); Catarina Moreira (University of Technology Sydney)",
+   "url": "https://www.climatechange.ai/papers/neurips2026/95",
+   "session": "Poster Session II",
+   "award": ""
+  },
+  {
+   "title": "From Surface Signals to Subsurface Structure: A Machine‑Learning Approach to Ocean Monitoring",
+   "authors": "Sina S. Pinter (University of Western Australia); Maira Alvi (University of Western Australia); Nicole L. Jones (University of Western Australia)",
+   "url": "https://www.climatechange.ai/papers/neurips2026/96",
+   "session": "Poster Session I",
+   "award": ""
+  },
+  {
+   "title": "GNN-Based Deep Reinforcement Learning for Coastal Emergency Response under Extreme Water Levels",
+   "authors": "Marcello Sano (Griffith University); Samuele Casagrande (University of Venice); Davide Mauro Ferrario (University of Venice); Sebastiano Vascon (University of Venice); Silvia Torresan; Andrea Critto (University of Venice)",
+   "url": "https://www.climatechange.ai/papers/neurips2026/97",
+   "session": "Poster Session II",
+   "award": ""
+  },
+  {
+   "title": "Metamorphic testing of learned AC optimal power flow surrogates reveals representation dependence",
+   "authors": "Stephen Peng (Boston Consulting Group); Vineet Jagadeesan Nair (Boston Consulting Group)",
+   "url": "https://www.climatechange.ai/papers/neurips2026/98",
+   "session": "Poster Session II",
+   "award": ""
+  },
+  {
+   "title": "PIKA : A Physics-Informed Koopman Autoencoder for Glacier Mass Balance Forecasting",
+   "authors": "Hardik Iyer (Dwarkadas J. Sanghvi College Of Engineering); Hetansh Waghela (Dwarkadas J. Sanghvi College Of Engineering, Dhirubhai Ambani Institute Of Information and Communication Technology); Akshat Bhalani (Dwarkadas J. Sanghvi College Of Engineering); Ying-Jung Chen (Georgia Institute of Technology)",
+   "url": "https://www.climatechange.ai/papers/neurips2026/99",
+   "session": "Poster Session I",
+   "award": ""
+  },
+  {
+   "title": "A Spatiotemporal Transformer for Satellite Retrieval of Lake Turbidity",
+   "authors": "Ayush Prasad; Snehal Verma (NatureDots); Mohammad Aatish Khan (NatureDots)",
+   "url": "https://www.climatechange.ai/papers/neurips2026/100",
+   "session": "Poster Session I",
+   "award": ""
+  },
+  {
+   "title": "HybridCT: ML Accelerated Tomography for Climate Relevant 3D Cloud Observations",
+   "authors": "Linda Forster (Jet Propulsion Laboratory); Nicholas LaHaye (Jet Propulsion Laboratory, National Aeronautics and Space Administration (NASA), Spatial Informatics Group); Marcin J. Kurowski (Jet Propulsion Laboratory, National Aeronautics and Space Administration (NASA)); Anna Jungbluth (Imperial College London); Bernhard Mayer (Ludwig-Maximilians-Universität München); Anthony B Davis (Independent)",
+   "url": "https://www.climatechange.ai/papers/neurips2026/101",
+   "session": "Poster Session I",
+   "award": "spotlight"
+  },
+  {
+   "title": "Xaurora: Finetuning an Atmospheric Foundation Model for Generative Weather Forecasting",
+   "authors": "Eliot Walt (Vrije Universiteit Amsterdam); Miltiadis Kofinas (Vrije Universiteit Amsterdam); Nikolaj T. Mücke (Centrum voor Wiskunde en Informatica); Stratis Gavves (University of Amsterdam); Dim Coumou (Vrije Universiteit Amsterdam)",
+   "url": "https://www.climatechange.ai/papers/neurips2026/102",
+   "session": "Poster Session II",
+   "award": "spotlight"
+  },
+  {
+   "title": "Same Storm, Two Satellites: Measuring Acquisition Sensitivity in Learned Tropical Cyclone Intensity Estimates",
+   "authors": "Shammo Biswas (BRAC University); Md. Ashraful Alam (BRAC University); Mohammad Ali Moni (Charles Sturt University)",
+   "url": "https://www.climatechange.ai/papers/neurips2026/103",
+   "session": "Poster Session I",
+   "award": ""
+  },
+  {
+   "title": "Zero-Shot Forecasting of In-Situ Soil Moisture and Temperature with a Time-Series Foundation Model",
+   "authors": "Mohammad Talaei (Monash University); Mohammad Goudarzi (Monash University); Maille Todd (Monash University); Vanessa N.L. Wong (Monash University); Iadine Chades (Monash University)",
+   "url": "https://www.climatechange.ai/papers/neurips2026/104",
+   "session": "Poster Session II",
+   "award": ""
+  },
+  {
+   "title": "Flood Damage Assessment Without the Cloud: What a 2B-Parameter Vision-Language Model Can Be Trusted With",
+   "authors": "Arnav Kewalram (Algoverse AI Research); Yashvi Shah (Birla Institute Of Technology and Science); Abdullah Almaini (Independent Researcher); Christopher Lock (Independent Researcher); Daniyal Kahloon (Independent Researcher); Margaret Capetz (University of Washington); Ruizhe Li (University of Birmingham, University of Aberdeen)",
+   "url": "https://www.climatechange.ai/papers/neurips2026/105",
+   "session": "Poster Session II",
+   "award": ""
+  },
+  {
+   "title": "OT-WildfireState: A Multimodal Dataset for Short-Term Wildfire Spread Prediction",
+   "authors": "Pranay Pratik (OroraTech GmbH); Danica Rovó (OroraTech GmbH); Dmitry Rashkovetsky (OroraTech GmbH); Dominik Philipp Laux (OroraTech GmbH)",
+   "url": "https://www.climatechange.ai/papers/neurips2026/106",
+   "session": "Poster Session II",
+   "award": ""
+  },
+  {
+   "title": "AI-Guided Steering Diagnostics for Atmospheric Rivers and Tropical Cyclones",
+   "authors": "Qin Huang (Arizona State University); Moyan Liu (Arizona State University); Upmanu Lall (Columbia University)",
+   "url": "https://www.climatechange.ai/papers/neurips2026/107",
+   "session": "Poster Session II",
+   "award": ""
+  },
+  {
+   "title": "From Weather to Enhanced Weathering: Weather Foundation Models for Carbon Dioxide Removal at Operational Scale",
+   "authors": "Sasankh Munukutla (Terradot); Felipe Oviedo (Microsoft); Danrong Zhang (Georgia Institute of Technology); Kenji Takeda (Research, Microsoft); Juan M Lavista Ferres (Microsoft)",
+   "url": "https://www.climatechange.ai/papers/neurips2026/108",
+   "session": "Poster Session II",
+   "award": ""
+  },
+  {
+   "title": "Sharpening Precipitation Nowcasts with Deep Learning: Architecture-Dependent Effects of Loss Functions",
+   "authors": "Anjani Sarawagi (Indian Institute of Technology Hyderabad); Abhigyan Chakraborty (Indian Institute of Technology Hyderabad); Shruti Ashok Upadhyaya (Indian Institute of Technology Hyderabad)",
+   "url": "https://www.climatechange.ai/papers/neurips2026/109",
+   "session": "Poster Session I",
+   "award": ""
+  },
+  {
+   "title": "Analyzing the Potential of Multi-Spectral Street-View Imagery",
+   "authors": "Akshit Gupta (Delft University of Technology); Joris Timmermans (Delft University of Technology); Filip Biljecki (National University of Singapore); Remko Uijlenhoet (Delft University of Technology)",
+   "url": "https://www.climatechange.ai/papers/neurips2026/110",
+   "session": "Poster Session II",
+   "award": ""
+  },
+  {
+   "title": "Advancing Household Flood Damage Assessment Beyond Depth-Damage Functions with Physics-Constrained Deep Learning",
+   "authors": "James Ojoawo (University of New Hampshire, Durham); Sebastian Rowan (U.S. Army Corps of Engineers Engineer Research and Development Center); King-james Idala Egbe (University of New Hampshire, Durham); Weiwei Mo (University of New Hampshire); Fei Han (University of New Hampshire, Durham)",
+   "url": "https://www.climatechange.ai/papers/neurips2026/111",
+   "session": "Poster Session I",
+   "award": ""
+  },
+  {
+   "title": "RainOps: Multi-Source Availability-Aware Nowcasting with Residual Probabilistic Refinement",
+   "authors": "Rafael Pablos Sarabia (Aarhus University); Joachim Nyborg (Cordulus); Morten Birk (Cordulus); Ira Assent (Aarhus University)",
+   "url": "https://www.climatechange.ai/papers/neurips2026/112",
+   "session": "Poster Session II",
+   "award": ""
+  },
+  {
+   "title": "Calibrating AI Subseasonal to Seasonal(S2S) Forecasts with Lightweight Regional Adapters",
+   "authors": "AYUSH RAJ (Ashoka University, IISER Pune); Manmeet Singh (Western Kentucky University); Saptarishi Dhanuka (Safexpress Centre @ Ashoka); Bedartha Goswami (IISER Pune); PARTHASARATHI MUKHOPADHYAY (Ashoka University); Sandeep Kumar Juneja (Ashoka University); Mrutyunjay Mohapatra (india meterological department)",
+   "url": "https://www.climatechange.ai/papers/neurips2026/113",
+   "session": "Poster Session II",
+   "award": ""
+  },
+  {
+   "title": "What Does a Carbon Score Measure? A Case Study of Three Cities in an Urban Emissions Benchmark",
+   "authors": "Varshith Gowda (University of Minnesota - Twin Cities)",
+   "url": "https://www.climatechange.ai/papers/neurips2026/114",
+   "session": "Poster Session I",
+   "award": ""
+  },
+  {
+   "title": "PermaCP: Depth-Conditional Conformal Calibration for Permafrost Borehole Temperature",
+   "authors": "Gauri Shirke (Dwarkadas J. Sanghvi College Of Engineering)",
+   "url": "https://www.climatechange.ai/papers/neurips2026/115",
+   "session": "Poster Session II",
+   "award": ""
+  },
+  {
+   "title": "ENSO Forecasting from Sea Surface Temperature Observations via Structured Variational Autoencoders",
+   "authors": "Mehrnaz Motamed (University of California, Irvine); Gabriel Hope (Swarthmore College); Yannick Peings; Gudrun Magnusdottir (University of California-Irvine); Erik B. Sudderth",
+   "url": "https://www.climatechange.ai/papers/neurips2026/116",
+   "session": "Poster Session II",
+   "award": ""
+  },
+  {
+   "title": "Which Floods Should We Label? Environment-Aware Event Selection for Data-Efficient Flood Mapping",
+   "authors": "Shammo Biswas (BRAC University); Md. Fahmid-Ul-Alam Juboraj (BRAC University); Md. Golam Rabiul Alam (BRAC University); Md. Ashraful Alam (BRAC University)",
+   "url": "https://www.climatechange.ai/papers/neurips2026/117",
+   "session": "Poster Session II",
+   "award": ""
+  },
+  {
+   "title": "Learning Ensemble Mixtures from Observations and Adapting Online with Theoretical Bounds",
+   "authors": "Saptarishi Dhanuka (Safexpress Centre @ Ashoka); Sarvesh Ravichandran Iyer (Ashoka University); Manmeet Singh (Western Kentucky University); Mrutyunjay Mohapatra (india meterological department); PARTHASARATHI MUKHOPADHYAY (Ashoka University); Sandeep Kumar Juneja (Ashoka University)",
+   "url": "https://www.climatechange.ai/papers/neurips2026/118",
+   "session": "Poster Session I",
+   "award": ""
+  },
+  {
+   "title": "CHIME: Canopy Height Inference from Multispectral Earth Observation",
+   "authors": "Bryan Dong (Stanford University); Subhadra Vadlamannati (Stanford University)",
+   "url": "https://www.climatechange.ai/papers/neurips2026/119",
+   "session": "Poster Session II",
+   "award": ""
+  },
+  {
+   "title": "To ML or Not to ML? Training-Free Spatial Interpolation for Sparse Climate Monitoring",
+   "authors": "Darsh Agarwal (Meesho)",
+   "url": "https://www.climatechange.ai/papers/neurips2026/120",
+   "session": "Poster Session I",
+   "award": ""
+  },
+  {
+   "title": "Auditable Reinforcement Learning for Energy-Efficient Building HVAC Control",
+   "authors": "Yu Bai (Monash University); Yue Yang (maincode); Fan Yang (Monash University); Hao Wang (Monash University)",
+   "url": "https://www.climatechange.ai/papers/neurips2026/121",
+   "session": "Poster Session I",
+   "award": ""
+  },
+  {
+   "title": "IndiaS2S-Bench: A Comprehensive Benchmark of Subseasonal to Seasonal Forecasting over India",
+   "authors": "AYUSH RAJ (Ashoka University, IISER Pune); Saptarishi Dhanuka (Safexpress Centre @ Ashoka); Manmeet Singh (Western Kentucky University); PARTHASARATHI MUKHOPADHYAY (Ashoka University); Bedartha Goswami (IISER Pune); Sandeep Kumar Juneja (Ashoka University)",
+   "url": "https://www.climatechange.ai/papers/neurips2026/122",
+   "session": "Poster Session I",
+   "award": ""
+  },
+  {
+   "title": "A Global Spatiotemporal Landslide Dataset with Pre-event Deformation from MT-InSAR",
+   "authors": "Haruka Naruke (AIST, National Institute of Advanced Industrial Science and Technology, Institute of Science Tokyo); Takayuki Shinohara (AIST, National Institute of Advanced Industrial Science and Technology); Masashi Matsuoka (Institute of Science Tokyo)",
+   "url": "https://www.climatechange.ai/papers/neurips2026/123",
+   "session": "Poster Session II",
+   "award": ""
+  },
+  {
+   "title": "Active Carbon Accounting: Bayesian Value-of-Information Methods for Hardware Emissions Inventories",
+   "authors": "Favour Nerrise (Stanford University); Alexandra Bruefach (Facebook); Josue Ruben Campos (Facebook); Tali Brennan (Facebook); Richa Mishra (Facebook); Lisa Rivalin (Meta)",
+   "url": "https://www.climatechange.ai/papers/neurips2026/124",
+   "session": "Poster Session I",
+   "award": ""
+  },
+  {
+   "title": "EC4A: Physics-Preserving Compression and Regional Downscaling for Edge AI Weather Forecasting in Africa",
+   "authors": "Fokam Ninyim Astride Melvin (African Institution from Mathematical Science (South Africa), University of Stellenbosch); Aman Gupta (Stanford University)",
+   "url": "https://www.climatechange.ai/papers/neurips2026/125",
+   "session": "Poster Session II",
+   "award": ""
+  },
+  {
+   "title": "Quality-of-Life-Driven Climate Adaptation Planning with Surrogate-Embedded Reinforcement Learning",
+   "authors": "Miguel Costa (Technical University of Denmark); Michel Mertens (Technical University of Denmark); Arthur Vandervoort (Technical University of Denmark); Martin Drews (Technical University of Denmark); Karyn Morrissey (National University of Ireland, Galway); Francisco C. Pereira (Technical University of Denmark)",
+   "url": "https://www.climatechange.ai/papers/neurips2026/126",
+   "session": "Poster Session I",
+   "award": ""
+  },
+  {
+   "title": "Adaptive Flood-Scenario Generation via LLM-Guided Closed-Loop Simulation",
+   "authors": "Jasmina Moskovljevic (University of Belgrade, Institute for Artificial Intelligence Research and Development of Serbia); Ana Samac (University of Belgrade, Institute for Artificial Intelligence Research and Development of Serbia); Anja Randelovic (University of Belgrade - Faculty of Civil Engineering); Milan Stojković (Institute for Artificial Intelligence Research and Development of Serbia); Veljko Prodanovic (Institute for Artificial Intelligence Research and Development of Serbia)",
+   "url": "https://www.climatechange.ai/papers/neurips2026/127",
+   "session": "Poster Session II",
+   "award": ""
+  },
+  {
+   "title": "Observation-Aware Graph Transfer for Ladder Fuel Density Under Coverage Distribution Shift",
+   "authors": "Muen Zhang (Georgia Institute of Technology)",
+   "url": "https://www.climatechange.ai/papers/neurips2026/128",
+   "session": "Poster Session II",
+   "award": ""
+  },
+  {
+   "title": "Fragile Cooperation: Endogenizing Climate Treaty Participation with LLM-Driven Regional Agents",
+   "authors": "Jikai WANG (ENCORED)",
+   "url": "https://www.climatechange.ai/papers/neurips2026/129",
+   "session": "Poster Session I",
+   "award": ""
+  },
+  {
+   "title": "Learning Calibrated Corrections to Spend-Based Carbon Estimates for ICT Hardware",
+   "authors": "Alexandra Bruefach (Facebook); Josue Ruben Campos (Facebook); Richa Mishra (Facebook); Lisa Rivalin (Meta)",
+   "url": "https://www.climatechange.ai/papers/neurips2026/130",
+   "session": "Poster Session II",
+   "award": ""
+  },
+  {
+   "title": "Separating Hazard from Reporting: Rainfall as an Instrument for Under-Observation in Urban Flood Adaptation",
+   "authors": "Sri Bhamidipati (Carnegie Mellon University)",
+   "url": "https://www.climatechange.ai/papers/neurips2026/131",
+   "session": "Poster Session II",
+   "award": ""
+  },
+  {
+   "title": "Towards Adaptive Solar Tilt Control at High Latitudes",
+   "authors": "Sandun Amarathunga (The Robert Gordon University); Danika Gupta (University of Edinburgh)",
+   "url": "https://www.climatechange.ai/papers/neurips2026/132",
+   "session": "Poster Session II",
+   "award": ""
+  },
+  {
+   "title": "From Headlines to Power Flow: Probabilistic Assessment of EV Charger Adoption Growth and Distribution-Grid Impact in Brazil",
+   "authors": "Daniel Gebbran (Universidade Federal do Paraná); Kristie Kaminski Küster (Universidade Federal do Paraná); Alexandre Rasi Aoki (Universidade Federal do Paraná)",
+   "url": "https://www.climatechange.ai/papers/neurips2026/133",
+   "session": "Poster Session I",
+   "award": ""
+  },
+  {
+   "title": "MekongMamba: A Multi-Phase System for Compound Flood Early Warning in the Mekong Delta",
+   "authors": "MINH TUE VO THANH (Massachusetts Institute of Technology)",
+   "url": "https://www.climatechange.ai/papers/neurips2026/134",
+   "session": "Poster Session II",
+   "award": ""
+  },
+  {
+   "title": "The GHGI-Brain: Grounding LLM Answers in Auditable, Formula-Based Emissions Calculation",
+   "authors": "Jenna Barac (Bowdoin College); Adrienne C. Kinney (Bowdoin College); Erik J Nelson (Bowdoin College)",
+   "url": "https://www.climatechange.ai/papers/neurips2026/135",
+   "session": "Poster Session I",
+   "award": ""
+  },
+  {
+   "title": "From Open Ocean to Estuary: Adapting Pre-Trained Ocean Graph Neural Networks for Estuarine Marine Heatwave Forecasting",
+   "authors": "Varvara Vetrova (Australian Catholic University); Sharon Yuan Xia (University of Auckland); Karin R Bryan (University of Auckland); Yun Sing Koh (University of Auckland)",
+   "url": "https://www.climatechange.ai/papers/neurips2026/136",
+   "session": "Poster Session I",
+   "award": ""
+  },
+  {
+   "title": "FEED: Constraint-Aware Machine Learning for Climate-Impact-Aware Surplus Food Diversion and Methane Mitigation",
+   "authors": "Thrisha Rajkumar (Strolll Ltd)",
+   "url": "https://www.climatechange.ai/papers/neurips2026/137",
+   "session": "Poster Session I",
+   "award": ""
+  },
+  {
+   "title": "Prediction of Building Thermal Performance and Adaptation Measures for Populations at Risk of Heat Stress within Low-Income and Informal Urban Housing",
+   "authors": "Christopher Burman (University College London, University of London)",
+   "url": "https://www.climatechange.ai/papers/neurips2026/138",
+   "session": "Poster Session II",
+   "award": ""
+  },
+  {
+   "title": "From Prediction to Dialogue: Human-AI Collaboration for Nature",
+   "authors": "Georgiana Manolache (Fontys University of Applied Sciences); Gerard Schouten (Fontys University of Applied Sciences)",
+   "url": "https://www.climatechange.ai/papers/neurips2026/139",
+   "session": "Poster Session II",
+   "award": ""
+  },
+  {
+   "title": "Monitoring Coastal Water Quality and Marine Ecosystem Change Using Satellite Remote Sensing and Machine Learning",
+   "authors": "Tedi Yankov (University of Oxford)",
+   "url": "https://www.climatechange.ai/papers/neurips2026/140",
+   "session": "Poster Session I",
+   "award": "spotlight"
+  },
+  {
+   "title": "Graph Neural Networks for Ocean Forecasting: Predicting Sea Surface Temperature Anomalies and Marine Heatwave Precursors",
+   "authors": "Varvara Vetrova (Australian Catholic University, University of Canterbury); Ding Ning (University of Canterbury); Karin R Bryan (University of Auckland); Yun Sing Koh (University of Auckland)",
+   "url": "https://www.climatechange.ai/papers/neurips2026/141",
+   "session": "Poster Session II",
+   "award": ""
+  },
+  {
+   "title": "Tropical Cyclone Rapid Intensification (RI) Prediction using Machine Learning",
+   "authors": "Sukhada Ghewari (University of California, San Diego); Adway Mitra (Indian Institute of Technology Kharagpur)",
+   "url": "https://www.climatechange.ai/papers/neurips2026/142",
+   "session": "Poster Session I",
+   "award": ""
+  }
+ ]
+}

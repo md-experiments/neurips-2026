@@ -1,0 +1,304 @@
+{
+ "id": "137514",
+ "title": "Foundation Models for Temporal Systems: From Forecasting to World Modeling",
+ "website": "https://fmts-workshop.github.io/",
+ "organizers": [
+  "Boris Oreshkin",
+  "Danielle Maddix Robinson",
+  "Omri Azencot",
+  "Ming Jin",
+  "Emadeldeen Eldele",
+  "Mayank Jauhari",
+  "Chenghao Liu",
+  "N. Benjamin Erichson",
+  "Mayank Jauhari Iitr"
+ ],
+ "source": "workshop website",
+ "schedule_source": "https://fmts-workshop.github.io/index.html#program",
+ "papers_source": "https://fmts-workshop.github.io/index.html#program",
+ "retrieved": "2026-12-09",
+ "notes": "Site found by web search (states Dec 11, Room C4.5, ICC Sydney; times printed as AEDT). Invited talk titles are not published. No accepted-paper list on the site; the 9 papers are the orals named in the schedule, without authors. The 14:30–15:50 row is a combined \"Coffee break and Poster session II\", typed as posters.",
+ "items": [
+  {
+   "start": "08:00",
+   "end": "08:10",
+   "type": "other",
+   "session": "Opening remarks",
+   "title": "Opening remarks",
+   "speakers": "",
+   "url": ""
+  },
+  {
+   "start": "08:10",
+   "end": "08:35",
+   "type": "talk",
+   "session": "Invited talk",
+   "title": "Invited talk: Michael W. Mahoney",
+   "speakers": "Michael W. Mahoney (UC Berkeley · ICSI · LBNL)",
+   "url": ""
+  },
+  {
+   "start": "08:35",
+   "end": "09:00",
+   "type": "talk",
+   "session": "Invited talk",
+   "title": "Invited talk: Rose Yu",
+   "speakers": "Rose Yu (UC San Diego)",
+   "url": ""
+  },
+  {
+   "start": "09:00",
+   "end": "09:30",
+   "type": "break",
+   "session": "Coffee break",
+   "title": "Coffee break",
+   "speakers": "",
+   "url": ""
+  },
+  {
+   "start": "09:30",
+   "end": "09:55",
+   "type": "talk",
+   "session": "Invited talk",
+   "title": "Invited talk: Junnan Li",
+   "speakers": "Junnan Li (Salesforce)",
+   "url": ""
+  },
+  {
+   "start": "09:55",
+   "end": "10:20",
+   "type": "talk",
+   "session": "Invited talk",
+   "title": "Invited talk: Marinka Zitnik",
+   "speakers": "Marinka Zitnik (Harvard Medical School)",
+   "url": ""
+  },
+  {
+   "start": "10:20",
+   "end": "10:45",
+   "type": "talk",
+   "session": "Invited talk",
+   "title": "Invited talk: Flora Salim",
+   "speakers": "Flora Salim (UNSW Sydney)",
+   "url": ""
+  },
+  {
+   "start": "10:45",
+   "end": "10:55",
+   "type": "talk",
+   "session": "Oral",
+   "title": "Interweaving Marginals into Multivariate Sample Paths: Training-Free Dependence Construction for Probabilistic Time Series Foundation Models",
+   "speakers": "",
+   "url": ""
+  },
+  {
+   "start": "10:55",
+   "end": "11:05",
+   "type": "talk",
+   "session": "Oral",
+   "title": "Pretraining Buys Short-Horizon Direction: A Randomly-Initialized Control for Frozen Temporal Representations",
+   "speakers": "",
+   "url": ""
+  },
+  {
+   "start": "11:05",
+   "end": "11:15",
+   "type": "talk",
+   "session": "Oral",
+   "title": "WhatIf-Bench: Benchmarking Intervention-Aware Time Series Forecasting",
+   "speakers": "",
+   "url": ""
+  },
+  {
+   "start": "11:15",
+   "end": "11:25",
+   "type": "talk",
+   "session": "Oral",
+   "title": "Joint Simulation-Experiment Training Improves Balanced Prediction in Physical Systems",
+   "speakers": "",
+   "url": ""
+  },
+  {
+   "start": "11:25",
+   "end": "11:35",
+   "type": "talk",
+   "session": "Oral",
+   "title": "Per-User History Beats Population Size When Scaling Wearable Health Models",
+   "speakers": "",
+   "url": ""
+  },
+  {
+   "start": "11:35",
+   "end": "12:30",
+   "type": "posters",
+   "session": "Poster session I",
+   "title": "Poster session I",
+   "speakers": "",
+   "url": ""
+  },
+  {
+   "start": "12:30",
+   "end": "13:00",
+   "type": "break",
+   "session": "Lunch (not provided)",
+   "title": "Lunch (not provided)",
+   "speakers": "",
+   "url": ""
+  },
+  {
+   "start": "13:00",
+   "end": "13:25",
+   "type": "talk",
+   "session": "Invited talk",
+   "title": "Invited talk: Abdul Fatir Ansari",
+   "speakers": "Abdul Fatir Ansari (AWS)",
+   "url": ""
+  },
+  {
+   "start": "13:25",
+   "end": "13:50",
+   "type": "talk",
+   "session": "Invited talk",
+   "title": "Invited talk: Aditi Krishnapriyan",
+   "speakers": "Aditi Krishnapriyan (UC Berkeley)",
+   "url": ""
+  },
+  {
+   "start": "13:50",
+   "end": "14:00",
+   "type": "talk",
+   "session": "Oral",
+   "title": "Rethinking Long-Horizon Forecasting Leaderboards: Most Published Margins Fall Within the Noise of Their Own Test Set",
+   "speakers": "",
+   "url": ""
+  },
+  {
+   "start": "14:00",
+   "end": "14:10",
+   "type": "talk",
+   "session": "Oral",
+   "title": "What a Forecasting Leaderboard Can Establish: Resolution Reporting for Zero-Shot Time-Series Models",
+   "speakers": "",
+   "url": ""
+  },
+  {
+   "start": "14:10",
+   "end": "14:20",
+   "type": "talk",
+   "session": "Oral",
+   "title": "Validation Without Warning: Agreement-on-the-Line for Forecasting and a Label-Free Test of When It Breaks",
+   "speakers": "",
+   "url": ""
+  },
+  {
+   "start": "14:20",
+   "end": "14:30",
+   "type": "talk",
+   "session": "Oral",
+   "title": "Vendster: An Evaluation Arena to Investigate How Forecasting Tool Quality Affects LLM Agent Behaviors in Buyer-Vendor Negotiation",
+   "speakers": "",
+   "url": ""
+  },
+  {
+   "start": "14:30",
+   "end": "15:50",
+   "type": "posters",
+   "session": "Coffee break and Poster session II",
+   "title": "Coffee break and Poster session II",
+   "speakers": "",
+   "url": ""
+  },
+  {
+   "start": "15:50",
+   "end": "16:15",
+   "type": "talk",
+   "session": "Invited talk",
+   "title": "Invited talk: William Gilpin",
+   "speakers": "William Gilpin (UT Austin)",
+   "url": ""
+  },
+  {
+   "start": "16:15",
+   "end": "16:40",
+   "type": "talk",
+   "session": "Invited talk",
+   "title": "Invited talk: Daniel F. Schmidt",
+   "speakers": "Daniel F. Schmidt (Monash University)",
+   "url": ""
+  },
+  {
+   "start": "16:40",
+   "end": "16:50",
+   "type": "other",
+   "session": "Closing remarks and awards",
+   "title": "Closing remarks and awards",
+   "speakers": "",
+   "url": ""
+  }
+ ],
+ "papers": [
+  {
+   "title": "Interweaving Marginals into Multivariate Sample Paths: Training-Free Dependence Construction for Probabilistic Time Series Foundation Models",
+   "authors": "",
+   "url": "",
+   "session": "",
+   "award": "oral"
+  },
+  {
+   "title": "Pretraining Buys Short-Horizon Direction: A Randomly-Initialized Control for Frozen Temporal Representations",
+   "authors": "",
+   "url": "",
+   "session": "",
+   "award": "oral"
+  },
+  {
+   "title": "WhatIf-Bench: Benchmarking Intervention-Aware Time Series Forecasting",
+   "authors": "",
+   "url": "",
+   "session": "",
+   "award": "oral"
+  },
+  {
+   "title": "Joint Simulation-Experiment Training Improves Balanced Prediction in Physical Systems",
+   "authors": "",
+   "url": "",
+   "session": "",
+   "award": "oral"
+  },
+  {
+   "title": "Per-User History Beats Population Size When Scaling Wearable Health Models",
+   "authors": "",
+   "url": "",
+   "session": "",
+   "award": "oral"
+  },
+  {
+   "title": "Rethinking Long-Horizon Forecasting Leaderboards: Most Published Margins Fall Within the Noise of Their Own Test Set",
+   "authors": "",
+   "url": "",
+   "session": "",
+   "award": "oral"
+  },
+  {
+   "title": "What a Forecasting Leaderboard Can Establish: Resolution Reporting for Zero-Shot Time-Series Models",
+   "authors": "",
+   "url": "",
+   "session": "",
+   "award": "oral"
+  },
+  {
+   "title": "Validation Without Warning: Agreement-on-the-Line for Forecasting and a Label-Free Test of When It Breaks",
+   "authors": "",
+   "url": "",
+   "session": "",
+   "award": "oral"
+  },
+  {
+   "title": "Vendster: An Evaluation Arena to Investigate How Forecasting Tool Quality Affects LLM Agent Behaviors in Buyer-Vendor Negotiation",
+   "authors": "",
+   "url": "",
+   "session": "",
+   "award": "oral"
+  }
+ ]
+}

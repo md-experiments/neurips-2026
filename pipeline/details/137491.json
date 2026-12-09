@@ -1,0 +1,411 @@
+{
+ "id": "137491",
+ "title": "AI Foundations for Power Grids: From Models to Deployment at Scale",
+ "website": "https://ai4powergrids.github.io/",
+ "organizers": [
+  "Andrea Britto Mattos Lima",
+  "Wenqi Cui",
+  "Nicolas Christianson",
+  "Christopher Yeh",
+  "Rabab Haider",
+  "Baosen Zhang",
+  "Thomas Brunschwiler"
+ ],
+ "source": "workshop website",
+ "schedule_source": "https://ai4powergrids.github.io/program",
+ "papers_source": "https://ai4powergrids.github.io/accepted-papers",
+ "retrieved": "2026-12-09",
+ "notes": "Site states Sydney, Sat Dec 12, Room MR C2.5 & C2.6, all times AEDT. The 12:00-13:00 row (networking lunch + invited talk by Luis Piloto) is split into a break item and a talk item with the same times. 15:00-15:30 is a combined coffee break and poster session part 2 (typed posters). 4 orals (FLARE oral and Van Hentenryck talk are remote) and 27 posters; all accepted papers are on display in both poster sessions.",
+ "items": [
+  {
+   "start": "08:15",
+   "end": "08:30",
+   "type": "other",
+   "session": "Opening remarks",
+   "title": "Opening remarks",
+   "speakers": "Andrea Britto Mattos Lima",
+   "url": ""
+  },
+  {
+   "start": "08:30",
+   "end": "09:00",
+   "type": "talk",
+   "session": "Invited talk",
+   "title": "AI for control and operation of modern power grids: opportunities and challenges",
+   "speakers": "Christine Chen (The University of British Columbia)",
+   "url": ""
+  },
+  {
+   "start": "09:00",
+   "end": "09:30",
+   "type": "break",
+   "session": "Coffee break",
+   "title": "Coffee break and poster setup",
+   "speakers": "",
+   "url": ""
+  },
+  {
+   "start": "09:30",
+   "end": "10:00",
+   "type": "talk",
+   "session": "Invited talk",
+   "title": "From GridSFM to Asemic: Foundation Models for Feasible Grid Decisions",
+   "speakers": "Weiwei Yang (Asemic.ai; formerly Microsoft Research)",
+   "url": ""
+  },
+  {
+   "start": "10:00",
+   "end": "10:30",
+   "type": "talk",
+   "session": "Invited talk",
+   "title": "Learning Where No Electrical Model Exists: Voltage Calculations from Real Smart Meter Data",
+   "speakers": "Nando Ochoa (University of Melbourne, Australia)",
+   "url": ""
+  },
+  {
+   "start": "10:30",
+   "end": "10:45",
+   "type": "talk",
+   "session": "Oral presentation",
+   "title": "Learning Adaptive Topology-Aware Line Margins for AC Optimal Power Flow under Forecast Uncertainty and Distribution Shift",
+   "speakers": "David J. K. Smith, Thomas Morstyn",
+   "url": "https://openreview.net/forum?id=ENjN72fQWM"
+  },
+  {
+   "start": "10:45",
+   "end": "11:30",
+   "type": "posters",
+   "session": "Poster session",
+   "title": "Poster session, part 1",
+   "speakers": "",
+   "url": ""
+  },
+  {
+   "start": "11:30",
+   "end": "12:00",
+   "type": "talk",
+   "session": "Invited talk",
+   "title": "Quo vadis - Grid Foundation Models",
+   "speakers": "Hendrik Hamann (Stony Brook University and Brookhaven National Laboratory)",
+   "url": ""
+  },
+  {
+   "start": "12:00",
+   "end": "13:00",
+   "type": "break",
+   "session": "Lunch",
+   "title": "Networking lunch sponsored by Microsoft Research",
+   "speakers": "",
+   "url": ""
+  },
+  {
+   "start": "12:00",
+   "end": "13:00",
+   "type": "talk",
+   "session": "Invited talk (during networking lunch)",
+   "title": "Accelerating Power System Optimization with Machine Learning",
+   "speakers": "Luis Piloto (Google DeepMind)",
+   "url": ""
+  },
+  {
+   "start": "13:00",
+   "end": "13:45",
+   "type": "panel",
+   "session": "Panel",
+   "title": "What would it take for AI models to enter a power grid control room?",
+   "speakers": "Arnaud Zinflou (Hydro-Québec), Priya Donti (MIT), James McNeill (GE Vernova, Grid Software) (moderator: Christopher Yeh)",
+   "url": ""
+  },
+  {
+   "start": "13:45",
+   "end": "14:00",
+   "type": "talk",
+   "session": "Oral presentation (remote)",
+   "title": "FLARE: Physics-Grounded Evaluation of Language-Model Agents for Feeder Restoration with Degraded Observations",
+   "speakers": "BHVSP Subrahmanyam, Neeraj Choudhary",
+   "url": "https://openreview.net/forum?id=MlSQ7ZNHOL"
+  },
+  {
+   "start": "14:00",
+   "end": "14:30",
+   "type": "talk",
+   "session": "Invited talk (remote)",
+   "title": "Trustworthy AI for Power Systems Operations",
+   "speakers": "Pascal Van Hentenryck (Georgia Tech and Gurobi Optimization)",
+   "url": ""
+  },
+  {
+   "start": "14:30",
+   "end": "15:00",
+   "type": "talk",
+   "session": "Invited talk",
+   "title": "Learning to Solve Optimal Power Flow and Constrained Optimization: From DeepOPF to Provable Feasibility and Unique Solution Regions",
+   "speakers": "Minghua Chen (The Chinese University of Hong Kong (Shenzhen) and City University of Hong Kong)",
+   "url": ""
+  },
+  {
+   "start": "15:00",
+   "end": "15:30",
+   "type": "posters",
+   "session": "Poster session",
+   "title": "Coffee break and poster session, part 2",
+   "speakers": "",
+   "url": ""
+  },
+  {
+   "start": "15:30",
+   "end": "15:45",
+   "type": "talk",
+   "session": "Oral presentation",
+   "title": "Benchmarking CPU, GPU, and ML Power-Flow Solvers from 14 to 70,000 Buses",
+   "speakers": "Benjamin Donnot, Sami Tazi, Eva Boguslawski, Noureddine Henka",
+   "url": "https://openreview.net/forum?id=X1s5liXmdi"
+  },
+  {
+   "start": "15:45",
+   "end": "16:15",
+   "type": "talk",
+   "session": "Invited talk",
+   "title": "Can we detect multistage strategies in the Energy market?",
+   "speakers": "Bernardo Costa (School of Applied Mathematics, Getulio Vargas Foundation (FGV EMAp))",
+   "url": ""
+  },
+  {
+   "start": "16:15",
+   "end": "16:30",
+   "type": "talk",
+   "session": "Oral presentation",
+   "title": "Toward Out-of-Distribution Generalization in Neural AC Power Flow",
+   "speakers": "Ojas Sanghi, Anvita Bhagavathula, Alvaro Carbonero, Priya L. Donti",
+   "url": "https://openreview.net/forum?id=vI2EDf8wqw"
+  },
+  {
+   "start": "16:30",
+   "end": "16:45",
+   "type": "other",
+   "session": "Closing remarks",
+   "title": "Closing remarks and best-paper announcement",
+   "speakers": "Rabab Haider",
+   "url": ""
+  }
+ ],
+ "papers": [
+  {
+   "title": "Learning Adaptive Topology-Aware Line Margins for AC Optimal Power Flow under Forecast Uncertainty and Distribution Shift",
+   "authors": "David J. K. Smith, Thomas Morstyn",
+   "url": "https://openreview.net/forum?id=ENjN72fQWM",
+   "session": "Poster session (parts 1 and 2)",
+   "award": "oral"
+  },
+  {
+   "title": "FLARE: Physics-Grounded Evaluation of Language-Model Agents for Feeder Restoration with Degraded Observations",
+   "authors": "BHVSP Subrahmanyam, Neeraj Choudhary",
+   "url": "https://openreview.net/forum?id=MlSQ7ZNHOL",
+   "session": "Poster session (parts 1 and 2)",
+   "award": "oral"
+  },
+  {
+   "title": "Toward Out-of-Distribution Generalization in Neural AC Power Flow",
+   "authors": "Ojas Sanghi, Anvita Bhagavathula, Alvaro Carbonero, Priya L. Donti",
+   "url": "https://openreview.net/forum?id=vI2EDf8wqw",
+   "session": "Poster session (parts 1 and 2)",
+   "award": "oral"
+  },
+  {
+   "title": "Benchmarking CPU, GPU, and ML Power-Flow Solvers from 14 to 70,000 Buses",
+   "authors": "Benjamin Donnot, Sami Tazi, Eva Boguslawski, Noureddine Henka",
+   "url": "https://openreview.net/forum?id=X1s5liXmdi",
+   "session": "Poster session (parts 1 and 2)",
+   "award": "oral"
+  },
+  {
+   "title": "Closing the Accuracy Gap in Electrical Model-Free OPF with Concurrent Voltage Estimation",
+   "authors": "Irene Zheng, Luis Ochoa",
+   "url": "https://openreview.net/forum?id=KyygiwswG2",
+   "session": "Poster session (parts 1 and 2)",
+   "award": ""
+  },
+  {
+   "title": "Spatio-Temporal GraphSAGE Framework for Generalizable Power Grid Representations",
+   "authors": "Liana Toderean, Tudor Cioara, Vasilis Michalakopoulos, Elissaios Sarmas, Ionut Anghel",
+   "url": "https://openreview.net/forum?id=4jSINpLK3W",
+   "session": "Poster session (parts 1 and 2)",
+   "award": ""
+  },
+  {
+   "title": "Extrapolating to Unseen Solar PV Levels: Physics-Informed Voltage Calculation in Low-Voltage Networks",
+   "authors": "Orlando Pereira Guzman, Luis Ochoa",
+   "url": "https://openreview.net/forum?id=0xZpfoLgG2",
+   "session": "Poster session (parts 1 and 2)",
+   "award": ""
+  },
+  {
+   "title": "Towards a Generalization Benchmark for GNN Power-Flow Models: An Out-of-Distribution Evaluation for Transmission Grids",
+   "authors": "David Quispe G.",
+   "url": "https://openreview.net/forum?id=dslNx95Rnz",
+   "session": "Poster session (parts 1 and 2)",
+   "award": ""
+  },
+  {
+   "title": "Diffusion-based Random Attack Generators for Interdiction Analysis in Electric Power Systems",
+   "authors": "Manuel J Garcia, Robert Ferrando",
+   "url": "https://openreview.net/forum?id=1dzlOIrfbd",
+   "session": "Poster session (parts 1 and 2)",
+   "award": ""
+  },
+  {
+   "title": "PowerFORM: A General-Purpose Foundation Model for Power Systems",
+   "authors": "Seungchan Jo, Gyu-Sub Lee",
+   "url": "https://openreview.net/forum?id=Lg3usd91xg",
+   "session": "Poster session (parts 1 and 2)",
+   "award": ""
+  },
+  {
+   "title": "DERBench: A Benchmark for Evaluating LLMs on Distributed Energy Resource Operations",
+   "authors": "Shreya Prithviraj Savant, Chengming Hu, Juanwei Chen, Kajal Pokharel, Yefeng Yuan, Jun Yan, Yuhong Liu, Hepeng Li, Jie Gao",
+   "url": "https://openreview.net/forum?id=ZEJlvALCeO",
+   "session": "Poster session (parts 1 and 2)",
+   "award": ""
+  },
+  {
+   "title": "Compositional Power System Dynamic Model Using Causality-Aware Physics-Informed DeepONet",
+   "authors": "Zongqi Hu, Bai Cui",
+   "url": "https://openreview.net/forum?id=4WsNqMTkkb",
+   "session": "Poster session (parts 1 and 2)",
+   "award": ""
+  },
+  {
+   "title": "Benchmarking LLM Bidding Agents in Electricity Markets: Hour-Specific Pricing and Experience Effects",
+   "authors": "Shen Wang",
+   "url": "https://openreview.net/forum?id=wTbQ6AU3K2",
+   "session": "Poster session (parts 1 and 2)",
+   "award": ""
+  },
+  {
+   "title": "Ground Flash Density as a Function of Climate: Scenario-Conditioned Lightning Hazard with Calibrated Uncertainty",
+   "authors": "Livia Cereja Meinhardt, Rafael Martins de Souza, Dario Augusto Borges Oliveira",
+   "url": "https://openreview.net/forum?id=DplkHxuelO",
+   "session": "Poster session (parts 1 and 2)",
+   "award": ""
+  },
+  {
+   "title": "The Cost of Coverage: Conformalising Native Forecast Uncertainty for GB Wind Power",
+   "authors": "Carl Somers",
+   "url": "https://openreview.net/forum?id=0aVZGQmUDT",
+   "session": "Poster session (parts 1 and 2)",
+   "award": ""
+  },
+  {
+   "title": "Sensor-Aware Joint Data Fusion and State Estimation under Sparse Multi-rate Distribution Grid Sensing",
+   "authors": "Pooja Algikar, Stefano Fenu, Kumarsinh Jhala, Siby Jose Plathottam",
+   "url": "https://openreview.net/forum?id=BvPqnRjLWp",
+   "session": "Poster session (parts 1 and 2)",
+   "award": ""
+  },
+  {
+   "title": "Learning-Enhanced Column Generation for Large-Scale Bulk Dispatch Optimization",
+   "authors": "Ruohong Liu, Xuan He, Yuxin Pan, Jack Umenberger",
+   "url": "https://openreview.net/forum?id=KM73JIAxMg",
+   "session": "Poster session (parts 1 and 2)",
+   "award": ""
+  },
+  {
+   "title": "FP-QF: A Matrix-Inversion-Free AC Power Flow Solver for Differentiable ML Pipelines",
+   "authors": "Oluwatomisin Dada, Neil D Lawrence",
+   "url": "https://openreview.net/forum?id=Ykdh7tOEeV",
+   "session": "Poster session (parts 1 and 2)",
+   "award": ""
+  },
+  {
+   "title": "Causal Models for Electricity Markets and Power Grid Congestion",
+   "authors": "Sarah Schreyer, Leo Rösgen, Ulrich Oberhofer, Sebastian Pütz, Florian Immig, Aaron Praktiknjo, Dirk Witthaut, Benjamin Schäfer",
+   "url": "https://openreview.net/forum?id=d1ct5ODpbF",
+   "session": "Poster session (parts 1 and 2)",
+   "award": ""
+  },
+  {
+   "title": "Beyond Average Error: SpikeBench-PJM for Real-Time Electricity Price Forecasting",
+   "authors": "Kai Xie, Weijia Rong, Weilong Chen, Zhang Minghui, Yan Wang, Yanru Zhang",
+   "url": "https://openreview.net/forum?id=1YrqsmcvV9",
+   "session": "Poster session (parts 1 and 2)",
+   "award": ""
+  },
+  {
+   "title": "FALCON-UC: Feasibility-Aware Learning for Network-Constrained Unit Commitment",
+   "authors": "Hien Thanh Doan, Lim yeji, Hongseok Kim",
+   "url": "https://openreview.net/forum?id=xU6zTtvE5d",
+   "session": "Poster session (parts 1 and 2)",
+   "award": ""
+  },
+  {
+   "title": "Cross-Market Meta-Learning for Electricity Price Forecasting",
+   "authors": "Delaram Pirhayatifard, Terrence Alsup",
+   "url": "https://openreview.net/forum?id=itO7SS3Y5n",
+   "session": "Poster session (parts 1 and 2)",
+   "award": ""
+  },
+  {
+   "title": "Reconciling European Electricity Data with Diffusion Priors Learned from Observations Alone",
+   "authors": "Matthias Pirlet, Adrien Bolland, Gilles Louppe, Damien Ernst",
+   "url": "https://openreview.net/forum?id=cfaJs31JC1",
+   "session": "Poster session (parts 1 and 2)",
+   "award": ""
+  },
+  {
+   "title": "Deep Learning-Accelerated Shapley Value for Fair Allocation in Power Systems at Real-World Grid Scale",
+   "authors": "Yuanhao Feng, Tao Sun, Yan Meng, Xuxin Yang, Donghan Feng",
+   "url": "https://openreview.net/forum?id=iVNMmf8YGr",
+   "session": "Poster session (parts 1 and 2)",
+   "award": ""
+  },
+  {
+   "title": "AutoB2G: Agentic Simulation and Reinforcement Learning for Spatio-Temporal Grid-Interactive Building Control",
+   "authors": "Borui Zhang, Nariman Mahdavi, Subbu Sethuvenkatraman, Flora D. Salim",
+   "url": "https://openreview.net/forum?id=Jz5OCukVUI",
+   "session": "Poster session (parts 1 and 2)",
+   "award": ""
+  },
+  {
+   "title": "Metamorphic testing of learned AC-OPF evaluation reveals representation dependence",
+   "authors": "Stephen Peng, Vineet Jagadeesan Nair",
+   "url": "https://openreview.net/forum?id=n3XXTcsOV0",
+   "session": "Poster session (parts 1 and 2)",
+   "award": ""
+  },
+  {
+   "title": "Decentralized Model-Free Voltage Calculation Using Neighboring Smart-Meter Data",
+   "authors": "Dinesh Papal, Payam Teimourzadeh Baboli, Christian Becker",
+   "url": "https://openreview.net/forum?id=oeByqJX0Ft",
+   "session": "Poster session (parts 1 and 2)",
+   "award": ""
+  },
+  {
+   "title": "Structured Equilibrium Learning for OPF Imitation",
+   "authors": "Zhenyi Yuan, Jorge Cortes",
+   "url": "https://openreview.net/forum?id=aN2V73xz78",
+   "session": "Poster session (parts 1 and 2)",
+   "award": ""
+  },
+  {
+   "title": "Beyond Price Signals: Coordinated Wholesale Market Participation for Flexible Data Centers",
+   "authors": "Damien Fay, Patrick McEnroe, Vineet Gundecha, Avisek Naug, Sifat Muhammad Abdullah, Mahasweta Chakraborti, Soumyendu Sarkar",
+   "url": "https://openreview.net/forum?id=3MfnXreTJZ",
+   "session": "Poster session (parts 1 and 2)",
+   "award": ""
+  },
+  {
+   "title": "Structured Representation Learning for Behavior Cloning: How can we learn to safely control a nuclear power plant?",
+   "authors": "Perceval Beja-Battais, Alain Grossetête, Nicolas Vayatis",
+   "url": "https://openreview.net/forum?id=yxFQkmYFNh",
+   "session": "Poster session (parts 1 and 2)",
+   "award": ""
+  },
+  {
+   "title": "UNION: Topology-Conditioned AC-OPF under Structural Grid Shifts",
+   "authors": "Kyungnam Park, Keunju Song, Lim yeji, Suho Park, Kibaek Kim, Hongseok Kim",
+   "url": "https://openreview.net/forum?id=Ws7ca5aWUX",
+   "session": "Poster session (parts 1 and 2)",
+   "award": ""
+  }
+ ]
+}

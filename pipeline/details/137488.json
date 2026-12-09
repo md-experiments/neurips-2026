@@ -1,0 +1,159 @@
+{
+ "id": "137488",
+ "title": "Who Verifies the Agents? Toward Reliable Agent Development",
+ "website": "https://verify-agents-workshop.github.io/",
+ "organizers": [
+  "Ahmad Beirami",
+  "Mert Cemri",
+  "Zhang-Wei Hong",
+  "Hung Le",
+  "Brando Miranda",
+  "Ninareh Mehrabi",
+  "Melissa Pan",
+  "Ramya Ramakrishnan",
+  "Dilara Soylu"
+ ],
+ "source": "workshop website",
+ "schedule_source": "https://verify-agents-workshop.github.io/#schedule",
+ "papers_source": "",
+ "retrieved": "2026-12-09",
+ "notes": "Site found by web search (not linked from NeurIPS); it states Saturday Dec 12, Hall 5, 'All times are local Sydney time (AEDT)'. No talk titles are published, and the two oral sessions (3 × 10 min each) do not name their papers. The site's 'Accepted Papers' button only links to the OpenReview group, so no paper list was taken. Speaker affiliations are from the site's speakers section. The printed table leaves 10:55-11:00 unassigned.",
+ "items": [
+  {
+   "start": "09:00",
+   "end": "09:10",
+   "type": "other",
+   "session": "Opening remarks",
+   "title": "Opening remarks",
+   "speakers": "Organizers",
+   "url": ""
+  },
+  {
+   "start": "09:10",
+   "end": "09:35",
+   "type": "talk",
+   "session": "Invited talk",
+   "title": "Invited talk: Seshendra Nalla",
+   "speakers": "Seshendra Nalla (Datadog)",
+   "url": ""
+  },
+  {
+   "start": "09:35",
+   "end": "10:00",
+   "type": "talk",
+   "session": "Invited talk",
+   "title": "Invited talk: Ion Stoica",
+   "speakers": "Ion Stoica (UC Berkeley · Anyscale · Databricks)",
+   "url": ""
+  },
+  {
+   "start": "10:00",
+   "end": "10:30",
+   "type": "talk",
+   "session": "Oral session I",
+   "title": "Oral session I (3 × 10 min)",
+   "speakers": "",
+   "url": ""
+  },
+  {
+   "start": "10:30",
+   "end": "10:55",
+   "type": "talk",
+   "session": "Invited talk",
+   "title": "Invited talk: Pin-Yu Chen",
+   "speakers": "Pin-Yu Chen (IBM)",
+   "url": ""
+  },
+  {
+   "start": "11:00",
+   "end": "12:00",
+   "type": "posters",
+   "session": "Poster session I",
+   "title": "Poster session I",
+   "speakers": "",
+   "url": ""
+  },
+  {
+   "start": "12:00",
+   "end": "13:00",
+   "type": "break",
+   "session": "Lunch",
+   "title": "Lunch",
+   "speakers": "",
+   "url": ""
+  },
+  {
+   "start": "13:00",
+   "end": "13:25",
+   "type": "talk",
+   "session": "Invited talk",
+   "title": "Invited talk: Azalia Mirhoseini",
+   "speakers": "Azalia Mirhoseini (Stanford · Ricursive Intelligence)",
+   "url": ""
+  },
+  {
+   "start": "13:25",
+   "end": "13:50",
+   "type": "talk",
+   "session": "Invited talk",
+   "title": "Invited talk: Yu Su",
+   "speakers": "Yu Su (Ohio State · NeoCognition)",
+   "url": ""
+  },
+  {
+   "start": "13:50",
+   "end": "14:15",
+   "type": "talk",
+   "session": "Invited talk",
+   "title": "Invited talk: Dhaval Patel",
+   "speakers": "Dhaval Patel (IBM Research)",
+   "url": ""
+  },
+  {
+   "start": "14:15",
+   "end": "14:45",
+   "type": "talk",
+   "session": "Oral session II",
+   "title": "Oral session II (3 × 10 min)",
+   "speakers": "",
+   "url": ""
+  },
+  {
+   "start": "14:45",
+   "end": "15:45",
+   "type": "posters",
+   "session": "Poster session II",
+   "title": "Poster session II",
+   "speakers": "",
+   "url": ""
+  },
+  {
+   "start": "15:45",
+   "end": "16:30",
+   "type": "panel",
+   "session": "Panel",
+   "title": "What can’t we verify yet, and what would it take?",
+   "speakers": "Ion Stoica (UC Berkeley · Anyscale · Databricks), Mohsen Lesani (UC Santa Cruz), Ali Parandeh (Fidian), Vincent Chen (Snorkel AI) (moderator: Ahmad Beirami)",
+   "url": ""
+  },
+  {
+   "start": "16:30",
+   "end": "16:45",
+   "type": "panel",
+   "session": "What I changed my mind about / Research discussion",
+   "title": "What I changed my mind about / Research discussion",
+   "speakers": "Audience",
+   "url": ""
+  },
+  {
+   "start": "16:45",
+   "end": "17:00",
+   "type": "other",
+   "session": "Closing remarks and awards",
+   "title": "Closing remarks and awards",
+   "speakers": "Organizers",
+   "url": ""
+  }
+ ],
+ "papers": []
+}

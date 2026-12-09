@@ -1,0 +1,478 @@
+{
+ "id": "137521",
+ "title": "8th Robot Learning Workshop: Is Physical AI Going Zero-Shot?",
+ "website": "https://www.robot-learning.ml/2026/",
+ "organizers": [
+  "Alex Bewley",
+  "Andrey Kolobov",
+  "Hamidreza Kasaei",
+  "Roberto Calandra",
+  "Johannes V Busch",
+  "Moritz Reuss",
+  "Jiaxu Xing",
+  "Jen Jen Chung"
+ ],
+ "source": "workshop website",
+ "schedule_source": "https://www.robot-learning.ml/2026/schedule/",
+ "papers_source": "https://www.robot-learning.ml/2026/papers/",
+ "retrieved": "2026-12-09",
+ "notes": "Site found by web search (robot-learning.ml/2026, same title); it states Saturday December 12 2026, Sydney time (AEDT), Grand Ballroom B2 & B3. End times are as printed (5-minute gaps between some talks). Jing Wang's talk has no title; the 10:20-11:00 Contributed Talks block and the Best Paper slot name no papers. Accepted-papers page gives titles and authors only (no per-paper links, no oral/poster marking).",
+ "items": [
+  {
+   "start": "08:00",
+   "end": "08:10",
+   "type": "other",
+   "session": "Opening Remarks",
+   "title": "Opening Remarks",
+   "speakers": "",
+   "url": ""
+  },
+  {
+   "start": "08:10",
+   "end": "08:35",
+   "type": "talk",
+   "session": "Invited Talk",
+   "title": "Toward Generalizable Home Robot",
+   "speakers": "Huazhe Xu (Tsinghua University)",
+   "url": ""
+  },
+  {
+   "start": "08:40",
+   "end": "09:05",
+   "type": "talk",
+   "session": "Invited Talk",
+   "title": "Train Apart, Merge Later: Mergeability for Generalist Robot Policies",
+   "speakers": "Yadan Luo (University of Queensland)",
+   "url": ""
+  },
+  {
+   "start": "09:05",
+   "end": "09:25",
+   "type": "break",
+   "session": "Coffee Break",
+   "title": "Coffee Break",
+   "speakers": "",
+   "url": ""
+  },
+  {
+   "start": "09:25",
+   "end": "09:50",
+   "type": "talk",
+   "session": "Invited Talk",
+   "title": "Learning High-Dimensional Robot Skills from Demonstration",
+   "speakers": "Weiming Zhi (University of Sydney)",
+   "url": ""
+  },
+  {
+   "start": "09:55",
+   "end": "10:20",
+   "type": "talk",
+   "session": "Invited Talk",
+   "title": "Invited talk: Jing Wang",
+   "speakers": "Jing Wang (NVIDIA GEAR)",
+   "url": ""
+  },
+  {
+   "start": "10:20",
+   "end": "11:00",
+   "type": "talk",
+   "session": "Contributed Talks",
+   "title": "Contributed Talks",
+   "speakers": "",
+   "url": ""
+  },
+  {
+   "start": "11:00",
+   "end": "12:30",
+   "type": "posters",
+   "session": "Poster Session",
+   "title": "Poster Session",
+   "speakers": "",
+   "url": ""
+  },
+  {
+   "start": "12:30",
+   "end": "13:30",
+   "type": "break",
+   "session": "Lunch Break",
+   "title": "Lunch Break",
+   "speakers": "",
+   "url": ""
+  },
+  {
+   "start": "13:30",
+   "end": "13:55",
+   "type": "talk",
+   "session": "Invited Talk",
+   "title": "World Models as the Route to Zero-Shot Robotics",
+   "speakers": "Jenny Seidenschwarz & James Grieve (Odyssey)",
+   "url": ""
+  },
+  {
+   "start": "14:00",
+   "end": "14:25",
+   "type": "talk",
+   "session": "Invited Talk",
+   "title": "Dexterous Robotic Manipulation at Scale through Large Language Models",
+   "speakers": "Maria Bauza Villalonga (Google DeepMind)",
+   "url": ""
+  },
+  {
+   "start": "14:30",
+   "end": "14:55",
+   "type": "talk",
+   "session": "Invited Talk",
+   "title": "Toward Adaptable Generalist Robots in Human-Centered Environments",
+   "speakers": "Mengdi Xu (Tsinghua University)",
+   "url": ""
+  },
+  {
+   "start": "15:00",
+   "end": "15:20",
+   "type": "break",
+   "session": "Coffee Break",
+   "title": "Coffee Break",
+   "speakers": "",
+   "url": ""
+  },
+  {
+   "start": "15:20",
+   "end": "15:45",
+   "type": "talk",
+   "session": "Invited Talk",
+   "title": "Lessons from Animal Navigation and Neuroscience About Learning",
+   "speakers": "Michael Milford (QUT)",
+   "url": ""
+  },
+  {
+   "start": "15:45",
+   "end": "16:30",
+   "type": "panel",
+   "session": "Panel Session",
+   "title": "Is zero-shot Physical AI a realistic near-term goal?",
+   "speakers": "Maria Bauza Villalonga, Jenny Seidenschwarz & James Grieve, Huazhe Xu, Michael Milford",
+   "url": ""
+  },
+  {
+   "start": "16:30",
+   "end": "16:50",
+   "type": "other",
+   "session": "Best Paper",
+   "title": "Best Paper: Talk + Award",
+   "speakers": "",
+   "url": ""
+  },
+  {
+   "start": "16:50",
+   "end": "16:55",
+   "type": "other",
+   "session": "Closing Remarks",
+   "title": "Closing Remarks",
+   "speakers": "",
+   "url": ""
+  }
+ ],
+ "papers": [
+  {
+   "title": "Augmentron: Scalable Multi-View Visual Augmentation for Robot Learning",
+   "authors": "Tanay Tandon, Aseem Doriwala, Jade Choghari, Catherine Weaver, Pragna Mannam",
+   "url": "",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "ShadowVLA: Test-Time Re-Grounding of Frozen VLA Policies from Self-Generated References",
+   "authors": "Minghao Gong, Toyotaro Suzumura",
+   "url": "",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "Tiny Recursive Policy: Recursive Latent Refinement for Visuomotor Control",
+   "authors": "Hakan Aktas, Cengiz Oztireli",
+   "url": "",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "One Checkpoint, Three Robots, One Day: Zero-Shot Navigation as a System Property",
+   "authors": "Peter Bohm, Saimunur Rahman, Abdelwahed Khamis, Sagun Singh Shrestha, Chris McCool, Peyman Moghadam",
+   "url": "",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "SARAM: Sparse Adapter Allocation with Reuse and Merging for Lifelong Robot Learning",
+   "authors": "SeongJun Jeong, Chungwoo Lee, Gi-Cheon Kang, Byoung-Tak Zhang",
+   "url": "",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "PhysCaP: Grounding Code-as-Policy Agent with Physics-Informed Exploration",
+   "authors": "Chen-Yu Lin, Jing-Wen Chen, Hsueh-En Chang, Hung-An Chen, Sheng-Hsun Chang, Chi-Pin Huang, Fu-En Yang, Min-Hung Chen, Yi-Ting Chen, Frank Wang",
+   "url": "",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "Warp RL: Reshaping Base Policy Distributions for Dynamics Adaptation",
+   "authors": "Ethan Hirschowitz, Fabio Ramos",
+   "url": "",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "Reliability-Aware Foundation-Model Supervision for Label-Efficient Robotic Perception",
+   "authors": "Mahra Alhosani, Mateusz Ochal",
+   "url": "",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "Chunking the Policy: Extending the Policy-Update Horizon with a Compact Transformer",
+   "authors": "Dong Tian, Markus Scholz, Olaf Landsiedel",
+   "url": "",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "GAINS: Leveraging Inconsistent Human Intervention Signals in Reinforcement Learning",
+   "authors": "Xinyi Zhang, Yinuo Zhao, Pei Ren, Lechun Jiang, Huiqian Jin, Lei Sun, Dapeng Wu, Zhengping Che, Chi Liu, Jian Tang",
+   "url": "",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "Few-Shot Residual Adaptation of Pretrained Latent World Models",
+   "authors": "Jakub Suliga, Pankhuri Vanjani, Nisarga Nilavadi, Wolfram Burgard, Rudolf Lioutikov",
+   "url": "",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "Enhancing VLM Reward Models Through Structure-Aware Fine-Tuning",
+   "authors": "Pyrros Koussios, Chenhao Li, Xin Chen (Cynthia), Andreas Krause",
+   "url": "",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "Control-Aware Command Generation for Asynchronous Control and Action Inference with Vision-Based Policies towards Fast Execution",
+   "authors": "Takayuki Osa, Kazuki Ota",
+   "url": "",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "Democratizing Data-Efficient Robot Learning with Robot-Free Demonstrations",
+   "authors": "Amir Belder, Omri Berman, Roman Rabinovich, Navot Oz, Nir Barazida, Aaron Wetzler",
+   "url": "",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "Count Generalization Is Easy, Actually: Warp a Frozen Skill Instead of Retraining It",
+   "authors": "Paul Mattes, Wojciech Samek, Marc Toussaint",
+   "url": "",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "Code Agents Automate the Two Manual Bottlenecks of Sim-Based Robot Learning: Digital Twin Scene Construction and Demonstration Collection",
+   "authors": "Brian Y Tsui",
+   "url": "",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "FactoryBench: Evaluating Industrial Machine Understanding",
+   "authors": "Yanis R Merzouki, Coral Izquierdo Muniz, Matei C Ignuta-Ciuncanu, Marcos Gómez-Bracamonte, Riccardo Maggioni, Gian-Alessandro Lombardi, Camilla Mazzoleni, Federico Martelli, Balázs Günther, Jonas Petersen, Philipp Petersen",
+   "url": "",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "Video models are zero-shot learners and reasoners",
+   "authors": "Thaddäus Wiedemer, Yuxuan Li, Paul Vicol, Shane Shixiang Gu, Nick Matarese, Been Kim, Kevin Swersky, Priyank Jaini, Robert Geirhos",
+   "url": "",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "Wild-World: Spatially Grounded Action-Conditioned RGB-D-Semantic World Modeling for Field Robotics",
+   "authors": "Zihang Wang, Yuhang Chu, Wenkai Zhu, Shuyuan Li, Peizhou Ni, Dong Kong",
+   "url": "",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "Silent Semantic Failures Below the Policy: A Historical Benchmark for Robot-Learning Software",
+   "authors": "Mann Patira",
+   "url": "",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "How Do World Action Models Use Their Imagined Futures? Evidence from Mechanistic Interventions",
+   "authors": "Nicole H., Harsh Singh",
+   "url": "",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "DTG-VLA: Dynamic Target Guidance for Task-Compositional Generalization in Robot Manipulation",
+   "authors": "Jingkun Yi, Haiyang Sun, Yun Long, Liangjing Yang",
+   "url": "",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "What Crosses Time? From Recurrent State to Causal Memory in Vision-Language-Action Models",
+   "authors": "Hyungjun Nam, Young Kyun Jang, Byungchul Kim",
+   "url": "",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "Uncertainty-guided Next Best Iso-Surface Optimization for Neural Volumetric Capture",
+   "authors": "Yuhu Guo, Yijun Huang, Zhikai Shen, Chenghao Qian, Jiasheng Qu, Wafa Johal, Olaf Wysocki, Vahid Babaei, Guoxin Fang, Bin Chen",
+   "url": "",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "Shared Experiences for Collective World Models: Exact Team and Tree Synchronization Laws after Unpaired Learning",
+   "authors": "David Erman",
+   "url": "",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "ENCORE: Few-Shot Agentic Discovery of Manipulation Abstractions",
+   "authors": "Yifan Kang, Bangya Liu, Zhiwen Fan",
+   "url": "",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "Task-Aware Conformal State Estimation for Reliable Robotic Planning",
+   "authors": "Guy Azran, David Dovrat, Sarah Keren",
+   "url": "",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "SCOUT: Per-Context Reset Curricula for Sparse-Reward Reinforcement Learning",
+   "authors": "Siddharth Aphale, Ayushman Singh",
+   "url": "",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "Defining Operational Conditions for Safety-Critical AI-Based Systems from Data",
+   "authors": "Johann Maximilian Christensen, Elena Hoemann, Frank Köster, Sven Hallerbach",
+   "url": "",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "SafeCine: Risk-Calibrated Physical Preference Supervision for Language-Conditioned Aerial Cinematography",
+   "authors": "Dongryeol Lee, Jaeyeon Bae, Taehwan Kim",
+   "url": "",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "SurVAL: Rollout-Free Survival Validation for Robot Policies",
+   "authors": "Changyeon Kim, Yekyung Nah, Kimin Lee",
+   "url": "",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "Rethinking Causal Action Tokenization with Conditional Annealing in Flow Matching",
+   "authors": "Chenyu Zhang, Yuhang Cao, Daru Du, Yingxi Lu, Jing Shao, Ruoqu Chen, Jiajun Liu, Liu Cao, Yicheng Liu, Hang Zhao, Mengdi Xu",
+   "url": "",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "Did the World Change or Did My Sensor Break? Cheap Physics Residuals Attribute Deployment Faults for Frozen Manipulation Policies",
+   "authors": "Yuhang Xiao, Xinrui Chang",
+   "url": "",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "Execution Aware VLAs for Robust Manipulation",
+   "authors": "Sombit Dey, Luc V Gool, Danda Pani Paudel",
+   "url": "",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "ValueFormer: Stage-Aware Value Labels for Online Failure Detection and VLA Post-Training",
+   "authors": "Inkyu Sa, Konstantin Stulov, Rajat Bhageria",
+   "url": "",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "CoHuB: A Collaborative Humanoid Loco-Manipulation Benchmark",
+   "authors": "Hyunjin Park, Jebeom Chae, Minwoo Park, Soochul Yoo, Jinwoo Suh, Sunghyun Park, Sarmad Idrees, Jongeun Choi",
+   "url": "",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "Learning Actions, Not Noise: Direct Visuomotor Policy Learning on Action Manifolds",
+   "authors": "Somdeb Saha, Vighnesh Vatsal, Kaushik Das",
+   "url": "",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "Adaptive Action Horizon Selection via Flow-Field Uncertainty",
+   "authors": "Idan B Ami, Arnon Netzer, Sarah Keren, Idit Diamant",
+   "url": "",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "Adjoint Guidance Flow for Efficient Critic-Guided Vision-Language-Action Models",
+   "authors": "Jeongsol Kim, Kwanyoung Kim, Jong Chul Ye",
+   "url": "",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "Subliminal-Style Action Traits in Vision-Language-Action Robot Policies",
+   "authors": "Sharmita Dey",
+   "url": "",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "Learning Robot Behavior Priors from Non-Robotic Synthetic Data",
+   "authors": "Mateusz Odrowaz-Sypniewski, Michael Amir, Jasmine Bayrooti, Ajay Shankar, Amanda Prorok",
+   "url": "",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "PonderPounce: A Pretrained MLLM as an Episode Context Engine for Robot Control",
+   "authors": "Suhwan Choi, Jaeyoon Jung, Sungkyung Kim, Yunsung Lee, Youngjae Yu",
+   "url": "",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "Replay Buffer Distribution Dynamics Matter in Massively Parallel Off-Policy RL",
+   "authors": "Tomohiro Hashimoto, Takayuki Osa, Yusuke Mukuta, Masatoshi Hidaka, Tatsuya Harada",
+   "url": "",
+   "session": "",
+   "award": ""
+  }
+ ]
+}

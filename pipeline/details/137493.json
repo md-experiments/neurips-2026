@@ -1,0 +1,550 @@
+{
+ "id": "137493",
+ "title": "AgenticOS: Co-designing Systems and ML Foundations of an OS Layer for Agentic AI",
+ "website": "https://agentic-fmos.github.io/",
+ "organizers": [
+  "Suparna Bhattacharya",
+  "Ian Foster",
+  "Jishen Zhao",
+  "Cong Wang",
+  "Tarun Kumar"
+ ],
+ "source": "workshop website",
+ "schedule_source": "https://agentic-fmos.github.io/#schedule",
+ "papers_source": "https://agentic-fmos.github.io/#papers",
+ "retrieved": "2026-12-09",
+ "notes": "Schedule is explicitly for ICC Sydney, Rooms MR C2.5 and C2.6, Dec 11; times are printed without AM/PM and read as 08:15-17:00. The 14:10-16:45 rows (session introduction, four mini keynotes, coffee break, panel) belong to the site's Special Session 'Co-designing ML & Systems Foundations of AgenticOS: Current Reality & the Way Forward'; that container row is not a separate item. The site says 'About 4 oral presentations: 8 min talk + 2 min Q&A each' with no per-paper times, so the 4 spotlight papers carry the block time. Affiliations are from the site's Speakers section. Several author lists are abbreviated with 'et al.' on the site; papers have no links. 46 papers (4 oral, 42 poster, 14 of them tagged Virtual).",
+ "items": [
+  {
+   "start": "08:15",
+   "end": "08:30",
+   "type": "other",
+   "session": "Opening",
+   "title": "Opening Remarks",
+   "speakers": "Suparna Bhattacharya",
+   "url": ""
+  },
+  {
+   "start": "08:30",
+   "end": "09:15",
+   "type": "talk",
+   "session": "Keynote",
+   "title": "Building a Software Stack by AI, for AI",
+   "speakers": "Ion Stoica (UC Berkeley)",
+   "url": ""
+  },
+  {
+   "start": "09:15",
+   "end": "09:30",
+   "type": "break",
+   "session": "Morning Break",
+   "title": "Morning Break",
+   "speakers": "",
+   "url": ""
+  },
+  {
+   "start": "09:30",
+   "end": "10:00",
+   "type": "talk",
+   "session": "Invited Talk",
+   "title": "Theory of Agent: Teaching Language Agents to Think and Act",
+   "speakers": "Hongru Wang (University of Edinburgh)",
+   "url": ""
+  },
+  {
+   "start": "10:00",
+   "end": "10:30",
+   "type": "talk",
+   "session": "Invited Talk",
+   "title": "The Trust Layer for AgenticOS: Evaluation, Alignment and Runtime Protection",
+   "speakers": "Bo Li (University of Illinois Urbana-Champaign)",
+   "url": ""
+  },
+  {
+   "start": "10:30",
+   "end": "10:45",
+   "type": "break",
+   "session": "Break and Poster Setup",
+   "title": "Break and Poster Setup",
+   "speakers": "",
+   "url": ""
+  },
+  {
+   "start": "10:45",
+   "end": "11:00",
+   "type": "talk",
+   "session": "Invited Talk (Virtual)",
+   "title": "Evaluating the Pareto Frontier of Agent Memory",
+   "speakers": "Deshraj Yadav (Mem0)",
+   "url": ""
+  },
+  {
+   "start": "11:00",
+   "end": "11:15",
+   "type": "talk",
+   "session": "Invited Talk (Virtual)",
+   "title": "The Harness is the Bug: Rethinking Agent Execution from the Ground Up",
+   "speakers": "Gosia Steinder (IBM Fellow)",
+   "url": ""
+  },
+  {
+   "start": "11:15",
+   "end": "12:00",
+   "type": "talk",
+   "session": "Spotlight Papers",
+   "title": "RL Environments are an Infrastructure Problem: Lessons from Operating Agentic Rollouts at Scale",
+   "speakers": "Murali Kondragunta",
+   "url": ""
+  },
+  {
+   "start": "11:15",
+   "end": "12:00",
+   "type": "talk",
+   "session": "Spotlight Papers",
+   "title": "Recoverability-Conditioned Concurrency Control: A Transactional Layer for Agents That Share State",
+   "speakers": "Kunal Jadhav, Siddhesh More",
+   "url": ""
+  },
+  {
+   "start": "11:15",
+   "end": "12:00",
+   "type": "talk",
+   "session": "Spotlight Papers",
+   "title": "How Much Skill Orchestration Can LLM Agents Compile Away? Execution-Grounded Specialization for Token-Efficient Skill Use",
+   "speakers": "Jiayi Ni, Zac Wang, Alex Zhang, Zheng Liu, Roopa Prabhu",
+   "url": ""
+  },
+  {
+   "start": "11:15",
+   "end": "12:00",
+   "type": "talk",
+   "session": "Spotlight Papers",
+   "title": "String: An Agentic OS Where Every App Is a Markdown File",
+   "speakers": "Jookyung Song, Nojun Kwak, et al.",
+   "url": ""
+  },
+  {
+   "start": "12:00",
+   "end": "13:00",
+   "type": "break",
+   "session": "Lunch Break",
+   "title": "Lunch Break",
+   "speakers": "",
+   "url": ""
+  },
+  {
+   "start": "13:00",
+   "end": "14:10",
+   "type": "posters",
+   "session": "Poster Session",
+   "title": "Poster Session",
+   "speakers": "",
+   "url": ""
+  },
+  {
+   "start": "13:00",
+   "end": "14:10",
+   "type": "posters",
+   "session": "Poster Session (Virtual)",
+   "title": "Virtual Posters at Gather Town",
+   "speakers": "",
+   "url": ""
+  },
+  {
+   "start": "14:10",
+   "end": "14:15",
+   "type": "other",
+   "session": "Session Introduction",
+   "title": "Session Introduction",
+   "speakers": "Ian Foster",
+   "url": ""
+  },
+  {
+   "start": "14:15",
+   "end": "14:30",
+   "type": "talk",
+   "session": "Mini Keynote 1",
+   "title": "The Golden Age of Model-Software-Hardware Co-design",
+   "speakers": "Azalia Mirhoseini (Stanford University)",
+   "url": ""
+  },
+  {
+   "start": "14:30",
+   "end": "14:45",
+   "type": "talk",
+   "session": "Mini Keynote 2",
+   "title": "Open Challenges for AI Models and Agents",
+   "speakers": "Manish Gupta (Google DeepMind)",
+   "url": ""
+  },
+  {
+   "start": "14:45",
+   "end": "15:00",
+   "type": "talk",
+   "session": "Mini Keynote 3",
+   "title": "Towards Agentic Platforms for Cyber-Physical Systems across Edge and Cloud",
+   "speakers": "Yogesh Simmhan (IISc Bangalore)",
+   "url": ""
+  },
+  {
+   "start": "15:00",
+   "end": "15:30",
+   "type": "break",
+   "session": "Coffee Break",
+   "title": "Coffee Break",
+   "speakers": "",
+   "url": ""
+  },
+  {
+   "start": "15:30",
+   "end": "15:45",
+   "type": "talk",
+   "session": "Mini Keynote 4 (Virtual)",
+   "title": "From Tokens to Tasks: Efficient Execution of Agentic AI at Scale",
+   "speakers": "Mohamed Wahib (RIKEN R-CCS)",
+   "url": ""
+  },
+  {
+   "start": "15:45",
+   "end": "16:45",
+   "type": "panel",
+   "session": "Panel",
+   "title": "Panel Discussion",
+   "speakers": "Ion Stoica, Bo Li, Azalia Mirhoseini, Yogesh Simmhan, Manish Gupta (host: Ian Foster)",
+   "url": ""
+  },
+  {
+   "start": "16:50",
+   "end": "17:00",
+   "type": "other",
+   "session": "Closing",
+   "title": "Best Paper Award & Closing Remarks",
+   "speakers": "Tarun Kumar",
+   "url": ""
+  }
+ ],
+ "papers": [
+  {
+   "title": "RL Environments are an Infrastructure Problem: Lessons from Operating Agentic Rollouts at Scale",
+   "authors": "Murali Kondragunta",
+   "url": "",
+   "session": "Spotlight Papers",
+   "award": "oral"
+  },
+  {
+   "title": "Recoverability-Conditioned Concurrency Control: A Transactional Layer for Agents That Share State",
+   "authors": "Kunal Jadhav, Siddhesh More",
+   "url": "",
+   "session": "Spotlight Papers",
+   "award": "oral"
+  },
+  {
+   "title": "How Much Skill Orchestration Can LLM Agents Compile Away? Execution-Grounded Specialization for Token-Efficient Skill Use",
+   "authors": "Jiayi Ni, Zac Wang, Alex Zhang, Zheng Liu, Roopa Prabhu",
+   "url": "",
+   "session": "Spotlight Papers",
+   "award": "oral"
+  },
+  {
+   "title": "String: An Agentic OS Where Every App Is a Markdown File",
+   "authors": "Jookyung Song, Nojun Kwak, et al.",
+   "url": "",
+   "session": "Spotlight Papers",
+   "award": "oral"
+  },
+  {
+   "title": "REVISE: Validity-Guided Recovery for Online Revisions in Agent Workflows",
+   "authors": "Ruoling Qi, Xuaner Wu, et al.",
+   "url": "",
+   "session": "Poster Session (Virtual)",
+   "award": ""
+  },
+  {
+   "title": "Keep the Receipts: Deletion Is the Only Catastrophic Action in LLM Context Curation",
+   "authors": "Medha Ravi",
+   "url": "",
+   "session": "Poster Session",
+   "award": ""
+  },
+  {
+   "title": "Mixture-of-Translators: Scalable Memory Reuse across Heterogeneous LLM Agents",
+   "authors": "Jin-woo Lee, Junghyun Oh, Minkyung Song, et al.",
+   "url": "",
+   "session": "Poster Session",
+   "award": ""
+  },
+  {
+   "title": "Now or Later: Scheduling Agent Inference Across Real-Time and Batch to Meet SLOs at Lower Cost",
+   "authors": "Atul Kulkarni, Tarun Gopinath, et al.",
+   "url": "",
+   "session": "Poster Session",
+   "award": ""
+  },
+  {
+   "title": "Learning to Configure Agentic AI Systems",
+   "authors": "Aditya Taparia, Som Sagar, et al.",
+   "url": "",
+   "session": "Poster Session",
+   "award": ""
+  },
+  {
+   "title": "Windowed-MTP: Removing the Full-Context Draft-KV Tax in Million-Token Agentic Serving",
+   "authors": "Alagappan Valliappan",
+   "url": "",
+   "session": "Poster Session (Virtual)",
+   "award": ""
+  },
+  {
+   "title": "Towards Native Agent Evaluation: A Minimal Interface for an Agentic OS",
+   "authors": "Shreyas Sharma, et al.",
+   "url": "",
+   "session": "Poster Session",
+   "award": ""
+  },
+  {
+   "title": "AndroidFlux: Evaluating and Reward Modeling Failure Recovery Capabilities in Mobile Use Multimodal Agents",
+   "authors": "Gyubeum Lim, Yemo Koo, et al.",
+   "url": "",
+   "session": "Poster Session",
+   "award": ""
+  },
+  {
+   "title": "An Agent Can Move and Still Not Be Portable",
+   "authors": "Tomas Laurenzo",
+   "url": "",
+   "session": "Poster Session (Virtual)",
+   "award": ""
+  },
+  {
+   "title": "VerifierContractBench: Auditable Verifier Evolution for Agentic Systems",
+   "authors": "Lakshya Narula, et al.",
+   "url": "",
+   "session": "Poster Session (Virtual)",
+   "award": ""
+  },
+  {
+   "title": "Attributing Agent Learning: Beyond Post-Experience Accuracy",
+   "authors": "Diana Alvarado Sequeira, et al.",
+   "url": "",
+   "session": "Poster Session",
+   "award": ""
+  },
+  {
+   "title": "AgentOrchestra: Orchestrating Multi-Agent Intelligence with the Tool-Environment-Agent (TEA) Protocol",
+   "authors": "Wentao Zhang, Liang Zeng, et al.",
+   "url": "",
+   "session": "Poster Session",
+   "award": ""
+  },
+  {
+   "title": "A Layered Protocol Architecture for the Internet of Agents",
+   "authors": "Charles Fleming, et al.",
+   "url": "",
+   "session": "Poster Session",
+   "award": ""
+  },
+  {
+   "title": "Recoverability and Verifier Strength: Two Measured Preconditions for Unattended Agent Self-Improvement",
+   "authors": "De Wang, Peng Qi",
+   "url": "",
+   "session": "Poster Session",
+   "award": ""
+  },
+  {
+   "title": "OpenMLE: Training Evolutionary MLE Agents toward Recursive Self-Improvement",
+   "authors": "Junlin Yang, Che Jiang, Yu Fu, et al.",
+   "url": "",
+   "session": "Poster Session",
+   "award": ""
+  },
+  {
+   "title": "An Authority Lifecycle for Self-Modifying Embodied Agents",
+   "authors": "Utkarsh Maurya",
+   "url": "",
+   "session": "Poster Session",
+   "award": ""
+  },
+  {
+   "title": "Kernel-Managed Shared Memory for System-Wide Personalization",
+   "authors": "Ryan Lum, Yongfeng Zhang",
+   "url": "",
+   "session": "Poster Session (Virtual)",
+   "award": ""
+  },
+  {
+   "title": "Content-Addressed Workspace Branching for Agentic RL Rollouts: What the Blob Store Alone Does Not Buy You",
+   "authors": "Dipankar Sarkar",
+   "url": "",
+   "session": "Poster Session",
+   "award": ""
+  },
+  {
+   "title": "What Must Agent Memory Preserve? Representation Contracts for Exact Invalidation",
+   "authors": "Mateo Petel",
+   "url": "",
+   "session": "Poster Session",
+   "award": ""
+  },
+  {
+   "title": "Measure Before You Manage: Evaluating Agent Working Memory in Coding Agents",
+   "authors": "Le Chen, Jinshen Wan, et al.",
+   "url": "",
+   "session": "Poster Session (Virtual)",
+   "award": ""
+  },
+  {
+   "title": "The Cost of Saying Hello: Measuring Handshake Overhead in AI Agent Communication Protocols",
+   "authors": "Pranav Varshney",
+   "url": "",
+   "session": "Poster Session",
+   "award": ""
+  },
+  {
+   "title": "When Does Cache-Aware Context Assembly Pay? A Latency and Quality Frontier for Agent Memory Ordering",
+   "authors": "Ahmet Erdem Pamuk",
+   "url": "",
+   "session": "Poster Session",
+   "award": ""
+  },
+  {
+   "title": "Routing Without Learning: A Mechanism-Design Abstraction and the Limits of Capability Estimation",
+   "authors": "Dmitrii Kuznechenko, et al.",
+   "url": "",
+   "session": "Poster Session",
+   "award": ""
+  },
+  {
+   "title": "Adaptive KV Retention for LLM Agents at Human-Approval Timescales",
+   "authors": "Minseo Choi, Ananya Joshi",
+   "url": "",
+   "session": "Poster Session",
+   "award": ""
+  },
+  {
+   "title": "Context-Progressive Execution for Governed Agentic Systems",
+   "authors": "José M. Mejías, et al.",
+   "url": "",
+   "session": "Poster Session",
+   "award": ""
+  },
+  {
+   "title": "Oversight Is a Schedulable Resource: Fail-Closed Scheduling and a Closed-Loop Negative Result",
+   "authors": "Sahand Ghorbanpour, et al.",
+   "url": "",
+   "session": "Poster Session",
+   "award": ""
+  },
+  {
+   "title": "Independent State for Action Admission in AgenticOS",
+   "authors": "Anna Giannakou",
+   "url": "",
+   "session": "Poster Session (Virtual)",
+   "award": ""
+  },
+  {
+   "title": "Beyond Agent Harnesses: Cross-Substrate Authority for Multi-Agent Systems",
+   "authors": "Yang Li, Sergey Volkov, Hai Liu, et al.",
+   "url": "",
+   "session": "Poster Session",
+   "award": ""
+  },
+  {
+   "title": "When Seeing Is Not Knowing: Claim-Bounded Observability for Agentic Systems",
+   "authors": "Sotonye Abam",
+   "url": "",
+   "session": "Poster Session (Virtual)",
+   "award": ""
+  },
+  {
+   "title": "Bounds That Do Not Compose: Measuring OS-Level Containment in Eight Agent Frameworks",
+   "authors": "Srinjoy Das, Sourangshu Bhattacharya, et al.",
+   "url": "",
+   "session": "Poster Session (Virtual)",
+   "award": ""
+  },
+  {
+   "title": "vLLM Hook: Programming Model Internals is the New Harness",
+   "authors": "Ching-Yun Ko, Kush R. Varshney, et al.",
+   "url": "",
+   "session": "Poster Session",
+   "award": ""
+  },
+  {
+   "title": "Sparse Value of Continued Inference: Learning Adaptive LLM Computation",
+   "authors": "Ansh Kumar",
+   "url": "",
+   "session": "Poster Session (Virtual)",
+   "award": ""
+  },
+  {
+   "title": "Decomposition-Invariant Entitlement: Fair Scheduling for Agentic LLM Programs",
+   "authors": "Ahnaf Adib, Sabbir Ahmed, et al.",
+   "url": "",
+   "session": "Poster Session (Virtual)",
+   "award": ""
+  },
+  {
+   "title": "DolphinBench: Evaluating Agent Memory through Action",
+   "authors": "Soumil Rathi, Deshraj Yadav, et al.",
+   "url": "",
+   "session": "Poster Session (Virtual)",
+   "award": ""
+  },
+  {
+   "title": "CASA: Capability-Aware Agent Discovery and Binding for Network Operating Systems",
+   "authors": "Riya Ponraj, River Bartz, et al.",
+   "url": "",
+   "session": "Poster Session",
+   "award": ""
+  },
+  {
+   "title": "LiveLoRA: Exact KV Cache Migration Across LoRA Updates for LLM Agents",
+   "authors": "Tianyi Huang, Samuel Xu, et al.",
+   "url": "",
+   "session": "Poster Session",
+   "award": ""
+  },
+  {
+   "title": "Beyond Votes: Generation Behaviour as Evidence in Multi-Agent Aggregation",
+   "authors": "Kevin Chou, Haocheng Guo, et al.",
+   "url": "",
+   "session": "Poster Session",
+   "award": ""
+  },
+  {
+   "title": "Byzantine-Resilient and Human-Observable Agentic Systems for Scientific Discovery",
+   "authors": "Benjamin Adams, et al.",
+   "url": "",
+   "session": "Poster Session",
+   "award": ""
+  },
+  {
+   "title": "ClawMMU: Protection-Coherent Virtual Memory for Stateful LLM Agents",
+   "authors": "Jinhao Hu, et al.",
+   "url": "",
+   "session": "Poster Session",
+   "award": ""
+  },
+  {
+   "title": "The Future of Open-Source Agentic Systems: Toward Prompt-Driven Modular Development",
+   "authors": "Xiaoyuan Liu, Dawn Song",
+   "url": "",
+   "session": "Poster Session (Virtual)",
+   "award": ""
+  },
+  {
+   "title": "The Resource That Is Not on the List: Human Attention in an Operating System Layer for Agentic AI",
+   "authors": "Taewan Goo, GwonYul Jo, et al.",
+   "url": "",
+   "session": "Poster Session",
+   "award": ""
+  },
+  {
+   "title": "STRATA: Spatiotemporal Alignment of Agentic Memory for Long-Horizon Preference Tracking",
+   "authors": "Sahil Gupta, Xiaohu Liu",
+   "url": "",
+   "session": "Poster Session (Virtual)",
+   "award": ""
+  }
+ ]
+}

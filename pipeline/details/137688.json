@@ -1,0 +1,617 @@
+{
+ "id": "137688",
+ "title": "Predictive AI Evaluation Competition",
+ "website": "",
+ "organizers": [
+  "Sang Truong",
+  "Olawale Salaudeen",
+  "Serena Wang",
+  "Yegor Denisov-Blanch",
+  "Fagun Patel",
+  "Angelina Wang",
+  "Luke Guerdan",
+  "Ziang Xiao",
+  "Xing Xie",
+  "Nick Haber",
+  "Sanmi Koyejo"
+ ],
+ "source": "neurips.cc",
+ "schedule_source": "https://neurips.cc/virtual/2026/competition/137688",
+ "papers_source": "https://neurips.cc/virtual/2026/competition/137688",
+ "retrieved": "2026-12-09",
+ "notes": "",
+ "items": [
+  {
+   "id": "183171",
+   "start": "08:00",
+   "end": "08:15",
+   "type": "other",
+   "title": "Opening remarks",
+   "speakers": "",
+   "url": "https://neurips.cc/virtual/2026/183171",
+   "link": "",
+   "session": "Opening remarks"
+  },
+  {
+   "id": "183149",
+   "start": "08:15",
+   "end": "08:27",
+   "type": "talk",
+   "title": "How Far Can Labels Go? Evidence That Benchmark Difficulty Limits Cold-Start Predictive Evaluation",
+   "speakers": "Hung-Kai Huang, Ren-Hung Hwang, Chih-Chung Hsu",
+   "url": "https://neurips.cc/virtual/2026/183149",
+   "link": "https://openreview.net/forum?id=PORXpHIVrQ",
+   "session": "Talk"
+  },
+  {
+   "id": "183148",
+   "start": "08:27",
+   "end": "08:39",
+   "type": "talk",
+   "title": "LLM priors on item difficulty and subject ability for predicting AI benchmark outcomes",
+   "speakers": "WEN-HAN MEI",
+   "url": "https://neurips.cc/virtual/2026/183148",
+   "link": "https://openreview.net/forum?id=SiQi7xGi3c",
+   "session": "Talk"
+  },
+  {
+   "id": "183114",
+   "start": "08:39",
+   "end": "08:51",
+   "type": "talk",
+   "title": "From Initial Beliefs to Better Forecasts: Auditing Recurrent Linguistic Evaluation of AI Systems",
+   "speakers": "Karim Ghandour",
+   "url": "https://neurips.cc/virtual/2026/183114",
+   "link": "https://openreview.net/forum?id=xRVIG0CWqI",
+   "session": "Talk"
+  },
+  {
+   "id": "183126",
+   "start": "08:51",
+   "end": "09:03",
+   "type": "talk",
+   "title": "LLMDifficulty: Hierarchical Bayesian Shrinkage with LLM Difficulty Ratings and Tag Offsets for Predicting AI Benchmark Outcomes",
+   "speakers": "Toan Nguyen-Mau, Van-Nam HUYNH",
+   "url": "https://neurips.cc/virtual/2026/183126",
+   "link": "https://openreview.net/forum?id=omjAItW8g1",
+   "session": "Talk"
+  },
+  {
+   "id": "183134",
+   "start": "09:03",
+   "end": "09:15",
+   "type": "talk",
+   "title": "LfHL: Learning from a Handful of Labels",
+   "speakers": "Arno Demarteau, Elias Hühne, Quentin Geoffroy",
+   "url": "https://neurips.cc/virtual/2026/183134",
+   "link": "https://openreview.net/forum?id=huik6NBgC8",
+   "session": "Talk"
+  },
+  {
+   "id": "183172",
+   "start": "09:15",
+   "end": "",
+   "type": "posters",
+   "title": "Poster session",
+   "speakers": "",
+   "url": "https://neurips.cc/virtual/2026/183172",
+   "link": "",
+   "session": "Poster session"
+  }
+ ],
+ "papers": [
+  {
+   "id": "183109",
+   "title": "Predicting AI Benchmark Responses under Cold-Start Constraints",
+   "authors": "SREE BHARGAVI BALIJA, Mithilesh Gollapelli",
+   "url": "https://neurips.cc/virtual/2026/183109",
+   "link": "https://openreview.net/forum?id=zmMatr5SHM",
+   "session": "Poster session",
+   "award": ""
+  },
+  {
+   "id": "183110",
+   "title": "BASK: Budget-Adaptive Semantic Kernel Shrinkage for Predictive AI Evaluation",
+   "authors": "Hanrui Chen",
+   "url": "https://neurips.cc/virtual/2026/183110",
+   "link": "https://openreview.net/forum?id=z6uJmODx4M",
+   "session": "Poster session",
+   "award": ""
+  },
+  {
+   "id": "183111",
+   "title": "Crossfit: Regularized Additive Logistic Prediction from Sparse Evaluation Labels",
+   "authors": "JunHyun Park",
+   "url": "https://neurips.cc/virtual/2026/183111",
+   "link": "https://openreview.net/forum?id=yussspdXVt",
+   "session": "Poster session",
+   "award": ""
+  },
+  {
+   "id": "183112",
+   "title": "Predicting LLM Benchmark Performance from Few Labels: LLM-Rated Item Difficulty and Hierarchical Shrinkage for Cold-Start Evaluation",
+   "authors": "Het Patel, Suki Wang, Dawon Ahn, Vagelis Papalexakis",
+   "url": "https://neurips.cc/virtual/2026/183112",
+   "link": "https://openreview.net/forum?id=yhUDNkijlW",
+   "session": "Poster session",
+   "award": ""
+  },
+  {
+   "id": "183113",
+   "title": "How Much Do Language Models Already Know About AI Systems on a Benchmark?",
+   "authors": "Siwei Shan, Sunny Yang, Weiyan Zhao",
+   "url": "https://neurips.cc/virtual/2026/183113",
+   "link": "https://openreview.net/forum?id=xpzzOU5YjF",
+   "session": "Poster session",
+   "award": ""
+  },
+  {
+   "id": "183115",
+   "title": "Calibrated Cold-Start Prediction of AI Correctness: Empirical-Bayes Item Models with Runtime LLM Difficulty and Level Priors",
+   "authors": "Yu-Ting Lin",
+   "url": "https://neurips.cc/virtual/2026/183115",
+   "link": "https://openreview.net/forum?id=wvpSF8Y7RM",
+   "session": "Poster session",
+   "award": ""
+  },
+  {
+   "id": "183116",
+   "title": "Robust Shrinkage and LLM-Read Item Difficulty for Cold-Start Prediction of AI Evaluation Outcomes",
+   "authors": "Aditi Singh",
+   "url": "https://neurips.cc/virtual/2026/183116",
+   "link": "https://openreview.net/forum?id=wa48QTcTHz",
+   "session": "Poster session",
+   "award": ""
+  },
+  {
+   "id": "183117",
+   "title": "Fixed Shrinkage for Predictive AI Evaluation with Few Observed Labels",
+   "authors": "Gioia Zheng",
+   "url": "https://neurips.cc/virtual/2026/183117",
+   "link": "https://openreview.net/forum?id=unVHJGkE8n",
+   "session": "Poster session",
+   "award": ""
+  },
+  {
+   "id": "183118",
+   "title": "Predicting Item-Level AI Performance on Unseen Benchmarks with LLM Judgments and Public Results",
+   "authors": "Alfarizy Alfarizy, Roozbeh Razavi-Far, Hung Cao",
+   "url": "https://neurips.cc/virtual/2026/183118",
+   "link": "https://openreview.net/forum?id=ukJu1t7oKf",
+   "session": "Poster session",
+   "award": ""
+  },
+  {
+   "id": "183119",
+   "title": "An Unmodified Empirical Mean Baseline for PAIEC",
+   "authors": "QIAN YILEI",
+   "url": "https://neurips.cc/virtual/2026/183119",
+   "link": "https://openreview.net/forum?id=u6PThenpdk",
+   "session": "Poster session",
+   "award": ""
+  },
+  {
+   "id": "183120",
+   "title": "Cross-Pair Item Offsets on a Hierarchical Logistic Shrinkage Predictor",
+   "authors": "Jung Min Kang",
+   "url": "https://neurips.cc/virtual/2026/183120",
+   "link": "https://openreview.net/forum?id=u6KyZI9hS4",
+   "session": "Poster session",
+   "award": ""
+  },
+  {
+   "id": "183121",
+   "title": "Cold-Start Benchmark Outcome Prediction: Noise Measurement, Arm Selection, and Negative Results",
+   "authors": "Han Bin",
+   "url": "https://neurips.cc/virtual/2026/183121",
+   "link": "https://openreview.net/forum?id=u0bVQxdqmk",
+   "session": "Poster session",
+   "award": ""
+  },
+  {
+   "id": "183122",
+   "title": "Borrowing Strength Across AI Systems: A Hierarchical Bayesian Predictor for Benchmark-Level Cold Starts",
+   "authors": "Elias T.-H. Shieh",
+   "url": "https://neurips.cc/virtual/2026/183122",
+   "link": "https://openreview.net/forum?id=rp4MwBt1Rc",
+   "session": "Poster session",
+   "award": ""
+  },
+  {
+   "id": "183123",
+   "title": "Items Are Shared, Abilities Are Not: Predicting AI Correctness on Unseen Benchmarks from Other Systems' Labels",
+   "authors": "Vaibhav Kanojia",
+   "url": "https://neurips.cc/virtual/2026/183123",
+   "link": "https://openreview.net/forum?id=rAVZ9mqVz2",
+   "session": "Poster session",
+   "award": ""
+  },
+  {
+   "id": "183124",
+   "title": "Predicting AI Performance on Unseen Benchmarks: Shrinkage, Hierarchical Refinements and Their Limits",
+   "authors": "Shashwat Srivastava",
+   "url": "https://neurips.cc/virtual/2026/183124",
+   "link": "https://openreview.net/forum?id=pFevYFM8Cu",
+   "session": "Poster session",
+   "award": ""
+  },
+  {
+   "id": "183125",
+   "title": "A Language-Model Prior for Cold-Start Prediction of AI Evaluation Outcomes",
+   "authors": "Minseung Lee",
+   "url": "https://neurips.cc/virtual/2026/183125",
+   "link": "https://openreview.net/forum?id=p5DZKwmRZB",
+   "session": "Poster session",
+   "award": ""
+  },
+  {
+   "id": "183127",
+   "title": "Shared-Label Item Response Models with a Learned Second Stage for the Predictive AI Evaluation Competition",
+   "authors": "Komi D ATOUKOUVI",
+   "url": "https://neurips.cc/virtual/2026/183127",
+   "link": "https://openreview.net/forum?id=oj6iFSvw1g",
+   "session": "Poster session",
+   "award": ""
+  },
+  {
+   "id": "183128",
+   "title": "A Simple Beta–Binomial Baseline for Predictive AI Evaluation with Sparse Acquired Labels",
+   "authors": "Yutong Xie",
+   "url": "https://neurips.cc/virtual/2026/183128",
+   "link": "https://openreview.net/forum?id=oA7JnviL2M",
+   "session": "Poster session",
+   "award": ""
+  },
+  {
+   "id": "183129",
+   "title": "Hierarchical Label Updating with Text Neighbours for Predictive AI Evaluation",
+   "authors": "Daniel Lutalo",
+   "url": "https://neurips.cc/virtual/2026/183129",
+   "link": "https://openreview.net/forum?id=n0Jja0iS4O",
+   "session": "Poster session",
+   "award": ""
+  },
+  {
+   "id": "183130",
+   "title": "Fast Bayesian Methods for Uncertainty Quantification in Sparse AI Evaluation",
+   "authors": "Dario D Ergun, Haohua Wang, Brendon Y Tao, Jonah Kollenberg, Chen Y Gan",
+   "url": "https://neurips.cc/virtual/2026/183130",
+   "link": "https://openreview.net/forum?id=kXlPRTgnUU",
+   "session": "Poster session",
+   "award": ""
+  },
+  {
+   "id": "183131",
+   "title": "Bayesian Recalibration of a Frozen LLM Prior for Predicting AI Task Success from Few Labels",
+   "authors": "Vladislav Kulikov, Stepan Vagin, Mikhail Mozikov",
+   "url": "https://neurips.cc/virtual/2026/183131",
+   "link": "https://openreview.net/forum?id=kLJ00iIvSU",
+   "session": "Poster session",
+   "award": ""
+  },
+  {
+   "id": "183132",
+   "title": "Team Drift: Hierarchical Test-Time Adaptation for Predictive AI Evaluation",
+   "authors": "Alex Alvord",
+   "url": "https://neurips.cc/virtual/2026/183132",
+   "link": "https://openreview.net/forum?id=jsRYIaVhPZ",
+   "session": "Poster session",
+   "award": ""
+  },
+  {
+   "id": "183133",
+   "title": "Hybrid V3: Bayesian-Smoothed Subject, Item, and Benchmark Evidence for Predictive AI Evaluation",
+   "authors": "Abiram Bharathi S A",
+   "url": "https://neurips.cc/virtual/2026/183133",
+   "link": "https://openreview.net/forum?id=hvns9EauBN",
+   "session": "Poster session",
+   "award": ""
+  },
+  {
+   "id": "183135",
+   "title": "Two-Regime Bayesian Item Response Theory for Adaptive Item-Level Response Prediction",
+   "authors": "Turab H Usmani",
+   "url": "https://neurips.cc/virtual/2026/183135",
+   "link": "https://openreview.net/forum?id=gQSdi54mWl",
+   "session": "Poster session",
+   "award": ""
+  },
+  {
+   "id": "183136",
+   "title": "PREDIXIS: Retrieval-Augmented Amortized IRT with Calibration-Preserving Bayesian Adaptation",
+   "authors": "Md. Faisal Sheikh",
+   "url": "https://neurips.cc/virtual/2026/183136",
+   "link": "https://openreview.net/forum?id=fxXnLE6HaF",
+   "session": "Poster session",
+   "award": ""
+  },
+  {
+   "id": "183137",
+   "title": "Calibrate the Level, Borrow Across Pairs, Learn Items Online: A Random-Effects Predictor for the Predictive AI Evaluation Competition",
+   "authors": "Neel Sirivara",
+   "url": "https://neurips.cc/virtual/2026/183137",
+   "link": "https://openreview.net/forum?id=ecImiWK2jS",
+   "session": "Poster session",
+   "award": ""
+  },
+  {
+   "id": "183138",
+   "title": "TransferCal: Cross-Benchmark Ability Priors and Few-Label Residual Calibration",
+   "authors": "Abdullah Almohammedi",
+   "url": "https://neurips.cc/virtual/2026/183138",
+   "link": "https://openreview.net/forum?id=dK5UZPrGJK",
+   "session": "Poster session",
+   "award": ""
+  },
+  {
+   "id": "183139",
+   "title": "From Overall Ability to Item-Sensitive Adaptation: Rasch–CAIMIRA for Predictive Evaluation",
+   "authors": "Ankit Aggarwal, Maharshi Gor, Jordan Boyd-Graber",
+   "url": "https://neurips.cc/virtual/2026/183139",
+   "link": "https://openreview.net/forum?id=dD1jAH9RmG",
+   "session": "Poster session",
+   "award": ""
+  },
+  {
+   "id": "183140",
+   "title": "Self-Calibrating Relative Item Difficulty: An Open-LLM Signal for Few-Label AI Evaluation",
+   "authors": "Wentao Zhao",
+   "url": "https://neurips.cc/virtual/2026/183140",
+   "link": "https://openreview.net/forum?id=bt1tIqfFTT",
+   "session": "Poster session",
+   "award": ""
+  },
+  {
+   "id": "183141",
+   "title": "Borrowing Information to Predict AI Success: A Step-by-Step Approach to the Predictive AI Evaluation Competition",
+   "authors": "Ayaulym Raikhankyzy, Nail Fakhrutdinov",
+   "url": "https://neurips.cc/virtual/2026/183141",
+   "link": "https://openreview.net/forum?id=aJL7upngmS",
+   "session": "Poster session",
+   "award": ""
+  },
+  {
+   "id": "183142",
+   "title": "Calibrating Unseen Benchmarks at Test Time: Reveal-Driven Level and Scale for Predicting AI Responses",
+   "authors": "DEBJYOTI PAUL",
+   "url": "https://neurips.cc/virtual/2026/183142",
+   "link": "https://openreview.net/forum?id=Z1IWDKG5G1",
+   "session": "Poster session",
+   "award": ""
+  },
+  {
+   "id": "183143",
+   "title": "When Does Pooling Help Predict AI Correctness?",
+   "authors": "Nilanjan Sarkar, Raman Rayaprolu",
+   "url": "https://neurips.cc/virtual/2026/183143",
+   "link": "https://openreview.net/forum?id=YfvajdQPn0",
+   "session": "Poster session",
+   "award": ""
+  },
+  {
+   "id": "183144",
+   "title": "Beta Smoothing for Low-Label Predictive AI Evaluation",
+   "authors": "Lishuo Guo",
+   "url": "https://neurips.cc/virtual/2026/183144",
+   "link": "https://openreview.net/forum?id=YXPMLNl4wN",
+   "session": "Poster session",
+   "award": ""
+  },
+  {
+   "id": "183145",
+   "title": "Lightweight Predictive Evaluation from Sparse Response Evidence",
+   "authors": "Zhenqi Pan, Liuxin Zhu, Zhiting Zhou, Chengfeng Wu",
+   "url": "https://neurips.cc/virtual/2026/183145",
+   "link": "https://openreview.net/forum?id=W0WaIHFhKD",
+   "session": "Poster session",
+   "award": ""
+  },
+  {
+   "id": "183146",
+   "title": "Calibrated Lightweight Ensembles for Predictive AI Evaluation",
+   "authors": "Yuhang Ling, Tao Zhang, muhengzhi, Ruixi Dai",
+   "url": "https://neurips.cc/virtual/2026/183146",
+   "link": "https://openreview.net/forum?id=V5dCCQiumR",
+   "session": "Poster session",
+   "award": ""
+  },
+  {
+   "id": "183147",
+   "title": "Shrinkage, Peer Evidence, and Calibration for Benchmark Cold-Start Prediction: The AITrailblazer Entry to PAIEC-2026",
+   "authors": "Constantine Vassilev",
+   "url": "https://neurips.cc/virtual/2026/183147",
+   "link": "https://openreview.net/forum?id=Tcno4NY5YQ",
+   "session": "Poster session",
+   "award": ""
+  },
+  {
+   "id": "183150",
+   "title": "Beta-Binomial Shrinkage for Sparse Response Prediction and the Limits of Item-Level Transfer",
+   "authors": "Olanrewaju Muili",
+   "url": "https://neurips.cc/virtual/2026/183150",
+   "link": "https://openreview.net/forum?id=P79uAOexv2",
+   "session": "Poster session",
+   "award": ""
+  },
+  {
+   "id": "183151",
+   "title": "Empirical Bayes Prediction from Few Labels: Eligibility Filtering and Data Expansion",
+   "authors": "Kota Fukushima",
+   "url": "https://neurips.cc/virtual/2026/183151",
+   "link": "https://openreview.net/forum?id=OeSdwDgn8B",
+   "session": "Poster session",
+   "award": ""
+  },
+  {
+   "id": "183152",
+   "title": "What Transfers to an Unseen Benchmark? Lessons in Predicting AI Correctness at PAIEC 2026",
+   "authors": "Yuki Odahara, Daisuke Takahashi, take yo, Xinyi Zhao",
+   "url": "https://neurips.cc/virtual/2026/183152",
+   "link": "https://openreview.net/forum?id=MCoLMw1FrY",
+   "session": "Poster session",
+   "award": ""
+  },
+  {
+   "id": "183153",
+   "title": "Evidence-Constrained Probabilistic Prediction of AI Response Outcomes with Leave-One-Benchmark-Out Model Selection and a Gated Code-Revision Agent",
+   "authors": "Munazar Saifannur, Saifuddin Abdullah",
+   "url": "https://neurips.cc/virtual/2026/183153",
+   "link": "https://openreview.net/forum?id=JqWTA6l0sG",
+   "session": "Poster session",
+   "award": ""
+  },
+  {
+   "id": "183154",
+   "title": "Predicting AI-System Correctness on Unseen Benchmarks: Calibrated Hierarchical Adaptation and the Limits of Label-Only Prediction",
+   "authors": "Satyajeeth S Kannan",
+   "url": "https://neurips.cc/virtual/2026/183154",
+   "link": "https://openreview.net/forum?id=Ip4SRgV1Wl",
+   "session": "Poster session",
+   "award": ""
+  },
+  {
+   "id": "183155",
+   "title": "Identity-Free LLM Item Readers on Top of Bayesian IRT for Cold-Start AI Evaluation",
+   "authors": "Hsuan-Yi Lee, Yu-Jen Lin, Yeh-Cheng Yan",
+   "url": "https://neurips.cc/virtual/2026/183155",
+   "link": "https://openreview.net/forum?id=ICFRVaKQCf",
+   "session": "Poster session",
+   "award": ""
+  },
+  {
+   "id": "183156",
+   "title": "Learning a new benchmark's level from 195 public benchmarks",
+   "authors": "Samuel Paik-Heintz",
+   "url": "https://neurips.cc/virtual/2026/183156",
+   "link": "https://openreview.net/forum?id=Hz21WT0TNj",
+   "session": "Poster session",
+   "award": ""
+  },
+  {
+   "id": "183157",
+   "title": "Labels Audit the Judge: Self-Correcting Fusion of LLM Judgment and Cross-Pair Empirical Bayes for Few-Label AI Performance Prediction",
+   "authors": "Sambhav Dixit",
+   "url": "https://neurips.cc/virtual/2026/183157",
+   "link": "https://openreview.net/forum?id=H3lgyvJlCc",
+   "session": "Poster session",
+   "award": ""
+  },
+  {
+   "id": "183158",
+   "title": "From Demands to Predictions: ADeLe-Informed Priors with Few-Label Adaptation for Unseen Benchmarks",
+   "authors": "Daniel Romero-Alvarado, Yael Moros-Daval, Felix Marti-Perez, Fernando Martínez-Plumed, Cesar Ferri",
+   "url": "https://neurips.cc/virtual/2026/183158",
+   "link": "https://openreview.net/forum?id=EwxpX0IEw4",
+   "session": "Poster session",
+   "award": ""
+  },
+  {
+   "id": "183159",
+   "title": "Conservative Probability Estimation for Cold-Start AI Evaluation",
+   "authors": "chen linhe, LIU YB",
+   "url": "https://neurips.cc/virtual/2026/183159",
+   "link": "https://openreview.net/forum?id=EuMLPplRrH",
+   "session": "Poster session",
+   "award": ""
+  },
+  {
+   "id": "183160",
+   "title": "Shift, Stretch, Predict: Psychometric Evaluation on Unseen Benchmarks",
+   "authors": "Guneesh Gupta, Jaikaran Singh, Akshat Jindal, Atharv Gupta, Anshul Tripathi",
+   "url": "https://neurips.cc/virtual/2026/183160",
+   "link": "https://openreview.net/forum?id=EMIfzYfLoP",
+   "session": "Poster session",
+   "award": ""
+  },
+  {
+   "id": "183161",
+   "title": "Borrowing Strength Across Subjects and Items: Hierarchical Bayesian Test-Time Adaptation for Predictive AI Evaluation",
+   "authors": "Dequn Teng, Lan Jiang",
+   "url": "https://neurips.cc/virtual/2026/183161",
+   "link": "https://openreview.net/forum?id=CUXAVeksQ0",
+   "session": "Poster session",
+   "award": ""
+  },
+  {
+   "id": "183162",
+   "title": "Predicting AI System Performance from Sparse Feedback: A Conservative Bayesian Predictor with On-the-Fly Text Residuals",
+   "authors": "Xinyue Zhang, lushicheng",
+   "url": "https://neurips.cc/virtual/2026/183162",
+   "link": "https://openreview.net/forum?id=BTRHRY7wUf",
+   "session": "Poster session",
+   "award": ""
+  },
+  {
+   "id": "183163",
+   "title": "Item Difficulty and Calibrated Cold-Start Prediction of AI-System Outcomes on Unseen Benchmarks",
+   "authors": "Veronica Veselova, Oleg Rogov",
+   "url": "https://neurips.cc/virtual/2026/183163",
+   "link": "https://openreview.net/forum?id=7XQ6UMAd7G",
+   "session": "Poster session",
+   "award": ""
+  },
+  {
+   "id": "183164",
+   "title": "Predicting AI Success from System Configuration and Sparse Group Feedback",
+   "authors": "Chengju Liang, josi",
+   "url": "https://neurips.cc/virtual/2026/183164",
+   "link": "https://openreview.net/forum?id=6xMPpS3vvd",
+   "session": "Poster session",
+   "award": ""
+  },
+  {
+   "id": "183165",
+   "title": "Text Priors Transfer Little: Label Sharing and Test-Pool Calibration for Cold-Start Predictive AI Evaluation",
+   "authors": "Yaroslav Rogoza",
+   "url": "https://neurips.cc/virtual/2026/183165",
+   "link": "https://openreview.net/forum?id=5twxNNKLsn",
+   "session": "Poster session",
+   "award": ""
+  },
+  {
+   "id": "183166",
+   "title": "Predicting AI Evaluation Outcomes on Unseen Benchmarks: A Shrinkage-First Hierarchical Model and Matched-Pair Live Evaluation",
+   "authors": "Rishabh Sinha",
+   "url": "https://neurips.cc/virtual/2026/183166",
+   "link": "https://openreview.net/forum?id=5P6t3ancaQ",
+   "session": "Poster session",
+   "award": ""
+  },
+  {
+   "id": "183167",
+   "title": "Three-Level Shrinkage for Predictive AI Evaluation",
+   "authors": "Satoshi Kishimoto",
+   "url": "https://neurips.cc/virtual/2026/183167",
+   "link": "https://openreview.net/forum?id=5OebWAOodd",
+   "session": "Poster session",
+   "award": ""
+  },
+  {
+   "id": "183168",
+   "title": "Predicting Unfamiliar Solvers with Cross-Fitted Probability Pooling",
+   "authors": "Idrees M Aziz",
+   "url": "https://neurips.cc/virtual/2026/183168",
+   "link": "https://openreview.net/forum?id=3VoC16o1z7",
+   "session": "Poster session",
+   "award": ""
+  },
+  {
+   "id": "183169",
+   "title": "Predictive evaluation with limited labels: shrinkage, same-item peer evidence, and an audited replication",
+   "authors": "Francisco A de Lafuente",
+   "url": "https://neurips.cc/virtual/2026/183169",
+   "link": "https://openreview.net/forum?id=2wAHKu3pM1",
+   "session": "Poster session",
+   "award": ""
+  },
+  {
+   "id": "183170",
+   "title": "Online Hierarchical IRT with Assumed-Density Filtering for Predictive AI Evaluation",
+   "authors": "Haoyuan Luo",
+   "url": "https://neurips.cc/virtual/2026/183170",
+   "link": "https://openreview.net/forum?id=25BV7FneB3",
+   "session": "Poster session",
+   "award": ""
+  }
+ ]
+}

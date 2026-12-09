@@ -1,0 +1,195 @@
+{
+ "id": "137507",
+ "title": "Beyond Next Token Prediction: Diffusion and Flow Models for Next-Generation Decoding",
+ "website": "https://bento-neurips.github.io/",
+ "organizers": [
+  "Minhyuk Sung",
+  "Jaihoon Kim",
+  "Sophia Tang",
+  "Subham Sahoo",
+  "Nolan Dey",
+  "Pranam Chatterjee",
+  "Molei Tao"
+ ],
+ "source": "workshop website",
+ "schedule_source": "https://bento-neurips.github.io/#schedule",
+ "papers_source": "https://bento-neurips.github.io/#schedule",
+ "retrieved": "2026-12-09",
+ "notes": "Site states Dec 12 (Sat), Hall 4, Sydney; the schedule is labelled 'Tentative program · times shown in the local conference time zone'. Jiaxin Shi's title is 'Title to be announced'. Panel speakers are the three people in the site's Panelists section (no moderator named). The site has no accepted-papers list; only the 4 oral papers named in the schedule are recorded (posters are not listed). Each oral session's 2 papers carry the block time (site: 2 papers × 10 min).",
+ "items": [
+  {
+   "start": "09:00",
+   "end": "09:10",
+   "type": "other",
+   "session": "Opening remarks",
+   "title": "Opening remarks",
+   "speakers": "",
+   "url": ""
+  },
+  {
+   "start": "09:10",
+   "end": "09:40",
+   "type": "talk",
+   "session": "Invited Talk",
+   "title": "Constrained Decoding for Diffusion Language Models",
+   "speakers": "Stefano Ermon (Stanford University · Inception)",
+   "url": ""
+  },
+  {
+   "start": "09:40",
+   "end": "10:10",
+   "type": "talk",
+   "session": "Invited Talk",
+   "title": "Paradigm Shift? Generative Biology Without Diffusion Models",
+   "speakers": "Masatoshi Uehara (OpenAI)",
+   "url": ""
+  },
+  {
+   "start": "10:10",
+   "end": "10:25",
+   "type": "break",
+   "session": "Coffee break",
+   "title": "Coffee break",
+   "speakers": "",
+   "url": ""
+  },
+  {
+   "start": "10:25",
+   "end": "10:55",
+   "type": "talk",
+   "session": "Invited Talk",
+   "title": "Large Continuous Diffusion Language Models",
+   "speakers": "Arash Vahdat (NVIDIA Research)",
+   "url": ""
+  },
+  {
+   "start": "10:55",
+   "end": "11:25",
+   "type": "talk",
+   "session": "Invited Talk",
+   "title": "Sampling with Schrödinger Bridge: Adjoint-Matching Perspective and Discrete Extension",
+   "speakers": "Guan-Horng Liu (Meta Superintelligence Labs)",
+   "url": ""
+  },
+  {
+   "start": "11:25",
+   "end": "11:45",
+   "type": "talk",
+   "session": "Oral Session 1",
+   "title": "GRAS: Guided Reduced-Variance Proposals and Adaptive Selection for Training-Free Reward Alignment in Discrete Diffusion",
+   "speakers": "Kwanyoung Kim",
+   "url": ""
+  },
+  {
+   "start": "11:25",
+   "end": "11:45",
+   "type": "talk",
+   "session": "Oral Session 1",
+   "title": "Loopholing All the Way: Continuous Looping with Discrete Diffusion Models",
+   "speakers": "Adrien Deschenaux, Nadezhda Ilieva, Justin Deschenaux, Manuel Madeira, Dorina Thanou, Aurelien Lucchi, Antonio Orvieto, Caglar Gulcehre, Pascal Frossard",
+   "url": ""
+  },
+  {
+   "start": "11:45",
+   "end": "14:00",
+   "type": "posters",
+   "session": "Lunch + Poster Session",
+   "title": "Lunch + Poster Session",
+   "speakers": "",
+   "url": ""
+  },
+  {
+   "start": "14:00",
+   "end": "14:30",
+   "type": "talk",
+   "session": "Invited Talk",
+   "title": "Invited Talk: Jiaxin Shi",
+   "speakers": "Jiaxin Shi (Meta Superintelligence Labs)",
+   "url": ""
+  },
+  {
+   "start": "14:30",
+   "end": "15:00",
+   "type": "talk",
+   "session": "Invited Talk",
+   "title": "How to Build a Modern Diffusion Language Model",
+   "speakers": "Volodymyr Kuleshov (Cornell Tech · Inception)",
+   "url": ""
+  },
+  {
+   "start": "15:00",
+   "end": "15:20",
+   "type": "talk",
+   "session": "Oral Session 2",
+   "title": "Support Before Frequency in Discrete Diffusion",
+   "speakers": "Adrian Müller, Antoine Gonon, Zebang Shen, Ya-Ping Hsieh, Niao He",
+   "url": ""
+  },
+  {
+   "start": "15:00",
+   "end": "15:20",
+   "type": "talk",
+   "session": "Oral Session 2",
+   "title": "SOL: Measuring Gaps between Text Distributions by Double Sliced Wasserstein Metrics",
+   "speakers": "Gregor Kornhardt, Moritz Piening, Jannis Chemseddine, Gabriele Steidl",
+   "url": ""
+  },
+  {
+   "start": "15:20",
+   "end": "15:35",
+   "type": "break",
+   "session": "Coffee break",
+   "title": "Coffee break",
+   "speakers": "",
+   "url": ""
+  },
+  {
+   "start": "15:35",
+   "end": "16:30",
+   "type": "panel",
+   "session": "Panel Discussion",
+   "title": "Panel Discussion",
+   "speakers": "Masatoshi Uehara (OpenAI), Pavlo Molchanov (NVIDIA), Carles Domingo-Enrich (Microsoft)",
+   "url": ""
+  },
+  {
+   "start": "16:30",
+   "end": "16:50",
+   "type": "other",
+   "session": "Awards / Closing Remarks",
+   "title": "Awards / Closing Remarks",
+   "speakers": "",
+   "url": ""
+  }
+ ],
+ "papers": [
+  {
+   "title": "GRAS: Guided Reduced-Variance Proposals and Adaptive Selection for Training-Free Reward Alignment in Discrete Diffusion",
+   "authors": "Kwanyoung Kim",
+   "url": "",
+   "session": "Oral Session 1",
+   "award": "oral"
+  },
+  {
+   "title": "Loopholing All the Way: Continuous Looping with Discrete Diffusion Models",
+   "authors": "Adrien Deschenaux, Nadezhda Ilieva, Justin Deschenaux, Manuel Madeira, Dorina Thanou, Aurelien Lucchi, Antonio Orvieto, Caglar Gulcehre, Pascal Frossard",
+   "url": "",
+   "session": "Oral Session 1",
+   "award": "oral"
+  },
+  {
+   "title": "Support Before Frequency in Discrete Diffusion",
+   "authors": "Adrian Müller, Antoine Gonon, Zebang Shen, Ya-Ping Hsieh, Niao He",
+   "url": "",
+   "session": "Oral Session 2",
+   "award": "oral"
+  },
+  {
+   "title": "SOL: Measuring Gaps between Text Distributions by Double Sliced Wasserstein Metrics",
+   "authors": "Gregor Kornhardt, Moritz Piening, Jannis Chemseddine, Gabriele Steidl",
+   "url": "",
+   "session": "Oral Session 2",
+   "award": "oral"
+  }
+ ]
+}

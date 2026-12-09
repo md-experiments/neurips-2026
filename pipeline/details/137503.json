@@ -1,0 +1,183 @@
+{
+ "id": "137503",
+ "title": "Responsible Communication of Machine Learning Research in Biomedicine",
+ "website": "https://translatingmlresearch.github.io/RCMLR/",
+ "organizers": [
+  "Siobhan Sanford",
+  "Julia A. Meister",
+  "Qiyao Wei",
+  "Nikhil C Kurian",
+  "Ben Glocker",
+  "Jessica Schrouff"
+ ],
+ "source": "workshop website",
+ "schedule_source": "https://translatingmlresearch.github.io/RCMLR/schedule/",
+ "papers_source": "",
+ "retrieved": "2026-12-09",
+ "notes": "Site states MR E5.4 & 5, Sydney ICC, 12 December 2026; times taken as Sydney local. The two 'Break' rows and 'Poster Session & Lunch' carry no times on the site; their times are inferred from the gaps between sessions (10:00-10:15, 12:00-13:00, 14:45-15:10). Two talk titles are printed in square brackets on the site ([AI policy and regulation], [Responsible AI in Health]) and look like placeholder topics; copied as printed. 'Poster orals' lists three presenters without paper titles; closing remarks end is printed as 'Close'. No accepted-papers list on the site.",
+ "items": [
+  {
+   "start": "09:00",
+   "end": "09:10",
+   "type": "other",
+   "session": "Opening remarks",
+   "title": "Opening remarks",
+   "speakers": "Siobhan Sanford (RCMLR Organizing Team)",
+   "url": ""
+  },
+  {
+   "start": "09:10",
+   "end": "09:30",
+   "type": "talk",
+   "session": "Scene setter",
+   "title": "A Decade of Fast Advances in AI for Science",
+   "speakers": "Liesbeth Venema (Nature Machine Intelligence)",
+   "url": ""
+  },
+  {
+   "start": "09:30",
+   "end": "10:00",
+   "type": "talk",
+   "session": "Keynote",
+   "title": "[AI policy and regulation]",
+   "speakers": "Kimberlee Weatherall (University of Sydney)",
+   "url": ""
+  },
+  {
+   "start": "10:00",
+   "end": "10:15",
+   "type": "break",
+   "session": "Break",
+   "title": "Break",
+   "speakers": "",
+   "url": ""
+  },
+  {
+   "start": "10:15",
+   "end": "10:45",
+   "type": "talk",
+   "session": "Invited talk",
+   "title": "Towards an AI Virtual Lab for Human Genetics and Disease Discovery",
+   "speakers": "Joseph Powell (Garvan Institute)",
+   "url": ""
+  },
+  {
+   "start": "10:45",
+   "end": "11:15",
+   "type": "talk",
+   "session": "Invited talk",
+   "title": "Capabilities and Risks of Frontier Biology Models and Agents in Scientific Hypothesis Generation",
+   "speakers": "Natasha Latysheva (Google DeepMind)",
+   "url": ""
+  },
+  {
+   "start": "11:15",
+   "end": "12:00",
+   "type": "panel",
+   "session": "Panel",
+   "title": "AI Capability Claims in Biomedical Research: Keeping Up with the Evidence",
+   "speakers": "Kimberlee Weatherall (University of Sydney), Joseph Powell (Garvan Institute), Natasha Latysheva (Google DeepMind), Anna Banaszak (Phylo) (moderator: Brittany Trang, STAT News)",
+   "url": ""
+  },
+  {
+   "start": "12:00",
+   "end": "13:00",
+   "type": "posters",
+   "session": "Poster Session & Lunch",
+   "title": "Poster Session & Lunch",
+   "speakers": "",
+   "url": ""
+  },
+  {
+   "start": "13:00",
+   "end": "13:30",
+   "type": "talk",
+   "session": "Invited talk",
+   "title": "[Responsible AI in Health]",
+   "speakers": "Mercy Asiedu (Google Research)",
+   "url": ""
+  },
+  {
+   "start": "13:30",
+   "end": "14:00",
+   "type": "talk",
+   "session": "Invited talk",
+   "title": "Deep Learning in Medicine: Some Lessons from Epidemiology and Genomics",
+   "speakers": "Lyle Palmer (Adelaide University)",
+   "url": ""
+  },
+  {
+   "start": "14:00",
+   "end": "14:45",
+   "type": "talk",
+   "session": "Poster orals",
+   "title": "Poster oral: Stephen Peng",
+   "speakers": "Stephen Peng (Boston Consulting Group)",
+   "url": ""
+  },
+  {
+   "start": "14:00",
+   "end": "14:45",
+   "type": "talk",
+   "session": "Poster orals",
+   "title": "Poster oral: Alyssa Unell",
+   "speakers": "Alyssa Unell (Stanford University)",
+   "url": ""
+  },
+  {
+   "start": "14:00",
+   "end": "14:45",
+   "type": "talk",
+   "session": "Poster orals",
+   "title": "Poster oral: Saanvi Subramanian",
+   "speakers": "Saanvi Subramanian (CalTech)",
+   "url": ""
+  },
+  {
+   "start": "14:45",
+   "end": "15:10",
+   "type": "break",
+   "session": "Break",
+   "title": "Break",
+   "speakers": "",
+   "url": ""
+  },
+  {
+   "start": "15:10",
+   "end": "15:40",
+   "type": "talk",
+   "session": "Keynote",
+   "title": "Closing the AI Trust Gap: From Capability Claims to Measurable Assurance",
+   "speakers": "Fang Chen (University of Technology Sydney)",
+   "url": ""
+  },
+  {
+   "start": "15:40",
+   "end": "16:00",
+   "type": "talk",
+   "session": "Case study",
+   "title": "Deeply Personalised Computing Matters: Our Health in Our Hands as a Case Study on Closing the Translation Gap",
+   "speakers": "Hanna Suominen (Australian National University)",
+   "url": ""
+  },
+  {
+   "start": "16:00",
+   "end": "16:45",
+   "type": "panel",
+   "session": "Panel",
+   "title": "From Diagnosis to Practice: How Can We Close the Translation Gap in Biomedical AI?",
+   "speakers": "Fang Chen (UTS), Hanna Suominen (ANU), Mercy Asiedu (Google Research), Lyle Palmer (Adelaide University) (moderator: Mohana Basu, Nature)",
+   "url": ""
+  },
+  {
+   "start": "16:45",
+   "end": "",
+   "type": "other",
+   "session": "Closing remarks",
+   "title": "Closing remarks",
+   "speakers": "Julia Meister (RCMLR Organizing Team)",
+   "url": ""
+  }
+ ],
+ "papers": []
+}

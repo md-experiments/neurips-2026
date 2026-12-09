@@ -1,0 +1,186 @@
+{
+ "id": "137524",
+ "title": "ATTRIB: Workshop on Data Attribution and Provenance",
+ "website": "https://attrib-workshop.cc/",
+ "organizers": [
+  "Sarah Cen",
+  "Andrew Ilyas",
+  "Bálint Mucsányi",
+  "Elisa Nguyen",
+  "Sam Park",
+  "Theodora Worledge",
+  "Theodoraworledge"
+ ],
+ "source": "workshop website",
+ "schedule_source": "https://attrib-workshop.cc/#schedule",
+ "papers_source": "https://attrib-workshop.cc/#schedule",
+ "retrieved": "2026-12-09",
+ "notes": "Schedule is for Room MR C4.1, Sydney, Dec 12. The four contributed talks share one 12:45-13:45 block without individual times. The site links accepted papers only to OpenReview (not read), so papers holds just the four contributed talks.",
+ "items": [
+  {
+   "start": "08:40",
+   "end": "09:00",
+   "type": "other",
+   "session": "Opening remarks",
+   "title": "Welcome and Opening Remarks",
+   "speakers": "",
+   "url": ""
+  },
+  {
+   "start": "09:00",
+   "end": "09:30",
+   "type": "talk",
+   "session": "Invited Talk",
+   "title": "Attribution All the Way Down: Tracing Outcomes and Errors in Human-AI Workflows",
+   "speakers": "Aileen Nielsen (Assistant Professor, UMass School of Law)",
+   "url": ""
+  },
+  {
+   "start": "09:30",
+   "end": "10:00",
+   "type": "talk",
+   "session": "Invited Talk",
+   "title": "The Models Behind the Model: Auditing the Hidden Supply Chains of AI",
+   "speakers": "Sewon Min (Assistant Professor, UC Berkeley EECS)",
+   "url": ""
+  },
+  {
+   "start": "10:00",
+   "end": "10:15",
+   "type": "break",
+   "session": "Networking Break",
+   "title": "Networking Break",
+   "speakers": "",
+   "url": ""
+  },
+  {
+   "start": "10:15",
+   "end": "11:15",
+   "type": "panel",
+   "session": "Fireside Chat",
+   "title": "Fireside Chat: Data Attribution and Law",
+   "speakers": "Jennifer Maisel (Lawyer, Rothwell Figg)",
+   "url": ""
+  },
+  {
+   "start": "11:15",
+   "end": "11:45",
+   "type": "talk",
+   "session": "Invited Talk",
+   "title": "Causality, interpretability, and controllability: An identifiability-theoretic perspective on attribution",
+   "speakers": "Chandler Squires (Postdoctoral Research Associate, CMU)",
+   "url": ""
+  },
+  {
+   "start": "11:45",
+   "end": "12:45",
+   "type": "break",
+   "session": "Lunch Break",
+   "title": "Lunch Break",
+   "speakers": "",
+   "url": ""
+  },
+  {
+   "start": "12:45",
+   "end": "13:45",
+   "type": "talk",
+   "session": "Contributed talks",
+   "title": "Tracing Generated Samples to Training-Data Clusters in Flow-Matching Models",
+   "speakers": "Rania Briq, Ohad Fried, Michael Kamp, Stefan Kesselheim",
+   "url": ""
+  },
+  {
+   "start": "12:45",
+   "end": "13:45",
+   "type": "talk",
+   "session": "Contributed talks",
+   "title": "Data Attribution Should Steer Pretraining",
+   "speakers": "Glenn Matlin, Chandreyi Chakraborty, Mohammed Rehan Parwani, Saehee Eom, Anthony Wen-Ming Zang, Akhil Theerthala, Arjun Chatterjee, Tejas Khandwekar, Brandon Michaels, Alvin Deng, Mark Riedl",
+   "url": ""
+  },
+  {
+   "start": "12:45",
+   "end": "13:45",
+   "type": "talk",
+   "session": "Contributed talks",
+   "title": "LinMix: Data Mixing as Linear Domain Attribution",
+   "speakers": "Hubert Baniecki, Przemyslaw Biecek, Martin Pawelczyk",
+   "url": ""
+  },
+  {
+   "start": "12:45",
+   "end": "13:45",
+   "type": "talk",
+   "session": "Contributed talks",
+   "title": "From Behavior to Provenance: Attributing Tabular Foundation Models to Synthetic Pretraining Data",
+   "speakers": "Mohamed Bouadi, Nassim Bouarour, Shivam Dubey, Aditya Tanna, Vinay kumar Sankarapu",
+   "url": ""
+  },
+  {
+   "start": "13:45",
+   "end": "14:15",
+   "type": "talk",
+   "session": "Invited Talk",
+   "title": "Where memorization science meets copyright (and where it doesn't)",
+   "speakers": "A. Feder Cooper (Incoming Assistant Professor, Yale Computer Science)",
+   "url": ""
+  },
+  {
+   "start": "14:15",
+   "end": "14:45",
+   "type": "talk",
+   "session": "Invited Talk",
+   "title": "AI to Check AI: Data Attribution, Provenance, and Removal (Machine Unlearning)",
+   "speakers": "Bryan Kian Hsiang Low (Associate Professor, National University of Singapore)",
+   "url": ""
+  },
+  {
+   "start": "14:45",
+   "end": "16:15",
+   "type": "posters",
+   "session": "Poster session",
+   "title": "Poster session",
+   "speakers": "",
+   "url": ""
+  },
+  {
+   "start": "16:15",
+   "end": "16:30",
+   "type": "other",
+   "session": "Closing remarks",
+   "title": "Closing remarks and awards",
+   "speakers": "",
+   "url": ""
+  }
+ ],
+ "papers": [
+  {
+   "title": "Tracing Generated Samples to Training-Data Clusters in Flow-Matching Models",
+   "authors": "Rania Briq, Ohad Fried, Michael Kamp, Stefan Kesselheim",
+   "url": "",
+   "session": "",
+   "award": "oral"
+  },
+  {
+   "title": "Data Attribution Should Steer Pretraining",
+   "authors": "Glenn Matlin, Chandreyi Chakraborty, Mohammed Rehan Parwani, Saehee Eom, Anthony Wen-Ming Zang, Akhil Theerthala, Arjun Chatterjee, Tejas Khandwekar, Brandon Michaels, Alvin Deng, Mark Riedl",
+   "url": "",
+   "session": "",
+   "award": "oral"
+  },
+  {
+   "title": "LinMix: Data Mixing as Linear Domain Attribution",
+   "authors": "Hubert Baniecki, Przemyslaw Biecek, Martin Pawelczyk",
+   "url": "",
+   "session": "",
+   "award": "oral"
+  },
+  {
+   "title": "From Behavior to Provenance: Attributing Tabular Foundation Models to Synthetic Pretraining Data",
+   "authors": "Mohamed Bouadi, Nassim Bouarour, Shivam Dubey, Aditya Tanna, Vinay kumar Sankarapu",
+   "url": "",
+   "session": "",
+   "award": "oral"
+  }
+ ]
+}

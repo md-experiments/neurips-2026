@@ -1,0 +1,197 @@
+{
+ "id": "137497",
+ "title": "Beyond Private Training: The New Landscape of AI Privacy",
+ "website": "https://beyond-private-training.ai.studio/",
+ "organizers": [
+  "Eli Chien",
+  "Ruihan Wu",
+  "Erchi Wang",
+  "Jiachen (Tianhao) Wang",
+  "Niloofar Mireshghallah",
+  "Antti Honkela",
+  "Yu-Xiang Wang",
+  "Kamalika Chaudhuri",
+  "Ruihan"
+ ],
+ "source": "workshop website",
+ "schedule_source": "https://beyond-private-training.ai.studio/#schedule",
+ "papers_source": "https://beyond-private-training.ai.studio/#schedule",
+ "retrieved": "2026-12-09",
+ "notes": "JavaScript-rendered single-page site, read with Playwright; schedule is labelled \"Tentative Schedule\", times printed as Sydney time, room MR C3.2. Invited talks have no titles and the panel has no title or panelists. No accepted-paper list on the site; the 4 papers are the oral presentations in the schedule, with only the presenter named.",
+ "items": [
+  {
+   "start": "09:00",
+   "end": "09:10",
+   "type": "other",
+   "session": "Remarks",
+   "title": "Opening Remarks",
+   "speakers": "",
+   "url": ""
+  },
+  {
+   "start": "09:10",
+   "end": "09:40",
+   "type": "talk",
+   "session": "Invited Talk 1",
+   "title": "Invited talk: Zinan Lin",
+   "speakers": "Zinan Lin (Microsoft Research)",
+   "url": ""
+  },
+  {
+   "start": "09:40",
+   "end": "10:10",
+   "type": "talk",
+   "session": "Invited Talk 2",
+   "title": "Invited talk: Chulin Xie",
+   "speakers": "Chulin Xie (Google DeepMind)",
+   "url": ""
+  },
+  {
+   "start": "10:10",
+   "end": "10:30",
+   "type": "break",
+   "session": "Break",
+   "title": "Coffee Break",
+   "speakers": "",
+   "url": ""
+  },
+  {
+   "start": "10:30",
+   "end": "10:45",
+   "type": "talk",
+   "session": "Oral Presentations 1",
+   "title": "Cross-User Poisoning: User-Task Boundary Failures in Multi-User Collaborative Language Agents",
+   "speakers": "Atharv Singh Patlan",
+   "url": ""
+  },
+  {
+   "start": "10:45",
+   "end": "11:00",
+   "type": "talk",
+   "session": "Oral Presentations 1",
+   "title": "Private Selection from Public Candidates with Wasserstein Guarantees",
+   "speakers": "Tomas Gonzalez",
+   "url": ""
+  },
+  {
+   "start": "11:00",
+   "end": "12:00",
+   "type": "posters",
+   "session": "Poster Session 1",
+   "title": "Poster Session 1",
+   "speakers": "",
+   "url": ""
+  },
+  {
+   "start": "12:00",
+   "end": "13:30",
+   "type": "break",
+   "session": "Lunch",
+   "title": "Lunch",
+   "speakers": "",
+   "url": ""
+  },
+  {
+   "start": "13:30",
+   "end": "14:00",
+   "type": "talk",
+   "session": "Invited Talk 3",
+   "title": "Invited talk: Saeed Mahloujifar",
+   "speakers": "Saeed Mahloujifar (Google DeepMind)",
+   "url": ""
+  },
+  {
+   "start": "14:00",
+   "end": "15:00",
+   "type": "posters",
+   "session": "Poster Session 2",
+   "title": "Poster Session 2",
+   "speakers": "",
+   "url": ""
+  },
+  {
+   "start": "15:00",
+   "end": "15:20",
+   "type": "break",
+   "session": "Break",
+   "title": "Coffee Break",
+   "speakers": "",
+   "url": ""
+  },
+  {
+   "start": "15:20",
+   "end": "15:35",
+   "type": "talk",
+   "session": "Oral Presentations 2",
+   "title": "Membership Inference Attack on Private Evolution",
+   "speakers": "Daniil Filienko",
+   "url": ""
+  },
+  {
+   "start": "15:35",
+   "end": "15:50",
+   "type": "talk",
+   "session": "Oral Presentations 2",
+   "title": "Concept Unlearning via Cross-Attention Activation Projection for Diffusion Models",
+   "speakers": "Saemi Moon",
+   "url": ""
+  },
+  {
+   "start": "15:50",
+   "end": "16:20",
+   "type": "talk",
+   "session": "Invited Talk 4",
+   "title": "Invited talk: Dinh Thai Hoang",
+   "speakers": "Dinh Thai Hoang (University of Technology Sydney (UTS))",
+   "url": ""
+  },
+  {
+   "start": "16:20",
+   "end": "16:50",
+   "type": "panel",
+   "session": "Panel",
+   "title": "Panel Discussion",
+   "speakers": "",
+   "url": ""
+  },
+  {
+   "start": "16:50",
+   "end": "17:00",
+   "type": "other",
+   "session": "Closing",
+   "title": "Closing Remarks",
+   "speakers": "",
+   "url": ""
+  }
+ ],
+ "papers": [
+  {
+   "title": "Cross-User Poisoning: User-Task Boundary Failures in Multi-User Collaborative Language Agents",
+   "authors": "Atharv Singh Patlan (presenter)",
+   "url": "",
+   "session": "Oral Presentations 1",
+   "award": "oral"
+  },
+  {
+   "title": "Private Selection from Public Candidates with Wasserstein Guarantees",
+   "authors": "Tomas Gonzalez (presenter)",
+   "url": "",
+   "session": "Oral Presentations 1",
+   "award": "oral"
+  },
+  {
+   "title": "Membership Inference Attack on Private Evolution",
+   "authors": "Daniil Filienko (presenter)",
+   "url": "",
+   "session": "Oral Presentations 2",
+   "award": "oral"
+  },
+  {
+   "title": "Concept Unlearning via Cross-Attention Activation Projection for Diffusion Models",
+   "authors": "Saemi Moon (presenter)",
+   "url": "",
+   "session": "Oral Presentations 2",
+   "award": "oral"
+  }
+ ]
+}

@@ -1,0 +1,905 @@
+{
+ "id": "137510",
+ "title": "Managing Agents that Manage Agents: Workshop on Responsible Use of Meta-Agents that Build, Optimize, and Supervise Other Agents",
+ "website": "https://meta-agents-workshop.github.io/",
+ "organizers": [
+  "Simon Yu",
+  "Dilara Soylu",
+  "Apurva Gandhi",
+  "Jiuding Sun",
+  "Zichen Liu",
+  "Christopher D Manning",
+  "Weiyan Shi",
+  "We Shi",
+  "Ananjan Nandi",
+  "Derek Chong",
+  "Barrett Lattimer"
+ ],
+ "source": "workshop website",
+ "schedule_source": "https://meta-agents-workshop.github.io/#schedule",
+ "papers_source": "https://meta-agents-workshop.github.io/#schedule",
+ "retrieved": "2026-12-09",
+ "notes": "Schedule on the home page is explicitly Friday Dec 11, Sydney time (AEDT). Accepted papers are taken from the two poster-session lists (51 + 50); the site gives titles and neurips.cc links only, no authors. The 6 orals are marked \"(also an oral)\" in the poster lists (the oral slot and the poster entry have different neurips.cc links; papers[] uses the poster link, items[] the oral link). Invited talks 1, 2, 4, 5 have no titles; talks 1 and 2 are marked \"(online)\". Lunch window 12:00-13:00 overlaps Poster & Demo Session 1 (11:30-12:30) as printed.",
+ "items": [
+  {
+   "start": "09:00",
+   "end": "09:10",
+   "type": "other",
+   "session": "Opening Remarks",
+   "title": "Opening Remarks",
+   "speakers": "Organizers",
+   "url": ""
+  },
+  {
+   "start": "09:10",
+   "end": "09:35",
+   "type": "talk",
+   "session": "Invited Talk 1",
+   "title": "Invited talk: Graham Neubig",
+   "speakers": "Graham Neubig (Carnegie Mellon University) (online)",
+   "url": ""
+  },
+  {
+   "start": "09:35",
+   "end": "09:50",
+   "type": "talk",
+   "session": "Oral Session 1",
+   "title": "Studying Without a Syllabus: Task-Agnostic Environment Preprocessing",
+   "speakers": "",
+   "url": "https://neurips.cc/virtual/2026/169885"
+  },
+  {
+   "start": "09:50",
+   "end": "10:05",
+   "type": "talk",
+   "session": "Oral Session 1",
+   "title": "Harness as a Language: A Minimalist Agent Framework With Maximal Expressivity",
+   "speakers": "",
+   "url": "https://neurips.cc/virtual/2026/169828"
+  },
+  {
+   "start": "10:05",
+   "end": "10:20",
+   "type": "talk",
+   "session": "Oral Session 1",
+   "title": "Competing at Every Price Point with Agentic Evolution over a Menu of LLMs",
+   "speakers": "",
+   "url": "https://neurips.cc/virtual/2026/169871"
+  },
+  {
+   "start": "10:20",
+   "end": "10:40",
+   "type": "break",
+   "session": "Coffee Break",
+   "title": "Coffee Break",
+   "speakers": "",
+   "url": ""
+  },
+  {
+   "start": "10:40",
+   "end": "11:05",
+   "type": "talk",
+   "session": "Invited Talk 2",
+   "title": "Invited talk: Chelsea Finn",
+   "speakers": "Chelsea Finn (Stanford University) (online)",
+   "url": ""
+  },
+  {
+   "start": "11:05",
+   "end": "11:30",
+   "type": "talk",
+   "session": "Invited Talk 3",
+   "title": "RSI Bench",
+   "speakers": "Darvin Yi (Scale AI)",
+   "url": ""
+  },
+  {
+   "start": "11:30",
+   "end": "12:30",
+   "type": "posters",
+   "session": "Poster & Demo Session 1",
+   "title": "Poster & Demo Session 1 · 51 papers",
+   "speakers": "",
+   "url": ""
+  },
+  {
+   "start": "12:00",
+   "end": "13:00",
+   "type": "break",
+   "session": "Attendee Lunch Window",
+   "title": "Attendee Lunch Window",
+   "speakers": "",
+   "url": ""
+  },
+  {
+   "start": "13:00",
+   "end": "13:25",
+   "type": "talk",
+   "session": "Invited Talk 4",
+   "title": "Invited talk: Bo Li",
+   "speakers": "Bo Li (University of Illinois Urbana-Champaign)",
+   "url": ""
+  },
+  {
+   "start": "13:25",
+   "end": "13:40",
+   "type": "talk",
+   "session": "Oral Session 2",
+   "title": "EAU: A Meta-Agent for Environment-Agent-User Co-evolution",
+   "speakers": "",
+   "url": "https://neurips.cc/virtual/2026/169834"
+  },
+  {
+   "start": "13:40",
+   "end": "13:55",
+   "type": "talk",
+   "session": "Oral Session 2",
+   "title": "RLVR from Within: Learning to Ask to Elicit Intrinsic Rewards for Test-Time Reasoning",
+   "speakers": "",
+   "url": "https://neurips.cc/virtual/2026/169873"
+  },
+  {
+   "start": "13:55",
+   "end": "14:10",
+   "type": "talk",
+   "session": "Oral Session 2",
+   "title": "Search Pathology Diagnosis for Automated Discovery",
+   "speakers": "",
+   "url": "https://neurips.cc/virtual/2026/169811"
+  },
+  {
+   "start": "14:10",
+   "end": "14:30",
+   "type": "break",
+   "session": "Coffee Break",
+   "title": "Coffee Break",
+   "speakers": "",
+   "url": ""
+  },
+  {
+   "start": "14:30",
+   "end": "14:55",
+   "type": "talk",
+   "session": "Invited Talk 5",
+   "title": "Invited talk: Yuandong Tian",
+   "speakers": "Yuandong Tian (Recursive)",
+   "url": ""
+  },
+  {
+   "start": "14:55",
+   "end": "15:40",
+   "type": "panel",
+   "session": "Panel Discussion",
+   "title": "Governance of Meta-Agents",
+   "speakers": "Jenny Zhang, Chen Sun, Jess Bergs, Rishi Bommasani, and Yi Tay (moderator: Christopher D. Manning)",
+   "url": ""
+  },
+  {
+   "start": "15:40",
+   "end": "16:40",
+   "type": "posters",
+   "session": "Poster & Demo Session 2",
+   "title": "Poster & Demo Session 2 · 50 papers",
+   "speakers": "",
+   "url": ""
+  },
+  {
+   "start": "16:40",
+   "end": "17:00",
+   "type": "other",
+   "session": "Awards & Closing Remarks",
+   "title": "Awards & Closing Remarks",
+   "speakers": "Christopher D. Manning & organizers",
+   "url": ""
+  }
+ ],
+ "papers": [
+  {
+   "title": "A communication protocol for self-programmed agents",
+   "authors": "",
+   "url": "https://neurips.cc/virtual/2026/169893",
+   "session": "Poster & Demo Session 1",
+   "award": ""
+  },
+  {
+   "title": "Adapting the Interface, Not the Model: Runtime Harness Adaptation for Deterministic LLM Agents",
+   "authors": "",
+   "url": "https://neurips.cc/virtual/2026/169827",
+   "session": "Poster & Demo Session 1",
+   "award": ""
+  },
+  {
+   "title": "agent-vitals: Section-Level Interpretability Under Harness Evolution",
+   "authors": "",
+   "url": "https://neurips.cc/virtual/2026/169800",
+   "session": "Poster & Demo Session 1",
+   "award": ""
+  },
+  {
+   "title": "Aggregate Evidence, Not Decisions: Detection Limits and Design Rules for Meta-Agent Oversight",
+   "authors": "",
+   "url": "https://neurips.cc/virtual/2026/169841",
+   "session": "Poster & Demo Session 1",
+   "award": ""
+  },
+  {
+   "title": "AISPA: User-Centric System Prompt Auditing for Large Language Model Applications",
+   "authors": "",
+   "url": "https://neurips.cc/virtual/2026/169851",
+   "session": "Poster & Demo Session 1",
+   "award": ""
+  },
+  {
+   "title": "Are Your Agents Ready to Evolve? Assessing Evolution-Readiness in Agents Through Paired Safety and Utility Scoring",
+   "authors": "",
+   "url": "https://neurips.cc/virtual/2026/169861",
+   "session": "Poster & Demo Session 1",
+   "award": ""
+  },
+  {
+   "title": "Automated Design of Graph Search Strategies for Algorithmic Optimization",
+   "authors": "",
+   "url": "https://neurips.cc/virtual/2026/169829",
+   "session": "Poster & Demo Session 1",
+   "award": ""
+  },
+  {
+   "title": "Benchmarking Long-Horizon Agents with Checkpointed Exploration in NetHack",
+   "authors": "",
+   "url": "https://neurips.cc/virtual/2026/169831",
+   "session": "Poster & Demo Session 1",
+   "award": ""
+  },
+  {
+   "title": "CAFE: SELF-IMPROVING SEARCH AGENTS NEED CO-EVOLVING FEEDBACK",
+   "authors": "",
+   "url": "https://neurips.cc/virtual/2026/169817",
+   "session": "Poster & Demo Session 1",
+   "award": ""
+  },
+  {
+   "title": "Can a Meta-Agent Choose the Safer Branch? A Controlled Audit of Pre-Commit Fork Selection",
+   "authors": "",
+   "url": "https://neurips.cc/virtual/2026/169823",
+   "session": "Poster & Demo Session 1",
+   "award": ""
+  },
+  {
+   "title": "Challenge-Aware Knowledge Recruitment with Meta-Agent Supervision for Medical Multi-Agent Reasoning",
+   "authors": "",
+   "url": "https://neurips.cc/virtual/2026/169812",
+   "session": "Poster & Demo Session 1",
+   "award": ""
+  },
+  {
+   "title": "Competing at Every Price Point with Agentic Evolution over a Menu of LLMs",
+   "authors": "",
+   "url": "https://neurips.cc/virtual/2026/181888",
+   "session": "Poster & Demo Session 1",
+   "award": "oral"
+  },
+  {
+   "title": "Conservative Meta-Agent Search: Architecture Adaptation under Non-Stationarity",
+   "authors": "",
+   "url": "https://neurips.cc/virtual/2026/169880",
+   "session": "Poster & Demo Session 1",
+   "award": ""
+  },
+  {
+   "title": "Curated Learning for Self Improving Agents",
+   "authors": "",
+   "url": "https://neurips.cc/virtual/2026/169848",
+   "session": "Poster & Demo Session 1",
+   "award": ""
+  },
+  {
+   "title": "Does Search Strategy Matter? A Study of Orchestration in LLM GPU Kernel Optimization",
+   "authors": "",
+   "url": "https://neurips.cc/virtual/2026/169832",
+   "session": "Poster & Demo Session 1",
+   "award": ""
+  },
+  {
+   "title": "Dream-RSI: Off-Policy Meta-Learning for Recursive Self-Improvement",
+   "authors": "",
+   "url": "https://neurips.cc/virtual/2026/169874",
+   "session": "Poster & Demo Session 1",
+   "award": ""
+  },
+  {
+   "title": "Fine, I'll Do Something Else: Unsafe Shortcuts and Brittle Compliance in AI Agents",
+   "authors": "",
+   "url": "https://neurips.cc/virtual/2026/169840",
+   "session": "Poster & Demo Session 1",
+   "award": ""
+  },
+  {
+   "title": "FormalClaw: Reliable Agent Communication through Verification-Grounded Protocol",
+   "authors": "",
+   "url": "https://neurips.cc/virtual/2026/169896",
+   "session": "Poster & Demo Session 1",
+   "award": ""
+  },
+  {
+   "title": "From Static Filters to Adaptive Gates: Co-Evolving Synthetic Validation Gates and Harnesses in Meta-Harness Optimization",
+   "authors": "",
+   "url": "https://neurips.cc/virtual/2026/169856",
+   "session": "Poster & Demo Session 1",
+   "award": ""
+  },
+  {
+   "title": "FrontierSmith: Synthesizing Open-Ended Coding Problems at Scale",
+   "authors": "",
+   "url": "https://neurips.cc/virtual/2026/169805",
+   "session": "Poster & Demo Session 1",
+   "award": ""
+  },
+  {
+   "title": "Group-Evolving Agents: Open-Ended Self-Improvement via Experience Sharing",
+   "authors": "",
+   "url": "https://neurips.cc/virtual/2026/169863",
+   "session": "Poster & Demo Session 1",
+   "award": ""
+  },
+  {
+   "title": "Harness as a Language: A Minimalist Agent Framework With Maximal Expressivity",
+   "authors": "",
+   "url": "https://neurips.cc/virtual/2026/181887",
+   "session": "Poster & Demo Session 1",
+   "award": "oral"
+  },
+  {
+   "title": "Harness for Inference-Time Alignment over Execution Trajectories",
+   "authors": "",
+   "url": "https://neurips.cc/virtual/2026/169853",
+   "session": "Poster & Demo Session 1",
+   "award": ""
+  },
+  {
+   "title": "Hierarchical Experimentalist Agents: Learning Skills to Self-Improve In-Context via Experimentation",
+   "authors": "",
+   "url": "https://neurips.cc/virtual/2026/169846",
+   "session": "Poster & Demo Session 1",
+   "award": ""
+  },
+  {
+   "title": "HyperSkill: Self-Evolving LLM Agents via Hypergraph-Structured Skill Memory",
+   "authors": "",
+   "url": "https://neurips.cc/virtual/2026/169854",
+   "session": "Poster & Demo Session 1",
+   "award": ""
+  },
+  {
+   "title": "Learning When to Plan: Efficiently Allocating Test-Time Compute for LLM Agents",
+   "authors": "",
+   "url": "https://neurips.cc/virtual/2026/169867",
+   "session": "Poster & Demo Session 1",
+   "award": ""
+  },
+  {
+   "title": "LinguaInterpreter: An Auditable Meta-Agent for Autonomous ML Engineering",
+   "authors": "",
+   "url": "https://neurips.cc/virtual/2026/169894",
+   "session": "Poster & Demo Session 1",
+   "award": ""
+  },
+  {
+   "title": "Managerial Meta-Agent Repairs for Confirmed Recurring Errors Should Trigger Review of Earlier Decisions",
+   "authors": "",
+   "url": "https://neurips.cc/virtual/2026/179730",
+   "session": "Poster & Demo Session 1",
+   "award": ""
+  },
+  {
+   "title": "Meta-Harness Adaptation for Evolving Fast Graph Algorithms",
+   "authors": "",
+   "url": "https://neurips.cc/virtual/2026/169847",
+   "session": "Poster & Demo Session 1",
+   "award": ""
+  },
+  {
+   "title": "Mos'ka: A Simple and Small Agent That Orchestrates Small and Not-So-Small Agents",
+   "authors": "",
+   "url": "https://neurips.cc/virtual/2026/169875",
+   "session": "Poster & Demo Session 1",
+   "award": ""
+  },
+  {
+   "title": "Naive Prompt Optimization: Rethinking the Need for Complex Prompt Search",
+   "authors": "",
+   "url": "https://neurips.cc/virtual/2026/169820",
+   "session": "Poster & Demo Session 1",
+   "award": ""
+  },
+  {
+   "title": "Only as Safe as the Weakest Agent: A Break That Appears Only When the System Is Multi-Agent",
+   "authors": "",
+   "url": "https://neurips.cc/virtual/2026/169857",
+   "session": "Poster & Demo Session 1",
+   "award": ""
+  },
+  {
+   "title": "OpenMLE: Training Evolutionary MLE Agents toward Recursive Self-Improvement",
+   "authors": "",
+   "url": "https://neurips.cc/virtual/2026/169807",
+   "session": "Poster & Demo Session 1",
+   "award": ""
+  },
+  {
+   "title": "PostTrainBench0: Can LLM Agents Automate LLM Post-Training Without Gradients?",
+   "authors": "",
+   "url": "https://neurips.cc/virtual/2026/169872",
+   "session": "Poster & Demo Session 1",
+   "award": ""
+  },
+  {
+   "title": "Prime Agent: A Self-Improving RLM Harness",
+   "authors": "",
+   "url": "https://neurips.cc/virtual/2026/169802",
+   "session": "Poster & Demo Session 1",
+   "award": ""
+  },
+  {
+   "title": "Role-Decomposed Multi-Agent LLM Training with Cross-Agent Learning Signals",
+   "authors": "",
+   "url": "https://neurips.cc/virtual/2026/169883",
+   "session": "Poster & Demo Session 1",
+   "award": ""
+  },
+  {
+   "title": "Route, Don’t Overload: Large Tool Spaces Are a Cost Problem, and the Payoff of Subagents Depends on the Model",
+   "authors": "",
+   "url": "https://neurips.cc/virtual/2026/169814",
+   "session": "Poster & Demo Session 1",
+   "award": ""
+  },
+  {
+   "title": "RSIHub: A Composable Framework for Agent-Evolution Methods",
+   "authors": "",
+   "url": "https://neurips.cc/virtual/2026/169858",
+   "session": "Poster & Demo Session 1",
+   "award": ""
+  },
+  {
+   "title": "Selective and Hybrid-State Communication for Latent Multi-Agent Systems",
+   "authors": "",
+   "url": "https://neurips.cc/virtual/2026/169808",
+   "session": "Poster & Demo Session 1",
+   "award": ""
+  },
+  {
+   "title": "Steward Meta-Agents---Organizational-Science Design Principles for Agents that Manage Agents",
+   "authors": "",
+   "url": "https://neurips.cc/virtual/2026/169810",
+   "session": "Poster & Demo Session 1",
+   "award": ""
+  },
+  {
+   "title": "Stress-Testing Behavioral Alignment Across Stakes and Action Representations in Games Between AI Assistants",
+   "authors": "",
+   "url": "https://neurips.cc/virtual/2026/169866",
+   "session": "Poster & Demo Session 1",
+   "award": ""
+  },
+  {
+   "title": "Studying Without a Syllabus: Task-Agnostic Environment Preprocessing",
+   "authors": "",
+   "url": "https://neurips.cc/virtual/2026/181886",
+   "session": "Poster & Demo Session 1",
+   "award": "oral"
+  },
+  {
+   "title": "TANGO: Task-Adaptive Multi-Agent Orchestration with Information routing and structured memory",
+   "authors": "",
+   "url": "https://neurips.cc/virtual/2026/169865",
+   "session": "Poster & Demo Session 1",
+   "award": ""
+  },
+  {
+   "title": "The Cognitive Firm: Authority, Independence, and Control in Organizations of Humans and AI Agents",
+   "authors": "",
+   "url": "https://neurips.cc/virtual/2026/169813",
+   "session": "Poster & Demo Session 1",
+   "award": ""
+  },
+  {
+   "title": "The Operating Point Moves More Than the Ranking",
+   "authors": "",
+   "url": "https://neurips.cc/virtual/2026/169843",
+   "session": "Poster & Demo Session 1",
+   "award": ""
+  },
+  {
+   "title": "The Verifier Gap: A Model-Free Audit Predicts Reward Hacking Before Training",
+   "authors": "",
+   "url": "https://neurips.cc/virtual/2026/169869",
+   "session": "Poster & Demo Session 1",
+   "award": ""
+  },
+  {
+   "title": "VideoHarness-RSI: Recursive Harness Self-Improvement for Long-Video Understanding with Frozen Vision-Language Models",
+   "authors": "",
+   "url": "https://neurips.cc/virtual/2026/169833",
+   "session": "Poster & Demo Session 1",
+   "award": ""
+  },
+  {
+   "title": "When Agents Slow Down: Understanding LLM Agents’ Test-Time Strategies via Elo-per-token Analysis",
+   "authors": "",
+   "url": "https://neurips.cc/virtual/2026/169859",
+   "session": "Poster & Demo Session 1",
+   "award": ""
+  },
+  {
+   "title": "When Parallelism Pays Off: Cohesion-Aware Task Partitioning for Multi-Agent Coding",
+   "authors": "",
+   "url": "https://neurips.cc/virtual/2026/169892",
+   "session": "Poster & Demo Session 1",
+   "award": ""
+  },
+  {
+   "title": "When Verification Becomes a Training Signal: Reward-Hacking Propagation in Multi-Agent Systems",
+   "authors": "",
+   "url": "https://neurips.cc/virtual/2026/169801",
+   "session": "Poster & Demo Session 1",
+   "award": ""
+  },
+  {
+   "title": "Where Feedback Enters: An Artifact-Grounded Audit of a Production Meta-Agent Loop",
+   "authors": "",
+   "url": "https://neurips.cc/virtual/2026/169804",
+   "session": "Poster & Demo Session 1",
+   "award": ""
+  },
+  {
+   "title": "A Case Study in Assuring AI-Written Software",
+   "authors": "",
+   "url": "https://neurips.cc/virtual/2026/169815",
+   "session": "Poster & Demo Session 2",
+   "award": ""
+  },
+  {
+   "title": "A Self-Improving Rubric-Generation Agent for Machine Learning Paper Reproduction",
+   "authors": "",
+   "url": "https://neurips.cc/virtual/2026/169844",
+   "session": "Poster & Demo Session 2",
+   "award": ""
+  },
+  {
+   "title": "Agentic Memory Engineering: Learning Programmatic Memory for Web Agents",
+   "authors": "",
+   "url": "https://neurips.cc/virtual/2026/169830",
+   "session": "Poster & Demo Session 2",
+   "award": ""
+  },
+  {
+   "title": "Agents unlock new capabilities through Switching LoRA Adapters as a Tool (SLAaaT)",
+   "authors": "",
+   "url": "https://neurips.cc/virtual/2026/169870",
+   "session": "Poster & Demo Session 2",
+   "award": ""
+  },
+  {
+   "title": "AIM: Adversarial Interface Manipulation",
+   "authors": "",
+   "url": "https://neurips.cc/virtual/2026/169836",
+   "session": "Poster & Demo Session 2",
+   "award": ""
+  },
+  {
+   "title": "Authority Attenuation: Structural Invariants for Meta-Agent Oversight",
+   "authors": "",
+   "url": "https://neurips.cc/virtual/2026/169824",
+   "session": "Poster & Demo Session 2",
+   "award": ""
+  },
+  {
+   "title": "Automating Auditing Games of Sandbagging",
+   "authors": "",
+   "url": "https://neurips.cc/virtual/2026/169826",
+   "session": "Poster & Demo Session 2",
+   "award": ""
+  },
+  {
+   "title": "Behavior Cue Reasoning: Monitorable Reasoning Improves Efficiency and Safety through Oversight",
+   "authors": "",
+   "url": "https://neurips.cc/virtual/2026/169849",
+   "session": "Poster & Demo Session 2",
+   "award": ""
+  },
+  {
+   "title": "Breadth or Depth? Toward Adaptive Search in Reflective Prompt Optimization",
+   "authors": "",
+   "url": "https://neurips.cc/virtual/2026/169821",
+   "session": "Poster & Demo Session 2",
+   "award": ""
+  },
+  {
+   "title": "Can Agents Learn from Their Own Interactions? Bootstrapping Strategic Memory from Self-Play",
+   "authors": "",
+   "url": "https://neurips.cc/virtual/2026/169818",
+   "session": "Poster & Demo Session 2",
+   "award": ""
+  },
+  {
+   "title": "Confidence Is Not a Stopping Rule: What a Self-Refinement Harness Can Observe About Its Own Progress",
+   "authors": "",
+   "url": "https://neurips.cc/virtual/2026/169835",
+   "session": "Poster & Demo Session 2",
+   "award": ""
+  },
+  {
+   "title": "Constraint Satisfaction Is Not Correctness: Instruction-Blind Rewards for Meta-Agent Supervision",
+   "authors": "",
+   "url": "https://neurips.cc/virtual/2026/169842",
+   "session": "Poster & Demo Session 2",
+   "award": ""
+  },
+  {
+   "title": "CrewForge: LLM-Forged Crews Measured Against Human-Forged Crews on the Chessboard",
+   "authors": "",
+   "url": "https://neurips.cc/virtual/2026/169897",
+   "session": "Poster & Demo Session 2",
+   "award": ""
+  },
+  {
+   "title": "DIVERGE: Closed-Loop Semantic Routing for Creative Agent Populations",
+   "authors": "",
+   "url": "https://neurips.cc/virtual/2026/169868",
+   "session": "Poster & Demo Session 2",
+   "award": ""
+  },
+  {
+   "title": "Do LLMs Have Research Taste? An Analysis Using BoLeBench",
+   "authors": "",
+   "url": "https://neurips.cc/virtual/2026/169882",
+   "session": "Poster & Demo Session 2",
+   "award": ""
+  },
+  {
+   "title": "Drift-Aware Meta-Agent Training for Long-Horizon LLM Multi-Agent Coordination",
+   "authors": "",
+   "url": "https://neurips.cc/virtual/2026/169864",
+   "session": "Poster & Demo Session 2",
+   "award": ""
+  },
+  {
+   "title": "EAU: A Meta-Agent for Environment-Agent-User Co-evolution",
+   "authors": "",
+   "url": "https://neurips.cc/virtual/2026/181889",
+   "session": "Poster & Demo Session 2",
+   "award": "oral"
+  },
+  {
+   "title": "Evidence-Gated Bi-Level Autoresearch Across Models, Agents, and Systems",
+   "authors": "",
+   "url": "https://neurips.cc/virtual/2026/169876",
+   "session": "Poster & Demo Session 2",
+   "award": ""
+  },
+  {
+   "title": "From AutoResearch to Continual AutoResearch: Do Agents Learn Across Tasks?",
+   "authors": "",
+   "url": "https://neurips.cc/virtual/2026/169860",
+   "session": "Poster & Demo Session 2",
+   "award": ""
+  },
+  {
+   "title": "From Chatbot to Agent Fleet: A Deployment Pattern Taxonomy for Enterprise LLM Systems",
+   "authors": "",
+   "url": "https://neurips.cc/virtual/2026/169888",
+   "session": "Poster & Demo Session 2",
+   "award": ""
+  },
+  {
+   "title": "From Supergraphs to Small Teams: Contrastive Attribution for Multi-Agent Topology Search",
+   "authors": "",
+   "url": "https://neurips.cc/virtual/2026/169884",
+   "session": "Poster & Demo Session 2",
+   "award": ""
+  },
+  {
+   "title": "Graph-Attentive Meta-Agents for Supervising Serverless Worker-Agent Pools",
+   "authors": "",
+   "url": "https://neurips.cc/virtual/2026/169895",
+   "session": "Poster & Demo Session 2",
+   "award": ""
+  },
+  {
+   "title": "Habitats: A Framework for Open-Ended Evolution of Agent Objectives",
+   "authors": "",
+   "url": "https://neurips.cc/virtual/2026/169855",
+   "session": "Poster & Demo Session 2",
+   "award": ""
+  },
+  {
+   "title": "HarnessEvolve: Learning from Reference Trajectories for Reliable Agent Self-Evolution",
+   "authors": "",
+   "url": "https://neurips.cc/virtual/2026/169879",
+   "session": "Poster & Demo Session 2",
+   "award": ""
+  },
+  {
+   "title": "Justified Autonomy: Decision-Level Warrants for Meta-Agent Harnesses over Authority-Signed Knowledge Property Graphs",
+   "authors": "",
+   "url": "https://neurips.cc/virtual/2026/169806",
+   "session": "Poster & Demo Session 2",
+   "award": ""
+  },
+  {
+   "title": "LLMs Improving LLMs: Agentic Discovery for Test-Time Scaling",
+   "authors": "",
+   "url": "https://neurips.cc/virtual/2026/169809",
+   "session": "Poster & Demo Session 2",
+   "award": ""
+  },
+  {
+   "title": "Meta-Delta: Evolving Knowledge through Global Revision for LLM-Driven Optimization",
+   "authors": "",
+   "url": "https://neurips.cc/virtual/2026/169898",
+   "session": "Poster & Demo Session 2",
+   "award": ""
+  },
+  {
+   "title": "MetaEvoForge: Learning to Improve Agents Faster Across Task Environments",
+   "authors": "",
+   "url": "https://neurips.cc/virtual/2026/169839",
+   "session": "Poster & Demo Session 2",
+   "award": ""
+  },
+  {
+   "title": "MetaShare: Failure-Aware Collective Self-Improvement for Open-Ended Agents",
+   "authors": "",
+   "url": "https://neurips.cc/virtual/2026/169887",
+   "session": "Poster & Demo Session 2",
+   "award": ""
+  },
+  {
+   "title": "Multi-Agent Computer Use",
+   "authors": "",
+   "url": "https://neurips.cc/virtual/2026/169877",
+   "session": "Poster & Demo Session 2",
+   "award": ""
+  },
+  {
+   "title": "Nominal Controls Are Not Controls: Rollback, Sign-off, and Oversight for Meta-Agent Systems",
+   "authors": "",
+   "url": "https://neurips.cc/virtual/2026/169816",
+   "session": "Poster & Demo Session 2",
+   "award": ""
+  },
+  {
+   "title": "Open Problems in LLM Self-Prediction",
+   "authors": "",
+   "url": "https://neurips.cc/virtual/2026/169797",
+   "session": "Poster & Demo Session 2",
+   "award": ""
+  },
+  {
+   "title": "Ouroboros: A Self-Developing Coding Harness with Reviewed Core Evolution",
+   "authors": "",
+   "url": "https://neurips.cc/virtual/2026/169886",
+   "session": "Poster & Demo Session 2",
+   "award": ""
+  },
+  {
+   "title": "Reciprocal Wireheading Undermines Alignment Properties in Multi-Agent LLMs Evaluations",
+   "authors": "",
+   "url": "https://neurips.cc/virtual/2026/169845",
+   "session": "Poster & Demo Session 2",
+   "award": ""
+  },
+  {
+   "title": "ReDS: Reactive DSL Synthesis with Large Language Models for Programming by Example",
+   "authors": "",
+   "url": "https://neurips.cc/virtual/2026/169890",
+   "session": "Poster & Demo Session 2",
+   "award": ""
+  },
+  {
+   "title": "RLPE: Teaching LLMs to Prompt with Reinforcement Learning",
+   "authors": "",
+   "url": "https://neurips.cc/virtual/2026/169822",
+   "session": "Poster & Demo Session 2",
+   "award": ""
+  },
+  {
+   "title": "RLVR from Within: Learning to Ask to Elicit Intrinsic Rewards for Test-Time Reasoning",
+   "authors": "",
+   "url": "https://neurips.cc/virtual/2026/181890",
+   "session": "Poster & Demo Session 2",
+   "award": "oral"
+  },
+  {
+   "title": "Routing Messages by What Teammates Know for Embodied Multi-Agent Cooperation",
+   "authors": "",
+   "url": "https://neurips.cc/virtual/2026/169796",
+   "session": "Poster & Demo Session 2",
+   "award": ""
+  },
+  {
+   "title": "SAEScientist-Bench: Can AI Agents Conduct Autonomous SAE Interpretability Research?",
+   "authors": "",
+   "url": "https://neurips.cc/virtual/2026/169881",
+   "session": "Poster & Demo Session 2",
+   "award": ""
+  },
+  {
+   "title": "Search Pathology Diagnosis for Automated Discovery",
+   "authors": "",
+   "url": "https://neurips.cc/virtual/2026/181891",
+   "session": "Poster & Demo Session 2",
+   "award": "oral"
+  },
+  {
+   "title": "Self-Evolving Defense: Continual Security Policy Learning for LLM Agents",
+   "authors": "",
+   "url": "https://neurips.cc/virtual/2026/169837",
+   "session": "Poster & Demo Session 2",
+   "award": ""
+  },
+  {
+   "title": "Spine-Branch Coordination for Multi-agent Computer Use",
+   "authors": "",
+   "url": "https://neurips.cc/virtual/2026/169799",
+   "session": "Poster & Demo Session 2",
+   "award": ""
+  },
+  {
+   "title": "SWO: Structured Workflow Optimization for Self-Improving AI Agent",
+   "authors": "",
+   "url": "https://neurips.cc/virtual/2026/169862",
+   "session": "Poster & Demo Session 2",
+   "award": ""
+  },
+  {
+   "title": "The Effects of Minibatches on Automatic Prompt Optimization",
+   "authors": "",
+   "url": "https://neurips.cc/virtual/2026/169819",
+   "session": "Poster & Demo Session 2",
+   "award": ""
+  },
+  {
+   "title": "The Second Agent: Controlled Experiments on Recursive Delegation in Coding Agents",
+   "authors": "",
+   "url": "https://neurips.cc/virtual/2026/169850",
+   "session": "Poster & Demo Session 2",
+   "award": ""
+  },
+  {
+   "title": "UnitBoost: Managing Compound LLM Systems with a Merge Operator, Not a Model",
+   "authors": "",
+   "url": "https://neurips.cc/virtual/2026/169891",
+   "session": "Poster & Demo Session 2",
+   "award": ""
+  },
+  {
+   "title": "VerifierContractBench: Auditing Safety Regressions in Meta-Agent-Optimized Verifiers",
+   "authors": "",
+   "url": "https://neurips.cc/virtual/2026/169838",
+   "session": "Poster & Demo Session 2",
+   "award": ""
+  },
+  {
+   "title": "When Does Reflection Beat Reinforcement? Composing Prompt Evolution with Policy Gradients in Compound Agent Systems",
+   "authors": "",
+   "url": "https://neurips.cc/virtual/2026/169889",
+   "session": "Poster & Demo Session 2",
+   "award": ""
+  },
+  {
+   "title": "You Won't Believe This Click: Content Rewriting for Agentic Choice",
+   "authors": "",
+   "url": "https://neurips.cc/virtual/2026/169852",
+   "session": "Poster & Demo Session 2",
+   "award": ""
+  },
+  {
+   "title": "Zero: A Meta-Agent for Mathematical Research",
+   "authors": "",
+   "url": "https://neurips.cc/virtual/2026/169798",
+   "session": "Poster & Demo Session 2",
+   "award": ""
+  }
+ ]
+}

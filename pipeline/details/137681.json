@@ -1,0 +1,134 @@
+{
+ "id": "137681",
+ "title": "RoCo-Spring: The Robust Correspondence Challenge",
+ "website": "",
+ "organizers": [
+  "Shashank Agnihotri",
+  "Victor Oei",
+  "Jenny Schmalfuss",
+  "Katrin Bauer",
+  "Henrique Morimitsu",
+  "Andres Bruhn",
+  "Margret Keuper",
+  "Noah Berenguel Senn"
+ ],
+ "source": "neurips.cc",
+ "schedule_source": "https://neurips.cc/virtual/2026/competition/137681",
+ "papers_source": "https://neurips.cc/virtual/2026/competition/137681",
+ "retrieved": "2026-12-09",
+ "notes": "",
+ "items": [
+  {
+   "id": "181153",
+   "start": "16:20",
+   "end": "",
+   "type": "talk",
+   "title": "Invited Talk - Matteo Poggi",
+   "speakers": "Matteo Poggi",
+   "url": "https://neurips.cc/virtual/2026/181153",
+   "link": "",
+   "session": "Talk"
+  }
+ ],
+ "papers": [
+  {
+   "id": "179034",
+   "title": "Foundation Model Driven Optical Flow",
+   "authors": "PRAROOP CHANDA, Suryansh Kumar",
+   "url": "https://neurips.cc/virtual/2026/179034",
+   "link": "https://openreview.net/forum?id=zuRXHI62cn",
+   "session": "Invited Talk - Matteo Poggi",
+   "award": ""
+  },
+  {
+   "id": "179035",
+   "title": "CroCo-StableBridge: Risk-Aware Input Routing for a Frozen Stereo Matcher",
+   "authors": "SHAO-KAI LIU, Yun-Tze Tsai, Chih-Chung Hsu",
+   "url": "https://neurips.cc/virtual/2026/179035",
+   "link": "https://openreview.net/forum?id=vbGUvUXidK",
+   "session": "Invited Talk - Matteo Poggi",
+   "award": ""
+  },
+  {
+   "id": "179036",
+   "title": "From Failure Observability to Risk-Guided Input Adaptation in Stereo Matching",
+   "authors": "Eunsu Baek",
+   "url": "https://neurips.cc/virtual/2026/179036",
+   "link": "https://openreview.net/forum?id=tG2S5yNu2a",
+   "session": "Invited Talk - Matteo Poggi",
+   "award": ""
+  },
+  {
+   "id": "179037",
+   "title": "CAR-GR for RoCo-Spring: Clean-Anchored Adaptation with Error-Supervised Gated Residual Refinement",
+   "authors": "Zihang Shu, Xiangyu Guo, Changrui Li",
+   "url": "https://neurips.cc/virtual/2026/179037",
+   "link": "https://openreview.net/forum?id=gNwQB6jE0Z",
+   "session": "Invited Talk - Matteo Poggi",
+   "award": ""
+  },
+  {
+   "id": "179038",
+   "title": "Robust Stereo Matching under Missing Correspondence Evidence",
+   "authors": "Minji Jeon, Donggun Kim, Jeongbin You, Seungsang Oh",
+   "url": "https://neurips.cc/virtual/2026/179038",
+   "link": "https://openreview.net/forum?id=YG4vxor9aA",
+   "session": "Invited Talk - Matteo Poggi",
+   "award": ""
+  },
+  {
+   "id": "179039",
+   "title": "Asymmetric Degradation in Deep Stereo: Accuracy and Left-Right Consistency",
+   "authors": "Manu Chandran",
+   "url": "https://neurips.cc/virtual/2026/179039",
+   "link": "https://openreview.net/forum?id=YDHZ5C9kc5",
+   "session": "Invited Talk - Matteo Poggi",
+   "award": ""
+  },
+  {
+   "id": "179040",
+   "title": "PairBridge: Selective Optical-Flow Adaptation with Benefit–Harm Supervision",
+   "authors": "SHAO-KAI LIU, Yun-Tze Tsai, Chih-Chung Hsu",
+   "url": "https://neurips.cc/virtual/2026/179040",
+   "link": "https://openreview.net/forum?id=ShsYQK3k8d",
+   "session": "Invited Talk - Matteo Poggi",
+   "award": ""
+  },
+  {
+   "id": "179041",
+   "title": "SPEAR: Staged Pre-training and Expert Adapter Routing for Generalizable Optical Flow Learning",
+   "authors": "Takahiro Shindo, Taiju Watanabe",
+   "url": "https://neurips.cc/virtual/2026/179041",
+   "link": "https://openreview.net/forum?id=FMtSmCxOFk",
+   "session": "Invited Talk - Matteo Poggi",
+   "award": ""
+  },
+  {
+   "id": "179042",
+   "title": "Robust Scene Flow via Task-Wise Adaptation of Pretrained Stereo and Optical Flow",
+   "authors": "Donggun Kim, Minji Jeon, Jeongbin You, Seungsang Oh",
+   "url": "https://neurips.cc/virtual/2026/179042",
+   "link": "https://openreview.net/forum?id=2hM9uf3sw6",
+   "session": "Invited Talk - Matteo Poggi",
+   "award": ""
+  },
+  {
+   "id": "179725",
+   "title": "Robust Stereo Matching under Missing Correspondence Evidence",
+   "authors": "Minji Jeon, Donggun Kim, Jeongbin You, Seungsang Oh",
+   "url": "https://neurips.cc/virtual/2026/179725",
+   "link": "https://openreview.net/forum?id=YG4vxor9aA",
+   "session": "Invited Talk - Matteo Poggi",
+   "award": ""
+  },
+  {
+   "id": "179726",
+   "title": "SPEAR: Staged Pre-training and Expert Adapter Routing for Generalizable Optical Flow Learning",
+   "authors": "Takahiro Shindo, Taiju Watanabe",
+   "url": "https://neurips.cc/virtual/2026/179726",
+   "link": "https://openreview.net/forum?id=FMtSmCxOFk",
+   "session": "Invited Talk - Matteo Poggi",
+   "award": ""
+  }
+ ]
+}

@@ -6,7 +6,7 @@
 // Without a config, picks stay in this browser (with export / import) and comments are off.
 (function () {
   'use strict';
-  const DEFAULTS = {path: '', day: '', part: '', kind: '', track: '', country: '', industry: '', q: '', unit: 'agenda', view: 'calendar', past: '', going: '', who: '', chats: '', top: '', star: ''};
+  const DEFAULTS = {path: '', day: '', part: '', kind: '', track: '', country: '', industry: '', q: '', unit: 'agenda', view: 'calendar', past: '', going: '', who: '', chats: '', top: '', star: '', box: ''};
   const LS_PICKS = 'nx-neurips26-picks';
   // Firestore collections. The prefix keeps them apart from anything else in the same Firebase project.
   const COL = {picks: 'neurips2026_picks', threads: 'neurips2026_threads', votes: 'neurips2026_votes'};
@@ -138,10 +138,14 @@
   }));
   // stars from outside shortlists (data/stars.csv); the program still loads without them
   const starsFile = fetch('data/stars.csv').then((r) => (r.ok ? r.text() : '')).catch(() => '');
-  Promise.all([fetch('data/program.csv').then((r) => { if (!r.ok) throw new Error('HTTP ' + r.status); return r.text(); }), starsFile])
-    .then(([text, starText]) => { const all = d3.csvParse(text);
+  // each workshop's and competition's own website and where its schedule was read (data/event_details.csv); optional too
+  const eventsFile = fetch('data/event_details.csv').then((r) => (r.ok ? r.text() : '')).catch(() => '');
+  Promise.all([fetch('data/program.csv').then((r) => { if (!r.ok) throw new Error('HTTP ' + r.status); return r.text(); }), starsFile, eventsFile])
+    .then(([text, starText, eventText]) => { const all = d3.csvParse(text);
       const stars = new Map(d3.csvParse(starText).map((s) => [s.id, s]));
-      all.forEach((r) => { const s = stars.get(r.id); r.stars = s ? +s.stars || 0 : 0; r.starwhy = s ? s.sources : ''; }); const rows = all.filter((r) => !isPast(r.day)); state.cols = all.columns; state.allTalks = all; state.talks = rows; state.talksStatus = 'ok'; schedule(); restorePlace(); })
+      const events = new Map(d3.csvParse(eventText).map((e) => [e.id, e]));
+      all.forEach((r) => { const s = stars.get(r.id); r.stars = s ? +s.stars || 0 : 0; r.starwhy = s ? s.sources : '';
+        const e = events.get(r.id); r.site = e ? e.site : ''; r.src = e ? e.source : ''; r.srcurl = e ? e.schedule_url : ''; r.srcday = e ? e.retrieved : ''; }); const rows = all.filter((r) => !isPast(r.day)); state.cols = all.columns; state.allTalks = all; state.talks = rows; state.talksStatus = 'ok'; schedule(); restorePlace(); })
     .catch((e) => { console.error('program data', e); state.talksStatus = 'error'; schedule(); });
 
   // ---- who is using the page

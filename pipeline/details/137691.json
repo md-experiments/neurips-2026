@@ -1,0 +1,132 @@
+{
+ "id": "137691",
+ "title": "Speech Accessibility Project Challenge 2",
+ "website": "https://xiuwenz2.github.io/SAPC2-website/",
+ "organizers": [
+  "Mark Hasegawa-Johnson",
+  "Xiuwen Zheng",
+  "Subhashini Venugopalan",
+  "Dhruuv Agarwal",
+  "Venkatesh Ravichandran",
+  "Colin Lea",
+  "Edward Cutrell"
+ ],
+ "source": "neurips.cc",
+ "schedule_source": "https://neurips.cc/virtual/2026/competition/137691",
+ "papers_source": "",
+ "retrieved": "2026-12-09",
+ "notes": "",
+ "items": [
+  {
+   "id": "181056",
+   "start": "13:00",
+   "end": "13:15",
+   "type": "talk",
+   "title": "Mark Hasegawa-Johnson, Xiuwen Zheng, Subhashini Venugopalan, Dhruuv Agarwal, Venkatesh Ravichandran, Colin Lea, Ed Cutrell & Kush Bhardwaj, \"Speech Accessibility Project Challenge 2: Dysarthric Speech Recognition from Offline to Real Time\"",
+   "speakers": "Xiuwen Zheng, Subhashini Venugopalan, Dhruuv Agarwal, Venkatesh Ravichandran, Colin Lea, Edward Cutrell, Kush Bhardwaj, Mark Hasegawa-Johnson",
+   "url": "https://neurips.cc/virtual/2026/181056",
+   "link": "https://xiuwenz2.github.io/SAPC2-website/",
+   "session": "Talk"
+  },
+  {
+   "id": "181058",
+   "start": "13:15",
+   "end": "13:30",
+   "type": "talk",
+   "title": "Jinghao Chen, Michael Chan, Sicheng Jin, Mostafa Shahin and Beena Ahmed, \"Error-Aware Regression-Guided Fine-Tuning for Dysarthric Speech Recognition\"",
+   "speakers": "Beena Ahmed, Jinghao Chen",
+   "url": "https://neurips.cc/virtual/2026/181058",
+   "link": "",
+   "session": "Talk"
+  },
+  {
+   "id": "181059",
+   "start": "13:30",
+   "end": "13:45",
+   "type": "talk",
+   "title": "Vansh Nawander, Chaithra Reddy Nerella, and Manish Shrivastava, \"ASR for dysarthric speech in the Speech Accessibility Project Challenge\"",
+   "speakers": "Vansh Nawander",
+   "url": "https://neurips.cc/virtual/2026/181059",
+   "link": "https://huggingface.co/collections/vanshnawander/streaming-dysarthric-asr",
+   "session": "Talk"
+  },
+  {
+   "id": "181061",
+   "start": "13:45",
+   "end": "14:00",
+   "type": "talk",
+   "title": "Enes Mahmut Kulak and Cenk Demiroglu, \"Diverse Members, Plain Votes: Fine-Tuning and Combining Five Recognisers for Dysarthric Speech in SAPC2 Track 1\"",
+   "speakers": "Enes Mahmut Kulak",
+   "url": "https://neurips.cc/virtual/2026/181061",
+   "link": "",
+   "session": "Talk"
+  },
+  {
+   "id": "181063",
+   "start": "14:00",
+   "end": "14:15",
+   "type": "talk",
+   "title": "Leo Kaiya, LaVonne Roberts, and Bernard Muller, \"A Word That Stays: First-Word Stability in Streaming Dysarthric Speech Recognition in the Speech Accessibility Project Challenge\"",
+   "speakers": "Lavonne Roberts, Bernard Muller, Leo Kaiya",
+   "url": "https://neurips.cc/virtual/2026/181063",
+   "link": "",
+   "session": "Talk"
+  },
+  {
+   "id": "181062",
+   "start": "14:15",
+   "end": "14:30",
+   "type": "talk",
+   "title": "Mohammad Soleymanpour, Yeojeong Kim, Kenneth Cho, and Vijendra Raj Apsingekar, \"Test-Time Adaptation with Neural Memory for Dysarthric Speech Recognition\"",
+   "speakers": "Mohammad Soleymanpour, Mohammad Soleymanpour",
+   "url": "https://neurips.cc/virtual/2026/181062",
+   "link": "",
+   "session": "Talk"
+  },
+  {
+   "id": "181060",
+   "start": "14:30",
+   "end": "14:30",
+   "type": "talk",
+   "title": "Kien Nguyen, Tuan Dinh, and Tuan Anh Dinh, \"Fine-Tuning a Transducer for Impaired Speech: Where the Gains Appear and What They Mean for Evaluation\"",
+   "speakers": "Tuan Dinh, Kien Nguyen",
+   "url": "https://neurips.cc/virtual/2026/181060",
+   "link": "",
+   "session": "Talk"
+  },
+  {
+   "id": "181064",
+   "start": "14:30",
+   "end": "14:30",
+   "type": "talk",
+   "title": "Sanjid Hasan, Zaina Rahman, Suhita Islam Aurthi, MD Rashaduzzaman Rakib, Sadia Jahan Turabe, and Md. Wasif Rahman, \"Beyond Recognition Accuracy: Efficient CPU Streaming ASR for Dysarthric Speech\"",
+   "speakers": "Sanjid Hasan",
+   "url": "https://neurips.cc/virtual/2026/181064",
+   "link": "https://sanjidh090.github.io/Cadrate-ASR/",
+   "session": "Talk"
+  },
+  {
+   "id": "181105",
+   "start": "14:30",
+   "end": "14:30",
+   "type": "talk",
+   "title": "Junlong Shen, \"Coordinating Offline and Streaming Speech Recognizers for SAPC2\"",
+   "speakers": "Junlong Shen",
+   "url": "https://neurips.cc/virtual/2026/181105",
+   "link": "",
+   "session": "Talk"
+  },
+  {
+   "id": "182722",
+   "start": "14:30",
+   "end": "",
+   "type": "talk",
+   "title": "SooHwan Eom, Chang D. Yoo and Mark Hasegawa-Johnson, \"Dysarthric Speech Reconstruction with Source-Relative Output Selection\"",
+   "speakers": "SooHwan Eom, Chang Yoo, Mark Hasegawa-Johnson",
+   "url": "https://neurips.cc/virtual/2026/182722",
+   "link": "",
+   "session": "Talk"
+  }
+ ],
+ "papers": []
+}

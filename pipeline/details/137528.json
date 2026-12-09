@@ -1,0 +1,1118 @@
+{
+ "id": "137528",
+ "title": "OPT 2026: Optimization for Machine Learning",
+ "website": "https://opt-ml.org/",
+ "organizers": [
+  "Frederik Kunstner",
+  "Michael Crawshaw",
+  "Courtney Paquette",
+  "Fred Roosta",
+  "Sebastian Stich",
+  "Chulhee Yun"
+ ],
+ "source": "workshop website",
+ "schedule_source": "https://opt-ml.org/schedule.html",
+ "papers_source": "https://opt-ml.org/papers.html",
+ "retrieved": "2026-12-09",
+ "notes": "Site found at opt-ml.org (OPT 2026, Dec 11, Sydney). The schedule page refused direct download (403) and was read once through a page-to-text fetcher, so its row wording could not be checked against raw HTML; invited talks carry the site's 'Session N' labels. Papers were parsed from the raw papers page (authors with affiliations as listed). Poster-session assignment follows the schedule's rule (odd paper IDs plus the first two contributed talks in session 1, even IDs in session 2); applying it by paper ID to the other four orals is an assumption.",
+ "items": [
+  {
+   "start": "08:45",
+   "end": "09:00",
+   "type": "other",
+   "session": "Session 1",
+   "title": "Introduction",
+   "speakers": "Frederik Kunstner",
+   "url": ""
+  },
+  {
+   "start": "09:00",
+   "end": "09:30",
+   "type": "talk",
+   "session": "Session 1",
+   "title": "How does gradient descent work?",
+   "speakers": "Jeremy Cohen (Flatiron Institute)",
+   "url": ""
+  },
+  {
+   "start": "09:30",
+   "end": "10:00",
+   "type": "talk",
+   "session": "Contributed talks",
+   "title": "When Acceleration Breaks: (Stochastic) Edges of Stability in Normalized SGD",
+   "speakers": "Itay Lavie",
+   "url": "https://opt-ml.org/papers/2026/paper102.pdf"
+  },
+  {
+   "start": "09:30",
+   "end": "10:00",
+   "type": "talk",
+   "session": "Contributed talks",
+   "title": "A Defense of the Quadratic Model",
+   "speakers": "Pranav Nair",
+   "url": "https://opt-ml.org/papers/2026/paper131.pdf"
+  },
+  {
+   "start": "10:00",
+   "end": "11:00",
+   "type": "posters",
+   "session": "Poster Session 1",
+   "title": "Poster Session 1",
+   "speakers": "",
+   "url": ""
+  },
+  {
+   "start": "11:00",
+   "end": "11:30",
+   "type": "talk",
+   "session": "Session 2",
+   "title": "Who will optimize the optimizers?",
+   "speakers": "Madeleine Udell (Stanford)",
+   "url": ""
+  },
+  {
+   "start": "11:30",
+   "end": "12:00",
+   "type": "talk",
+   "session": "Contributed talks",
+   "title": "Averaged Mirror Descent: a Convergent Algorithm for Entropic Gromov–Wasserstein Problems",
+   "speakers": "Joanna Marks",
+   "url": "https://opt-ml.org/papers/2026/paper72.pdf"
+  },
+  {
+   "start": "11:30",
+   "end": "12:00",
+   "type": "talk",
+   "session": "Contributed talks",
+   "title": "An Update Noise Scale for Stateful Optimizers",
+   "speakers": "Param Mody",
+   "url": "https://opt-ml.org/papers/2026/paper76.pdf"
+  },
+  {
+   "start": "12:00",
+   "end": "14:00",
+   "type": "break",
+   "session": "Lunch",
+   "title": "Lunch",
+   "speakers": "",
+   "url": ""
+  },
+  {
+   "start": "14:00",
+   "end": "14:30",
+   "type": "talk",
+   "session": "Session 3",
+   "title": "Phases of muon: a high-dimensional analysis of a non-diagonal preconditioner",
+   "speakers": "Atish Agarwala (Google DeepMind)",
+   "url": ""
+  },
+  {
+   "start": "14:30",
+   "end": "15:00",
+   "type": "talk",
+   "session": "Contributed talks",
+   "title": "Muown Implicitly Performs Angular Step-size Decay",
+   "speakers": "Florian Hübler",
+   "url": "https://opt-ml.org/papers/2026/paper119.pdf"
+  },
+  {
+   "start": "14:30",
+   "end": "15:00",
+   "type": "talk",
+   "session": "Contributed talks",
+   "title": "Sign Descent Sees the Internal Basis: Opposite Learning Orders in Deep Matrix Factorization",
+   "speakers": "Arman Lotfalikhani",
+   "url": "https://opt-ml.org/papers/2026/paper194.pdf"
+  },
+  {
+   "start": "15:00",
+   "end": "16:00",
+   "type": "posters",
+   "session": "Poster Session 2",
+   "title": "Poster Session 2",
+   "speakers": "",
+   "url": ""
+  },
+  {
+   "start": "16:00",
+   "end": "16:30",
+   "type": "talk",
+   "session": "Session 4",
+   "title": "ScheduleFree+ - Learning Rate Free and Schedule Free Learning of LLMs",
+   "speakers": "Aaron Defazio (Meta)",
+   "url": ""
+  },
+  {
+   "start": "16:30",
+   "end": "17:00",
+   "type": "talk",
+   "session": "Session 4",
+   "title": "Beyond Scores: Proximal Diffusion Models",
+   "speakers": "Mateo Díaz (University of Chicago)",
+   "url": ""
+  },
+  {
+   "start": "17:00",
+   "end": "",
+   "type": "other",
+   "session": "Session 4",
+   "title": "Closing Remarks",
+   "speakers": "Sebastian Stich",
+   "url": ""
+  }
+ ],
+ "papers": [
+  {
+   "title": "When Acceleration Breaks: (Stochastic) Edges of Stability in Normalized SGD",
+   "authors": "Itay Lavie (Harvard University, Harvard University), Clarissa Lauditi (School of Engineering and Applied Sciences, Harvard University), Cengiz Pehlevan (School of Engineering and Applied Sciences, Harvard University)",
+   "url": "https://opt-ml.org/papers/2026/paper102.pdf",
+   "session": "Poster Session 1",
+   "award": "oral"
+  },
+  {
+   "title": "A Defense of the Quadratic Model",
+   "authors": "Alexandru Meterez (School of Engineering and Applied Sciences, Harvard University), Pranav Ajit Nair (Harvard University, Harvard University), Depen Morwani (Harvard University, Harvard University), Cengiz Pehlevan (School of Engineering and Applied Sciences, Harvard University), Sham M. Kakade (Harvard University), Alex Damian (Massachusetts Institute of Technology)",
+   "url": "https://opt-ml.org/papers/2026/paper131.pdf",
+   "session": "Poster Session 1",
+   "award": "oral"
+  },
+  {
+   "title": "Averaged Mirror Descent: a Convergent Algorithm for Entropic Gromov–Wasserstein Problems",
+   "authors": "Joanna Marks (Imperial College London), Gabriel Rioux, Riccardo Passeggeri (Imperial College London)",
+   "url": "https://opt-ml.org/papers/2026/paper72.pdf",
+   "session": "Poster Session 2",
+   "award": "oral"
+  },
+  {
+   "title": "An Update Noise Scale for Stateful Optimizers",
+   "authors": "Param Mody (University of British Columbia), Mark Schmidt (University of British Columbia)",
+   "url": "https://opt-ml.org/papers/2026/paper76.pdf",
+   "session": "Poster Session 2",
+   "award": "oral"
+  },
+  {
+   "title": "Muown Implicitly Performs Angular Step-size Decay",
+   "authors": "Florian Hübler (ETH Zurich), Kai Lion (ETHZ - ETH Zurich), Antonio Orvieto (ELLIS Institute Tübingen, Max Planck Institute for Intelligent Systems, Tübingen AI Center, Tübingen, Germany), Niao He (ETHZ - ETH Zurich)",
+   "url": "https://opt-ml.org/papers/2026/paper119.pdf",
+   "session": "Poster Session 1",
+   "award": "oral"
+  },
+  {
+   "title": "Sign Descent Sees the Internal Basis: Opposite Learning Orders in Deep Matrix Factorization",
+   "authors": "Arman Lotfalikhani (University of British Columbia), Connall Garrod (University of Oxford), Christos Thrampoulidis (University of British Columbia)",
+   "url": "https://opt-ml.org/papers/2026/paper194.pdf",
+   "session": "Poster Session 2",
+   "award": "oral"
+  },
+  {
+   "title": "Discount-Guided Policy Gradient for Average-Reward Optimization",
+   "authors": "Ian Hsieh (National Tsinghua University), Po-An Wang (National Tsinghua University)",
+   "url": "https://opt-ml.org/papers/2026/paper2.pdf",
+   "session": "Poster Session 2",
+   "award": ""
+  },
+  {
+   "title": "Low Rank Adaptive Friction for Memory-Efficient LLM Pretraining",
+   "authors": "Rajit Rajpal (University of Edinburgh), Benedict J. Leimkuhler (University of Edinburgh)",
+   "url": "https://opt-ml.org/papers/2026/paper3.pdf",
+   "session": "Poster Session 1",
+   "award": ""
+  },
+  {
+   "title": "One Size Does Not Fit All: Curvature-Aware Adaptive Perturbation for SAM",
+   "authors": "Alessia Rossi (University of Bristol), Felipe Campelo (University of Bristol), Gabriel L. Oliveira (University of Bristol)",
+   "url": "https://opt-ml.org/papers/2026/paper7.pdf",
+   "session": "Poster Session 1",
+   "award": ""
+  },
+  {
+   "title": "Asymptotic Regret Bounds for Multi-Task Linear Bandits with Shared Low-Rank Structure",
+   "authors": "Shiuh-Chyng Cheng (National Tsinghua University), Po-An Wang (National Tsinghua University)",
+   "url": "https://opt-ml.org/papers/2026/paper8.pdf",
+   "session": "Poster Session 2",
+   "award": ""
+  },
+  {
+   "title": "Multiplicative vs. Additive State Coupling in Learned Optimizer Schedules",
+   "authors": "Matthew Harper Langston (Qualcomm Inc, QualComm), Pierre-David Letourneau (Qualcomm Inc, QualComm), Dalton Jones (Qualcomm Inc, QualComm), Roland Memisevic (Qualcomm Inc, Qualcomm), Peter Scott (New York University), Mingu Lee (Qualcomm Inc, QualComm), Richard A. Lethin (Qualcomm Inc, QualComm), Christopher Lott (QualComm), Fatih Porikli (QualComm), Harris Teague (Qualcomm)",
+   "url": "https://opt-ml.org/papers/2026/paper9.pdf",
+   "session": "Poster Session 1",
+   "award": ""
+  },
+  {
+   "title": "Provable Edge-of-Stability for Adam on a One-Dimensional Quadratic",
+   "authors": "Yiman Fong (School of Engineering and Applied Sciences, Harvard University), Heng Yang (Harvard University, Harvard University / School of Engineering and Applied Sciences, Harvard University)",
+   "url": "https://opt-ml.org/papers/2026/paper10.pdf",
+   "session": "Poster Session 2",
+   "award": ""
+  },
+  {
+   "title": "Sharp Stationary Gaussian Approximation for Constant-Stepsize SGD",
+   "authors": "Junghoon Seo (PIT IN Cop.)",
+   "url": "https://opt-ml.org/papers/2026/paper12.pdf",
+   "session": "Poster Session 2",
+   "award": ""
+  },
+  {
+   "title": "Target-ESS Tempered Policy Optimization (TETPO): Smooth Variance Control via Bridge Importance Sampling",
+   "authors": "Shayan Mohajer Hamidi (LinkedIn), Kayhan Behdin (LinkedIn), Wenhui Zhu (LinkedIn), Aida Rahmattalabi, Jincheng Cao (LinkedIn), Jelena Markovic-Voronov (LinkedIn), Alborz Geramifard (LinkedIn)",
+   "url": "https://opt-ml.org/papers/2026/paper14.pdf",
+   "session": "Poster Session 2",
+   "award": ""
+  },
+  {
+   "title": "Graph Coarsening Enables Escaping Local Optima in Compute-Constrained Nonconvex MAX-CUT",
+   "authors": "Matthew Harper Langston (Qualcomm Inc, QualComm), Pierre-David Letourneau (Qualcomm Inc, QualComm), Dalton Jones (Qualcomm Inc, QualComm), Harris Teague (Qualcomm), Peter Scott (New York University), Mingu Lee (Qualcomm Inc, QualComm), Richard A. Lethin (Qualcomm Inc, QualComm), Christopher Lott (QualComm), Roland Memisevic (Qualcomm Inc, Qualcomm), Fatih Porikli (QualComm)",
+   "url": "https://opt-ml.org/papers/2026/paper16.pdf",
+   "session": "Poster Session 2",
+   "award": ""
+  },
+  {
+   "title": "Increasing-Batch AdGD under Glocal Smoothness",
+   "authors": "Jun-Hyun Kim (University of British Columbia), Param Mody (University of British Columbia), Curtis Fox (University of British Columbia), Mark Schmidt (University of Alberta / University of British Columbia)",
+   "url": "https://opt-ml.org/papers/2026/paper21.pdf",
+   "session": "Poster Session 1",
+   "award": ""
+  },
+  {
+   "title": "Critical-Point Geometry and Saddle Escape in Overparameterized Neural Optimization",
+   "authors": "RANJAN VEERABHADRASWAMY (Vellore Institute of Technology, AP), Ajith Jubilson E (VIT-AP Uiversity)",
+   "url": "https://opt-ml.org/papers/2026/paper25.pdf",
+   "session": "Poster Session 1",
+   "award": ""
+  },
+  {
+   "title": "When Best-of-Both-Worlds Is Impossible: Terminal-Ratio Bandits",
+   "authors": "Tianyi Gao ( Beijing Normal-Hong Kong Baptist University)",
+   "url": "https://opt-ml.org/papers/2026/paper26.pdf",
+   "session": "Poster Session 2",
+   "award": ""
+  },
+  {
+   "title": "Subspace Levenberg–Marquardt Algorithms in Training Neural Networks",
+   "authors": "MINH DUC HOANG (University of California, Davis)",
+   "url": "https://opt-ml.org/papers/2026/paper31.pdf",
+   "session": "Poster Session 1",
+   "award": ""
+  },
+  {
+   "title": "Adaptive Hyper-parameter Transfer for Adaptive Step Sizes",
+   "authors": "Davide Pucci (University of Florence), Leonardo Galli (Ludwig-Maximilians-Universität München), Matteo Lapucci (University of Florence), Holger Rauhut (Ludwig-Maximilians-Universität München)",
+   "url": "https://opt-ml.org/papers/2026/paper32.pdf",
+   "session": "Poster Session 2",
+   "award": ""
+  },
+  {
+   "title": "Zero-Order Optimization via Learnable Direction Sampling",
+   "authors": "Valery Parfenov (Moscow Independent Research Institute of Artificial Intelligence), Grigoriy Evseev (Moscow Independent Research Institute of Artificial Intelligence), Andrey Veprikov (Mohamed bin Zayed University of Artificial Intelligence), Nikolay Bushkov (T-tech AI Center), Stanislav Moiseev (T-Technologies), Aleksandr Beznosikov (Moscow Independent Research Institute of Artificial Intelligence)",
+   "url": "https://opt-ml.org/papers/2026/paper34.pdf",
+   "session": "Poster Session 2",
+   "award": ""
+  },
+  {
+   "title": "Compositional Generation with Pareto-aware Joint Energy Based Models",
+   "authors": "Ben Ma (Fudan University), Yatao Bian (National University of Singapore)",
+   "url": "https://opt-ml.org/papers/2026/paper35.pdf",
+   "session": "Poster Session 1",
+   "award": ""
+  },
+  {
+   "title": "Learning Complementary Modes for Pareto Set Optimization",
+   "authors": "Yuqing Wu (University of Illinois at Chicago), Zishun Yu (MAI - Microsoft), Xinhua Zhang (University of Illinois, Chicago)",
+   "url": "https://opt-ml.org/papers/2026/paper36.pdf",
+   "session": "Poster Session 2",
+   "award": ""
+  },
+  {
+   "title": "Minimal-norm univariate two-layer ReLU classification: Exact solutions and global optimality with skip connections",
+   "authors": "Karolina Drabik (University of Warsaw), Ben Lewis (University of Warwick), Antoni Puch (University of Warsaw), Etienne Boursier (INRIA), Piotr Hofman (University of Warsaw), Matthias Englert (University of Warwick), Ranko Lazic (University of Warwick)",
+   "url": "https://opt-ml.org/papers/2026/paper38.pdf",
+   "session": "Poster Session 2",
+   "award": ""
+  },
+  {
+   "title": "Code-to-Harness: Distilling Black-Box Optimizers from Self-Play",
+   "authors": "Yi Wu (Google), Zheng Ren, Zhiyu Hu (Google), Haochen Wang (Google), Daryl Chang (Google), Li Wei (Google), Ting Wang (Google), Zhen Li (Google), Pooja Gupta (Google), Nitin Jindal, Lukasz Heldt (Google)",
+   "url": "https://opt-ml.org/papers/2026/paper39.pdf",
+   "session": "Poster Session 1",
+   "award": ""
+  },
+  {
+   "title": "Accelerated Predictive Coding Networks via Direct Kolen-–Pollack Feedback Alignment",
+   "authors": "Davide Casnici (Delft University of Technology), Martin Lefebvre (Delft University of Technology), Justin Dauwels (Delft University of Technology), Charlotte Frenkel (Delft University of Technology)",
+   "url": "https://opt-ml.org/papers/2026/paper41.pdf",
+   "session": "Poster Session 1",
+   "award": ""
+  },
+  {
+   "title": "Revisiting Gradient-Normalized Linear Scalarization for Multi-Task Learning",
+   "authors": "Wenzhi HAN (The Chinese University of Hong Kong (Shenzhen)), Zhekai Liu (The Chinese University of Hong Kong), Junchi YANG (The Chinese University of Hong Kong (Shenzhen))",
+   "url": "https://opt-ml.org/papers/2026/paper42.pdf",
+   "session": "Poster Session 2",
+   "award": ""
+  },
+  {
+   "title": "Is Beating Adam Enough? Operator Conditioning and the Accuracy of Squared-Residual PDE Solvers",
+   "authors": "Aviad Lengo (Arising Technologies Inc.), Ali Keshavarzi (Stanford University)",
+   "url": "https://opt-ml.org/papers/2026/paper44.pdf",
+   "session": "Poster Session 2",
+   "award": ""
+  },
+  {
+   "title": "The Cleaning Layer: How the Convolution Bias on Task-Irrelevant Positions Inflates Curvature and Gradient Noise",
+   "authors": "Andreas Horlbeck (Bayerische Julius-Maximilians-Universität Würzburg), Adrian Krenzer (Bayerische Julius-Maximilians-Universität Würzburg)",
+   "url": "https://opt-ml.org/papers/2026/paper45.pdf",
+   "session": "Poster Session 1",
+   "award": ""
+  },
+  {
+   "title": "When Does Pruning Earn Its Optimization Cost? A Selection-Valid PAC–Bayes Diagnostic for Frontier Optimizers",
+   "authors": "Ahanaf Hasan Ariq (Ideal School and College)",
+   "url": "https://opt-ml.org/papers/2026/paper48.pdf",
+   "session": "Poster Session 2",
+   "award": ""
+  },
+  {
+   "title": "Small Batch Noise Restores Simplicity Bias of Muon",
+   "authors": "Tom Jacobs (CISPA Helmholtz Center for Information Security), Rebekka Burkholz (CISPA Helmholtz Center for Information Security)",
+   "url": "https://opt-ml.org/papers/2026/paper50.pdf",
+   "session": "Poster Session 2",
+   "award": ""
+  },
+  {
+   "title": "Adam or Gauss-Newton? A Comparative Study In Terms of Basis Alignment and SGD Noise",
+   "authors": "Bingbin Liu (Harvard University, Harvard University), Rachit Bansal (Harvard University), Depen Morwani (Harvard University, Harvard University), Nikhil Vyas (Harvard University), David Alvarez-Melis (School of Engineering and Applied Sciences, Harvard University), Sham M. Kakade (Harvard University)",
+   "url": "https://opt-ml.org/papers/2026/paper51.pdf",
+   "session": "Poster Session 1",
+   "award": ""
+  },
+  {
+   "title": "Parallelising Matrix-Products in Isotropic Multilayer Perceptrons",
+   "authors": "George Bird (University of Manchester)",
+   "url": "https://opt-ml.org/papers/2026/paper53.pdf",
+   "session": "Poster Session 1",
+   "award": ""
+  },
+  {
+   "title": "Federated Learning via Spectral Methods with Compressed Communication and Local Steps",
+   "authors": "Dmitriy Bystrov (Moscow Independent Research Institute of Artificial Intelligence), Daniil Medyakov (Moscow Independent Research Institute of Artificial Intelligence), Dmitry Bylinkin (Moscow Independent Research Institute of Artificial Intelligence), Aleksandr Beznosikov (Moscow Independent Research Institute of Artificial Intelligence)",
+   "url": "https://opt-ml.org/papers/2026/paper54.pdf",
+   "session": "Poster Session 2",
+   "award": ""
+  },
+  {
+   "title": "Multiple Descent for Random-Design Ridge Regression under Optimal Regularization and Independent Noise",
+   "authors": "Maxim Bochkov (Higher School of Economics, Higher School of Economics), Fedor Noskov (Higher School of Economics)",
+   "url": "https://opt-ml.org/papers/2026/paper55.pdf",
+   "session": "Poster Session 1",
+   "award": ""
+  },
+  {
+   "title": "Can Muon Adapt Its Stepsize Without Knowing the Solution Distance?",
+   "authors": "Yury Demidovich (King Abdullah University of Science and Technology), Abhishek Chakraborty (Arizona State University), Grigory Malinovsky (King Abdullah University of Science and Technology), Angelia Nedich (Arizona State University), Peter Richtárik (King Abdullah University of Science and Technology (KAUST))",
+   "url": "https://opt-ml.org/papers/2026/paper56.pdf",
+   "session": "Poster Session 2",
+   "award": ""
+  },
+  {
+   "title": "When Does Muon Actually Win? A Paired Data-, Time-, and Tuning-Budget Benchmark",
+   "authors": "Mushir Akhtar, Hazem N. Nounou (Hamad Bin Khalifa University), Majdi Mansouri (Sultan Qaboos University), Mohamed N. Nounou (Hamad Bin Khalifa University)",
+   "url": "https://opt-ml.org/papers/2026/paper57.pdf",
+   "session": "Poster Session 1",
+   "award": ""
+  },
+  {
+   "title": "SABLE-X: A Sparsity-Preserving GPU System for Batched Differentiable Nonlinear Solves in End-to-End Learning",
+   "authors": "Suho Park (Sogang University), Keunju Song (Korea Electronics Technology Institute), Hongseok Kim (Sogang University)",
+   "url": "https://opt-ml.org/papers/2026/paper58.pdf",
+   "session": "Poster Session 2",
+   "award": ""
+  },
+  {
+   "title": "Adaptive Bregman Alternating Projections for Feasible Gromov--Wasserstein Learning",
+   "authors": "Aoran Zhang (Rice University), Cesar A Uribe (Rice University)",
+   "url": "https://opt-ml.org/papers/2026/paper59.pdf",
+   "session": "Poster Session 1",
+   "award": ""
+  },
+  {
+   "title": "A Tight Lower Bound for Smooth Nonconvex Stochastic Optimization with Bounded Gradient Noise",
+   "authors": "Jikai Jin (Stanford University)",
+   "url": "https://opt-ml.org/papers/2026/paper61.pdf",
+   "session": "Poster Session 1",
+   "award": ""
+  },
+  {
+   "title": "Residual Cancellation and Sharp Data-Selection Bounds for Least Squares",
+   "authors": "Roshan Saxena",
+   "url": "https://opt-ml.org/papers/2026/paper62.pdf",
+   "session": "Poster Session 2",
+   "award": ""
+  },
+  {
+   "title": "Curvature-Aware Clipping: Mitigating Bias in DPSGD via Approximate Second-Order Information",
+   "authors": "Xincheng Xu (Australian National University), Thilina Ranbaduge (CSIRO), Thierry Rakotoarivelo (CSIRO), David Smith (CSIRO Data61)",
+   "url": "https://opt-ml.org/papers/2026/paper64.pdf",
+   "session": "Poster Session 2",
+   "award": ""
+  },
+  {
+   "title": "Stochastic Line Search under Nonuniform Smoothness beyond Interpolation",
+   "authors": "Jun-Hyun Kim (University of British Columbia), Mark Schmidt (University of Alberta / University of British Columbia)",
+   "url": "https://opt-ml.org/papers/2026/paper65.pdf",
+   "session": "Poster Session 1",
+   "award": ""
+  },
+  {
+   "title": "AF-Muon: An AdamW-Free Muon Optimizer for Tied-Embedding Models",
+   "authors": "Arash Lagzian (National University of Singapore), Paniz Halvachi (Independent), Junming Zhang (Shanghai Jiao Tong University), Zhouhan Lin (Shanghai Jiao Tong University), Dianbo Liu (National University of Singapore)",
+   "url": "https://opt-ml.org/papers/2026/paper66.pdf",
+   "session": "Poster Session 2",
+   "award": ""
+  },
+  {
+   "title": "Stronger Lower Bounds for (Non-)Anytime Acceleration of Gradient Descent",
+   "authors": "Minchan Jung (Korea Science Academy of KAIST), Hanseul Cho (Korea Advanced Institute of Science & Technology), Chulhee Yun (Korea Advanced Institute of Science & Technology)",
+   "url": "https://opt-ml.org/papers/2026/paper68.pdf",
+   "session": "Poster Session 2",
+   "award": ""
+  },
+  {
+   "title": "An Explicit Basin for Nesterov Acceleration under Local PL near a Manifold of Minimizers",
+   "authors": "Robert Förster (ETHZ - ETH Zurich), Max Obreiter (ETHZ - ETH Zurich), Tobias Steinbrecher (ETHZ - ETH Zurich)",
+   "url": "https://opt-ml.org/papers/2026/paper69.pdf",
+   "session": "Poster Session 1",
+   "award": ""
+  },
+  {
+   "title": "Optimal Algorithms for Nonsmooth Nonconvex Stochastic Optimization with Constraints",
+   "authors": "Gon Buzaglo (Princeton University), Guy Kornowski (EPFL / Institue for Advanced Study, Princeton)",
+   "url": "https://opt-ml.org/papers/2026/paper70.pdf",
+   "session": "Poster Session 2",
+   "award": ""
+  },
+  {
+   "title": "Critical Points of Linear Self-Attention with Quadratic Loss on a Single Training Example",
+   "authors": "Ava Berenji (UCLA Olga Radko Endowed Math Circle (ORMC)), Khang Nguyen (University of California, Los Angeles), Guido Montufar (UCLA / Max Planck Institute MIS)",
+   "url": "https://opt-ml.org/papers/2026/paper71.pdf",
+   "session": "Poster Session 1",
+   "award": ""
+  },
+  {
+   "title": "Linear Bandits under Exact Cyclic Sliding-Window Constraints",
+   "authors": "Seyed Mohammad Hadi Hosseini (Sharif University of Technology), Sattar Vakili (MediaTek Research)",
+   "url": "https://opt-ml.org/papers/2026/paper73.pdf",
+   "session": "Poster Session 1",
+   "award": ""
+  },
+  {
+   "title": "Second-Order Optimization with Asynchronous Curvature",
+   "authors": "El Mahdi Chayti (Swiss Federal Institute of Technology Lausanne), Martin Jaggi (EPFL)",
+   "url": "https://opt-ml.org/papers/2026/paper75.pdf",
+   "session": "Poster Session 1",
+   "award": ""
+  },
+  {
+   "title": "Data-Dependent Robust Termination of First-Order Methods for Support Vector Machines",
+   "authors": "Matthew Hough (University of Waterloo), Stephen A. Vavasis (University of Waterloo)",
+   "url": "https://opt-ml.org/papers/2026/paper77.pdf",
+   "session": "Poster Session 1",
+   "award": ""
+  },
+  {
+   "title": "Mirror Descent at the Edge of Stability",
+   "authors": "Vincent X. Wang (University of Chicago), Vikas K Garg (Aalto University)",
+   "url": "https://opt-ml.org/papers/2026/paper80.pdf",
+   "session": "Poster Session 2",
+   "award": ""
+  },
+  {
+   "title": "Ember: A Kilobyte-State Optimizer for Token Interfaces",
+   "authors": "Kathan Shah",
+   "url": "https://opt-ml.org/papers/2026/paper81.pdf",
+   "session": "Poster Session 1",
+   "award": ""
+  },
+  {
+   "title": "Minimizing Functions Close to Submodular Functions",
+   "authors": "Haruto Konno (the University of Tokyo), Shinji Ito (The University of Tokyo)",
+   "url": "https://opt-ml.org/papers/2026/paper82.pdf",
+   "session": "Poster Session 2",
+   "award": ""
+  },
+  {
+   "title": "Optimizer Memory Schedules for Outscaling the Overtraining Axis",
+   "authors": "Katie Everett (Massachusetts Institute of Technology), Shikai Qiu (New York University)",
+   "url": "https://opt-ml.org/papers/2026/paper84.pdf",
+   "session": "Poster Session 2",
+   "award": ""
+  },
+  {
+   "title": "From Geometry to Generalization: Why Row Normalization Can Beat Adam and Muon",
+   "authors": "Jihwan Kim (Korea Advanced Institute of Science & Technology / Seoul National University), Dogyoon Song (University of California, Davis), Chulhee Yun (Korea Advanced Institute of Science & Technology)",
+   "url": "https://opt-ml.org/papers/2026/paper85.pdf",
+   "session": "Poster Session 1",
+   "award": ""
+  },
+  {
+   "title": "AdasignSGD: Turning 1-Bit Worker Votes into Adaptive Updates",
+   "authors": "Xiaoyuan Liang (California Institute of Technology), Sebastian Loeschcke (University of Copenhagen), Thorsten Kurth (NVIDIA), Mads Toftrup (Aarhus University), Boris Bonev (NVIDIA), Anima Anandkumar (California Institute of Technology)",
+   "url": "https://opt-ml.org/papers/2026/paper86.pdf",
+   "session": "Poster Session 2",
+   "award": ""
+  },
+  {
+   "title": "Stochastic Nonconvex Bilevel Optimization: Improved Rates Without Rare-Visit Assumption",
+   "authors": "Daniel Cortild (University of Oxford), Mathias Staudigl (Universität Mannheim), Juan Peypouquet (University of Groningen), Coralia Cartis (University of Oxford)",
+   "url": "https://opt-ml.org/papers/2026/paper87.pdf",
+   "session": "Poster Session 1",
+   "award": ""
+  },
+  {
+   "title": "Muon Under Covariate Shift: Spectral Learning and Temporal Stability",
+   "authors": "Dmitrii Feoktistov (Yandex), Andrey Veprikov (Basic Research of Artificial Intelligence Laboratory (BRAIn Lab) / Moscow Independent Research Institute of Artificial Intelligence), Aleksandr Beznosikov (Moscow Independent Research Institute of Artificial Intelligence / Basic Research of Artificial Intelligence Laboratory (BRAIn Lab) / Innopolis University)",
+   "url": "https://opt-ml.org/papers/2026/paper89.pdf",
+   "session": "Poster Session 1",
+   "award": ""
+  },
+  {
+   "title": "When to use what Schatten-p norm in deep learning?",
+   "authors": "Thomas Pethick",
+   "url": "https://opt-ml.org/papers/2026/paper90.pdf",
+   "session": "Poster Session 2",
+   "award": ""
+  },
+  {
+   "title": "Zero-order Parameter-free Optimization for LMO-based Methods: Novel Approach for Efficient Fine-tuning",
+   "authors": "Dmitriy Bystrov (Moscow Independent Research Institute of Artificial Intelligence), Daniil Medyakov (Moscow Independent Research Institute of Artificial Intelligence), Dmitry Bylinkin (Moscow Independent Research Institute of Artificial Intelligence), Aleksandr Beznosikov (Moscow Independent Research Institute of Artificial Intelligence)",
+   "url": "https://opt-ml.org/papers/2026/paper92.pdf",
+   "session": "Poster Session 2",
+   "award": ""
+  },
+  {
+   "title": "Guarded Block Transfers for Polytope Distance: Linear Convergence with Explicit Constants and Gap-Certified Screening for SVM Training",
+   "authors": "mayank gupta",
+   "url": "https://opt-ml.org/papers/2026/paper93.pdf",
+   "session": "Poster Session 1",
+   "award": ""
+  },
+  {
+   "title": "Exact Branch-and-Bound for Subgraph-Count Splits in Second-Order Tree Boosting",
+   "authors": "Kentaro Nishioka (The University of Tokyo), Ichigaku Takigawa (The University of Tokyo / RIKEN / Hokkaido University)",
+   "url": "https://opt-ml.org/papers/2026/paper94.pdf",
+   "session": "Poster Session 2",
+   "award": ""
+  },
+  {
+   "title": "Diagnosing Recurrent Computation Reuse under Multitask Optimization",
+   "authors": "Tomoyuki Unno (The University of Tokyo / RIKEN), Ichigaku Takigawa (The University of Tokyo / RIKEN / Hokkaido University)",
+   "url": "https://opt-ml.org/papers/2026/paper95.pdf",
+   "session": "Poster Session 1",
+   "award": ""
+  },
+  {
+   "title": "Stochastic Compositional Optimization via Hybrid Momentum Frank--Wolfe",
+   "authors": "El Mahdi Chayti (Swiss Federal Institute of Technology Lausanne), Mohamad Fakhouri (Independent)",
+   "url": "https://opt-ml.org/papers/2026/paper96.pdf",
+   "session": "Poster Session 2",
+   "award": ""
+  },
+  {
+   "title": "Multilinear Approximate Carathéodory Theorem for Sparse Game Optimization",
+   "authors": "Martin Balko (Charles University Prague)",
+   "url": "https://opt-ml.org/papers/2026/paper97.pdf",
+   "session": "Poster Session 1",
+   "award": ""
+  },
+  {
+   "title": "Global Optimization via Softmin Energy Minimization",
+   "authors": "Samuele Saviozzi (University of Pisa), Andrea Agazzi (Universität Bern), Vittorio Carlei (University of Chieti), Marco Romito",
+   "url": "https://opt-ml.org/papers/2026/paper98.pdf",
+   "session": "Poster Session 2",
+   "award": ""
+  },
+  {
+   "title": "Self-Supervised Combinatorial Optimization with Constraints via Frank–Wolfe",
+   "authors": "Akbar Rafiey (New York University), Yifei Xu (New York University), Nikolaos Karalias (Massachusetts Institute of Technology)",
+   "url": "https://opt-ml.org/papers/2026/paper101.pdf",
+   "session": "Poster Session 1",
+   "award": ""
+  },
+  {
+   "title": "PDE-State Conditioning for Learned Optimization Using Physics-Informed Neural Networks",
+   "authors": "Farzana Yasmin (University of Houston), Ricardo Vilalta (University of Austin)",
+   "url": "https://opt-ml.org/papers/2026/paper103.pdf",
+   "session": "Poster Session 1",
+   "award": ""
+  },
+  {
+   "title": "Demystifying Pipeline Parallelism: First Theory for PipeDream",
+   "authors": "Ivan Ilin (King Abdullah University of Science and Technology), Peter Richtárik (King Abdullah University of Science and Technology (KAUST))",
+   "url": "https://opt-ml.org/papers/2026/paper104.pdf",
+   "session": "Poster Session 2",
+   "award": ""
+  },
+  {
+   "title": "How Does Muon Work in Private Deep Learning? Scalable Differentially Private Training via Orthogonalization",
+   "authors": "Alexander Gaponov (King Abdullah University of Science and Technology), Grigory Malinovsky (King Abdullah University of Science and Technology), Egor Shulgin (KAUST), Peter Richtárik (King Abdullah University of Science and Technology (KAUST))",
+   "url": "https://opt-ml.org/papers/2026/paper105.pdf",
+   "session": "Poster Session 1",
+   "award": ""
+  },
+  {
+   "title": "Can Acceleration in Gradient-Norm Minimization Be Anytime? Sharp Last-Iterate Limits in Smooth Convex Optimization",
+   "authors": "Pierre Vernimmen (Université Catholique de Louvain), François Glineur (UCLouvain)",
+   "url": "https://opt-ml.org/papers/2026/paper108.pdf",
+   "session": "Poster Session 2",
+   "award": ""
+  },
+  {
+   "title": "ZEMA: confidence-calibrated signed descent with only one state.",
+   "authors": "Ali Dadsetan (Dalhousie University), Domenic Rosati (Dalhousie University), Frank Rudzicz (Dalhousie University )",
+   "url": "https://opt-ml.org/papers/2026/paper109.pdf",
+   "session": "Poster Session 1",
+   "award": ""
+  },
+  {
+   "title": "Toward a First-Principles Update Geometry for the Language-Model Head",
+   "authors": "Aditya Somasundaram (Mohamed bin Zayed University of Artificial Intelligence), Charles Guille-Escuret (Mohamed bin Zayed University of Artificial Intelligence), Alexander Moreno (Mohamed bin Zayed University of Artificial Intelligence), Zhengzhong Liu (Mohamed bin Zayed University of Artificial Intelligence), Eric P. Xing (Mohamed bin Zayed Univeristy of AI)",
+   "url": "https://opt-ml.org/papers/2026/paper110.pdf",
+   "session": "Poster Session 2",
+   "award": ""
+  },
+  {
+   "title": "Partially Informed Stochastic Optimization via Zeroth-Order Residual Tracking",
+   "authors": "El Mahdi Chayti (Swiss Federal Institute of Technology Lausanne), Alireza Mirrokni (EPFL), Martin Jaggi (EPFL)",
+   "url": "https://opt-ml.org/papers/2026/paper114.pdf",
+   "session": "Poster Session 2",
+   "award": ""
+  },
+  {
+   "title": "OOCO: Objective-Oriented Content Optimization on Discrete Symbolic Manifolds",
+   "authors": "Amirfarrokh Iranitalab (CapitalOne), Emily Chen (CapitalOne), Yao Zhang (CapitalOne), Neil Kumar (CapitalOne), Swapnil Shinde (CapitalOne), Pranab Mohanty (CapitalOne)",
+   "url": "https://opt-ml.org/papers/2026/paper116.pdf",
+   "session": "Poster Session 2",
+   "award": ""
+  },
+  {
+   "title": "Adaptive Quantile Clipping under Heavy-Tailed Noise and Differential Privacy",
+   "authors": "Ayoub El Gourari (École Polytechnique), Anastasia Koloskova (University of Zurich)",
+   "url": "https://opt-ml.org/papers/2026/paper117.pdf",
+   "session": "Poster Session 1",
+   "award": ""
+  },
+  {
+   "title": "Sign compression for Muon: SignMuon, MuonSign, and the Limits of Error Feedback",
+   "authors": "Maria Smirnova (Moscow Independent Research Institute of Artificial Intelligence), Alexey Kravatskiy (Moscow Independent Research Institute of Artificial Intelligence)",
+   "url": "https://opt-ml.org/papers/2026/paper120.pdf",
+   "session": "Poster Session 2",
+   "award": ""
+  },
+  {
+   "title": "Spike timing and environment dependent optimisation",
+   "authors": "Ismaeel Ramzan (RIKEN), Louis Kang (RIKEN Center for Brain Science)",
+   "url": "https://opt-ml.org/papers/2026/paper122.pdf",
+   "session": "Poster Session 2",
+   "award": ""
+  },
+  {
+   "title": "Rounding in Preconditioner Space: Redesigning 4-bit AdamW Optimizer-State Quantization",
+   "authors": "Hanyang Li (University of California, Berkeley), Shao Tang (Nubank), Daniel Thomas Braithwaite (Nubank), Gregory Dexter (Nubank), Leonardo Neves (Nubank), Aman Gupta (Nubank), Hiroto Udagawa (Nubank), Abhishek Shivanna (Nubank), Daniel Silva (Nubank), Rohan Ramanath (Nubank)",
+   "url": "https://opt-ml.org/papers/2026/paper123.pdf",
+   "session": "Poster Session 1",
+   "award": ""
+  },
+  {
+   "title": "BOND: License to Train with Black-Box Functions",
+   "authors": "Andrew Clark (Commonwealth Bank of Australia), Osmaan Rasouli (Commonwealth Bank of Australia), Jack Moursounidis (Commonwealth Bank of Australia), William Gan (Commonwealth Bank of Australia), Cooper Doyle (Commonwealth Bank of Australia)",
+   "url": "https://opt-ml.org/papers/2026/paper124.pdf",
+   "session": "Poster Session 2",
+   "award": ""
+  },
+  {
+   "title": "On the Finite-Time Analysis for Intrinsic Decentralized Riemannian Optimization",
+   "authors": "Duc Toan Nguyen (Rice University), Cesar A Uribe (Rice University)",
+   "url": "https://opt-ml.org/papers/2026/paper125.pdf",
+   "session": "Poster Session 1",
+   "award": ""
+  },
+  {
+   "title": "Power Steepest Mirror Flow: Disentangling Mirror and Steepest Geometries in Deep Linear Networks",
+   "authors": "Mohammad Moshtaghifar (University of British Columbia), Connall Garrod (University of Oxford), Mark Schmidt (University of British Columbia), Christos Thrampoulidis (University of British Columbia)",
+   "url": "https://opt-ml.org/papers/2026/paper126.pdf",
+   "session": "Poster Session 2",
+   "award": ""
+  },
+  {
+   "title": "Closure Masks for Hardware-Compatible 2:4 Sparse Muon",
+   "authors": "Doyoon Kim (Pohang University of Science and Technology), Namhoon Lee (Pohang University of Science and Technology)",
+   "url": "https://opt-ml.org/papers/2026/paper128.pdf",
+   "session": "Poster Session 2",
+   "award": ""
+  },
+  {
+   "title": "Surrogate Loss Gradient Descent in Variational Inequalities with Linear Approximation",
+   "authors": "Ryan D'Orazio (University of Montreal, University of Montreal), Sadhana Anand (Université de Montréal), Ioannis Mitliagkas (Athena Research Center), Gauthier Gidel (Université de Montréal)",
+   "url": "https://opt-ml.org/papers/2026/paper129.pdf",
+   "session": "Poster Session 1",
+   "award": ""
+  },
+  {
+   "title": "Anisotropic Trust Region Warping for Prior-Data Fitted Networks in Bayesian Optimisation",
+   "authors": "Samuel Younger (Imperial College London), Tinkle Chugh (University of Exeter), George De Ath (University of Exeter)",
+   "url": "https://opt-ml.org/papers/2026/paper130.pdf",
+   "session": "Poster Session 2",
+   "award": ""
+  },
+  {
+   "title": "Loss Alone Is Not Enough: Stability and Geometry in Dynamic Sample Reweighting",
+   "authors": "Chulhee Yun (Korea Advanced Institute of Science & Technology), Ananda Theertha Suresh (Google)",
+   "url": "https://opt-ml.org/papers/2026/paper132.pdf",
+   "session": "Poster Session 2",
+   "award": ""
+  },
+  {
+   "title": "Recent Training Is Protected by Adam's Second Moment",
+   "authors": "Shrey Biswas (University of Cambridge)",
+   "url": "https://opt-ml.org/papers/2026/paper134.pdf",
+   "session": "Poster Session 2",
+   "award": ""
+  },
+  {
+   "title": "Gradient Conflict in Multimodal Pretraining",
+   "authors": "Sreya Roy Chowdhury (University of Waterloo), Sofiia Kononovych (University of Waterloo), Ge Shan (University of Waterloo), Sahar Rajabi (University of Waterloo), Sirisha Rambhatla (University of Waterloo)",
+   "url": "https://opt-ml.org/papers/2026/paper139.pdf",
+   "session": "Poster Session 1",
+   "award": ""
+  },
+  {
+   "title": "Attention Geometry Helps Early: Mirror-Descent Updates for Transformer Query and Key Matrices",
+   "authors": "Kumar Kshitij Patel (Yale University), Naren Sarayu Manoj",
+   "url": "https://opt-ml.org/papers/2026/paper140.pdf",
+   "session": "Poster Session 2",
+   "award": ""
+  },
+  {
+   "title": "Pretrain-Then-Calibrate: Reliable Contextual Optimization Along a Solution Path",
+   "authors": "Haixiang Lan (Columbia University), Tianyu Wang (Columbia University), Henry Lam (Columbia University)",
+   "url": "https://opt-ml.org/papers/2026/paper142.pdf",
+   "session": "Poster Session 2",
+   "award": ""
+  },
+  {
+   "title": "Physical Muon: Orthogonalization as an Equilibrium Computation",
+   "authors": "Yuren Hao (University of Illinois at Urbana-Champaign)",
+   "url": "https://opt-ml.org/papers/2026/paper143.pdf",
+   "session": "Poster Session 1",
+   "award": ""
+  },
+  {
+   "title": "A Dual Method for Outer-Regularized Wasserstein Barycenters with Exact Transport Costs",
+   "authors": "Ivan Zhytkevych (University of Ottawa), Denys Ruban (University of Ottawa), Augusto Gerolin (Instituto Nacional de Matemática Pura e Aplicada - IMPA)",
+   "url": "https://opt-ml.org/papers/2026/paper144.pdf",
+   "session": "Poster Session 2",
+   "award": ""
+  },
+  {
+   "title": "Optimizer Update Geometry: How Parameter Groups Shape Curvature Exposure",
+   "authors": "Georg Tirpitz (Eberhard-Karls-Universität Tübingen), Antonio Orvieto (ELLIS Institute Tübingen, Max Planck Institute for Intelligent Systems, Tübingen AI Center, Tübingen, Germany)",
+   "url": "https://opt-ml.org/papers/2026/paper145.pdf",
+   "session": "Poster Session 1",
+   "award": ""
+  },
+  {
+   "title": "Optimizer or Precision? Understanding Optimizer–Precision Interactions in PINNs",
+   "authors": "Michael Tarekegn (Algoverse AI Research), Chloe Wu (Algoverse AI Research), Trisha Sharma (Algoverse AI Research), Shivank Garg (Algoverse AI Research)",
+   "url": "https://opt-ml.org/papers/2026/paper146.pdf",
+   "session": "Poster Session 2",
+   "award": ""
+  },
+  {
+   "title": "Shallow ReLU Classifiers on Non-Linearly Separable Data: The Loss Landscape, Edge of Stability, and Beyond",
+   "authors": "Robin Yadav (University of British Columbia), Quan M. Nguyen (University of British Columbia), Param Mody (University of British Columbia), Mark Schmidt (University of Alberta)",
+   "url": "https://opt-ml.org/papers/2026/paper150.pdf",
+   "session": "Poster Session 2",
+   "award": ""
+  },
+  {
+   "title": "From Inner Randomness to Outer Stability",
+   "authors": "Nishant Sharma (Mila - Quebec Artificial Intelligence Institute), Ganesh Talluri (Arizona State University), Hiroki Naganuma (NVIDIA)",
+   "url": "https://opt-ml.org/papers/2026/paper151.pdf",
+   "session": "Poster Session 1",
+   "award": ""
+  },
+  {
+   "title": "Projected Hessian Direction Estimation by Comparisons under Holder Smoothness",
+   "authors": "Liyao Chang (CMU, Carnegie Mellon University)",
+   "url": "https://opt-ml.org/papers/2026/paper152.pdf",
+   "session": "Poster Session 2",
+   "award": ""
+  },
+  {
+   "title": "NGN-Scion: Making Norm-Constrained LMO Optimizers Robust to the Learning Rate",
+   "authors": "Arman Bolatov (CISPA Helmholtz Center for Information Security), Rustem Islamov (University of Basel), Antonio Orvieto (ELLIS Institute Tübingen, Max Planck Institute for Intelligent Systems, Tübingen AI Center, Tübingen, Germany), Sebastian U Stich (CISPA Helmholtz Center), Martin Takáč (Mohamed bin Zayed University of Artificial Intelligence), Eduard Gorbunov (Mohamed bin Zayed University of Artificial Intelligence)",
+   "url": "https://opt-ml.org/papers/2026/paper155.pdf",
+   "session": "Poster Session 1",
+   "award": ""
+  },
+  {
+   "title": "Same Training Loss, Different Recovery: Optimizer-Dependent Solution Selection in Matrix Sensing",
+   "authors": "Luca Stümper (Eberhard-Karls-Universität Tübingen), Antonio Orvieto (ELLIS Institute Tübingen, Max Planck Institute for Intelligent Systems, Tübingen AI Center, Tübingen, Germany)",
+   "url": "https://opt-ml.org/papers/2026/paper156.pdf",
+   "session": "Poster Session 2",
+   "award": ""
+  },
+  {
+   "title": "LoRA-TSD: Tangent-Space Spectral Descent for LoRA via Muon-Style Updates",
+   "authors": "Dmitrii Andriianov (Moscow Independent Research Institute of Artificial Intelligence), Andrey Veprikov (Moscow Independent Research Institute of Artificial Intelligence), Aleksandr Beznosikov (Moscow Independent Research Institute of Artificial Intelligence)",
+   "url": "https://opt-ml.org/papers/2026/paper157.pdf",
+   "session": "Poster Session 1",
+   "award": ""
+  },
+  {
+   "title": "LionMuon: Alternating Spectral and Sign Descent for Efficient Training",
+   "authors": "Arman Bolatov (Mohamed bin Zayed University of Artificial Intelligence), Artem Riabinin (Kandinsky Lab), Nikita Maksimovich Kornilov (Applied AI Institute), Andrey Veprikov (Basic Research of Artificial Intelligence Laboratory (BRAIn Lab) / Moscow Independent Research Institute of Artificial Intelligence), Samuel Horváth (MBZUAI), Martin Takáč (Mohamed bin Zayed University of Artificial Intelligence), Aleksandr Beznosikov (Moscow Independent Research Institute of Artificial Intelligence / Basic Research of Artificial Intelligence Laboratory (BRAIn Lab))",
+   "url": "https://opt-ml.org/papers/2026/paper158.pdf",
+   "session": "Poster Session 2",
+   "award": ""
+  },
+  {
+   "title": "Spectral Weight Decay: Inducing Low-Rank Structure in Neural Network Weights",
+   "authors": "Dmitrii Andriianov (Moscow Independent Research Institute of Artificial Intelligence), Andrey Veprikov (Moscow Independent Research Institute of Artificial Intelligence), Aleksandr Beznosikov (Moscow Independent Research Institute of Artificial Intelligence)",
+   "url": "https://opt-ml.org/papers/2026/paper160.pdf",
+   "session": "Poster Session 2",
+   "award": ""
+  },
+  {
+   "title": "Sample Complexity of On-Policy RLVR Algorithms: A Generic Analysis using Non-Uniform Smoothness and Aligned Features",
+   "authors": "Quan M. Nguyen (University of British Columbia), Sharan Vaswani (Simon Fraser University), Christos Thrampoulidis (University of British Columbia)",
+   "url": "https://opt-ml.org/papers/2026/paper161.pdf",
+   "session": "Poster Session 1",
+   "award": ""
+  },
+  {
+   "title": "Gradient Clipping on Separable Data: Asymptotic Alignment and Persistent Bias",
+   "authors": "Mahdi Mansouri (University of Hong Kong), Nima Mollaei (University of Hong Kong), Yongtao Wu (Swiss Federal Institute of Technology Lausanne)",
+   "url": "https://opt-ml.org/papers/2026/paper162.pdf",
+   "session": "Poster Session 2",
+   "award": ""
+  },
+  {
+   "title": "What Is Richer Optimization Geometry Worth? Hessian-Blind Pricing of Structured Preconditioners",
+   "authors": "Yutian Chu (Nanjing University of Posts and Telecommunications)",
+   "url": "https://opt-ml.org/papers/2026/paper164.pdf",
+   "session": "Poster Session 2",
+   "award": ""
+  },
+  {
+   "title": "The Phase Transition in Random Reshuffling: Tight Rates under Strong Convexity",
+   "authors": "Yujun Kim (Korea Advanced Institute of Science & Technology), Jaeyoung Cha (Korea Advanced Institute of Science & Technology), Chulhee Yun (Korea Advanced Institute of Science & Technology)",
+   "url": "https://opt-ml.org/papers/2026/paper166.pdf",
+   "session": "Poster Session 2",
+   "award": ""
+  },
+  {
+   "title": "DyKAF: Dynamical Kronecker Approximation of the Fisher Information Matrix for Gradient Preconditioning",
+   "authors": "Nikolay Yudin (Higher School of Economics), Ekaterina Grishina (Higher School of Economics), Andrey Veprikov (Basic Research of Artificial Intelligence Laboratory (BRAIn Lab) / Moscow Independent Research Institute of Artificial Intelligence), Aleksandr Beznosikov (Moscow Independent Research Institute of Artificial Intelligence / Basic Research of Artificial Intelligence Laboratory (BRAIn Lab)), Maxim Rakhuba (Higher School of Economics)",
+   "url": "https://opt-ml.org/papers/2026/paper167.pdf",
+   "session": "Poster Session 1",
+   "award": ""
+  },
+  {
+   "title": "Principled Top-k Selection for Language Models with Hybrid Gradients",
+   "authors": "Xuchen Gong (University of Chicago), Junfei Sun (University of Chicago), Tian Li (University of Chicago)",
+   "url": "https://opt-ml.org/papers/2026/paper168.pdf",
+   "session": "Poster Session 2",
+   "award": ""
+  },
+  {
+   "title": "Machine Unlearning with a Destination: Tracking a Minimizer Path to the Retain-Only Objective",
+   "authors": "Chaewon Moon (Korea Advanced Institute of Science & Technology), Yeseul Cho (Korea Advanced Institute of Science & Technology), Chulhee Yun (Korea Advanced Institute of Science & Technology)",
+   "url": "https://opt-ml.org/papers/2026/paper170.pdf",
+   "session": "Poster Session 2",
+   "award": ""
+  },
+  {
+   "title": "Memory-Regularized Forward–Reverse Layer-wise Optimization",
+   "authors": "Ali Ghobadzadeh (Spotter), Sayyed Hamed Alizadeh Moghaddam (Queen's University), SAEED GAZOR (Queen's University)",
+   "url": "https://opt-ml.org/papers/2026/paper171.pdf",
+   "session": "Poster Session 1",
+   "award": ""
+  },
+  {
+   "title": "Primal-Dual Adaptive Subgradient Methods",
+   "authors": "Karthik Prakhya (Umea University), Zimeng Wang (Umea University), Alp Yurtsever (Umeå University)",
+   "url": "https://opt-ml.org/papers/2026/paper172.pdf",
+   "session": "Poster Session 2",
+   "award": ""
+  },
+  {
+   "title": "Online Submodular Minimization with Switching Costs",
+   "authors": "Yuki Nakagawa (The University of Tokyo, / RIKEN), Shinji Ito (The University of Tokyo / RIKEN)",
+   "url": "https://opt-ml.org/papers/2026/paper174.pdf",
+   "session": "Poster Session 2",
+   "award": ""
+  },
+  {
+   "title": "Distributed Linear Programming on GPU Clusters at Extreme Scale",
+   "authors": "Arnaud Deza (Georgia Institute of Technology), Santanu Dey (Georgia Institute of Technology), Pascal Van Hentenryck (Georgia Institute of Technology)",
+   "url": "https://opt-ml.org/papers/2026/paper175.pdf",
+   "session": "Poster Session 1",
+   "award": ""
+  },
+  {
+   "title": "Differentially Private Clipping-Free Stochastic Sign Descent",
+   "authors": "Alexey Kravatskiy (Moscow Independent Research Institute of Artificial Intelligence), Anton Pliusnin (Moscow Independent Research Institute of Artificial Intelligence), Aleksandr Shestakov (Mohamed bin Zayed University of Artificial Intelligence), Savelii Chezhegov (Moscow Independent Research Institute of Artificial Intelligence), Daniil Medyakov (Moscow Independent Research Institute of Artificial Intelligence), Aleksandr Beznosikov (Moscow Independent Research Institute of Artificial Intelligence)",
+   "url": "https://opt-ml.org/papers/2026/paper179.pdf",
+   "session": "Poster Session 1",
+   "award": ""
+  },
+  {
+   "title": "General convergence rates of stochastic heavy ball with Polyak step size and Armijo line search",
+   "authors": "Jiawei Zhang (Tsinghua University), Yuantao Gu (Tsinghua University, Tsinghua University)",
+   "url": "https://opt-ml.org/papers/2026/paper180.pdf",
+   "session": "Poster Session 2",
+   "award": ""
+  },
+  {
+   "title": "Line Search in Federated Learning: Local Descent, Global Extrapolation",
+   "authors": "Geetika (Indraprastha Institute of Information Technology, Delhi), Bapi Chatterjee (Indraprastha Institute of Information Technology, Delhi)",
+   "url": "https://opt-ml.org/papers/2026/paper181.pdf",
+   "session": "Poster Session 1",
+   "award": ""
+  },
+  {
+   "title": "Anytime Convergence via Interpolation Annealing in Schedule-Free Optimization",
+   "authors": "Jiseok Chae (Korea Advanced Institute of Science & Technology)",
+   "url": "https://opt-ml.org/papers/2026/paper182.pdf",
+   "session": "Poster Session 2",
+   "award": ""
+  },
+  {
+   "title": "VENUS: Decoupling the Samples in MARS Benefits Small-Batch Training",
+   "authors": "Igor Sokolov (King Abdullah University of Science and Technology), Yassine Maziane (King Abdullah University of Science and Technology), Yury Demidovich (King Abdullah University of Science and Technology), Egor Shulgin (KAUST), Peter Richtárik (King Abdullah University of Science and Technology (KAUST))",
+   "url": "https://opt-ml.org/papers/2026/paper184.pdf",
+   "session": "Poster Session 2",
+   "award": ""
+  },
+  {
+   "title": "Beyond Rate Optimality: How Polyak’s Momentum Shapes Non-Convex Optimization",
+   "authors": "Donghwa Kim (Korea Advanced Institute of Science & Technology), Chulhee Yun (Korea Advanced Institute of Science & Technology)",
+   "url": "https://opt-ml.org/papers/2026/paper187.pdf",
+   "session": "Poster Session 1",
+   "award": ""
+  },
+  {
+   "title": "A Radial Smoothness Model for LMO-Based Optimization",
+   "authors": "Sam Laing (Ellis Institute Tübingen), Egor Shulgin (KAUST), Antonio Orvieto (ELLIS Institute Tübingen, Max Planck Institute for Intelligent Systems, Tübingen AI Center, Tübingen, Germany), Peter Richtárik (King Abdullah University of Science and Technology (KAUST))",
+   "url": "https://opt-ml.org/papers/2026/paper188.pdf",
+   "session": "Poster Session 2",
+   "award": ""
+  },
+  {
+   "title": "Monarch–Muon: Structure-Aware Muon for Fast and Memory-Efficient Pretraining",
+   "authors": "Alexander Miasnikov (Moscow Independent Research Institute of Artificial Intelligence / Basic Research of Artificial Intelligence Laboratory (BRAIn Lab) / Innopolis University), Ruslan Kabirov (Moscow Independent Research Institute of Artificial Intelligence), Gleb Molodtsov (Moscow Independent Research Institute of Artificial Intelligence / Basic Research of Artificial Intelligence Laboratory), Dmitrii Vlashchuk (Moscow Independent Research Institute of Artificial Intelligence / Basic Research of Artificial Intelligence Laboratory (BRAIn Lab)), Vladimir Aletov (Moscow Independent Research Institute of Artificial Intelligence), Nail Bashirov (Moscow Independent Research Institute of Artificial Intelligence), Daniil Tikhonov (Moscow Independent Research Institute of Artificial Intelligence), Maxim Krutikov (Higher School of Economics, Higher School of Economics), Aleksandr Shestakov (Mohamed bin Zayed University of Artificial Intelligence), Aleksandr Beznosikov (Moscow Independent Research Institute of Artificial Intelligence / Basic Research of Artificial Intelligence Laboratory (BRAIn Lab) / Innopolis University)",
+   "url": "https://opt-ml.org/papers/2026/paper189.pdf",
+   "session": "Poster Session 1",
+   "award": ""
+  },
+  {
+   "title": "ProTuon: Progressive Tucker--Muon with Function-Preserving Rank Growth",
+   "authors": "Rustam Kabirov (Basic Research of Artificial Intelligence Laboratory (BRAIn Lab)), Alexander Miasnikov (Moscow Independent Research Institute of Artificial Intelligence), Vladimir Aletov (Higher School of Economics), Nail Bashirov (Moscow Independent Research Institute of Artificial Intelligence), Gleb Molodtsov (Moscow Independent Research Institute of Artificial Intelligence), Aleksandr Shestakov (Mohamed bin Zayed University of Artificial Intelligence), Aleksandr Beznosikov (Moscow Independent Research Institute of Artificial Intelligence)",
+   "url": "https://opt-ml.org/papers/2026/paper190.pdf",
+   "session": "Poster Session 2",
+   "award": ""
+  },
+  {
+   "title": "Rennala MVR: Improved Time Complexity for Parallel Stochastic Optimization via Momentum Variance Reduction",
+   "authors": "Zhirayr Tovmasyan (King Abdullah University of Science and Technology), Artavazd Maranjyan (EPFL), Peter Richtárik (King Abdullah University of Science and Technology (KAUST))",
+   "url": "https://opt-ml.org/papers/2026/paper191.pdf",
+   "session": "Poster Session 1",
+   "award": ""
+  },
+  {
+   "title": "The Renaissance of Line Search for Deep Learning?",
+   "authors": "Chongwei Chen (University of Minnesota - Twin Cities), Yuxiang Wan (University of Minnesota - Twin Cities), Wenjie Zhang (University of Minnesota - Twin Cities), Sinian Zhang (University of Minnesota - Twin Cities), Lingjie Su (University of Minnesota - Twin Cities), Ju Sun (University of Minnesota - Twin Cities)",
+   "url": "https://opt-ml.org/papers/2026/paper192.pdf",
+   "session": "Poster Session 2",
+   "award": ""
+  },
+  {
+   "title": "AdaGrad and Universality in Composite Optimization: Failure and a Remedy",
+   "authors": "Matia Bojovic (University of Genoa, Istituto Italiano di Tecnologia), Saverio Salzo (University of Roma \"La Sapienza\" / Istituto Italiano di Tecnologia), Massimiliano Pontil (Istituto Italiano di Tecnologia / University College London)",
+   "url": "https://opt-ml.org/papers/2026/paper193.pdf",
+   "session": "Poster Session 1",
+   "award": ""
+  },
+  {
+   "title": "Optimizers Select Algorithms: Update Geometry Controls Memory Strategy in Associative Recall",
+   "authors": "Matevz Matjasec (Max Planck Institute for Intelligent Systems, Max-Planck Institute), Antonio Orvieto (ELLIS Institute Tübingen, Max Planck Institute for Intelligent Systems, Tübingen AI Center, Tübingen, Germany)",
+   "url": "https://opt-ml.org/papers/2026/paper195.pdf",
+   "session": "Poster Session 1",
+   "award": ""
+  },
+  {
+   "title": "Edge of Stability Occurs in Minimax Optimization",
+   "authors": "Yejun Kim (Korea Advanced Institute of Science & Technology), Dongchan Shin (Korea Advanced Institute of Science & Technology), Donghwan Kim (Korea Advanced Institute of Science & Technology)",
+   "url": "https://opt-ml.org/papers/2026/paper196.pdf",
+   "session": "Poster Session 2",
+   "award": ""
+  },
+  {
+   "title": "A Quadratic Model of Magnitude and Direction Decoupling",
+   "authors": "Chenxiang Zhang (University of Luxemburg), Kai Lion (ETHZ - ETH Zurich), Florian Hübler (ETH Zurich), Jun Pang (University of Luxembourg), Antonio Orvieto (ELLIS Institute Tübingen, Max Planck Institute for Intelligent Systems, Tübingen AI Center, Tübingen, Germany)",
+   "url": "https://opt-ml.org/papers/2026/paper197.pdf",
+   "session": "Poster Session 1",
+   "award": ""
+  },
+  {
+   "title": "Lower Bounds for (L0,L1)-Smooth Optimization",
+   "authors": "Egor Shulgin (KAUST), Abdurakhmon Sadiev (King Abdullah University of Science and Technology)",
+   "url": "https://opt-ml.org/papers/2026/paper198.pdf",
+   "session": "Poster Session 2",
+   "award": ""
+  },
+  {
+   "title": "From Curvature to Scaling Laws: Atomic-Norm Regularization Paths in Quadratic Feature Learning",
+   "authors": "Hee-Sung Kim (Hanyang University), Sungyoon Lee (Hanyang University)",
+   "url": "https://opt-ml.org/papers/2026/paper201.pdf",
+   "session": "Poster Session 1",
+   "award": ""
+  },
+  {
+   "title": "Does Muon's Pretraining Advantage Over Adam Survive Fine-Tuning?",
+   "authors": "Glory Bagai (Federal University of Technology, Minna), Jonas Geiping (ELLIS Institute Tübingen), Antonio Orvieto (ELLIS Institute Tübingen, Max Planck Institute for Intelligent Systems, Tübingen AI Center, Tübingen, Germany)",
+   "url": "https://opt-ml.org/papers/2026/paper204.pdf",
+   "session": "Poster Session 2",
+   "award": ""
+  },
+  {
+   "title": "Protected Group-Relative Policy Gradients: Convergence with Informative Completion Times",
+   "authors": "Yury Demidovich (King Abdullah University of Science and Technology), Kirill Acharya (Stanford University), Peter Richtárik (King Abdullah University of Science and Technology (KAUST))",
+   "url": "https://opt-ml.org/papers/2026/paper207.pdf",
+   "session": "Poster Session 1",
+   "award": ""
+  },
+  {
+   "title": "TorchTangents: An Accessible Bridge for Architecture-Preconditioned Optimizers",
+   "authors": "Joshua DeOliveira (Worcester Polytechnic Institute), Elke Rundensteiner (Worcester Polytechnic Institute)",
+   "url": "https://opt-ml.org/papers/2026/paper212.pdf",
+   "session": "Poster Session 2",
+   "award": ""
+  },
+  {
+   "title": "On the role of Learning Rate in a Mixture-of-Experts ResNets",
+   "authors": "Mateusz Pyla (Jagiellonian University Cracow), Igor T. Podolak (Jagiellonian University in Krakow), Stanislaw Kamil Jastrzebski (Molecule.one)",
+   "url": "https://opt-ml.org/papers/2026/paper213.pdf",
+   "session": "Poster Session 1",
+   "award": ""
+  },
+  {
+   "title": "Aligning Task Gradients to a Frozen Encoder: Regularizing Semi-supervised Segmentation Without Freezing",
+   "authors": "Yakov Danishevsky (Tel Aviv University)",
+   "url": "https://opt-ml.org/papers/2026/paper215.pdf",
+   "session": "Poster Session 1",
+   "award": ""
+  }
+ ]
+}

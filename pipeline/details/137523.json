@@ -1,0 +1,714 @@
+{
+ "id": "137523",
+ "title": "Agentic AI Benchmark and Application for Enterprise Tasks",
+ "website": "https://marscod.github.io/AABA4ET.NeurIPS.2026/",
+ "organizers": [
+  "Atsunori Moteki",
+  "Graham Neubig",
+  "Yonatan Bisk",
+  "Hideo Saito",
+  "Alexandre Drouin",
+  "Mehdi Bahrami",
+  "Akiyoshi Uchida"
+ ],
+ "source": "workshop website",
+ "schedule_source": "https://marscod.github.io/AABA4ET.NeurIPS.2026/schedule.html",
+ "papers_source": "https://marscod.github.io/AABA4ET.NeurIPS.2026/accepted-papers.html",
+ "retrieved": "2026-12-09",
+ "notes": "Site states Dec 11, ICC Sydney, MR C3.4 & C3.5, 'All times are Sydney time'. Invited Talk Sessions 1-3 and the Spotlight Talks give no per-talk times (site: '2 speakers × 30 min'), so each talk carries its block's time, in the site's order; talk titles come from the Speakers page (Yu Su's is 'TBD'). Panel title and roles are from the Panel page. Paper sessions come from the Poster page by exact title match; papers listed there after the 'No poster assigned' marker in Poster Session 3 are flagged as such. No paper links on the site. Four papers are titled differently on the Poster page than in the accepted list (two by a character, two reworded: 'Toward Reliable Agentic RAG: Lessons from Multi-Run Evaluation' and 'Break It to Align It: Annotation-Free Medical Safety Alignment via Preference Inversion'); they were paired with the four otherwise unmatched accepted titles, and the accepted-list title is kept.",
+ "items": [
+  {
+   "start": "08:00",
+   "end": "08:10",
+   "type": "other",
+   "session": "Opening Remarks",
+   "title": "Opening Remarks",
+   "speakers": "Atsunori Moteki",
+   "url": ""
+  },
+  {
+   "start": "08:10",
+   "end": "08:40",
+   "type": "talk",
+   "session": "Sponsor Talk & Tutorial",
+   "title": "Sponsor Talk & Tutorial",
+   "speakers": "Fred Sala (Snorkel AI), Hiromichi Kobashi",
+   "url": ""
+  },
+  {
+   "start": "08:40",
+   "end": "09:10",
+   "type": "talk",
+   "session": "Spotlight Talks",
+   "title": "DEALTRACE: Localizing and Intervening on Failures in Agentic Financial Reasoning",
+   "speakers": "Wyatt Marshall",
+   "url": ""
+  },
+  {
+   "start": "08:40",
+   "end": "09:10",
+   "type": "talk",
+   "session": "Spotlight Talks",
+   "title": "BlueFin: Benchmarking LLM Agents on Financial Modeling",
+   "speakers": "Srivatsa Kundurthy",
+   "url": ""
+  },
+  {
+   "start": "08:40",
+   "end": "09:10",
+   "type": "talk",
+   "session": "Spotlight Talks",
+   "title": "DockRepair: Evaluating Safe Abstention in Agentic Docker Compose Remediation",
+   "speakers": "Nihanth Tatikonda",
+   "url": ""
+  },
+  {
+   "start": "08:40",
+   "end": "09:10",
+   "type": "talk",
+   "session": "Spotlight Talks",
+   "title": "Iterate on an LLM, Serve on an SLM",
+   "speakers": "Keegan Wang",
+   "url": ""
+  },
+  {
+   "start": "09:10",
+   "end": "09:50",
+   "type": "posters",
+   "session": "Poster Session 1",
+   "title": "Poster Session 1",
+   "speakers": "",
+   "url": "https://marscod.github.io/AABA4ET.NeurIPS.2026/poster.html#session-1"
+  },
+  {
+   "start": "09:50",
+   "end": "10:10",
+   "type": "break",
+   "session": "Coffee Break",
+   "title": "Coffee Break",
+   "speakers": "",
+   "url": ""
+  },
+  {
+   "start": "10:10",
+   "end": "11:10",
+   "type": "talk",
+   "session": "Invited Talk Session 1",
+   "title": "Invited talk: Yu Su",
+   "speakers": "Yu Su (Associate Professor, Ohio State University · Co-founder and CEO, NeoCognition)",
+   "url": ""
+  },
+  {
+   "start": "10:10",
+   "end": "11:10",
+   "type": "talk",
+   "session": "Invited Talk Session 1",
+   "title": "Offloading-Score: Measuring AI Reliance Through Counterfactual Workflows",
+   "speakers": "Vishakh Padmakumar (Postdoctoral Researcher, Stanford University)",
+   "url": ""
+  },
+  {
+   "start": "11:10",
+   "end": "12:10",
+   "type": "panel",
+   "session": "Panel Discussion",
+   "title": "Beyond the Benchmark — AI Agents and the Future of Enterprise Work",
+   "speakers": "Kamelia Aryafar (Head of AI for Members, Netflix; remote), Shivam Patel (Member of the Technical Staff, OpenAI), Maarten Van Segbroeck (Director of Research, NVIDIA), Varun Kumar (Senior Science Manager, Amazon Web Services) (panel chair: Mehdi Bahrami, Fujitsu Research of America)",
+   "url": "https://marscod.github.io/AABA4ET.NeurIPS.2026/panel.html"
+  },
+  {
+   "start": "12:10",
+   "end": "13:10",
+   "type": "break",
+   "session": "Lunch Break",
+   "title": "Lunch Break",
+   "speakers": "",
+   "url": ""
+  },
+  {
+   "start": "13:10",
+   "end": "13:50",
+   "type": "posters",
+   "session": "Poster Session 2",
+   "title": "Poster Session 2",
+   "speakers": "",
+   "url": "https://marscod.github.io/AABA4ET.NeurIPS.2026/poster.html#session-2"
+  },
+  {
+   "start": "13:50",
+   "end": "14:50",
+   "type": "talk",
+   "session": "Invited Talk Session 2",
+   "title": "Language intelligence for image generation and robotics.",
+   "speakers": "Liang Zheng (Professor, University of Sydney · Research Scientist, Canva)",
+   "url": ""
+  },
+  {
+   "start": "13:50",
+   "end": "14:50",
+   "type": "talk",
+   "session": "Invited Talk Session 2",
+   "title": "Safe AI Evaluation from a System Perspective",
+   "speakers": "Qinghua Lu (Group Leader, Software Systems Research Group · Senior Principal Research Scientist, CSIRO)",
+   "url": ""
+  },
+  {
+   "start": "14:50",
+   "end": "15:10",
+   "type": "break",
+   "session": "Coffee Break",
+   "title": "Coffee Break",
+   "speakers": "",
+   "url": ""
+  },
+  {
+   "start": "15:10",
+   "end": "16:10",
+   "type": "talk",
+   "session": "Invited Talk Session 3",
+   "title": "The Art and Science of Benchmarking Frontier AI",
+   "speakers": "Vincent Sunn Chen (Research Fellow & Founding Team, Snorkel AI)",
+   "url": ""
+  },
+  {
+   "start": "15:10",
+   "end": "16:10",
+   "type": "talk",
+   "session": "Invited Talk Session 3",
+   "title": "Enterprise World Model",
+   "speakers": "Wei-Peng Chen (Research Director, Fujitsu Research of America, Inc.)",
+   "url": ""
+  },
+  {
+   "start": "16:10",
+   "end": "16:20",
+   "type": "other",
+   "session": "Closing Remarks",
+   "title": "Closing Remarks",
+   "speakers": "Alexandre Drouin",
+   "url": ""
+  },
+  {
+   "start": "16:20",
+   "end": "17:00",
+   "type": "posters",
+   "session": "Poster Session 3",
+   "title": "Poster Session 3",
+   "speakers": "",
+   "url": "https://marscod.github.io/AABA4ET.NeurIPS.2026/poster.html#session-3"
+  }
+ ],
+ "papers": [
+  {
+   "title": "When Should a Generative Agent Request Inspection? Cost-Sensitive Information Actions for Bridge Maintenance",
+   "authors": "Takayuki Shinohara",
+   "url": "",
+   "session": "Poster Session 1",
+   "award": ""
+  },
+  {
+   "title": "OpsBench: A Reliability-Oriented Benchmark for Open-Weight Agents on Internal Enterprise Operations",
+   "authors": "Willy Fitra Hendria",
+   "url": "",
+   "session": "Poster Session 1",
+   "award": ""
+  },
+  {
+   "title": "Cerebro: An Enterprise Language Model for Agentic Tool Use",
+   "authors": "Zixiang Chen, Sufeng Niu, Yingchi Liu, Wenting Zhao, Akshara Prabhakar, Shubham Mehrotra, Bin Bi, Zhujun Lan, Katherine Tan, Mohammad Ramezanali, Tulika Manoj Awalgaonkar, Monojit Banerjee, Jielin Qiu, Shiva Kumar Pentyala, Zhepeng Cen, Anupam Tripathi, Ali Ziaei, Regunathan Radhakrishnan, Darvish Lee Shadravan, Shelby Heinecke, Sitaram Asur, silvio savarese, James Zhu, Phil Mui, Huan Wang",
+   "url": "",
+   "session": "Poster Session 3",
+   "award": ""
+  },
+  {
+   "title": "From Enterprise Pipelines to Agent Context: Distilling Compact Models for Schema Lineage",
+   "authors": "Yi-Wei Chen, Jiaqi Yin, Meng-Lung Lee, Xiya Liu",
+   "url": "",
+   "session": "Poster Session 1",
+   "award": ""
+  },
+  {
+   "title": "Diversity by Construction: Grounded Question Generation for Agentic Commerce Memory",
+   "authors": "Mario Michael Krell, Ellen Ma, Sebastian Zuba, Marcus Yearwood",
+   "url": "",
+   "session": "Poster Session 2",
+   "award": ""
+  },
+  {
+   "title": "AgentFinVQA: An Auditable, On-Premise Multi-Agent Pipeline for Financial Chart QA",
+   "authors": "Aravind Narayanan, Shaina Raza",
+   "url": "",
+   "session": "Poster Session 3",
+   "award": ""
+  },
+  {
+   "title": "kRAIG: A Natural Language-Driven Agent for Automated DataOps Pipeline Generation",
+   "authors": "Kai Cheung, Lichi Li, Rohan Siva, Ganesh Sundaram, Shakthi Balasubramanian",
+   "url": "",
+   "session": "Poster Session 1",
+   "award": ""
+  },
+  {
+   "title": "Evidence Guided Adaptive Search for Helping AI Agents Find Missing Facts Before Answering",
+   "authors": "Akhil Kasturi, Min Cheng, Huilin Lu, Bingrou Zhou, Qiuying Lin, Ge Shi, Na Zhang",
+   "url": "",
+   "session": "Poster Session 1",
+   "award": ""
+  },
+  {
+   "title": "Stage: Stateful Translation to Agentic Graph Execution with Policy-Scoped Context and Deterministic Control",
+   "authors": "Changjia Chen, Mengxi luo, An Cao, Zirong Huang, Wanyi Dai, Shixiong Gao, John Chen, Bo Wan",
+   "url": "",
+   "session": "Poster Session 1",
+   "award": ""
+  },
+  {
+   "title": "PointerBench: A Diagnostic Benchmark for Fine-Grained GUI Grounding",
+   "authors": "Valentino Sacco, Saurabh Pandey, Alexander Florian Jercher, Maximilian Schilling",
+   "url": "",
+   "session": "Poster Session 1",
+   "award": ""
+  },
+  {
+   "title": "Hallucination Detection in Black-Box LLMs Using Complementary Uncertainty Signals",
+   "authors": "Urja Pawar, Rajitha Ramanayake, Owen O'Neill, Nabeel Kemal, Abhishek Mandal, Houssem Chatbri, Christopher Martin",
+   "url": "",
+   "session": "Poster Session 2",
+   "award": ""
+  },
+  {
+   "title": "Emergent Misaligned Communication in Long-Horizon Multi-Agent LLM Commerce",
+   "authors": "Zeyuan Li, Lukas Petersson, Alessandro Acquisti, Michiel A. Bakker",
+   "url": "",
+   "session": "Poster Session 2",
+   "award": ""
+  },
+  {
+   "title": "FiCo: Find-then-Compute for Corpus-Level Spreadsheet Question Answering",
+   "authors": "Sandarsita Guntupalli, Lu He, Kang Li",
+   "url": "",
+   "session": "Poster Session 1",
+   "award": ""
+  },
+  {
+   "title": "Esmeralda: A Benchmark for Enterprise Service Management Agent Readiness",
+   "authors": "Emily Chen, Patrice Bechard, Orlando Marquez Ayala, Manas Jiten Gandhi, Kavya Sriram, Jordan Skelton, Keerthana Gopinathan, Maggie Baird, Nidhi Kumari, Maria Kossenko, Ranjani Iyer, Roberto Bacci, Sagar Davasam, Sridhar Krishna Nemala, Srinivas Sunkara, Sai Rajeswar",
+   "url": "",
+   "session": "Poster Session 2",
+   "award": ""
+  },
+  {
+   "title": "CIPHER: A Decoupled Exploration-Selection Framework for Test-Time Scaling of Data Science Agents",
+   "authors": "Maxime Heuillet, Sharadind Peddiraju",
+   "url": "",
+   "session": "Poster Session 3",
+   "award": ""
+  },
+  {
+   "title": "Iterate on an LLM, Serve on an SLM",
+   "authors": "Keegan Wang",
+   "url": "",
+   "session": "Poster Session 1",
+   "award": "spotlight"
+  },
+  {
+   "title": "From Manuals to Worlds: Synthesizing Executable Enterprise Environments for LLM Agents",
+   "authors": "Harsh Vishwakarma, K.N Ajay Shastry, Pranoy Panda, Vartika Sengar, Ankush Agarwal, Suraj Mahadev Nagaje, Ganesh S, Shrey Satapara, Sanika Wagh, Pranav Bhagat, Mohit Meena, Ishan Jindal, Mahesh Chandran, Satoshi Nakashima, Hiromichi Kobashi",
+   "url": "",
+   "session": "Poster Session 2",
+   "award": ""
+  },
+  {
+   "title": "TS-AgentBench: Necessity vs. Robustness in Agentic Forecasting",
+   "authors": "Malik Tiomoko, Youssef Attia El Hili, Bahaeddine Abdessalem, Ding Wang, Dong Zhiwei, Zehao Xiao, Ambroise Odonnat, Shifeng Xie, Lei Zan, Jiale Zheng, Tareq Si Salem, Keli Zhang, Jianfeng Zhang, Lujia Pan",
+   "url": "",
+   "session": "Poster Session 1 (virtual)",
+   "award": ""
+  },
+  {
+   "title": "VDGR-RAG: Vectors, Directories, Graphs, and Reflection Are All You Need for Unified Reasoning over Hierarchical Enterprise Knowledge",
+   "authors": "wenqi chen, Haofei Yang, Rui Yang, Li Fangming",
+   "url": "",
+   "session": "Poster Session 2",
+   "award": ""
+  },
+  {
+   "title": "Controlled Perturbation Reveals Grounding and Faithfulness Failures in Computer-Use Agents",
+   "authors": "Yangyue Wang, Harsh Sikka, Yash Mathur, Tony Zhou, Jinu Nyachhyon, Pranav Guruprasad",
+   "url": "",
+   "session": "Poster Session 1",
+   "award": ""
+  },
+  {
+   "title": "AgentScript-Eval: Benchmarking LLMs and Agents for Code Generation in an Enterprise DSL",
+   "authors": "Dipin Khati, Shubham Mehrotra, Bin Bi, Zhou Yu, Denys Poshyvanyk, James Zhu, Sitaram Asur, Phil Mui",
+   "url": "",
+   "session": "Poster Session 2",
+   "award": ""
+  },
+  {
+   "title": "Who’s Asking? A Role-Conditioned Benchmark for Operational Reasoning in Enterprise Agents",
+   "authors": "Trishala Jayesh Ahalpara, Jesica Bauer",
+   "url": "",
+   "session": "Poster Session 3",
+   "award": ""
+  },
+  {
+   "title": "Desktop-Delta Bench: Do Computer-Use Models Understand Desktop GUI Transitions?",
+   "authors": "Abhishek Pillai, Samir kumar nayak, Yuan Chen",
+   "url": "",
+   "session": "Poster Session 1",
+   "award": ""
+  },
+  {
+   "title": "AIM: Adversarial Interface Manipulation",
+   "authors": "Mareks Woodside, Lawrence Keunho Jang, Ruslan Salakhutdinov",
+   "url": "",
+   "session": "Poster Session 2",
+   "award": ""
+  },
+  {
+   "title": "Agentic Systems Need Multi-Run Evaluation: A Study of Retrieval and Response Variability in a Deployed Enterprise RAG System",
+   "authors": "Karan Gupta, Sumit Bhatia, Yunyao Li",
+   "url": "",
+   "session": "Poster Session 3",
+   "award": ""
+  },
+  {
+   "title": "Don't Prompt, Graph It: Reliable SOP Compliance via Workflow Graphs",
+   "authors": "Rahul Ghosh, Long Chen, Hari Prasanna Das, Divya Bhargavi, Vidya Sagar Ravipati",
+   "url": "",
+   "session": "Poster Session 2 (virtual)",
+   "award": ""
+  },
+  {
+   "title": "UserProxyBench: Evaluating LLM User Simulators for Agent Benchmarks and Training",
+   "authors": "Ashish Jain, Armaan Sandhu",
+   "url": "",
+   "session": "Poster Session 3",
+   "award": ""
+  },
+  {
+   "title": "Can an Injected-Failure Benchmark Pick Your Monitor? A Four-Part Validity Audit for Enterprise Agent Deployment",
+   "authors": "Dev Utkarsh Pal, Arpan Verma, Chandan Sah, Aditya Upadhyay, Harshit Gupta",
+   "url": "",
+   "session": "Poster Session 2",
+   "award": ""
+  },
+  {
+   "title": "Break It to Align It: Preference Inversion for Domain-Specific Agents Safety Alignment",
+   "authors": "Seungyoun Lee, Seohyun Lee, Akihiro Sunagawa",
+   "url": "",
+   "session": "Poster Session 3",
+   "award": ""
+  },
+  {
+   "title": "From Document QA to Enterprise Tool Use: A Paired Outcome-and-Trajectory Study",
+   "authors": "Sushant Mehta",
+   "url": "",
+   "session": "Poster Session 1",
+   "award": ""
+  },
+  {
+   "title": "Agentic Search for Deployment-Specific Configuration of Promptable Detectors",
+   "authors": "Kyeongryeol Go",
+   "url": "",
+   "session": "Poster Session 2",
+   "award": ""
+  },
+  {
+   "title": "PrecisionCUA: Iterative Visual Refinement for Pixel-Precise Cursor Grounding in Code Editors",
+   "authors": "Himangi Mittal, Gaurav Mittal, Nelson Daniel Troncoso, Yu Hu",
+   "url": "",
+   "session": "Poster Session 3",
+   "award": ""
+  },
+  {
+   "title": "Where Does the Low-Cost Model Tier Break in Enterprise Agentic Workflows?",
+   "authors": "Zhenyu Zhang, Yuan Ling, Dingyang Chen, Xinyang Shen",
+   "url": "",
+   "session": "Poster Session 1",
+   "award": ""
+  },
+  {
+   "title": "Decoupled Planning and Execution for Trustworthy Agents in Closed-Environment",
+   "authors": "Monik Raj Behera, Preetam Keshari Nahak, Ajit Kumar Behera, Zahra Taghiyarrenani, Yuantao Fan, Thorsteinn S. Rögnvaldsson",
+   "url": "",
+   "session": "Poster Session 1 (virtual)",
+   "award": ""
+  },
+  {
+   "title": "Asymmetric Federated Agentic Intelligence",
+   "authors": "Olaf Yunus Laitinen Imanov, Rana Irem Turhan, Isgandar Jafarli",
+   "url": "",
+   "session": "Poster Session 2",
+   "award": ""
+  },
+  {
+   "title": "Constructing an Obligation-Aware Evaluation Corpus for Enterprise Agent Memory",
+   "authors": "Jayesh Rathi, Ananya Sane, Rajitha Ramanayake, Pradeep Nallathambi",
+   "url": "",
+   "session": "Poster Session 3",
+   "award": ""
+  },
+  {
+   "title": "Necessary or Sufficient? Evaluating Explanations from Enterprise LLM Decision Systems with Behavioural Interventions",
+   "authors": "Urja Pawar, Rajitha Ramanayake, Nabeel Kemal, Ashwin Kandath, Owen O'Neill, Guillaume Bourgeon, Houssem Chatbri",
+   "url": "",
+   "session": "Poster Session 1",
+   "award": ""
+  },
+  {
+   "title": "Enterprise-Scale Agentic Classification with a Governed Execution Envelope",
+   "authors": "Sruthi Pisipati, Haris Javed",
+   "url": "",
+   "session": "Poster Session 2",
+   "award": ""
+  },
+  {
+   "title": "EnterpriseFact: Where Frontier Agents Fail in Enterprise Fact-Finding",
+   "authors": "Md Shariq Farhan, Mohammad Imran Shaikh, Kunal Aggarwal",
+   "url": "",
+   "session": "Poster Session 3",
+   "award": ""
+  },
+  {
+   "title": "Determine: Benchmarking Graph-Driven Agentic Movie Making",
+   "authors": "Aayush Atul Verma, Hareesh Ravi, Ishan Rajendrakumar Dave, YZ Yang, Ajinkya Kale, Manuel Brack",
+   "url": "",
+   "session": "Poster Session 1",
+   "award": ""
+  },
+  {
+   "title": "Staying on Task: Testing the Foundations of Long-Horizon Agent Reliability",
+   "authors": "Jeffrey Willette, Krishna C Puvvada, Boris Ginsburg",
+   "url": "",
+   "session": "Poster Session 2",
+   "award": ""
+  },
+  {
+   "title": "NovaMart: A Causally Consistent Simulated Enterprise for Measuring Tribal Knowledge Extraction",
+   "authors": "Susnato Dhar, Srijan Saket, Siddharth Seth, Rishabh Mehrotra",
+   "url": "",
+   "session": "Poster Session 3",
+   "award": ""
+  },
+  {
+   "title": "ASIRF: An Agentic Framework for Context-Dependent Sensitive Information Redaction",
+   "authors": "Sudha Priyadarshini, Mohamed Chahine Ghanem",
+   "url": "",
+   "session": "Poster Session 1 (virtual)",
+   "award": ""
+  },
+  {
+   "title": "VerifierContractBench: Auditing Safety Regressions in Evaluators for Enterprise Web Agents",
+   "authors": "Lakshya Narula, Saurabh Tripathi, Lily Bharati Sharma, Nikhil Rao",
+   "url": "",
+   "session": "Poster Session 1",
+   "award": ""
+  },
+  {
+   "title": "STRATA: Automated Construction of Professional Tasks and Rubrics for Agent Evaluation",
+   "authors": "Fenil Bardoliya, Shivali Dalmia, Abhishek Mukherji",
+   "url": "",
+   "session": "Poster Session 3 (virtual)",
+   "award": ""
+  },
+  {
+   "title": "BlueFin: Benchmarking LLM Agents on Financial Modeling",
+   "authors": "Srivatsa R Kundurthy, Clara Na, Colton Moraine, Anoushka Mohta, Case Winter, Jeremiah Giordani, Michelle Hui, Aashna Goel, George Fang, John Ling, Emma Strubell, Zach Kirshner",
+   "url": "",
+   "session": "Poster Session 2",
+   "award": "spotlight"
+  },
+  {
+   "title": "DockRepair: Evaluating Safe Abstention in Agentic Docker Compose Remediation",
+   "authors": "Nihanth Tatikonda, Sriram Gutlapalli, Apurva Reddy, Shanaya Pal, Lashika Kapoor",
+   "url": "",
+   "session": "Poster Session 3",
+   "award": "spotlight"
+  },
+  {
+   "title": "Taking the PULSE of Enterprise Workflows: Evaluating Persistent Project-State Understanding",
+   "authors": "Jiexin Ding, Lin Ai, Adam Davies, Scott Counts",
+   "url": "",
+   "session": "Poster Session 1",
+   "award": ""
+  },
+  {
+   "title": "Refusal Is Not Action Safety: Behavioral and Mechanistic Evidence from Tool-Using LLM Agents",
+   "authors": "Ekagra Gupta, Raj Saha, Adam Al Gharib, Aniekan-abasi Inyang",
+   "url": "",
+   "session": "Poster Session 1 (virtual)",
+   "award": ""
+  },
+  {
+   "title": "Verified Alt-Text for Product Catalogs: A Five-Agent Framework",
+   "authors": "Luis Miranda, Sergio Orellana, Daniel Alejandro Smith De La Carrera, Gonzalo Oyanedel-Vial",
+   "url": "",
+   "session": "Poster Session 2",
+   "award": ""
+  },
+  {
+   "title": "Can LLM Agents Remain Compliant Under Real-World Pressure?",
+   "authors": "Lanchen Song, Philippe Martin Wyder, Daniel Jaroslawicz, Judah Goldfeder, Karime Maamari",
+   "url": "",
+   "session": "Poster Session 1",
+   "award": ""
+  },
+  {
+   "title": "Evaluating LLM Agents on Multi-Modal Professional Finance Workflows",
+   "authors": "Jeremiah Giordani, Michelle Hui, Clara Na, Srivatsa R Kundurthy, Colton Moraine, Anoushka Mohta, John Ling, Zach Kirshner",
+   "url": "",
+   "session": "Poster Session 1",
+   "award": ""
+  },
+  {
+   "title": "Frontier Work: Benchmarking AI Agents on End-to-End Professional Workflows",
+   "authors": "Sushant Mehta",
+   "url": "",
+   "session": "Poster Session 2",
+   "award": ""
+  },
+  {
+   "title": "TOUMAII: A 4.5M-Pair Tool-Calling Preference Dataset and Its Source-Agnostic Generator",
+   "authors": "Moritz Pötzsch, Andrea Gentilini, Lisa Rossgoderer, Tom Osterfeld, Kesava Prasad Sanjivi Arul, Swanand Ravindra Kadhe",
+   "url": "",
+   "session": "Poster Session 3 (listed under \"No poster assigned\")",
+   "award": ""
+  },
+  {
+   "title": "CentaurBench: Benchmarking LLM Capabilities on Augmenting vs. Automating Real-World Work Tasks",
+   "authors": "Pattaraphon Kenny Wongchamcharoen, Kris Gulati, Min Min Fong, Abhishek Nagaraj",
+   "url": "",
+   "session": "Poster Session 1",
+   "award": ""
+  },
+  {
+   "title": "How Far Are Synthetic Text-to-SQL Benchmarks from Enterprise Production Traffic?",
+   "authors": "Victor Arantes, Thiago Pedroso de Jesus, Vinicius Alboneti Aguiar, Sávio Salvarino Teles de Oliveira",
+   "url": "",
+   "session": "Poster Session 2",
+   "award": ""
+  },
+  {
+   "title": "FORAGE: Related Works Prediction as a Benchmark for Agentic Retrieval",
+   "authors": "Aryaman Jain, Suvrat Bhooshan, Parth Sarthi",
+   "url": "",
+   "session": "Poster Session 3 (listed under \"No poster assigned\")",
+   "award": ""
+  },
+  {
+   "title": "Unified Agentic Video Editing Across Levels of Complexity and Creativity",
+   "authors": "Surabhi S Nath, Kim Ferres, Milan Petrovic, Lion Schulz",
+   "url": "",
+   "session": "Poster Session 1 (virtual)",
+   "award": ""
+  },
+  {
+   "title": "SLATE: A Large-Scale Benchmark for Long-Horizon API Selection in Enterprise Tool Use",
+   "authors": "Ge Shi, Rongzhe Wei, Min Cheng, Leman Akoglu, Vaibhav Gorde, Sarthak Ghosh, Na Zhang, Pan Li",
+   "url": "",
+   "session": "Poster Session 1",
+   "award": ""
+  },
+  {
+   "title": "AI-BAAM: AI-Driven Bank Statement Analytics as Alternative Data for Malaysian MSME Credit Scoring",
+   "authors": "Chun Chet Ng, Zhen Hao Chu, Jia Yu Lim, Low Wei Zeng",
+   "url": "",
+   "session": "Poster Session 2 (virtual)",
+   "award": ""
+  },
+  {
+   "title": "PRISM: Prompt-Refined In-Context System Modeling for Financial Retrieval",
+   "authors": "Chun Chet Ng, Jia Yu Lim, Zhen Hao Chu, Yixi Zhou, Low Wei Zeng",
+   "url": "",
+   "session": "Poster Session 2 (virtual)",
+   "award": ""
+  },
+  {
+   "title": "When Guardrails Look Effective: Construct-Valid Evaluation for Multi-Agent Enterprise Commerce",
+   "authors": "Peiying Zhu, Sidi Chang",
+   "url": "",
+   "session": "Poster Session 2",
+   "award": ""
+  },
+  {
+   "title": "FDE-Bench: Evaluating LLM Agents for Deployment Environment Configuration",
+   "authors": "Weihang Ding, Junfei Zhan, Yueting Li, Qirong Guo",
+   "url": "",
+   "session": "Poster Session 3 (listed under \"No poster assigned\")",
+   "award": ""
+  },
+  {
+   "title": "From LLM Control to Environment-Adaptive Agents: Sample-Efficient RL for Real-World HVAC Control",
+   "authors": "Toki Miyake, Hiroaki Murakami, Keiichiro Taniguchi, Katsuya Koike, Changyo Han, Shizuku Iida, Yoshihiro Kawahara",
+   "url": "",
+   "session": "Poster Session 1",
+   "award": ""
+  },
+  {
+   "title": "Deep Research Agents for Shell Company Screening",
+   "authors": "Feihan Lin, Xiao-Yang Liu",
+   "url": "",
+   "session": "Poster Session 2 (virtual)",
+   "award": ""
+  },
+  {
+   "title": "EnvOS: Certified Evaluation of Enterprise Agents in Changing Environments",
+   "authors": "Niharika singh, Athira Gopal, Ankush Kadu, Arpit Jain, Aswanth Krishnan",
+   "url": "",
+   "session": "Poster Session 2",
+   "award": ""
+  },
+  {
+   "title": "A Real-Robot Dataset for Multi-Stage Shoe Inspection Handling",
+   "authors": "Kazuki Takahashi, Shoichi Ohmoto, Hiroaki Murakami, Mitsuhiro Kamezaki, Yoshihiro Kawahara, Norimasa Kobori",
+   "url": "",
+   "session": "Poster Session 3 (listed under \"No poster assigned\")",
+   "award": ""
+  },
+  {
+   "title": "Agentic Validation and Repair of Network Automation Programs with the Compiler as Judge",
+   "authors": "Zahra Bakhtiari",
+   "url": "",
+   "session": "Poster Session 3",
+   "award": ""
+  },
+  {
+   "title": "Westworld Finance Diligence Bench: Evaluating AI Agents on Long-Horizon Enterprise Work",
+   "authors": "Robert Alward, Alina Hyk, Victoria Knapp-Pérez, Wyatt Marshall",
+   "url": "",
+   "session": "Poster Session 2",
+   "award": ""
+  },
+  {
+   "title": "DEALTRACE: Localizing and Intervening on Failures in Agentic Financial Reasoning",
+   "authors": "Alina Hyk, Wyatt Marshall",
+   "url": "",
+   "session": "Poster Session 3 (listed under \"No poster assigned\")",
+   "award": "spotlight"
+  },
+  {
+   "title": "WarehouseAI: A Closed-Loop Multi-Agent Framework for Industrial Operations Planning",
+   "authors": "Himabindu Thogaru, Anirudh Deodhar",
+   "url": "",
+   "session": "Poster Session 1",
+   "award": ""
+  },
+  {
+   "title": "CLAIMRECEIPT: Auditable Evidence Contracts for Enterprise Agent Benchmarks",
+   "authors": "Peiying Zhu, Sidi Chang",
+   "url": "",
+   "session": "Poster Session 3",
+   "award": ""
+  },
+  {
+   "title": "Towards continual in-context learning via training Cartridges at test time",
+   "authors": "Hongyi Huang, Kaitlyn Wang, Ajay Anubolu, Shayan Talaei, Arshia Soltani Moakhar, Azalia Mirhoseini, Amin Saberi",
+   "url": "",
+   "session": "Poster Session 3 (listed under \"No poster assigned\")",
+   "award": ""
+  }
+ ]
+}

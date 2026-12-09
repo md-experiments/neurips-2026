@@ -1,0 +1,469 @@
+{
+ "id": "137526",
+ "title": "Physical Understanding for Decision-Making: Bridging Foundation Models and Reliable Agents",
+ "website": "https://sites.google.com/view/neurips-2026-workshop-pudm",
+ "organizers": [
+  "Felix Juefei-Xu",
+  "TIANYU SHI",
+  "Mengyue Yang",
+  "Rong Zou",
+  "Yuke Zhu",
+  "Michael Rabbat",
+  "Steven Waslander"
+ ],
+ "source": "workshop website",
+ "schedule_source": "https://sites.google.com/view/neurips-2026-workshop-pudm/schedule-speakers",
+ "papers_source": "https://sites.google.com/view/neurips-2026-workshop-pudm/accepted-papers",
+ "retrieved": "2026-12-09",
+ "notes": "Schedule is explicitly Sydney (Fri Dec 11, Grand Ballroom B2-B3, AEDT). Talk titles for Aleksander Hołyński and Jiajun Wu are not published. Oral talks list only a start time; ends taken from the next start (block is 12:00-12:30); oral 'speakers' are the papers' full author lists, as presenters are not named. The site does not assign the 35 poster papers to Poster Sessions I/II/III. 'Lunch & Poster Session II' is typed as posters.",
+ "items": [
+  {
+   "start": "08:00",
+   "end": "09:00",
+   "type": "posters",
+   "session": "Poster Session I & Registration",
+   "title": "Poster Session I & Registration",
+   "speakers": "",
+   "url": ""
+  },
+  {
+   "start": "09:00",
+   "end": "09:10",
+   "type": "other",
+   "session": "Opening Remarks",
+   "title": "Opening Remarks",
+   "speakers": "",
+   "url": ""
+  },
+  {
+   "start": "09:10",
+   "end": "09:40",
+   "type": "talk",
+   "session": "Invited Talk",
+   "title": "Physical AI Learns across Language, Vision, and Action",
+   "speakers": "Tsung-Yi Lin (NVIDIA)",
+   "url": ""
+  },
+  {
+   "start": "09:40",
+   "end": "10:10",
+   "type": "talk",
+   "session": "Invited Talk",
+   "title": "Towards a Physical AI Engineer: Lessons from Physical-Engineering's Last Exam (PLE-Bench)",
+   "speakers": "Tomas Pfister (Google Cloud)",
+   "url": ""
+  },
+  {
+   "start": "10:10",
+   "end": "10:30",
+   "type": "break",
+   "session": "Coffee Break",
+   "title": "Coffee Break",
+   "speakers": "",
+   "url": ""
+  },
+  {
+   "start": "10:30",
+   "end": "10:50",
+   "type": "talk",
+   "session": "Invited Talk (remote)",
+   "title": "How do we train foundation models to understand the physical world?",
+   "speakers": "Sergey Levine (UC Berkeley)",
+   "url": ""
+  },
+  {
+   "start": "10:50",
+   "end": "11:10",
+   "type": "talk",
+   "session": "Invited Talk (remote)",
+   "title": "From Learned Skills to Agentic Robots",
+   "speakers": "Shuang Li (Google DeepMind)",
+   "url": ""
+  },
+  {
+   "start": "11:10",
+   "end": "11:30",
+   "type": "talk",
+   "session": "Invited Talk (remote)",
+   "title": "Physics-informed foundation neural operators and diffusion models over function spaces",
+   "speakers": "Lu Lu (Yale University)",
+   "url": ""
+  },
+  {
+   "start": "11:30",
+   "end": "12:00",
+   "type": "talk",
+   "session": "Invited Talk",
+   "title": "Reasoning in Symbols, Space and Time: How Amortization, Hierarchy, Causality should drive Physical AGI",
+   "speakers": "Shane Gu (Google DeepMind)",
+   "url": ""
+  },
+  {
+   "start": "12:00",
+   "end": "12:10",
+   "type": "talk",
+   "session": "Oral Presentations",
+   "title": "SportD: How do VLMs physically strategize?",
+   "speakers": "Jasin Cekinmez, Addison J. Wu, Haotian Xia, Kyumin Andrew Shim, Anay Putty, Jinglin Xiao, Zhuohan Liu, Yiheng Liu, Weining Shen",
+   "url": "https://openreview.net/forum?id=pSpsyedtj9"
+  },
+  {
+   "start": "12:10",
+   "end": "12:20",
+   "type": "talk",
+   "session": "Oral Presentations",
+   "title": "BendTwin: Robust Dense-to-Sparse Physical Reconstruction with Bending-Aware Differentiable Spring–Mass Models",
+   "speakers": "Yixiong Jing, Qi Wang, Lin Chen, Junwei Jiang, Guangming Wang, Haibing Wu, Olaf Wysocki, Wanli Ma, Brian Sheil",
+   "url": "https://openreview.net/forum?id=MnDWIcd5b4"
+  },
+  {
+   "start": "12:20",
+   "end": "12:30",
+   "type": "talk",
+   "session": "Oral Presentations",
+   "title": "FactoryBench: Evaluating Industrial Machine Understanding",
+   "speakers": "Yanis Reyan Merzouki, Coral Izquierdo Muniz, Matei C. Ignuta-Ciuncanu, Marcos Gómez-Bracamonte, Riccardo Maggioni, Gian-Alessandro Lombardi, Camilla Mazzoleni, Federico Martelli, Balázs Günther, Jonas Petersen, Philipp Christian Petersen",
+   "url": "https://openreview.net/forum?id=9ciQQx3lqw"
+  },
+  {
+   "start": "12:30",
+   "end": "13:30",
+   "type": "posters",
+   "session": "Lunch & Poster Session II",
+   "title": "Lunch & Poster Session II",
+   "speakers": "",
+   "url": ""
+  },
+  {
+   "start": "13:30",
+   "end": "14:00",
+   "type": "talk",
+   "session": "Invited Talk",
+   "title": "Embodied Foundation Model for Physical Intelligence",
+   "speakers": "Shanghang Zhang (Peking University)",
+   "url": ""
+  },
+  {
+   "start": "14:00",
+   "end": "14:45",
+   "type": "panel",
+   "session": "Panel Discussion",
+   "title": "Panel Discussion",
+   "speakers": "David Ha (Sakana AI), Le Song (GenBio AI & MBZUAI), Shanghang Zhang (Peking University), Yilun Du (Harvard University)",
+   "url": ""
+  },
+  {
+   "start": "14:45",
+   "end": "15:00",
+   "type": "break",
+   "session": "Coffee Break",
+   "title": "Coffee Break",
+   "speakers": "",
+   "url": ""
+  },
+  {
+   "start": "15:00",
+   "end": "15:30",
+   "type": "talk",
+   "session": "Invited Talk",
+   "title": "Invited talk: Aleksander Hołyński",
+   "speakers": "Aleksander Hołyński (Columbia University & Google DeepMind)",
+   "url": ""
+  },
+  {
+   "start": "15:30",
+   "end": "16:00",
+   "type": "talk",
+   "session": "Invited Talk (remote)",
+   "title": "Invited talk: Jiajun Wu",
+   "speakers": "Jiajun Wu (Stanford University)",
+   "url": ""
+  },
+  {
+   "start": "16:00",
+   "end": "16:50",
+   "type": "posters",
+   "session": "Poster Session III",
+   "title": "Poster Session III",
+   "speakers": "",
+   "url": ""
+  },
+  {
+   "start": "16:50",
+   "end": "17:00",
+   "type": "other",
+   "session": "Best Paper Awards & Closing Remarks",
+   "title": "Best Paper Awards & Closing Remarks",
+   "speakers": "",
+   "url": ""
+  }
+ ],
+ "papers": [
+  {
+   "title": "SportD: How do VLMs physically strategize?",
+   "authors": "Jasin Cekinmez, Addison J. Wu, Haotian Xia, Kyumin Andrew Shim, Anay Putty, Jinglin Xiao, Zhuohan Liu, Yiheng Liu, Weining Shen",
+   "url": "https://openreview.net/forum?id=pSpsyedtj9",
+   "session": "",
+   "award": "oral"
+  },
+  {
+   "title": "BendTwin: Robust Dense-to-Sparse Physical Reconstruction with Bending-Aware Differentiable Spring–Mass Models",
+   "authors": "Yixiong Jing, Qi Wang, Lin Chen, Junwei Jiang, Guangming Wang, Haibing Wu, Olaf Wysocki, Wanli Ma, Brian Sheil",
+   "url": "https://openreview.net/forum?id=MnDWIcd5b4",
+   "session": "",
+   "award": "oral"
+  },
+  {
+   "title": "FactoryBench: Evaluating Industrial Machine Understanding",
+   "authors": "Yanis Reyan Merzouki, Coral Izquierdo Muniz, Matei C. Ignuta-Ciuncanu, Marcos Gómez-Bracamonte, Riccardo Maggioni, Gian-Alessandro Lombardi, Camilla Mazzoleni, Federico Martelli, Balázs Günther, Jonas Petersen, Philipp Christian Petersen",
+   "url": "https://openreview.net/forum?id=9ciQQx3lqw",
+   "session": "",
+   "award": "oral"
+  },
+  {
+   "title": "Benchmarking Fine-Grained Spatio-Temporal Awareness in Embodied Brain Models",
+   "authors": "Minghao Zhu, Zhikai Wang, Ronghao Dang, Bohan Hou, Jiangpin Liu, Kehan Li, Xin Li, Deli Zhao",
+   "url": "https://openreview.net/forum?id=PWHVGTZnJp",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "NativeTouch: Native Tactile Alignment with the MLLM Hierarchical Perceptual Interface",
+   "authors": "Yang Liu, Haiwei Dong, Abdulmotaleb El Saddik",
+   "url": "https://openreview.net/forum?id=jcXPND78DP",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "A Splat You Can Act On: Render-Aware Conformal Certificates for Trustworthy 3D Gaussian Splatting",
+   "authors": "Sajeel Aziz, SK Aziz",
+   "url": "https://openreview.net/forum?id=aLvTfigbhH",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "From Textbooks to Proactive Agentic Systems: Scaling Long-Horizon Planning via Automated Agentic System Construction",
+   "authors": "Mohamed Khelifi, Saif Daoud, Leena Babiker, Sami Ouanes, Mohammad Raza, Safa Messaoud",
+   "url": "https://openreview.net/forum?id=LMzo3EJcxd",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "Act Through the Gap: A Paired Execution Audit of Prepared Control Under Missing Feedback",
+   "authors": "Muhammad Ahmed, Muhammad Omair Khan, Md Ariful Islam Mozumder, Hee-Cheol Kim",
+   "url": "https://openreview.net/forum?id=hlswXL0Rft",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "Beyond IID State Estimation: Physical Consistency and Topology-Shift Generalization in Graph Neural Networks for Power Systems",
+   "authors": "Gitesh Malik",
+   "url": "https://openreview.net/forum?id=4P0jM8lxua",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "Calibrating What Behavior Can Identify: Conformal Reward Sets for Inverse Reinforcement Learning",
+   "authors": "Yuhan Chi",
+   "url": "https://openreview.net/forum?id=GZXE6lszVW",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "MapShift: Controlled Post-Intervention Evaluation for Embodied World Models",
+   "authors": "Aarav Sinha",
+   "url": "https://openreview.net/forum?id=3h4O9MUhIL",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "Beyond Prediction Accuracy: Operational Tests for Physical Understanding in World Models",
+   "authors": "Kohei Noguchi",
+   "url": "https://openreview.net/forum?id=7XYvrFldC3",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "Position: Agentic Game Development as a Verifiable Trajectory Data Engine for Scaling World Models",
+   "authors": "Pengfei Zhou, HeXin Wang, Yixing Ma, Zhengfeiyang Zhang, Zhenglin Wan, Kaipeng Zhang, Wangbo Zhao, Yang You",
+   "url": "https://openreview.net/forum?id=hY7UObiHZ8",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "How Much Physics Can Vision Learn from Audio? Probing and Distilling Damping Structure",
+   "authors": "Zainab Afolabi, Vadim Selyutin, Zhao Gao, Babs Khalidson, Mohamed Ghoneim",
+   "url": "https://openreview.net/forum?id=GQFwM756KR",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "When Latent Linearity Helps: Contact-Aware Evaluation of LeWorldModel Planning",
+   "authors": "Chenyi Zi, Lyuchen Dai, Shuaiqi Cheng, SHAN PENG, Jia Li",
+   "url": "https://openreview.net/forum?id=aGne7x5vRu",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "WEAVER, Better, Faster, Longer: An Effective World Model for Robotic Manipulation",
+   "authors": "Arnav Kumar Jain, Yilin Wu, Jesse Farebrother, Gokul Swamy, Andrea Bajcsy",
+   "url": "https://openreview.net/forum?id=NCswhCfHZ8",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "Learning When to Trust and Reobserve Sparse-Frame VideoQA from Temporal Sampling Perturbations",
+   "authors": "Shujia Liu",
+   "url": "https://openreview.net/forum?id=3ucrBXWPuv",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "Visual prompt engineering for video models",
+   "authors": "Robert Geirhos, Yuxuan Li, Thaddäus Wiedemer, Neha Kalibhat, Zi Wang, Mani Malek, Oyvind Tafjord, Kevin Swersky, Been Kim, Priyank Jaini",
+   "url": "https://openreview.net/forum?id=ntR0jivu4y",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "Where Does Latent Planning Fail? Controlled Bottleneck Attribution for World-Model Planning",
+   "authors": "Haoran Li",
+   "url": "https://openreview.net/forum?id=agJ0OnPfDN",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "FOCUS: First-Order Control Using Optimal Transport Supervision for Imitation from Observations",
+   "authors": "Joao Candido Ramos, Lionel Blondé, Hugues Vinzant, Jacopo Castellini, Alexandros Kalousis",
+   "url": "https://openreview.net/forum?id=fi0Cc7oj5H",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "Competence without Performance: Representation Without Control on ARC-AGI-3",
+   "authors": "Hasaan Ahmad, Yuxuan Sun, Ali Zahin, Vaibhav Mehra, Soumya Banerjee",
+   "url": "https://openreview.net/forum?id=aCUDp8kUVi",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "Empirical Reset Pose Curriculum for Multi-Step Manipulation Tasks",
+   "authors": "Wesley Wong",
+   "url": "https://openreview.net/forum?id=VlztIo2NOr",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "Patient, Place, Prior (P^3): What Counts as Personalization in Medical World Models?",
+   "authors": "Xingrui Gu, Hanxue Gu, Yuxiang Zhang, Yang Yang",
+   "url": "https://openreview.net/forum?id=KrCLmQdQ15",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "Trustworthy and Safe Reasoning in End-to-End Autonomous Driving Foundation Models",
+   "authors": "Sathwik Karnik, Joseph JR. Lee, Aryaman Gupta, Somil Bansal",
+   "url": "https://openreview.net/forum?id=fhkwMjIwrJ",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "Deformable Fabric State Estimation for Composite Forming via Physics-Informed Data Assimilation",
+   "authors": "Joel Janek Dabrowski, Harry Bowman, Reena Kapoor, Thevindu Weerasuriya, Josh Pinskier",
+   "url": "https://openreview.net/forum?id=PQZXbpwOXU",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "Toward a Physics-Aware TokaMind: Learning Governing Laws of Magnetohydrodynamic Equilibrium",
+   "authors": "Rodrigo H. Ordonez-Hurtado, Harihara Maharna, Stanislas Pamela, Mykhaylo Zayats, Samuel Jackson, Adriano Agnello, Alessandra Pascale, Tobia Boschi",
+   "url": "https://openreview.net/forum?id=balvJba99q",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "When Is Visual Warning Physically Actionable? Controller-Conditioned Evaluation of Humanoid Hazard Avoidance",
+   "authors": "Nihar Mudigonda, Karn Kaura",
+   "url": "https://openreview.net/forum?id=rS0EW8zLwJ",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "Compute Allocation for Planners with Physically Misspecified World Models",
+   "authors": "Nicholas Ciordas, Jan Safrata, David Safrata, Lucas Ciordas",
+   "url": "https://openreview.net/forum?id=qig156FVzY",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "Contextual Plackett–Luce: An Efficient Neural Model for Probabilistic Sequence Selection under Ambiguity",
+   "authors": "Noam Mizrachi, Nadav Har-Tuv, Shai Shalev-Shwartz",
+   "url": "https://openreview.net/forum?id=lemdDf9XpS",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "SafeVantage: Vantage-Aware Memory for Reliable Embodied Decisions",
+   "authors": "Sean Hardesty Lewis, Heye Huang",
+   "url": "https://openreview.net/forum?id=5hlhePX49d",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "Archetypal Sparse Transcoders Find Motion Features and Physical-Hazard Detectors in V-JEPA 2",
+   "authors": "Soraya Ghassemlou, Sonia Joseph",
+   "url": "https://openreview.net/forum?id=YmayrBkQL7",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "Inter-Sensor Delay as a Learnable Physical Characteristic",
+   "authors": "Prakash Palanivelu Rajmohan",
+   "url": "https://openreview.net/forum?id=d5Qus8YBE2",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "Predictive Sensitivity Across Contact Transitions in a Video World Model",
+   "authors": "Mohammed Abbas",
+   "url": "https://openreview.net/forum?id=gVEyYKFVac",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "Watch, Infer, Coordinate: Inferring Robot Partner Constraints for Zero-Shot Coordination",
+   "authors": "Suyu Ye, Zheyuan Zhang, Vaishnav Tadiparthi, Hossein Nourkhiz Mahjoub, Ehsan Moradi Pari, Tianmin Shu, Homanga Bharadhwaj, Nakul Agarwal",
+   "url": "https://openreview.net/forum?id=ItmHfcRX8x",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "When Does Hierarchical Abstraction in World Models Actually Learn Anything? A Controlled Diagnostic Study",
+   "authors": "Regina Nam",
+   "url": "https://openreview.net/forum?id=0pIFLoRpp5",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "When Does RLVR Teach Physical Strategy? Measuring Simulator-Only Post-Training for CNC Planning",
+   "authors": "Shishun Dai",
+   "url": "https://openreview.net/forum?id=x4krNG9iqd",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "Evaluating Physical Consistency and Plausibility in Generative Scenario Models for Autonomous Driving",
+   "authors": "Manasa Mariam Mammen, Zafer Kayatas, Stefan Wagner",
+   "url": "https://openreview.net/forum?id=pTDcc2BHFi",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "Learning World Models with Joint-Embedding Prediction for Single- and Multi-Agent Reinforcement Learning",
+   "authors": "Brandon Gary Kaplowitz, Osaze James Obahor, Christian Schroeder de Witt",
+   "url": "https://openreview.net/forum?id=orx7LLfSdV",
+   "session": "",
+   "award": ""
+  }
+ ]
+}

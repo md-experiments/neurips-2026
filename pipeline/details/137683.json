@@ -1,0 +1,306 @@
+{
+ "id": "137683",
+ "title": "SimulacraBench",
+ "website": "https://simulacrabench.org/",
+ "organizers": [
+  "Andreas Haupt",
+  "Mary MacLennan",
+  "Ahmed Galal Abukhashaba",
+  "Ukasha Ramli",
+  "Rebeca M Jimenez",
+  "Rifat Zahir",
+  "Samantha de Martino",
+  "Daniel Alejandro Pinzón Hernández",
+  "Michelle Dugas",
+  "Yegor Denisov-Blanch",
+  "José Enríquez",
+  "Sophia Kazinnik",
+  "Vani Bhatnagar",
+  "Alex Pentland",
+  "Erik Brynjolfsson",
+  "Sanmi Koyejo"
+ ],
+ "source": "neurips.cc",
+ "schedule_source": "https://neurips.cc/virtual/2026/competition/137683",
+ "papers_source": "https://neurips.cc/virtual/2026/competition/137683",
+ "retrieved": "2026-12-09",
+ "notes": "",
+ "items": [
+  {
+   "id": "181419",
+   "start": "10:30",
+   "end": "10:40",
+   "type": "other",
+   "title": "Welcome from the organizers and opening remarks",
+   "speakers": "Mary MacLennan, Andreas Haupt, Sanmi Koyejo",
+   "url": "https://neurips.cc/virtual/2026/181419",
+   "link": "https://simulacrabench.org/",
+   "session": "Welcome from the organizers and opening remarks"
+  },
+  {
+   "id": "181421",
+   "start": "10:40",
+   "end": "10:50",
+   "type": "talk",
+   "title": "Contributions from UN data partners",
+   "speakers": "Mary MacLennan",
+   "url": "https://neurips.cc/virtual/2026/181421",
+   "link": "https://simulacrabench.org/",
+   "session": "Talk"
+  },
+  {
+   "id": "181420",
+   "start": "10:50",
+   "end": "11:30",
+   "type": "panel",
+   "title": "Panel: Evaluating AI's Ability to Predict People",
+   "speakers": "Tom Griffiths, Jose Hernandez-Orallo, Andreas Haupt, Mary MacLennan",
+   "url": "https://neurips.cc/virtual/2026/181420",
+   "link": "https://simulacrabench.org/",
+   "session": "Panel"
+  },
+  {
+   "id": "181422",
+   "start": "11:30",
+   "end": "11:40",
+   "type": "talk",
+   "title": "Outcomes of the Competition",
+   "speakers": "Mary MacLennan, Andreas Haupt, Sanmi Koyejo",
+   "url": "https://neurips.cc/virtual/2026/181422",
+   "link": "https://simulacrabench.org/",
+   "session": "Talk"
+  },
+  {
+   "id": "181423",
+   "start": "11:40",
+   "end": "11:40",
+   "type": "other",
+   "title": "Award Ceremony and Winner Talks",
+   "speakers": "Mary MacLennan, Andreas Haupt, Sanmi Koyejo",
+   "url": "https://neurips.cc/virtual/2026/181423",
+   "link": "https://simulacrabench.org/",
+   "session": "Award Ceremony and Winner Talks"
+  },
+  {
+   "id": "181448",
+   "start": "11:40",
+   "end": "11:47",
+   "type": "talk",
+   "title": "SimulacraBench Technical Report: Survey-Pretrained Tabular Foundation Models, Adapted and Validated in the Evaluation Container",
+   "speakers": "Jae Young Suh, mingyu jeon, Seong-Hoon Kim, Kyoungsun Park",
+   "url": "https://neurips.cc/virtual/2026/181448",
+   "link": "https://openreview.net/forum?id=dsVMLYzr7b",
+   "session": "Talk"
+  },
+  {
+   "id": "181451",
+   "start": "11:47",
+   "end": "11:54",
+   "type": "talk",
+   "title": "SimulacraBench Technical Report: Tri-Foundation-Model Log-Linear Stacking with Structured Skip Decomposition and KKT Floor Calibration",
+   "speakers": "Usi Adia-Nimuwa",
+   "url": "https://neurips.cc/virtual/2026/181451",
+   "link": "https://openreview.net/forum?id=aXbzdrS9UM",
+   "session": "Talk"
+  },
+  {
+   "id": "181454",
+   "start": "11:54",
+   "end": "12:01",
+   "type": "talk",
+   "title": "SimulacraBench Technical Report: A Tabular Foundation Model Ensemble with Gated Runtime Fine-Tuning",
+   "speakers": "Karim Rochd",
+   "url": "https://neurips.cc/virtual/2026/181454",
+   "link": "https://openreview.net/forum?id=I6t8m0J3PQ",
+   "session": "Talk"
+  },
+  {
+   "id": "181458",
+   "start": "12:01",
+   "end": "12:08",
+   "type": "talk",
+   "title": "HAPPY: Budget-Aware Survey Completion with Causilo and Kumo-Large",
+   "speakers": "Kunlong Chen",
+   "url": "https://neurips.cc/virtual/2026/181458",
+   "link": "https://openreview.net/forum?id=6v3h6kVmJb",
+   "session": "Talk"
+  },
+  {
+   "id": "181445",
+   "start": "12:08",
+   "end": "12:15",
+   "type": "talk",
+   "title": "SimulacraBench Technical Report: Structural Priors Are All You Need",
+   "speakers": "Riccardo Cadei",
+   "url": "https://neurips.cc/virtual/2026/181445",
+   "link": "https://openreview.net/forum?id=nfOPb417Je",
+   "session": "Talk"
+  },
+  {
+   "id": "181424",
+   "start": "12:15",
+   "end": "",
+   "type": "posters",
+   "title": "Poster Session",
+   "speakers": "",
+   "url": "https://neurips.cc/virtual/2026/181424",
+   "link": "https://simulacrabench.org/",
+   "session": "Poster Session"
+  }
+ ],
+ "papers": [
+  {
+   "id": "181442",
+   "title": "Data-Verified Routing and Anytime Ensembling for Probabilistic Survey Completion",
+   "authors": "Arun Karaparampil Lenin",
+   "url": "https://neurips.cc/virtual/2026/181442",
+   "link": "https://openreview.net/forum?id=wthAuHAlcp",
+   "session": "Poster Session",
+   "award": ""
+  },
+  {
+   "id": "181443",
+   "title": "Stacking in the Dark: Self-Tuning Ensembles for Simulating Survey Respondents on Unseen Microdata",
+   "authors": "Lan Jiang, Dequn Teng",
+   "url": "https://neurips.cc/virtual/2026/181443",
+   "link": "https://openreview.net/forum?id=uJSJzJoY2H",
+   "session": "Poster Session",
+   "award": ""
+  },
+  {
+   "id": "181444",
+   "title": "SimulacraBench Technical Report: Predicting Survey Responses with a Calibrated Tabular Foundation Model",
+   "authors": "Anton Antonov",
+   "url": "https://neurips.cc/virtual/2026/181444",
+   "link": "https://openreview.net/forum?id=q2spOcNRsa",
+   "session": "Poster Session",
+   "award": ""
+  },
+  {
+   "id": "181446",
+   "title": "Skip-Aware Multi-Task Prediction of Survey Responses",
+   "authors": "Aditi Singh",
+   "url": "https://neurips.cc/virtual/2026/181446",
+   "link": "https://openreview.net/forum?id=hzv3es6JwY",
+   "session": "Poster Session",
+   "award": ""
+  },
+  {
+   "id": "181447",
+   "title": "SimulacraBench Technical Report: Calibrated Skip-Logic Routing for Probabilistic Survey Completion",
+   "authors": "Yan Su",
+   "url": "https://neurips.cc/virtual/2026/181447",
+   "link": "https://openreview.net/forum?id=f8p3FHDIBX",
+   "session": "Poster Session",
+   "award": ""
+  },
+  {
+   "id": "181449",
+   "title": "SimulacraBench Technical Report: In-predict() Stacking with Explicit Skip Logic and Cross-Round Twin Features",
+   "authors": "Jude Wallis",
+   "url": "https://neurips.cc/virtual/2026/181449",
+   "link": "https://openreview.net/forum?id=bH3Eyx2WOL",
+   "session": "Poster Session",
+   "award": ""
+  },
+  {
+   "id": "181450",
+   "title": "What moved the score and what did not: probabilistic survey completion on three SimulacraBench instruments",
+   "authors": "Munazar Saifannur, Saifuddin Abdullah",
+   "url": "https://neurips.cc/virtual/2026/181450",
+   "link": "https://openreview.net/forum?id=b8TY83HhmB",
+   "session": "Poster Session",
+   "award": ""
+  },
+  {
+   "id": "181452",
+   "title": "SimulacraBench Technical Report: Zero-Shot Survey Completion with a Tabular Foundation Model",
+   "authors": "Ciro Beneduce, Massimiliano Luca, Bruno Lepri",
+   "url": "https://neurips.cc/virtual/2026/181452",
+   "link": "https://openreview.net/forum?id=VDeW4or3Sg",
+   "session": "Poster Session",
+   "award": ""
+  },
+  {
+   "id": "181453",
+   "title": "SimulacraBench Technical Report: Conditional survey-response prediction with probabilistic skip logic",
+   "authors": "Arnur Togambayev",
+   "url": "https://neurips.cc/virtual/2026/181453",
+   "link": "https://openreview.net/forum?id=JgdyBsFpzG",
+   "session": "Poster Session",
+   "award": ""
+  },
+  {
+   "id": "181455",
+   "title": "SimulacraBench Technical Report: Predicting answers in surveys with skip rules",
+   "authors": "Kunwoo Park",
+   "url": "https://neurips.cc/virtual/2026/181455",
+   "link": "https://openreview.net/forum?id=GFlw1JrZZq",
+   "session": "Poster Session",
+   "award": ""
+  },
+  {
+   "id": "181456",
+   "title": "SimulacraBench Technical Report: Predicting Survey Responses with Question and Answer Embeddings",
+   "authors": "Jasmin Baier, Harshali Ranjan",
+   "url": "https://neurips.cc/virtual/2026/181456",
+   "link": "https://openreview.net/forum?id=CxwpjvQHx9",
+   "session": "Poster Session",
+   "award": ""
+  },
+  {
+   "id": "181457",
+   "title": "SimulacraBench Technical Report: A Self-Tuning Super Learner for Cold-Start Survey Completion",
+   "authors": "Syed Hamza Mukhtar Bukhari",
+   "url": "https://neurips.cc/virtual/2026/181457",
+   "link": "https://openreview.net/forum?id=AJUxoIbAfs",
+   "session": "Poster Session",
+   "award": ""
+  },
+  {
+   "id": "181464",
+   "title": "SimulacraBench Technical Report: Structural Priors Are All You Need",
+   "authors": "Riccardo Cadei",
+   "url": "https://neurips.cc/virtual/2026/181464",
+   "link": "https://openreview.net/forum?id=nfOPb417Je",
+   "session": "Poster Session",
+   "award": ""
+  },
+  {
+   "id": "181465",
+   "title": "SimulacraBench Technical Report: Survey-Pretrained Tabular Foundation Models, Adapted and Validated in the Evaluation Container",
+   "authors": "Jae Young Suh, mingyu jeon, Seong-Hoon Kim, Kyoungsun Park",
+   "url": "https://neurips.cc/virtual/2026/181465",
+   "link": "https://openreview.net/forum?id=dsVMLYzr7b",
+   "session": "Poster Session",
+   "award": ""
+  },
+  {
+   "id": "181466",
+   "title": "SimulacraBench Technical Report: Tri-Foundation-Model Log-Linear Stacking with Structured Skip Decomposition and KKT Floor Calibration",
+   "authors": "Usi Adia-Nimuwa",
+   "url": "https://neurips.cc/virtual/2026/181466",
+   "link": "https://openreview.net/forum?id=aXbzdrS9UM",
+   "session": "Poster Session",
+   "award": ""
+  },
+  {
+   "id": "181467",
+   "title": "SimulacraBench Technical Report: A Tabular Foundation Model Ensemble with Gated Runtime Fine-Tuning",
+   "authors": "Karim Rochd",
+   "url": "https://neurips.cc/virtual/2026/181467",
+   "link": "https://openreview.net/forum?id=I6t8m0J3PQ",
+   "session": "Poster Session",
+   "award": ""
+  },
+  {
+   "id": "181468",
+   "title": "HAPPY: Budget-Aware Survey Completion with Causilo and Kumo-Large",
+   "authors": "Kunlong Chen",
+   "url": "https://neurips.cc/virtual/2026/181468",
+   "link": "https://openreview.net/forum?id=6v3h6kVmJb",
+   "session": "Poster Session",
+   "award": ""
+  }
+ ]
+}

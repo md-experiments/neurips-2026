@@ -1,0 +1,513 @@
+{
+ "id": "137513",
+ "title": "AI at Scale for Clinical Impact (ASCI): Cancer Pathology Foundation Models",
+ "website": "https://asci.artificialintelligencepathology.org/",
+ "organizers": [
+  "Neeraj Kumar",
+  "Ruchika Verma",
+  "Jia Wu",
+  "Hamid Tizhoosh",
+  "Joel Saltz",
+  "Katherine Hoadley",
+  "Gabriele Campanella",
+  "Chad Vanderbilt",
+  "Ali Kamali"
+ ],
+ "source": "workshop website",
+ "schedule_source": "https://asci.artificialintelligencepathology.org/#asci-tab-program",
+ "papers_source": "https://asci.artificialintelligencepathology.org/#asci-tab-program",
+ "retrieved": "2026-12-09",
+ "notes": "Site found by web search (not linked from NeurIPS); it is the 2026 edition (Fri Dec 11, ICC Sydney room MRC4.11, Sydney local time). Talk titles for Bo Wang, Jorge Reis-Filho and Danielle Bitterman are 'Title forthcoming'. Spotlight 'speakers' is the presenter the site names (one is a recorded presentation); full authors are in papers. Gaps at 11:35-11:47 and 11:59-12:00 are as printed. Papers = 9 spotlights + 26 posters; only one has a link (PDF on the site), and posters are not assigned to poster session I or II.",
+ "items": [
+  {
+   "start": "08:00",
+   "end": "08:05",
+   "type": "other",
+   "session": "Opening remarks",
+   "title": "Opening remarks and workshop goals by the co-chairs, Chad Vanderbilt and Neeraj Kumar",
+   "speakers": "",
+   "url": ""
+  },
+  {
+   "start": "08:05",
+   "end": "08:30",
+   "type": "talk",
+   "session": "Morning Keynote",
+   "title": "The AI Revolution in Cancer: From Computational Pathology to Clinical Impact",
+   "speakers": "Thomas Fuchs (Eli Lilly)",
+   "url": ""
+  },
+  {
+   "start": "08:30",
+   "end": "08:50",
+   "type": "talk",
+   "session": "Invited Talk",
+   "title": "SURFER: Foundation model for survival prediction in oncology",
+   "speakers": "Jana Lipkova (UC Irvine)",
+   "url": ""
+  },
+  {
+   "start": "08:50",
+   "end": "09:10",
+   "type": "talk",
+   "session": "Invited Talk",
+   "title": "Spatial biology and pathology foundation models for precision oncology",
+   "speakers": "Ruijiang Li (Stanford University)",
+   "url": ""
+  },
+  {
+   "start": "09:10",
+   "end": "09:30",
+   "type": "talk",
+   "session": "Invited Talk",
+   "title": "Foundation Models and Agents in Cancer Research and Oncology.",
+   "speakers": "Jakob Nikolas Kather (TU Dresden)",
+   "url": ""
+  },
+  {
+   "start": "09:30",
+   "end": "09:50",
+   "type": "panel",
+   "session": "Panel",
+   "title": "Panel discussion",
+   "speakers": "Thomas Fuchs (Eli Lilly), Jana Lipkova (UC Irvine), Ruijiang Li (Stanford University), Jakob Nikolas Kather (TU Dresden)",
+   "url": ""
+  },
+  {
+   "start": "09:50",
+   "end": "10:35",
+   "type": "posters",
+   "session": "Poster session I and coffee break",
+   "title": "Poster session I and coffee break",
+   "speakers": "",
+   "url": ""
+  },
+  {
+   "start": "10:35",
+   "end": "10:47",
+   "type": "talk",
+   "session": "Spotlight",
+   "title": "Predicting Single-Cell Spatial Gene Expression from H&E using Pathology Foundation Models",
+   "speakers": "Ashley Tsang",
+   "url": ""
+  },
+  {
+   "start": "10:47",
+   "end": "10:59",
+   "type": "talk",
+   "session": "Spotlight",
+   "title": "Pathology attention-based multi-instance learning predicts single-cell gene expression from histopathology",
+   "speakers": "Xiao Tan",
+   "url": ""
+  },
+  {
+   "start": "10:59",
+   "end": "11:11",
+   "type": "talk",
+   "session": "Spotlight",
+   "title": "One Click per Cell Type Suffices: Training-free Group Interaction for Cell Instance Segmentation",
+   "speakers": "Sanghyun Jo",
+   "url": ""
+  },
+  {
+   "start": "11:11",
+   "end": "11:23",
+   "type": "talk",
+   "session": "Spotlight",
+   "title": "Stain-Invariant Invasive-Region Detection from a Pathology Foundation Model: Cross-Cohort and Cross-Stain Transfer without Retraining",
+   "speakers": "Devansh Lalwani",
+   "url": ""
+  },
+  {
+   "start": "11:23",
+   "end": "11:35",
+   "type": "talk",
+   "session": "Spotlight",
+   "title": "Virtual Stain Translation from H&E to PD-L1 IHC with Latent Conditional Flow Matching",
+   "speakers": "Arjun Gurjar",
+   "url": ""
+  },
+  {
+   "start": "11:47",
+   "end": "11:59",
+   "type": "talk",
+   "session": "Spotlight",
+   "title": "Community Learning Ledgers for Cancer Navigation in Small Island Developing States",
+   "speakers": "Dexter Hadley",
+   "url": "https://asci.artificialintelligencepathology.org/papers/RoachAmow2026"
+  },
+  {
+   "start": "12:00",
+   "end": "13:00",
+   "type": "break",
+   "session": "Lunch and informal discussion",
+   "title": "Lunch and informal discussion",
+   "speakers": "",
+   "url": ""
+  },
+  {
+   "start": "13:00",
+   "end": "13:25",
+   "type": "talk",
+   "session": "Early Afternoon Keynote",
+   "title": "Toward Virtual Patient: AI for Accelerating Medical Discovery",
+   "speakers": "Hoifung Poon (Chief AI Officer, Recursion)",
+   "url": ""
+  },
+  {
+   "start": "13:25",
+   "end": "13:45",
+   "type": "talk",
+   "session": "Invited Talk",
+   "title": "Invited talk: Bo Wang",
+   "speakers": "Bo Wang (University of Toronto)",
+   "url": ""
+  },
+  {
+   "start": "13:45",
+   "end": "14:05",
+   "type": "talk",
+   "session": "Invited Talk",
+   "title": "Invited talk: Jorge Reis-Filho",
+   "speakers": "Jorge Reis-Filho (Chief Strategy Officer and Operating Partner @ Foresite Labs | Venture Partner @ Foresite Capital)",
+   "url": ""
+  },
+  {
+   "start": "14:05",
+   "end": "14:50",
+   "type": "posters",
+   "session": "Poster session II and coffee break",
+   "title": "Poster session II and coffee break",
+   "speakers": "",
+   "url": ""
+  },
+  {
+   "start": "14:50",
+   "end": "15:02",
+   "type": "talk",
+   "session": "Spotlight",
+   "title": "OncoNoteBERT: A Foundation Representation Model for Natural Language Processing of Real-World Outpatient Oncology Notes",
+   "speakers": "Wuraola Oyewusi",
+   "url": ""
+  },
+  {
+   "start": "15:02",
+   "end": "15:14",
+   "type": "talk",
+   "session": "Spotlight",
+   "title": "HistoFID: Calibrating Fréchet-Distance Evaluation across Pathology Foundation Models",
+   "speakers": "Devansh Lalwani",
+   "url": ""
+  },
+  {
+   "start": "15:14",
+   "end": "15:26",
+   "type": "talk",
+   "session": "Spotlight",
+   "title": "Input- and Feature-Space Correction for Cross-Hospital IHC Grading",
+   "speakers": "Jongwoon Lee, Jhair Gallardo, Christopher Kanan (recorded presentation)",
+   "url": ""
+  },
+  {
+   "start": "15:26",
+   "end": "15:30",
+   "type": "other",
+   "session": "Competition Awards",
+   "title": "Presentation of the winners of the NeurIPS 2025 SLC-PFM competition",
+   "speakers": "",
+   "url": ""
+  },
+  {
+   "start": "15:30",
+   "end": "15:55",
+   "type": "talk",
+   "session": "Late Afternoon Keynote",
+   "title": "Self-supervised learning for scientific imaging",
+   "speakers": "Piotr Bojanowski (Meta)",
+   "url": ""
+  },
+  {
+   "start": "15:55",
+   "end": "16:15",
+   "type": "talk",
+   "session": "Invited Talk",
+   "title": "Clinical Impact from RWE to Agentic Systems",
+   "speakers": "Nigam Shah (Stanford University)",
+   "url": ""
+  },
+  {
+   "start": "16:15",
+   "end": "16:35",
+   "type": "talk",
+   "session": "Invited Talk",
+   "title": "Invited talk: Danielle Bitterman",
+   "speakers": "Danielle Bitterman (AstraZeneca)",
+   "url": ""
+  },
+  {
+   "start": "16:35",
+   "end": "16:55",
+   "type": "panel",
+   "session": "Panel",
+   "title": "Panel discussion",
+   "speakers": "Hoifung Poon (Chief AI Officer, Recursion), Bo Wang (University of Toronto), Jorge Reis-Filho (Chief Strategy Officer and Operating Partner @ Foresite Labs | Venture Partner @ Foresite Capital), Piotr Bojanowski (Meta), Nigam Shah (Stanford University), Danielle Bitterman (AstraZeneca)",
+   "url": ""
+  },
+  {
+   "start": "16:55",
+   "end": "17:00",
+   "type": "other",
+   "session": "Closing remarks",
+   "title": "Closing remarks",
+   "speakers": "",
+   "url": ""
+  }
+ ],
+ "papers": [
+  {
+   "title": "Predicting Single-Cell Spatial Gene Expression from H&E using Pathology Foundation Models",
+   "authors": "Ashley P. Tsang, Evan Liu, Conrad Foo, Bob Chen, Hassaan Maan, Donny Chan, Elisa Penna, Veronica Ibarra Lopez, Hector Corrada Bravo, Aicha BenTaieb, Lisa M. McGinnis, Runmin Wei, Kenneth T Gao",
+   "url": "",
+   "session": "",
+   "award": "spotlight"
+  },
+  {
+   "title": "Pathology attention-based multi-instance learning predicts single-cell gene expression from histopathology",
+   "authors": "Xiao Tan, Andrew Su, Samuel Tan, Zherui Xiong, Ashandeep Kaur, Blake O'Brien, Dominic Purcell, Peter Soyer, Kiarash Khosrotehrani, Quan Nguyen",
+   "url": "",
+   "session": "",
+   "award": "spotlight"
+  },
+  {
+   "title": "One Click per Cell Type Suffices: Training-free Group Interaction for Cell Instance Segmentation",
+   "authors": "Sanghyun Jo, Seo Jin Lee, Seohyung Hong, Yoorim Gang, Hyeongsub Kim, Hyungseok Seo, Kyungsu Kim",
+   "url": "",
+   "session": "",
+   "award": "spotlight"
+  },
+  {
+   "title": "Stain-Invariant Invasive-Region Detection from a Pathology Foundation Model: Cross-Cohort and Cross-Stain Transfer without Retraining",
+   "authors": "Devansh Lalwani, Swapnil Bhat, Rimlee Dutta",
+   "url": "",
+   "session": "",
+   "award": "spotlight"
+  },
+  {
+   "title": "Virtual Stain Translation from H&E to PD-L1 IHC with Latent Conditional Flow Matching",
+   "authors": "Arjun Gurjar, Ameya Daigavane, Andrew Benz, Lucas Samir Ramalho Cavalcante, Michela Meister, Yubin Xie, Dexter Antonio, Ryan Dalton, Dulce Ovando Morales, Rodney Collins, Francis Fernandez, Anastasia Mavropoulos, Joy S Tea, Emily Corse, Ryosuke Kita, Lacey J Padron, Daniel Bear, Ronald W Alfa, Meromit Singer, Eshed Margalit",
+   "url": "",
+   "session": "",
+   "award": "spotlight"
+  },
+  {
+   "title": "Community Learning Ledgers for Cancer Navigation in Small Island Developing States",
+   "authors": "Allana Roach, Amy Amow, Rajini Haraksingh, Nicholas Archer, Elena Cyrus, Alexander Newton Evans, Neville Calleja, Robertico Croes, Irman Forghani, Anil Bajnath, Dexter Hadley",
+   "url": "https://asci.artificialintelligencepathology.org/papers/RoachAmow2026",
+   "session": "",
+   "award": "spotlight"
+  },
+  {
+   "title": "OncoNoteBERT: A Foundation Representation Model for Natural Language Processing of Real-World Outpatient Oncology Notes",
+   "authors": "Wuraola Oyewusi, Eliana Vasquez Osorio, Goran Nenadic, Gareth Price",
+   "url": "",
+   "session": "",
+   "award": "spotlight"
+  },
+  {
+   "title": "HistoFID: Calibrating Fréchet-Distance Evaluation across Pathology Foundation Models",
+   "authors": "Swapnil Bhat, Devansh Lalwani, Rimlee Dutta, Maulik Shah",
+   "url": "",
+   "session": "",
+   "award": "spotlight"
+  },
+  {
+   "title": "Input- and Feature-Space Correction for Cross-Hospital IHC Grading",
+   "authors": "Jongwoon Lee, Jhair Gallardo, Christopher Kanan",
+   "url": "",
+   "session": "",
+   "award": "spotlight"
+  },
+  {
+   "title": "Attention Is Not the Only Readout: A Free Localization Signal in Trained MIL Models, and the Regime Where It Fails",
+   "authors": "Maulik Shah, Swapnil Bhat, Devansh Lalwani, Rimlee Dutta",
+   "url": "",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "Auditing Reporting Practices in Cancer Pathology Foundation Model Papers: A Reproducible Rubric and Checklist",
+   "authors": "Yuvanguru Balagurumoorthy",
+   "url": "",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "Beyond Segmentation Accuracy: Evaluating Biological Fidelity in Spatial Pathology",
+   "authors": "Nevenka Dimitrova, Marjan Stoimchev, Aveline Filliol, Sara Flowers, Anthony Cipriano, Pranav Suresh, Paul Romesser, Scott Lowe",
+   "url": "",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "Can Your Benchmark Tell First from Second? Reporting Resolution in Pathology Model Evaluation",
+   "authors": "Raj Patel, Poojak Patel",
+   "url": "",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "Contrastive fine-tuning against stain and scanner bias improves robustness and downstream performance across pathology foundation models",
+   "authors": "Ryan Kim, Hassan Muhammad, Anish Dulal, Paul Steven Scotti, Tanishq Mathew Abraham",
+   "url": "",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "Efficient Representations for Whole Slide Image Classification",
+   "authors": "Ravi Kant Gupta, Shambhavi Shanker, Dharani Dadi, Amit Sethi",
+   "url": "",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "Enhancing Clinical Interpretability in Whole Slide Imaging via Pathology Foundation Models and Attribute-based MIL",
+   "authors": "Fatemeh Hadizadeh, Mahsa Jalali",
+   "url": "",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "Evaluating Pathology Foundation Models for Grading Cervical Cancer Precursor Lesions",
+   "authors": "Abdulkadir Albayrak, Ahmet Said Saglam, Selcan Yagmur Atak, Mine Elif Karslıgil",
+   "url": "",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "Evidence-Gated Claim Ledgers: A Reporting Standard for Pathology Foundation Models",
+   "authors": "Enrique Zueco, David Scott Lewis, Haley Yi",
+   "url": "",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "From Clinical to Preclinical: Transfer and Interpretability of a Human Pathology Foundation Model in Rabbit Histology",
+   "authors": "Mahsa Geshvadi, Justina Bonaventura, Sarang Joshi, Funda Durupinar, Allison Payne, Beatrice Knudsen",
+   "url": "",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "From Patches to Whole-Slide Images: Robustness Analysis of Pathology Foundation Models",
+   "authors": "Najma Moalin, Fayyaz ul Amir Afsar Minhas, Dheyey Yajnik, Mark Eastwood, Amina Asif",
+   "url": "",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "Grid Inference for Interactive Segmentation of Lung Tumors in CT with Deep Learning",
+   "authors": "Miguel Sepúlveda-Gonzalez, Guillermo Cabrera-Vives, Constanza Vásquez-Venegas, Roberto Rojas-Pizarro, Steffen Hartel, Gonzalo Rojas, Gonzalo Pereira, María F. Eyssautier, Julio Godoy del Campo",
+   "url": "",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "Histology Reveals Proteomic Variation Beyond the Transcriptome",
+   "authors": "Mithil Shah, Akshath Sharma, Akhil Narayanan, Tanush S, Pranshu Nautiyal, Laksh Patel, Andrew Bae, Soham Batra, Siddharth Karuturi, Oliver Loy, Aarav Lala, Patrick Feng",
+   "url": "",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "Nanopath: Fast, Fair, Open Experimentation for Pathology Foundation Models",
+   "authors": "Paul Steven Scotti, Hassan Muhammad, Ryan Kim, Nima Ashjaee, Ratna Sagari Grandhi, Saman Rahbar, Raymond Biju, Anish Dulal, Chao Feng, Connor Lane, Benjamin Warner, Tanishq Mathew Abraham",
+   "url": "",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "NEXUS: Spatially Informed Graph Attention Learning of Pathology Foundation-Model Embeddings for Cancer Tissue-of-Origin Prediction",
+   "authors": "Saicharan Vellanki, Paraic A Kenny",
+   "url": "",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "One-Slide Calibration of Pathology Foundation Models",
+   "authors": "Ming Ren Hou, Tianyi Huang",
+   "url": "",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "Partial Participation and Data Heterogeneity in Cross-Clinic Federated Medical Image Segmentation: An Empirical Study",
+   "authors": "Anna Martynova, Rimma Filatova, Valery Parfenov, Dmitry Bylinkin, Daniil Medyakov, Vladimir Aletov, Aleksandr Beznosikov",
+   "url": "",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "Partial Participation with Bias Correction for Hospital-Scale Hierarchical Federated Multi-Task Segmentation",
+   "authors": "Nikolay Spitsyn, Daniil Medyakov, Dmitry Bylinkin, Vladimir Aletov, Aleksandr Beznosikov",
+   "url": "",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "Quantifying MIL Prediction Robustness and Instability in Histology WSI: Towards Responsible AI",
+   "authors": "Shubham Makwana, Mrudula Katarni, Anshuman Sharma, Jaykumar Vijay Patel, Meera Santosh, Saurabh R. Nagar, Swapnil Ulhas Rane, Tripti Bameta",
+   "url": "",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "Scalable Fully Bayesian Gaussian Process Classification for Cancer Histopathology: Calibrated Uncertainty Under Distribution Shift",
+   "authors": "Yunru Zheng, Wun Ting Chan, Sampras Dsouza, Zhenyu Hong",
+   "url": "",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "Spatio-Frequency Adversarial Attack Is All You Need: Finding Vulnerable Regions in Pathology AI",
+   "authors": "Abdull-Nassir Shaib Hassan, Tushar Shinde",
+   "url": "",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "State-Aware Interaction MIL for Rare Joint Molecular Phenotype Prediction in Colorectal Cancer and Lung Adenocarcinoma",
+   "authors": "Dasari Naga Raju, Tripti Bameta",
+   "url": "",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "Stress-Testing Histology-Based KRAS Prediction in Colorectal Cancer",
+   "authors": "Yancheng Liu, Ryan Liu, Ying Xiao, Zhicheng Jiao, Shaolei Lu",
+   "url": "",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "Time-Aware Contrastive Transformer for Longitudinal Patient Representation Learning",
+   "authors": "Anni Heinolainen, Linh Tran, Arushi Arora, Suvi Silén, Risto Renkonen, Miika Koskinen",
+   "url": "",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "Toward a Breast-Cancer-Specific Pathology Foundation Model: Preliminary Analysis",
+   "authors": "Gregory Hannum, Robert J. Prill, Hyun Park, Ayesha Syeda, Omid Haji-Maghsoudi, Mark Hollenbeck, Cathy Cha, Benjamin Bluhm, Amin Mazloom",
+   "url": "",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "What Do Multimodal Conflict Detectors in Pathology Actually Detect?",
+   "authors": "Zhuoyu Li, Zhaolu Liu",
+   "url": "",
+   "session": "",
+   "award": ""
+  }
+ ]
+}

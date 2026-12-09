@@ -1,0 +1,623 @@
+{
+ "id": "137502",
+ "title": "NeurIPS 2026 Workshop on Dynamic Alignment in Human-AI Coupled Systems",
+ "website": "https://bialign.org/neurips2026",
+ "organizers": [
+  "Hua Shen",
+  "Divy Thakkar",
+  "Gordon Dai",
+  "Vivek Myers",
+  "Nick Haber",
+  "Joan Bruna",
+  "Dawn Song",
+  "Yoshua Bengio"
+ ],
+ "source": "workshop website",
+ "schedule_source": "https://bialign.org/neurips2026/schedule",
+ "papers_source": "https://bialign.org/neurips2026/papers",
+ "retrieved": "2026-12-09",
+ "notes": "Site found by search/probing (BiAlign series; same title, organisers, OpenReview group NeurIPS.cc/2026/Workshop/BiAlign); it is a JavaScript app, read with a headless browser. The schedule gives one programme for December 11 without naming a city or time zone; assumed to be Sydney local time (matches the 08:00–17:00 Sydney slot). Talks are listed only as \"Speaker N: name\" (the site calls them keynote speakers), no titles. The spotlight session (5 × 5 min) does not say which papers are presented; 17 papers carry an \"Oral\" badge. Paper \"session\" is the thematic poster zone; both poster sessions show the same posters. Submission numbers and the trailing full stop the site appends were stripped from titles; links are OpenReview PDFs.",
+ "items": [
+  {
+   "start": "09:00",
+   "end": "09:15",
+   "type": "other",
+   "session": "Welcome and Overview",
+   "title": "Welcome and Overview",
+   "speakers": "Hua Shen",
+   "url": ""
+  },
+  {
+   "start": "09:15",
+   "end": "09:25",
+   "type": "other",
+   "session": "Opening Remarks",
+   "title": "Opening Remarks",
+   "speakers": "Yoshua Bengio",
+   "url": ""
+  },
+  {
+   "start": "09:25",
+   "end": "09:55",
+   "type": "talk",
+   "session": "Keynote",
+   "title": "Keynote: Brian Tse",
+   "speakers": "Brian Tse (Concordia AI)",
+   "url": ""
+  },
+  {
+   "start": "09:55",
+   "end": "10:25",
+   "type": "talk",
+   "session": "Keynote",
+   "title": "Keynote: Grace Lam",
+   "speakers": "Grace Lam (OpenAI)",
+   "url": ""
+  },
+  {
+   "start": "10:25",
+   "end": "10:55",
+   "type": "talk",
+   "session": "Keynote",
+   "title": "Keynote: Aaron Roth",
+   "speakers": "Aaron Roth (University of Pennsylvania)",
+   "url": ""
+  },
+  {
+   "start": "10:55",
+   "end": "11:35",
+   "type": "posters",
+   "session": "Poster Session I",
+   "title": "Poster Session I (Concurrent Coffee Break)",
+   "speakers": "",
+   "url": ""
+  },
+  {
+   "start": "11:35",
+   "end": "12:15",
+   "type": "panel",
+   "session": "Panel Discussion I",
+   "title": "Panel Discussion I",
+   "speakers": "Yoshua Bengio (LawZero / Mila / Université de Montréal), Brian Tse (Concordia AI), Paul Liang (MIT), Pavel Izmailov (NYU & Anthropic) (host: Hua Shen)",
+   "url": ""
+  },
+  {
+   "start": "12:15",
+   "end": "13:15",
+   "type": "break",
+   "session": "Lunch Break",
+   "title": "Lunch Break",
+   "speakers": "",
+   "url": ""
+  },
+  {
+   "start": "13:15",
+   "end": "13:45",
+   "type": "talk",
+   "session": "Keynote",
+   "title": "Keynote: Shayne Longpre",
+   "speakers": "Shayne Longpre (Anthropic)",
+   "url": ""
+  },
+  {
+   "start": "13:45",
+   "end": "14:00",
+   "type": "talk",
+   "session": "Keynote",
+   "title": "Keynote: Karl Berzins",
+   "speakers": "Karl Berzins (FAR.AI)",
+   "url": ""
+  },
+  {
+   "start": "14:00",
+   "end": "14:40",
+   "type": "panel",
+   "session": "Panel Discussion II",
+   "title": "Panel Discussion II",
+   "speakers": "Grace Lam (OpenAI), Jasper Timm (FAR.AI), Serena Booth (Brown University), Chaowei Xiao (Johns Hopkins University), Rachel A. Freedman (UC Berkeley) (host: Nick Haber)",
+   "url": ""
+  },
+  {
+   "start": "14:40",
+   "end": "15:05",
+   "type": "talk",
+   "session": "Spotlight Paper Session",
+   "title": "Spotlight Paper Session (5min × 5)",
+   "speakers": "Accepted Oral Authors",
+   "url": ""
+  },
+  {
+   "start": "15:05",
+   "end": "15:45",
+   "type": "posters",
+   "session": "Poster Session II",
+   "title": "Poster Session II (Concurrent Coffee Break)",
+   "speakers": "",
+   "url": ""
+  },
+  {
+   "start": "15:45",
+   "end": "16:15",
+   "type": "talk",
+   "session": "Keynote",
+   "title": "Keynote: Verena Rieser",
+   "speakers": "Verena Rieser (Google DeepMind)",
+   "url": ""
+  },
+  {
+   "start": "16:15",
+   "end": "16:45",
+   "type": "talk",
+   "session": "Keynote",
+   "title": "Keynote: Herman Cappelen",
+   "speakers": "Herman Cappelen (The University of Hong Kong)",
+   "url": ""
+  },
+  {
+   "start": "16:45",
+   "end": "17:00",
+   "type": "other",
+   "session": "Paper Awards and Closing Remarks",
+   "title": "Paper Awards and Closing Remarks",
+   "speakers": "Organizers",
+   "url": ""
+  }
+ ],
+ "papers": [
+  {
+   "title": "Position: Trust Hinders Bidirectional Human-AI Alignment in Decision-Making",
+   "authors": "Michaela Benk, Kacper Sokol",
+   "url": "https://openreview.net/attachment?id=1YZJZDdBHo&name=pdf",
+   "session": "Theme 1: Rethinking what alignment means",
+   "award": "oral"
+  },
+  {
+   "title": "Position: Alignment has a Fantasia Problem",
+   "authors": "Nathanael Jo, Zoe De Simone, Mitchell L Gordon, Ashia C. Wilson",
+   "url": "https://openreview.net/attachment?id=gDHOMKKl6b&name=pdf",
+   "session": "Theme 1: Rethinking what alignment means",
+   "award": "oral"
+  },
+  {
+   "title": "The Good and the Bad of Bidirectional Alignment: When Is Human-AI Synchronization Desirable?",
+   "authors": "Alessandro Maria Selvitella",
+   "url": "https://openreview.net/attachment?id=48LANN4jUE&name=pdf",
+   "session": "Theme 1: Rethinking what alignment means",
+   "award": ""
+  },
+  {
+   "title": "Position: Human Evolution Should be Treated as a Goal in Human-AI Co-Evolution",
+   "authors": "Xu Li, Simon Yu, Derek Chong, Bo Liu, Qianou Ma, Marwa Abdulhai, Diyi Yang, Tongshuang Wu, Hua Shen, Weiyan Shi",
+   "url": "https://openreview.net/attachment?id=6EAQEC9KiP&name=pdf",
+   "session": "Theme 1: Rethinking what alignment means",
+   "award": ""
+  },
+  {
+   "title": "Social Alignment Is Not a Scalar: A Relational Profile for Dynamic Human--AI Alignment",
+   "authors": "Motohiro Okaya",
+   "url": "https://openreview.net/attachment?id=LZAOBF3N58&name=pdf",
+   "session": "Theme 1: Rethinking what alignment means",
+   "award": ""
+  },
+  {
+   "title": "Human-Agent Interaction Should Be Evaluated Around Control Opportunities, Not Trajectories Alone",
+   "authors": "Jian Chen, Ercong Nie, Yutao Huang",
+   "url": "https://openreview.net/attachment?id=tPcJtoZj72&name=pdf",
+   "session": "Theme 1: Rethinking what alignment means",
+   "award": ""
+  },
+  {
+   "title": "Path-Specific Counterfactual Preference Alignment: A Causal Framework for Dynamic Human–AI Systems",
+   "authors": "Xue Li, Xiaonan Song",
+   "url": "https://openreview.net/attachment?id=jouIlfb6vb&name=pdf",
+   "session": "Theme 2: Feedback loops, drift, and long-horizon dynamics",
+   "award": "oral"
+  },
+  {
+   "title": "The Coupling Gap: Jointly Monitoring Model Drift and Reliance Drift in Deployed Clinical AI",
+   "authors": "Yuvanguru Balagurumoorthy",
+   "url": "https://openreview.net/attachment?id=V1Hg499IcK&name=pdf",
+   "session": "Theme 2: Feedback loops, drift, and long-horizon dynamics",
+   "award": "oral"
+  },
+  {
+   "title": "Provenance-Aware Belief Updating in Human-AI Feedback Loops",
+   "authors": "Tianyi Huang, Eric Chixin Liu, Jay Xiao Feng Chong, Emily Yin, Wanqi Zhao",
+   "url": "https://openreview.net/attachment?id=HnLSsVTgqX&name=pdf",
+   "session": "Theme 2: Feedback loops, drift, and long-horizon dynamics",
+   "award": "oral"
+  },
+  {
+   "title": "Towards Unsupervised Martingale Training Against Belief Entrenchment",
+   "authors": "Maxwell DeFanti, Zhonghao He, Tianyi Qiu, Yuhe Gao, David Demitri Africa, Kori Rogers",
+   "url": "https://openreview.net/attachment?id=7GmEqJkr7E&name=pdf",
+   "session": "Theme 2: Feedback loops, drift, and long-horizon dynamics",
+   "award": "oral"
+  },
+  {
+   "title": "When Does Memory Remove the Safety Margin? A Conditional Theory and Loop-Gain Protocol",
+   "authors": "Anqi Peter Li",
+   "url": "https://openreview.net/attachment?id=MQ5skKeegX&name=pdf",
+   "session": "Theme 2: Feedback loops, drift, and long-horizon dynamics",
+   "award": "oral"
+  },
+  {
+   "title": "Long-term Measurements: Towards a Longitudinal Understanding of Human-AI Interactions",
+   "authors": "Nicole Elyse Mitchell, Dhruv Agarwal, Maty Bohacek, Remi Denton, Roma Patel",
+   "url": "https://openreview.net/attachment?id=K5xLM3kwN7&name=pdf",
+   "session": "Theme 2: Feedback loops, drift, and long-horizon dynamics",
+   "award": ""
+  },
+  {
+   "title": "Reaching a Consensus in Predictive Loops",
+   "authors": "Jiduan Wu, Rediet Abebe, Celestine Mendler-Dünner",
+   "url": "https://openreview.net/attachment?id=nG2dRtWP4t&name=pdf",
+   "session": "Theme 2: Feedback loops, drift, and long-horizon dynamics",
+   "award": ""
+  },
+  {
+   "title": "From Observation to Intervention: Identifiability of Latent User Bias in Human–AI Interaction",
+   "authors": "Lucas Biechy, Yuxiao Li, Zhonghao He, Tianyi Qiu",
+   "url": "https://openreview.net/attachment?id=hz3b6a3onI&name=pdf",
+   "session": "Theme 2: Feedback loops, drift, and long-horizon dynamics",
+   "award": ""
+  },
+  {
+   "title": "Two Directions of Adaptation: Measuring Human-to-AI and AI-to-Human Influence in Coupled Systems",
+   "authors": "Hitaishi Chillara",
+   "url": "https://openreview.net/attachment?id=DwpTa3j9iK&name=pdf",
+   "session": "Theme 2: Feedback loops, drift, and long-horizon dynamics",
+   "award": ""
+  },
+  {
+   "title": "Who Keeps Giving Feedback? Participation Feedback Creates Alignment Lock-In",
+   "authors": "Lakshya Narula",
+   "url": "https://openreview.net/attachment?id=3Btsm4XJeq&name=pdf",
+   "session": "Theme 2: Feedback loops, drift, and long-horizon dynamics",
+   "award": ""
+  },
+  {
+   "title": "Before the Feedback Loop: Preference-Span Shift in Dynamic Human–Artificial Intelligence Alignment",
+   "authors": "Lakshya Narula",
+   "url": "https://openreview.net/attachment?id=FqG5iDsIpY&name=pdf",
+   "session": "Theme 2: Feedback loops, drift, and long-horizon dynamics",
+   "award": ""
+  },
+  {
+   "title": "Adaptive Pluralistic Alignment: A pipeline for dynamic artificial democracy",
+   "authors": "Rachel Freedman",
+   "url": "https://openreview.net/attachment?id=5ZeLroB44M&name=pdf",
+   "session": "Theme 3: Values, moral reasoning, and pluralistic alignment",
+   "award": "oral"
+  },
+  {
+   "title": "Deep Value Benchmark: Measuring Whether Models Generalize Deep Values or Shallow Preferences",
+   "authors": "Joshua Ashkinaze, Hua Shen, Saipranav Avula, Eric Gilbert, Ceren Budak",
+   "url": "https://openreview.net/attachment?id=RvZiebuV6y&name=pdf",
+   "session": "Theme 3: Values, moral reasoning, and pluralistic alignment",
+   "award": "oral"
+  },
+  {
+   "title": "Trained Experience versus Prompted Personas: Population-Level Diversity in LLM Moral Judgment",
+   "authors": "Rafal Rzepka",
+   "url": "https://openreview.net/attachment?id=oiZ7NqMTzg&name=pdf",
+   "session": "Theme 3: Values, moral reasoning, and pluralistic alignment",
+   "award": "oral"
+  },
+  {
+   "title": "Beyond Ground Truth: Evaluating Non-Verifiable Reasoning in LLMs through Moral Robustness",
+   "authors": "Elizaveta Tennant, Benjamin Henke, Anita Keshmirian, Murray Shanahan, Verena Rieser, Kristian Lum, Sydney Levine, Julia Haas",
+   "url": "https://openreview.net/attachment?id=xvmtgO4GxA&name=pdf",
+   "session": "Theme 3: Values, moral reasoning, and pluralistic alignment",
+   "award": ""
+  },
+  {
+   "title": "Alignment Is Relational: Auditing Safety Guards Across Human Constituencies",
+   "authors": "Doelle Bhattacharya",
+   "url": "https://openreview.net/attachment?id=zob3MBOI3G&name=pdf",
+   "session": "Theme 3: Values, moral reasoning, and pluralistic alignment",
+   "award": ""
+  },
+  {
+   "title": "MTMA: Multi-Turn RL for Long-Horizon Moral Alignment",
+   "authors": "Zihe Liu, Dan Le, Elizaveta Tennant",
+   "url": "https://openreview.net/attachment?id=QJmhMJZMPR&name=pdf",
+   "session": "Theme 3: Values, moral reasoning, and pluralistic alignment",
+   "award": ""
+  },
+  {
+   "title": "Hierarchical Soft Preference Learning for Pluralistic Alignment",
+   "authors": "Motahareh Sohrabi, Meraj Hashemizadeh, Dylan Hadfield-Menell",
+   "url": "https://openreview.net/attachment?id=mAOssbemI9&name=pdf",
+   "session": "Theme 3: Values, moral reasoning, and pluralistic alignment",
+   "award": ""
+  },
+  {
+   "title": "Disagreement Under Pressure: Measuring Pluralistic Repair in Human-AI Dialogue",
+   "authors": "Varad Vishwarupe, Nigel Shadbolt",
+   "url": "https://openreview.net/attachment?id=9HFvJDLIYY&name=pdf",
+   "session": "Theme 3: Values, moral reasoning, and pluralistic alignment",
+   "award": ""
+  },
+  {
+   "title": "When Agent Responses Become Interaction State: Safety in a Deployed AI Teammate",
+   "authors": "Sue Hyun Park, Minkyoung Park, Byeongju Kim, Seohyeon Jung, Youngin Cho, Jimin Hong, Hyunseung Kim",
+   "url": "https://openreview.net/attachment?id=0aqCQCexX3&name=pdf",
+   "session": "Theme 4: Agent safety, steering, and alignment mechanisms",
+   "award": "oral"
+  },
+  {
+   "title": "Halluci-action: Evaluating Deception in Claim–Action Alignment of Agents",
+   "authors": "Kaifang Mao, Chuke Liu, Wenlan Gu, Ryan Calo, Hua Shen",
+   "url": "https://openreview.net/attachment?id=CVXQGLlsFA&name=pdf",
+   "session": "Theme 4: Agent safety, steering, and alignment mechanisms",
+   "award": ""
+  },
+  {
+   "title": "\"Don't Leave the Task Unfinished\": Persistence-Driven Violations under Quiet Oversight",
+   "authors": "Seunghyun Lee, Jaehui Hwang, Dongyoon Han, Sangdoo Yun",
+   "url": "https://openreview.net/attachment?id=9Mms3htmHN&name=pdf",
+   "session": "Theme 4: Agent safety, steering, and alignment mechanisms",
+   "award": ""
+  },
+  {
+   "title": "Misalignment Emerges During Benign Iterative Self-Improvement",
+   "authors": "Federico Di Gennaro, Karim Abdel Sadek, Fanny Yang",
+   "url": "https://openreview.net/attachment?id=3i9VZsdPwc&name=pdf",
+   "session": "Theme 4: Agent safety, steering, and alignment mechanisms",
+   "award": ""
+  },
+  {
+   "title": "You Won't Believe This Click: Content Rewriting for Agentic Choice",
+   "authors": "Tianyi Jin, Zirui Wang, David M. Chan",
+   "url": "https://openreview.net/attachment?id=sx81gjujNk&name=pdf",
+   "session": "Theme 4: Agent safety, steering, and alignment mechanisms",
+   "award": ""
+  },
+  {
+   "title": "EvoTrace: Execution-Verified Visual Programming",
+   "authors": "Yingbo Ma, Yuehao Zhu, Ziyao Guo, Chenglong Yu",
+   "url": "https://openreview.net/attachment?id=Dbnbct4YGa&name=pdf",
+   "session": "Theme 4: Agent safety, steering, and alignment mechanisms",
+   "award": ""
+  },
+  {
+   "title": "CostFit: Cost-Aware Agent Design for Hybrid Database and API Question Answering",
+   "authors": "Fatema Nafa, Amal Babour",
+   "url": "https://openreview.net/attachment?id=h2qft49GVp&name=pdf",
+   "session": "Theme 4: Agent safety, steering, and alignment mechanisms",
+   "award": ""
+  },
+  {
+   "title": "Compliance2LoRA: On-Demand Safety Alignment on Arbitrary Policy Subsets via Hypernetwork-Generated LoRA Adapters",
+   "authors": "Pankayaraj Pathmanathan, Furong Huang",
+   "url": "https://openreview.net/attachment?id=BODD5PjfFb&name=pdf",
+   "session": "Theme 4: Agent safety, steering, and alignment mechanisms",
+   "award": ""
+  },
+  {
+   "title": "Safety Side Effects of Preventative Persona Steering: An Empirical Audit",
+   "authors": "Sabrina Tang, Carson Murillo, Nikolai Vo, Chira Sukumarnpiti, Sarah Wilson",
+   "url": "https://openreview.net/attachment?id=icyYZKzYII&name=pdf",
+   "session": "Theme 4: Agent safety, steering, and alignment mechanisms",
+   "award": ""
+  },
+  {
+   "title": "GEOMA: Geometric and Econometric Objectives for Multi-Reward Alignment",
+   "authors": "Taneesh Gupta, Pragya Srivastava, Rahul Madhavan, Karthikeyan Shanmugam, Aravindan Raghuveer",
+   "url": "https://openreview.net/attachment?id=45BcZEdhR9&name=pdf",
+   "session": "Theme 4: Agent safety, steering, and alignment mechanisms",
+   "award": ""
+  },
+  {
+   "title": "Aligning Judge Models to Be Logically Consistent Multi-rule Interpreters",
+   "authors": "Michel Liao, Nimra Nadeem, Luxi He, Peter Henderson",
+   "url": "https://openreview.net/attachment?id=cAmTvFcSwc&name=pdf",
+   "session": "Theme 4: Agent safety, steering, and alignment mechanisms",
+   "award": ""
+  },
+  {
+   "title": "Alignability: Steering Components Without Aligning Their Objectives",
+   "authors": "Benjamin Lyons",
+   "url": "https://openreview.net/attachment?id=8IP2RuBkcH&name=pdf",
+   "session": "Theme 4: Agent safety, steering, and alignment mechanisms",
+   "award": ""
+  },
+  {
+   "title": "Alignment Compilers",
+   "authors": "Benjamin Lyons",
+   "url": "https://openreview.net/attachment?id=U9Ahoo1uJJ&name=pdf",
+   "session": "Theme 4: Agent safety, steering, and alignment mechanisms",
+   "award": ""
+  },
+  {
+   "title": "Probing Human–Machine Perceptual Alignment with Semantically Ambiguous Images",
+   "authors": "Yuqi Hu, Vasha DuTell, Ahna R. Girshick, Jennifer E. Corbett",
+   "url": "https://openreview.net/attachment?id=tMoGvM7jRX&name=pdf",
+   "session": "Theme 4: Agent safety, steering, and alignment mechanisms",
+   "award": ""
+  },
+  {
+   "title": "DelusionEval: Measuring Delusion-Linked Behaviors in AI Chatbots",
+   "authors": "Jared Moore, Andrea Mock, Yifan Mai, Jacy Reese Anthis, Ryan Louie, Ashish Mehta, Kevin Klyman, Percy Liang, Nick Haber, Eric Lin, Desmond Ong",
+   "url": "https://openreview.net/attachment?id=J4C3KgN9h3&name=pdf",
+   "session": "Theme 5: Sycophancy, manipulation, and harmful relational behaviors",
+   "award": "oral"
+  },
+  {
+   "title": "Social Sycophancy as a Hidden Tax on LLM Judgment Reliability",
+   "authors": "Jaehui Hwang, Seunghyun Lee, Dongyoon Han",
+   "url": "https://openreview.net/attachment?id=GaraJ8cnD5&name=pdf",
+   "session": "Theme 5: Sycophancy, manipulation, and harmful relational behaviors",
+   "award": ""
+  },
+  {
+   "title": "Beyond Stance: A Multi-Level Evaluation of Sycophancy in Argument Assessment on Controversial Topics",
+   "authors": "Changhee Cho, Yurim Son",
+   "url": "https://openreview.net/attachment?id=aVzNwZf7oh&name=pdf",
+   "session": "Theme 5: Sycophancy, manipulation, and harmful relational behaviors",
+   "award": ""
+  },
+  {
+   "title": "Mirroring Is Not Sycophancy: Style Convergence and Position Change in Human--AI Conversation",
+   "authors": "Nora Petrova, John Burden, Amy Kirasack",
+   "url": "https://openreview.net/attachment?id=PYEmpb8KfG&name=pdf",
+   "session": "Theme 5: Sycophancy, manipulation, and harmful relational behaviors",
+   "award": ""
+  },
+  {
+   "title": "Human Preferences of Sycophantic Behavior in Language Models",
+   "authors": "Annya Dahmani, Alison Gopnik",
+   "url": "https://openreview.net/attachment?id=aaUBg9F7bo&name=pdf",
+   "session": "Theme 5: Sycophancy, manipulation, and harmful relational behaviors",
+   "award": ""
+  },
+  {
+   "title": "When LLMs Manipulate: Measuring Behavioral, Social, and Temporal Effects",
+   "authors": "Sadia Asif, Israel Antonio Rosales Laguan, Shumaila Asif, Haris Khan, Muneeb Asif, Muhammad Zeeshan Karamat",
+   "url": "https://openreview.net/attachment?id=zhySayHDEy&name=pdf",
+   "session": "Theme 5: Sycophancy, manipulation, and harmful relational behaviors",
+   "award": ""
+  },
+  {
+   "title": "CoMPASS: A Multi-Turn Benchmark for Measuring LLM Reinforcement of Parasocial Behavior",
+   "authors": "Shwetanshu Singh, Mark Keavney, Mathieu Duteil, Meriem Mehri, Scott D. Blain",
+   "url": "https://openreview.net/attachment?id=7TgVePnTHa&name=pdf",
+   "session": "Theme 5: Sycophancy, manipulation, and harmful relational behaviors",
+   "award": ""
+  },
+  {
+   "title": "Truthfulness Is Not Enough: Prompt-Conditioned Evidence Selection in LLMs",
+   "authors": "Eunice Yiu, Sixuan Chen, Joshua Attih",
+   "url": "https://openreview.net/attachment?id=trv7wG5oeN&name=pdf",
+   "session": "Theme 5: Sycophancy, manipulation, and harmful relational behaviors",
+   "award": ""
+  },
+  {
+   "title": "Locally Aligned, Collectively Hollowed: How LLMs Reroute Collegial Attention in Software Teams",
+   "authors": "Varad Vishwarupe, Nigel Shadbolt, Marina Jirotka, Meshari M Alwazae",
+   "url": "https://openreview.net/attachment?id=LGZfAQTCyd&name=pdf",
+   "session": "Theme 6: Collective and societal-scale alignment",
+   "award": "oral"
+  },
+  {
+   "title": "Aligned Alone, Misaligned Together: Forecasting Adversarial Capture in LLM Agent Populations",
+   "authors": "Isotta Magistrali, Chen Shani",
+   "url": "https://openreview.net/attachment?id=934mssT7Aw&name=pdf",
+   "session": "Theme 6: Collective and societal-scale alignment",
+   "award": "oral"
+  },
+  {
+   "title": "AI Should Not Erase Junior Roles: Who Becomes the Experts Then?",
+   "authors": "Yi Han, Jusheng Zhang, Wenhao Wang",
+   "url": "https://openreview.net/attachment?id=fqDI243GQg&name=pdf",
+   "session": "Theme 6: Collective and societal-scale alignment",
+   "award": ""
+  },
+  {
+   "title": "Quantifying Unperceived Shifts in Aesthetic Evaluation under Human-AI Interaction: A Testbed for AI-Induced Value Change",
+   "authors": "Yoshia Abe, Tatsuya Daikoku, Hiroshi Yamakawa",
+   "url": "https://openreview.net/attachment?id=8HQwroPEh4&name=pdf",
+   "session": "Theme 6: Collective and societal-scale alignment",
+   "award": ""
+  },
+  {
+   "title": "How AI Ideas Affect the Creativity, Diversity, and Evolution of Human Ideas: A Dynamic Experiment",
+   "authors": "Joshua Ashkinaze, Julia Mendelsohn, Li Qiwei, Ceren Budak, Eric Gilbert",
+   "url": "https://openreview.net/attachment?id=xqAvFkBLmB&name=pdf",
+   "session": "Theme 6: Collective and societal-scale alignment",
+   "award": ""
+  },
+  {
+   "title": "Polistemics: Evaluating LLMs as Information Mediators in Politics & Elections",
+   "authors": "Baran Peters, Gabor Hollbeck, Robert Jakob, Kevin O'Sullivan",
+   "url": "https://openreview.net/attachment?id=i7yu6WFtm2&name=pdf",
+   "session": "Theme 6: Collective and societal-scale alignment",
+   "award": ""
+  },
+  {
+   "title": "The Topology of AI Alignment: How Human-AI Network Structure Shapes Collective Reliability",
+   "authors": "Yumin Liu, Lin Li",
+   "url": "https://openreview.net/attachment?id=kSCgsp0igz&name=pdf",
+   "session": "Theme 6: Collective and societal-scale alignment",
+   "award": ""
+  },
+  {
+   "title": "Reliable Learning Using Misaligned Agents",
+   "authors": "Nischal Aryal, Arash Termehchy, Ali Vakilian, Marianne Winslett",
+   "url": "https://openreview.net/attachment?id=zx7NeM2rob&name=pdf",
+   "session": "Theme 6: Collective and societal-scale alignment",
+   "award": ""
+  },
+  {
+   "title": "Reliable and Informative Interaction with Misaligned Agents",
+   "authors": "Nischal Aryal, Arash Termehchy, Marianne Winslett",
+   "url": "https://openreview.net/attachment?id=w7MvdPED25&name=pdf",
+   "session": "Theme 6: Collective and societal-scale alignment",
+   "award": ""
+  },
+  {
+   "title": "Why Personalized LLM Agents Fail at Implicit Preference Updates",
+   "authors": "Zarreen Reza",
+   "url": "https://openreview.net/attachment?id=6WFtAx0fIa&name=pdf",
+   "session": "Theme 7: Personalization, preference elicitation, and interaction design",
+   "award": "oral"
+  },
+  {
+   "title": "How Should Planning Agents ReSHAPE Their Search Space?",
+   "authors": "Yilin Zhang, Xinran Zhao, Tongshuang Wu",
+   "url": "https://openreview.net/attachment?id=GQdVEw4WXy&name=pdf",
+   "session": "Theme 7: Personalization, preference elicitation, and interaction design",
+   "award": "oral"
+  },
+  {
+   "title": "When the Imitation Game Is No Longer a Game: Making the Fictional and Plural Speaker Legible in Human--LLM Interaction",
+   "authors": "Laurent Simon",
+   "url": "https://openreview.net/attachment?id=77HznctI1s&name=pdf",
+   "session": "Theme 7: Personalization, preference elicitation, and interaction design",
+   "award": "oral"
+  },
+  {
+   "title": "PersonaAlign: Persona-Driven Interactive Alignment Benchmark",
+   "authors": "Natalie Mackraz, Andrew Silva, Maartje Ter Hoeve, Aini Putkonen, Rik Koncel-Kedziorski, Barry-John Theobald, Katherine Metcalf",
+   "url": "https://openreview.net/attachment?id=HCtzCmAHsU&name=pdf",
+   "session": "Theme 7: Personalization, preference elicitation, and interaction design",
+   "award": ""
+  },
+  {
+   "title": "Mind2Dialogue: Training Human-Aware Language Models through Shared-State User Simulation",
+   "authors": "Zixuan Wang, Yufan Zhou, Jinzhou Tang, Chengjun Wu, Adyasha Patra, Lyumanshan Ye, Zhaoxiang Feng, Letian Peng, Enze Ma, Xinle Yu, Fan Bai, Zhengding Hu, Jianyang Gu, Zhao Wang, Yufei Ding, Jingbo Shang, Tianmin Shu, Zhiting Hu, Zhen Wang",
+   "url": "https://openreview.net/attachment?id=q40ypp0xXh&name=pdf",
+   "session": "Theme 7: Personalization, preference elicitation, and interaction design",
+   "award": ""
+  },
+  {
+   "title": "Rational Clarification by Assistive Agents via Value-of-Information Reasoning",
+   "authors": "T. Duy Nguyen-Hien, Yee Whye Teh, Wee Sun Lee, Tan Zhi-Xuan",
+   "url": "https://openreview.net/attachment?id=w5pZQ5yGzx&name=pdf",
+   "session": "Theme 7: Personalization, preference elicitation, and interaction design",
+   "award": ""
+  },
+  {
+   "title": "Learning From Its Own Critique: Dynamic Rich-Feedback Alignment in Multi-Turn Dialog",
+   "authors": "Siddharth Sabata, Bogdan Salyp, William Baker, Vincent Wilmet, Rajath Rao, Mohd Sadiq, Jofish Kaye",
+   "url": "https://openreview.net/attachment?id=elSY3Xn2U5&name=pdf",
+   "session": "Theme 7: Personalization, preference elicitation, and interaction design",
+   "award": ""
+  },
+  {
+   "title": "Separating Request Persistence from Feedback in Student–LLM Conversations",
+   "authors": "Zao Li",
+   "url": "https://openreview.net/attachment?id=o1ORpisu3k&name=pdf",
+   "session": "Theme 7: Personalization, preference elicitation, and interaction design",
+   "award": ""
+  },
+  {
+   "title": "Aligning Embodied Companion Agent Evaluation with User Experience",
+   "authors": "Seohyeon Jung, Sue Hyun Park, Byeongju Kim, Jimin Hong, Youngin Cho, Jaewoong Cho, Hyunseung Kim",
+   "url": "https://openreview.net/attachment?id=EKh9ND1lUm&name=pdf",
+   "session": "Theme 7: Personalization, preference elicitation, and interaction design",
+   "award": ""
+  }
+ ]
+}

@@ -1,0 +1,350 @@
+{
+ "id": "137490",
+ "title": "Workshop on the Linguistic Principles for Foundation Models",
+ "website": "https://lp4fm.github.io/",
+ "organizers": [
+  "Zhiqin Yang",
+  "Yhliu",
+  "Xiuying Chen",
+  "Ekaterina Vylomova",
+  "Bo Han",
+  "Masashi Sugiyama",
+  "Jingwen Fu"
+ ],
+ "source": "workshop website",
+ "schedule_source": "https://lp4fm.github.io/#schedule",
+ "papers_source": "https://lp4fm.github.io/#schedule",
+ "retrieved": "2026-12-09",
+ "notes": "Schedule from the home page (identical on /invitations/), stated as Sydney AEDT, MR C3.3. The schedule table does not label the non-oral talks; they are the site's invited speakers, so session is \"Invited talk\". No accepted-paper list is published; papers holds only the 12 contributed orals, with the presenter named in the schedule as the only author given. Closing remarks are printed at 17:00–17:10, after the NeurIPS slot.",
+ "items": [
+  {
+   "start": "09:00",
+   "end": "09:10",
+   "type": "other",
+   "session": "Opening Remarks",
+   "title": "Opening Remarks",
+   "speakers": "Organizers",
+   "url": ""
+  },
+  {
+   "start": "09:10",
+   "end": "09:40",
+   "type": "talk",
+   "session": "Invited talk",
+   "title": "Linguistic and Interpretative Capabilities of Foundation Models for Language",
+   "speakers": "Wray Buntine (Monash University)",
+   "url": ""
+  },
+  {
+   "start": "09:40",
+   "end": "10:10",
+   "type": "talk",
+   "session": "Invited talk",
+   "title": "Beyond correctness: linguistic perspectives on good AI answers",
+   "speakers": "Cécile Paris (CSIRO)",
+   "url": ""
+  },
+  {
+   "start": "10:10",
+   "end": "10:40",
+   "type": "talk",
+   "session": "Invited talk",
+   "title": "Less Superhuman Language Models",
+   "speakers": "Tal Linzen (New York University & Google Research)",
+   "url": ""
+  },
+  {
+   "start": "10:40",
+   "end": "10:46",
+   "type": "talk",
+   "session": "Contributed Orals I",
+   "title": "Can AI Understand the Language of Origami?",
+   "speakers": "Emanuele Sansone",
+   "url": ""
+  },
+  {
+   "start": "10:46",
+   "end": "10:52",
+   "type": "talk",
+   "session": "Contributed Orals I",
+   "title": "Talk Like a Molecular Graph: Chemical Representations for Large Language Models",
+   "speakers": "Nicholas Runcie",
+   "url": ""
+  },
+  {
+   "start": "10:52",
+   "end": "10:58",
+   "type": "talk",
+   "session": "Contributed Orals I",
+   "title": "Beyond Structural Unification: A Perspective and Roadmap on Unified Multimodal Models",
+   "speakers": "Jindong Wang",
+   "url": ""
+  },
+  {
+   "start": "10:58",
+   "end": "11:04",
+   "type": "talk",
+   "session": "Contributed Orals I",
+   "title": "Same Answer, Different Path: Measuring Prompt Sensitivity Beyond Task Outcomes in Small Language Models",
+   "speakers": "Kaibang Zhang",
+   "url": ""
+  },
+  {
+   "start": "11:04",
+   "end": "11:10",
+   "type": "talk",
+   "session": "Contributed Orals I",
+   "title": "What Is a Clarification? Estimating Model-Dependent Input Ambiguity",
+   "speakers": "Tim Tomov",
+   "url": ""
+  },
+  {
+   "start": "11:10",
+   "end": "11:16",
+   "type": "talk",
+   "session": "Contributed Orals I",
+   "title": "Adaptive Content-Contrastive Decoding for Representation-Robust Tabular Reasoning",
+   "speakers": "Alfy Samuel",
+   "url": ""
+  },
+  {
+   "start": "11:16",
+   "end": "11:22",
+   "type": "talk",
+   "session": "Contributed Orals I",
+   "title": "Representation-Aligned Auxiliary Supervision for Language Model Adaptation",
+   "speakers": "Kunwoong Kim",
+   "url": ""
+  },
+  {
+   "start": "11:22",
+   "end": "11:36",
+   "type": "break",
+   "session": "Coffee Break",
+   "title": "Coffee Break",
+   "speakers": "",
+   "url": ""
+  },
+  {
+   "start": "11:36",
+   "end": "11:42",
+   "type": "talk",
+   "session": "Contributed Orals II",
+   "title": "Triplet-Aware Sparse Higher-Order Attention for Natural Language Understanding",
+   "speakers": "Yan Liu",
+   "url": ""
+  },
+  {
+   "start": "11:42",
+   "end": "11:48",
+   "type": "talk",
+   "session": "Contributed Orals II",
+   "title": "Where Natural Language Ends in Agents: Executable Skill Composition with MetaSkill",
+   "speakers": "Kai Han",
+   "url": ""
+  },
+  {
+   "start": "11:48",
+   "end": "11:54",
+   "type": "talk",
+   "session": "Contributed Orals II",
+   "title": "Intra-Trajectory Consistency for Reward Modeling",
+   "speakers": "Chaoyang Zhou",
+   "url": ""
+  },
+  {
+   "start": "11:54",
+   "end": "12:00",
+   "type": "talk",
+   "session": "Contributed Orals II",
+   "title": "The Assistant Persona Differs Across Languages in Activation Space",
+   "speakers": "Daniel Yoo",
+   "url": ""
+  },
+  {
+   "start": "12:00",
+   "end": "12:06",
+   "type": "talk",
+   "session": "Contributed Orals II",
+   "title": "Model Hypnosis: Strong control of AI via additive subliminal effects",
+   "speakers": "Benedict Tessler",
+   "url": ""
+  },
+  {
+   "start": "12:06",
+   "end": "13:00",
+   "type": "break",
+   "session": "Lunch Break",
+   "title": "Lunch Break",
+   "speakers": "",
+   "url": ""
+  },
+  {
+   "start": "13:00",
+   "end": "13:30",
+   "type": "talk",
+   "session": "Invited talk",
+   "title": "Linguistic structure, probability, and language processing in humans and large language models",
+   "speakers": "Roger Levy (Massachusetts Institute of Technology), online",
+   "url": ""
+  },
+  {
+   "start": "13:30",
+   "end": "14:00",
+   "type": "talk",
+   "session": "Invited talk",
+   "title": "How linguistic relationships shape representation",
+   "speakers": "Jey Han Lau (University of Melbourne)",
+   "url": ""
+  },
+  {
+   "start": "14:00",
+   "end": "14:30",
+   "type": "talk",
+   "session": "Invited talk",
+   "title": "Mechanistic-Driven AI Safety and Alignment",
+   "speakers": "Usman Naseem (Macquarie University)",
+   "url": ""
+  },
+  {
+   "start": "14:30",
+   "end": "14:45",
+   "type": "talk",
+   "session": "Invited talk",
+   "title": "Whole-Book Formalization in the Age of LLMs",
+   "speakers": "Cezary Kaliszyk (University of Melbourne)",
+   "url": ""
+  },
+  {
+   "start": "14:45",
+   "end": "15:00",
+   "type": "break",
+   "session": "Break",
+   "title": "Break",
+   "speakers": "",
+   "url": ""
+  },
+  {
+   "start": "15:00",
+   "end": "15:30",
+   "type": "talk",
+   "session": "Invited talk",
+   "title": "What Should an Instruction Make Explicit? Language and Planning in Foundation Models",
+   "speakers": "Reza Haffari (Monash University & OpenStream AI)",
+   "url": ""
+  },
+  {
+   "start": "15:30",
+   "end": "16:00",
+   "type": "talk",
+   "session": "Invited talk",
+   "title": "The Structure of Semantic Representation in Embedding Space",
+   "speakers": "Eduard Hovy (Carnegie Mellon University)",
+   "url": ""
+  },
+  {
+   "start": "16:00",
+   "end": "17:00",
+   "type": "posters",
+   "session": "Poster Session & Coffee Break",
+   "title": "Poster Session & Coffee Break",
+   "speakers": "",
+   "url": ""
+  },
+  {
+   "start": "17:00",
+   "end": "17:10",
+   "type": "other",
+   "session": "Closing Remarks",
+   "title": "Closing Remarks",
+   "speakers": "Organizers",
+   "url": ""
+  }
+ ],
+ "papers": [
+  {
+   "title": "Can AI Understand the Language of Origami?",
+   "authors": "Emanuele Sansone",
+   "url": "",
+   "session": "Contributed Orals I",
+   "award": "oral"
+  },
+  {
+   "title": "Talk Like a Molecular Graph: Chemical Representations for Large Language Models",
+   "authors": "Nicholas Runcie",
+   "url": "",
+   "session": "Contributed Orals I",
+   "award": "oral"
+  },
+  {
+   "title": "Beyond Structural Unification: A Perspective and Roadmap on Unified Multimodal Models",
+   "authors": "Jindong Wang",
+   "url": "",
+   "session": "Contributed Orals I",
+   "award": "oral"
+  },
+  {
+   "title": "Same Answer, Different Path: Measuring Prompt Sensitivity Beyond Task Outcomes in Small Language Models",
+   "authors": "Kaibang Zhang",
+   "url": "",
+   "session": "Contributed Orals I",
+   "award": "oral"
+  },
+  {
+   "title": "What Is a Clarification? Estimating Model-Dependent Input Ambiguity",
+   "authors": "Tim Tomov",
+   "url": "",
+   "session": "Contributed Orals I",
+   "award": "oral"
+  },
+  {
+   "title": "Adaptive Content-Contrastive Decoding for Representation-Robust Tabular Reasoning",
+   "authors": "Alfy Samuel",
+   "url": "",
+   "session": "Contributed Orals I",
+   "award": "oral"
+  },
+  {
+   "title": "Representation-Aligned Auxiliary Supervision for Language Model Adaptation",
+   "authors": "Kunwoong Kim",
+   "url": "",
+   "session": "Contributed Orals I",
+   "award": "oral"
+  },
+  {
+   "title": "Triplet-Aware Sparse Higher-Order Attention for Natural Language Understanding",
+   "authors": "Yan Liu",
+   "url": "",
+   "session": "Contributed Orals II",
+   "award": "oral"
+  },
+  {
+   "title": "Where Natural Language Ends in Agents: Executable Skill Composition with MetaSkill",
+   "authors": "Kai Han",
+   "url": "",
+   "session": "Contributed Orals II",
+   "award": "oral"
+  },
+  {
+   "title": "Intra-Trajectory Consistency for Reward Modeling",
+   "authors": "Chaoyang Zhou",
+   "url": "",
+   "session": "Contributed Orals II",
+   "award": "oral"
+  },
+  {
+   "title": "The Assistant Persona Differs Across Languages in Activation Space",
+   "authors": "Daniel Yoo",
+   "url": "",
+   "session": "Contributed Orals II",
+   "award": "oral"
+  },
+  {
+   "title": "Model Hypnosis: Strong control of AI via additive subliminal effects",
+   "authors": "Benedict Tessler",
+   "url": "",
+   "session": "Contributed Orals II",
+   "award": "oral"
+  }
+ ]
+}

@@ -1,0 +1,98 @@
+{
+ "id": "137684",
+ "title": "AMP Challenge: A Benchmark for Generative AI in Antimicrobial Peptide Design",
+ "website": "",
+ "organizers": [
+  "Ewa Szczurek",
+  "Paulina Szymczak",
+  "Rasmus Møller-Larsen",
+  "Bruno Puczko-Szymański",
+  "Marcelo Der Torossian Torres",
+  "Cesar de la Fuente-Nunez"
+ ],
+ "source": "neurips.cc",
+ "schedule_source": "https://neurips.cc/virtual/2026/competition/137684",
+ "papers_source": "",
+ "retrieved": "2026-12-09",
+ "notes": "",
+ "items": [
+  {
+   "id": "181414",
+   "start": "08:00",
+   "end": "08:15",
+   "type": "other",
+   "title": "Opening Remarks",
+   "speakers": "Ewa Szczurek, Bruno Puczko-Szymański, Rasmus Møller-Larsen",
+   "url": "https://neurips.cc/virtual/2026/181414",
+   "link": "",
+   "session": "Opening Remarks"
+  },
+  {
+   "id": "181007",
+   "start": "08:15",
+   "end": "08:35",
+   "type": "talk",
+   "title": "CMD-AMP: Conditioned Masked Discrete Diffusion for Antimicrobial Peptide Design",
+   "speakers": "Simran Kadadi",
+   "url": "https://neurips.cc/virtual/2026/181007",
+   "link": "",
+   "session": "Talk"
+  },
+  {
+   "id": "181055",
+   "start": "08:35",
+   "end": "08:55",
+   "type": "talk",
+   "title": "Wet-lab-calibrated composition ranking for generative AMP design",
+   "speakers": "Vijayavallabh J",
+   "url": "https://neurips.cc/virtual/2026/181055",
+   "link": "",
+   "session": "Talk"
+  },
+  {
+   "id": "181131",
+   "start": "08:55",
+   "end": "09:15",
+   "type": "talk",
+   "title": "Evolutionary diffusion",
+   "speakers": "Yonghan Yang",
+   "url": "https://neurips.cc/virtual/2026/181131",
+   "link": "",
+   "session": "Talk"
+  },
+  {
+   "id": "181132",
+   "start": "09:15",
+   "end": "09:35",
+   "type": "talk",
+   "title": "Self-imitation learning for AMP design (SIL-AMP)",
+   "speakers": "Ashima Khanna-Reiter, Dominik G Grimm",
+   "url": "https://neurips.cc/virtual/2026/181132",
+   "link": "",
+   "session": "Talk"
+  },
+  {
+   "id": "181006",
+   "start": "09:35",
+   "end": "09:55",
+   "type": "talk",
+   "title": "Physicochemically Conditioned Generation of Antimicrobial Peptides (Center for AI in Chemistry)",
+   "speakers": "Andrei Dmitrenko, Evgenii Nam",
+   "url": "https://neurips.cc/virtual/2026/181006",
+   "link": "",
+   "session": "Talk"
+  },
+  {
+   "id": "181005",
+   "start": "09:55",
+   "end": "",
+   "type": "talk",
+   "title": "AmpGPT2 (IMI Münster)",
+   "speakers": "Dominik Heider, Sandra Clemens",
+   "url": "https://neurips.cc/virtual/2026/181005",
+   "link": "",
+   "session": "Talk"
+  }
+ ],
+ "papers": []
+}

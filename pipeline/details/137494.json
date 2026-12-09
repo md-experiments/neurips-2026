@@ -1,0 +1,183 @@
+{
+ "id": "137494",
+ "title": "XAI4science: Knowledge Discovery and Trust through Interpretable Foundation Models",
+ "website": "https://xai4science.github.io",
+ "organizers": [
+  "Leonardo Pesce",
+  "Jiawen Wei",
+  "Max Welling",
+  "Gianmarco Mengaldo"
+ ],
+ "source": "workshop website",
+ "schedule_source": "https://xai4science.github.io/#schedule",
+ "papers_source": "https://xai4science.github.io/#schedule",
+ "retrieved": "2026-12-09",
+ "notes": "Schedule (labelled 'Tentative' on the site) is for Cockle Bay Room 1, ICC Sydney, Dec 12. Invited talk II title is TBD on the site; panel has no panelists listed; 14:50-15:00 is an unlabelled gap. The site has no accepted-papers list; papers holds only the four contributed talks named in the schedule.",
+ "items": [
+  {
+   "start": "08:00",
+   "end": "08:10",
+   "type": "other",
+   "session": "Opening",
+   "title": "Opening Remarks",
+   "speakers": "",
+   "url": ""
+  },
+  {
+   "start": "08:10",
+   "end": "08:45",
+   "type": "talk",
+   "session": "Invited talk I",
+   "title": "What Can Explainable AI Do for Medicine?",
+   "speakers": "Hugues Turbé (University of Geneva)",
+   "url": ""
+  },
+  {
+   "start": "08:45",
+   "end": "09:20",
+   "type": "talk",
+   "session": "Invited talk II",
+   "title": "Invited talk: Catarina Pinto Moreira",
+   "speakers": "Catarina Pinto Moreira (University of Technology Sydney)",
+   "url": ""
+  },
+  {
+   "start": "09:20",
+   "end": "10:50",
+   "type": "posters",
+   "session": "Poster",
+   "title": "Poster Session I & Coffee Break",
+   "speakers": "",
+   "url": ""
+  },
+  {
+   "start": "10:50",
+   "end": "11:25",
+   "type": "talk",
+   "session": "Invited talk III",
+   "title": "Operator-theoretic and learning approaches to climate analysis",
+   "speakers": "Gary Froyland (UNSW Sydney)",
+   "url": ""
+  },
+  {
+   "start": "11:25",
+   "end": "12:00",
+   "type": "talk",
+   "session": "Invited talk IV",
+   "title": "From forecasting to downscaling with neural operators and diffusion",
+   "speakers": "Flora Salim (UNSW Sydney)",
+   "url": ""
+  },
+  {
+   "start": "12:00",
+   "end": "13:00",
+   "type": "break",
+   "session": "Break",
+   "title": "Lunch Break",
+   "speakers": "",
+   "url": ""
+  },
+  {
+   "start": "13:00",
+   "end": "13:35",
+   "type": "talk",
+   "session": "Invited talk V",
+   "title": "Application-driven interpretability in AI-for-climate",
+   "speakers": "David Rolnick (McGill University & Mila)",
+   "url": ""
+  },
+  {
+   "start": "13:35",
+   "end": "14:20",
+   "type": "panel",
+   "session": "Panel discussion",
+   "title": "The Interpretability Gap: Is a “Black Box” Prediction Better than No Prediction?",
+   "speakers": "",
+   "url": ""
+  },
+  {
+   "start": "14:20",
+   "end": "14:35",
+   "type": "talk",
+   "session": "Contributed talk I",
+   "title": "Learning Interpretable Parametric Neural ODEs for Bifurcating Dynamical Systems",
+   "speakers": "Mario Sinani, Ben Moseley, Andrew Wynn, Urban Fasel, Rafael Palacios, Steven Brunton",
+   "url": ""
+  },
+  {
+   "start": "14:35",
+   "end": "14:50",
+   "type": "talk",
+   "session": "Contributed talk II",
+   "title": "Beyond Post-Hoc Saliency: Assessing Mechanistic Representation Interventions in a Deep Learning Weather Model",
+   "speakers": "Philine Lou Bommer, Marlene Kretschmer, Emma Kasteleyn, Anna Hedström, Ana Lucic, Fanny Lehmann, Marina MC Höhne",
+   "url": ""
+  },
+  {
+   "start": "15:00",
+   "end": "15:30",
+   "type": "break",
+   "session": "Break",
+   "title": "Coffee Break",
+   "speakers": "",
+   "url": ""
+  },
+  {
+   "start": "15:30",
+   "end": "15:45",
+   "type": "talk",
+   "session": "Contributed talk III",
+   "title": "MOF-VERIFY: A Failure-Aware Agentic Harness for MOF Hypothesis Verification",
+   "speakers": "Donghyun Lee, Taehoon Lee, GeonHee Ahn, Jieun Kim, Jihyun Park, Suyeon Cho, Yoona Kim, Chaerim Shin, Hoi Ri Moon, Jonggeol Na, Sukho Hong, Jihwan OH, Soo Kyung Kim",
+   "url": ""
+  },
+  {
+   "start": "15:45",
+   "end": "16:00",
+   "type": "talk",
+   "session": "Contributed talk IV",
+   "title": "Emergent Codon Frame Representations and Causal Translation Steering in Genomic Foundation Models",
+   "speakers": "Jake Kovalic, Rachel C. Zhang, Shirley Ho, Siavash Golkar",
+   "url": ""
+  },
+  {
+   "start": "16:00",
+   "end": "17:00",
+   "type": "posters",
+   "session": "Poster",
+   "title": "Poster Session II",
+   "speakers": "",
+   "url": ""
+  }
+ ],
+ "papers": [
+  {
+   "title": "Learning Interpretable Parametric Neural ODEs for Bifurcating Dynamical Systems",
+   "authors": "Mario Sinani, Ben Moseley, Andrew Wynn, Urban Fasel, Rafael Palacios, Steven Brunton",
+   "url": "",
+   "session": "",
+   "award": "oral"
+  },
+  {
+   "title": "Beyond Post-Hoc Saliency: Assessing Mechanistic Representation Interventions in a Deep Learning Weather Model",
+   "authors": "Philine Lou Bommer, Marlene Kretschmer, Emma Kasteleyn, Anna Hedström, Ana Lucic, Fanny Lehmann, Marina MC Höhne",
+   "url": "",
+   "session": "",
+   "award": "oral"
+  },
+  {
+   "title": "MOF-VERIFY: A Failure-Aware Agentic Harness for MOF Hypothesis Verification",
+   "authors": "Donghyun Lee, Taehoon Lee, GeonHee Ahn, Jieun Kim, Jihyun Park, Suyeon Cho, Yoona Kim, Chaerim Shin, Hoi Ri Moon, Jonggeol Na, Sukho Hong, Jihwan OH, Soo Kyung Kim",
+   "url": "",
+   "session": "",
+   "award": "oral"
+  },
+  {
+   "title": "Emergent Codon Frame Representations and Causal Translation Steering in Genomic Foundation Models",
+   "authors": "Jake Kovalic, Rachel C. Zhang, Shirley Ho, Siavash Golkar",
+   "url": "",
+   "session": "",
+   "award": "oral"
+  }
+ ]
+}

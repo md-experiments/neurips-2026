@@ -1,0 +1,255 @@
+{
+ "id": "137506",
+ "title": "The Third Workshop on GenAI for Health: Agentic Systems, Clinical Trust, and Future Potential",
+ "website": "https://genai4health.github.io/2026-NeurIPS/",
+ "organizers": [
+  "Jiayuan Ding",
+  "Pranav Rajpurkar",
+  "Junyuan Hong",
+  "Joseph Lim",
+  "Ehsan Adeli",
+  "Subhabrata Mukherjee",
+  "Ying Ding",
+  "Tanveer Syeda-Mahmood",
+  "Jiawei Xu",
+  "Jinrui Fang",
+  "Tiange Xiang",
+  "Yixin Wang",
+  "Ziheng Zhang",
+  "Pranav Rajpurkar",
+  "Haider Warraich"
+ ],
+ "source": "workshop website",
+ "schedule_source": "https://genai4health.github.io/2026-NeurIPS/#schedule",
+ "papers_source": "",
+ "retrieved": "2026-12-09",
+ "notes": "Site found by web search; it states Dec 12, Parkside 1, ICC Sydney, 'All times are Sydney local time (AEDT, UTC+11)'. Two copies of the site exist: genai4health.github.io/2026-NeurIPS/ (last modified 8 Dec 14:49 GMT, used here) and aihealth.ischool.utexas.edu/GenAI4HealthNeurips2026/ (8 Dec 05:48 GMT); they differ in one row: 9:25-9:40 is 'Karan Singhal (OpenAI)' on the newer copy and 'Coffee Break / Poster Session' on the older. No talk titles are published, the two Oral Lightning Talks blocks (3 and 4 papers) do not name their papers, panelists are given only as 'morning/afternoon speakers', and no accepted-papers list is on the site.",
+ "items": [
+  {
+   "start": "08:00",
+   "end": "08:10",
+   "type": "other",
+   "session": "Opening Remarks",
+   "title": "Opening Remarks",
+   "speakers": "Organizers",
+   "url": ""
+  },
+  {
+   "start": "08:10",
+   "end": "08:25",
+   "type": "talk",
+   "session": "Invited talk",
+   "title": "Invited talk: Hoifung Poon",
+   "speakers": "Hoifung Poon (Recursion)",
+   "url": ""
+  },
+  {
+   "start": "08:25",
+   "end": "08:40",
+   "type": "talk",
+   "session": "Invited talk",
+   "title": "Invited talk: Pranav Rajpurkar",
+   "speakers": "Pranav Rajpurkar (Harvard University)",
+   "url": ""
+  },
+  {
+   "start": "08:40",
+   "end": "08:55",
+   "type": "talk",
+   "session": "Invited talk",
+   "title": "Invited talk: Xuanhe Zhao",
+   "speakers": "Xuanhe Zhao (MIT)",
+   "url": ""
+  },
+  {
+   "start": "08:55",
+   "end": "09:10",
+   "type": "talk",
+   "session": "Invited talk",
+   "title": "Invited talk: Subhabrata Mukherjee",
+   "speakers": "Subhabrata Mukherjee (Hippocratic AI)",
+   "url": ""
+  },
+  {
+   "start": "09:10",
+   "end": "09:25",
+   "type": "talk",
+   "session": "Invited talk",
+   "title": "Invited talk: Jinman Kim",
+   "speakers": "Jinman Kim (University of Sydney)",
+   "url": ""
+  },
+  {
+   "start": "09:25",
+   "end": "09:40",
+   "type": "talk",
+   "session": "Invited talk",
+   "title": "Invited talk: Karan Singhal",
+   "speakers": "Karan Singhal (OpenAI)",
+   "url": ""
+  },
+  {
+   "start": "09:40",
+   "end": "09:55",
+   "type": "talk",
+   "session": "Invited talk",
+   "title": "Invited talk: Harsha Nori",
+   "speakers": "Harsha Nori (Microsoft AI)",
+   "url": ""
+  },
+  {
+   "start": "09:55",
+   "end": "10:10",
+   "type": "talk",
+   "session": "Invited talk",
+   "title": "Invited talk: Volodymyr Kuleshov",
+   "speakers": "Volodymyr Kuleshov (Cornell University)",
+   "url": ""
+  },
+  {
+   "start": "10:10",
+   "end": "10:25",
+   "type": "talk",
+   "session": "Invited talk",
+   "title": "Invited talk: Stefano Ermon",
+   "speakers": "Stefano Ermon (Stanford University)",
+   "url": ""
+  },
+  {
+   "start": "10:25",
+   "end": "11:05",
+   "type": "panel",
+   "session": "Panel Discussion",
+   "title": "Panel Discussion I (with morning speakers)",
+   "speakers": "",
+   "url": ""
+  },
+  {
+   "start": "11:05",
+   "end": "11:25",
+   "type": "talk",
+   "session": "Oral Lightning Talks I",
+   "title": "Oral Lightning Talks I · 3 papers",
+   "speakers": "",
+   "url": ""
+  },
+  {
+   "start": "11:25",
+   "end": "12:00",
+   "type": "posters",
+   "session": "Poster Session / Networking",
+   "title": "Poster Session / Networking",
+   "speakers": "",
+   "url": ""
+  },
+  {
+   "start": "12:00",
+   "end": "13:00",
+   "type": "break",
+   "session": "Lunch Break / Poster Session",
+   "title": "Lunch Break / Poster Session",
+   "speakers": "",
+   "url": ""
+  },
+  {
+   "start": "13:00",
+   "end": "13:15",
+   "type": "talk",
+   "session": "Invited talk",
+   "title": "Invited talk: Nigam Shah",
+   "speakers": "Nigam Shah (Stanford University)",
+   "url": ""
+  },
+  {
+   "start": "13:15",
+   "end": "13:30",
+   "type": "talk",
+   "session": "Invited talk",
+   "title": "Invited talk: Enrico Coiera",
+   "speakers": "Enrico Coiera (Australian Institute of Health Innovation)",
+   "url": ""
+  },
+  {
+   "start": "13:30",
+   "end": "13:45",
+   "type": "talk",
+   "session": "Invited talk",
+   "title": "Invited talk: Liliana Laranjo",
+   "speakers": "Liliana Laranjo (University of Sydney)",
+   "url": ""
+  },
+  {
+   "start": "13:45",
+   "end": "14:15",
+   "type": "talk",
+   "session": "Invited talk",
+   "title": "Invited talk: Haider Warraich",
+   "speakers": "Haider Warraich (ARPA-H)",
+   "url": ""
+  },
+  {
+   "start": "14:15",
+   "end": "14:30",
+   "type": "talk",
+   "session": "Invited talk",
+   "title": "Invited talk: Ying Ding",
+   "speakers": "Ying Ding (UT Austin)",
+   "url": ""
+  },
+  {
+   "start": "14:30",
+   "end": "14:45",
+   "type": "talk",
+   "session": "Invited talk",
+   "title": "Invited talk: Takufumi Yanagisawa",
+   "speakers": "Takufumi Yanagisawa (Osaka University)",
+   "url": ""
+  },
+  {
+   "start": "14:45",
+   "end": "15:25",
+   "type": "panel",
+   "session": "Panel Discussion",
+   "title": "Panel Discussion II (with afternoon speakers)",
+   "speakers": "",
+   "url": ""
+  },
+  {
+   "start": "15:25",
+   "end": "15:50",
+   "type": "talk",
+   "session": "Oral Lightning Talks II",
+   "title": "Oral Lightning Talks II · 4 papers",
+   "speakers": "",
+   "url": ""
+  },
+  {
+   "start": "15:50",
+   "end": "16:20",
+   "type": "break",
+   "session": "Coffee Break / Networking",
+   "title": "Coffee Break / Networking",
+   "speakers": "",
+   "url": ""
+  },
+  {
+   "start": "16:20",
+   "end": "16:45",
+   "type": "posters",
+   "session": "Poster Session / Networking",
+   "title": "Poster Session / Networking",
+   "speakers": "",
+   "url": ""
+  },
+  {
+   "start": "16:45",
+   "end": "17:00",
+   "type": "other",
+   "session": "Award Ceremony / Closing Remarks",
+   "title": "Award Ceremony / Closing Remarks",
+   "speakers": "Organizers",
+   "url": ""
+  }
+ ],
+ "papers": []
+}

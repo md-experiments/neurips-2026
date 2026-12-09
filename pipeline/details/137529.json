@@ -1,0 +1,136 @@
+{
+ "id": "137529",
+ "title": "AI for Drug Discovery: Bridging the Translation Gap",
+ "website": "https://ai4dd-neurips2026.github.io/",
+ "organizers": [
+  "Ivor Tsang",
+  "Yu Xie",
+  "Sai Ho Ling",
+  "Yao Yinghua"
+ ],
+ "source": "workshop website",
+ "schedule_source": "https://ai4dd-neurips2026.github.io/#schedule",
+ "papers_source": "",
+ "retrieved": "2026-12-09",
+ "notes": "Site found by search (AI4DD, same title, December 11, Room MR C3.3, ICC Sydney; times stated as Sydney AEDT). Invited talks by Xixian Chen, Patrick Schwab and Cheng He have no title on the site; affiliations come from the site's speakers section. The \"Oral presentations\" block (5 × 10 min) names no papers, so it is one row. The site lists no accepted papers (it only links to OpenReview, which was not queried); posters are split by submission number (≤ 110 in session 1, > 110 in session 2), with light catering 12:00-13:00 during poster session 1.",
+ "items": [
+  {
+   "start": "09:00",
+   "end": "09:10",
+   "type": "other",
+   "session": "Opening remarks",
+   "title": "Opening remarks",
+   "speakers": "Workshop organizers",
+   "url": ""
+  },
+  {
+   "start": "09:10",
+   "end": "09:40",
+   "type": "talk",
+   "session": "Invited talk",
+   "title": "AIDO Cell: A World Model for the Virtual Cell",
+   "speakers": "Le Song (GenBio AI & MBZUAI)",
+   "url": ""
+  },
+  {
+   "start": "09:40",
+   "end": "10:10",
+   "type": "talk",
+   "session": "Invited talk",
+   "title": "Artificial Intelligence, Real Biology: Signs of Life in Computational Drug Discovery",
+   "speakers": "Matt Onsum (Calico Life Sciences)",
+   "url": ""
+  },
+  {
+   "start": "10:10",
+   "end": "10:30",
+   "type": "talk",
+   "session": "Invited talk",
+   "title": "Invited talk: Xixian Chen",
+   "speakers": "Xixian Chen (SIFBI,A*STAR)",
+   "url": ""
+  },
+  {
+   "start": "10:30",
+   "end": "10:50",
+   "type": "talk",
+   "session": "Invited talk",
+   "title": "Autonomous Drug Discovery as an Environment for Intelligence",
+   "speakers": "Will Hua (Aureka)",
+   "url": ""
+  },
+  {
+   "start": "10:50",
+   "end": "11:40",
+   "type": "talk",
+   "session": "Oral presentations",
+   "title": "Oral presentations (5 presentations × 10 min)",
+   "speakers": "",
+   "url": ""
+  },
+  {
+   "start": "11:40",
+   "end": "13:10",
+   "type": "posters",
+   "session": "Poster session 1 + lunch",
+   "title": "Poster session 1 + lunch (Submission no. ≤ 110)",
+   "speakers": "",
+   "url": ""
+  },
+  {
+   "start": "13:10",
+   "end": "13:40",
+   "type": "talk",
+   "session": "Invited talk",
+   "title": "OpenADMET – Raising the bar on ADMET prediction with open science",
+   "speakers": "Pat Walters (OpenADMET & UCSF)",
+   "url": ""
+  },
+  {
+   "start": "13:40",
+   "end": "14:10",
+   "type": "talk",
+   "session": "Invited talk",
+   "title": "Invited talk: Patrick Schwab",
+   "speakers": "Patrick Schwab (GSK)",
+   "url": ""
+  },
+  {
+   "start": "14:10",
+   "end": "14:40",
+   "type": "talk",
+   "session": "Invited talk",
+   "title": "Invited talk: Cheng He",
+   "speakers": "Cheng He (Mirxes)",
+   "url": ""
+  },
+  {
+   "start": "14:40",
+   "end": "15:50",
+   "type": "posters",
+   "session": "Poster session 2 + coffee break",
+   "title": "Poster session 2 + coffee break (Submission no. > 110)",
+   "speakers": "",
+   "url": ""
+  },
+  {
+   "start": "15:50",
+   "end": "16:50",
+   "type": "panel",
+   "session": "Panel discussion",
+   "title": "Panel discussion",
+   "speakers": "Matthew Jacobson, Le Song, Pat Walters, Lipeng Lai, Sandy Li (moderator: Chuan-Sheng Foo)",
+   "url": ""
+  },
+  {
+   "start": "16:50",
+   "end": "17:00",
+   "type": "other",
+   "session": "Awards and closing remarks",
+   "title": "Awards and closing remarks",
+   "speakers": "",
+   "url": ""
+  }
+ ],
+ "papers": []
+}
