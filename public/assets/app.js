@@ -738,8 +738,8 @@ dash.draw('calendar', (el) => {
         const b = document.createElement('button'); b.type = 'button'; b.className = 'nx-link'; b.textContent = 'Pick inside';
         b.onclick = () => {
           window.NX_LIMIT = 100;
-          // show the individual papers and talks of that slot; Back returns to this place in the calendar
-          dash.setParams({day: f.day, part: f.part, kind: f.kind === 'Oral' ? 'Oral' : null, q: null, unit: 'paper', chats: null, top: null});
+          // show the papers and talks of this slot only; Back returns to this place in the calendar
+          dash.setParams({box, day: null, part: null, kind: null, q: null, unit: 'paper', chats: null, top: null});
           NX.toList();
         };
         foot.append(b);
@@ -787,7 +787,8 @@ dash.draw('inside', (el) => {
   const n = (re) => all.filter((r) => re.test(r.kind)).length;
   const counts = [[n(/ talk$/), 'talk'], [n(/ panel$/), 'panel'], [n(/ session$/), 'session'], [n(/ paper$/), 'paper']]
     .filter((c) => c[0]).map(([k, w]) => NX.fmt(k) + ' ' + w + (k === 1 ? '' : 's')).join(', ');
-  sub.append([f.day, f.time, f.room].filter(Boolean).join(' · ') + (counts ? ' · ' + counts : ''));
+  const oral = f.kind === 'Oral' && f.id !== p.box; // an oral session: its rows carry each talk's own time
+  sub.append([f.day, oral ? '' : f.time, f.room].filter(Boolean).join(' · ') + ' · ' + (counts || (oral ? all.length + ' oral talks' : NX.fmt(all.length) + ' inside')));
   if (f.id === p.box && f.authors) { const o = document.createElement('div'); o.textContent = 'Organisers: ' + f.authors; sub.append(o); }
   const src = document.createElement('div');
   if (f.src) {
