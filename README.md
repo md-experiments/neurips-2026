@@ -3,6 +3,9 @@
 A single-page explorer for the NeurIPS 2026 Sydney program: 6,388 papers, oral talks, workshops,
 tutorials, Expo sessions and events, with the data stored in this repo.
 
+- **Post-conference summaries**: the tabs after "Program" each open a written summary of what the Sydney papers say about one
+  topic (so far: RL with verifiable rewards, and interpreting model decisions). Each has the main findings, the techniques grouped
+  by what they do, a table of weaknesses and proposed fixes, and every paper it rests on with a one-line note. See "Summaries".
 - **Calendar view** (the opening view, counting by agenda slot): every agenda slot placed by the hour, one day under another, so overlaps are visible.
 - **Past days**: a day that has ended in Sydney is left out of the calendar, the day filter and the list by default. **Show past days** brings them back with everything they had (who went, comments, upvotes). After the last day (Sat Dec 12) the whole program shows again.
 - **Back**: a bar fixed at the top has a Back button. Every filter, view change and opened panel is a step in the browser
@@ -22,7 +25,10 @@ tutorials, Expo sessions and events, with the data stored in this repo.
 
 ```
 public/                        the site (plain HTML, CSS and JavaScript, no build step)
-  index.html
+  index.html                   the program explorer
+  summaries.html               the post-conference summaries (summaries.html?topic=<slug>)
+  assets/tabs.js               the tab bar on both pages: "Program", then one tab per summary
+  assets/summaries.js          draws a summary
   assets/app.js                page logic: filters, calendar, topic tree, list, sign-in, Paper talk
   assets/runtime.js            loads the data, keeps filters in the URL, talks to Firebase
   assets/firebase-config.js    which Firebase project to use (set to null to run without one)
@@ -30,6 +36,7 @@ public/                        the site (plain HTML, CSS and JavaScript, no buil
   assets/d3.min.js             D3 v7 (vendored)
   assets/vendor/               Firebase web SDK 13.4.0 (vendored: app, auth, firestore)
   data/program.csv             the program data (see "Data")
+  data/summaries/              one file per summary plus index.json (built by pipeline/05_build_summaries.py)
 firestore.rules                the Firestore rules this site needs
 scripts/dev-server.js          local preview server
 pipeline/                      the scripts and keyword rules that built data/program.csv
@@ -141,6 +148,18 @@ Both sets of tags are automatic, so expect some items in the wrong place.
 ### Rebuilding the data
 
 See `pipeline/README.md`. The raw inputs are not committed.
+
+## Summaries
+
+Each summary is one hand-editable file, `pipeline/summaries/<slug>.json`: a question, the short findings, sections of prose with
+the papers under each (an id and a one-line note), and a table of weaknesses and fixes. `[[id|label]]` in any text links to that
+paper. `python3 pipeline/05_build_summaries.py` checks the ids against `program.csv`, adds each paper's title, authors, day, link
+and stars, and writes `public/data/summaries/`. A new file there becomes a new tab; nothing else needs editing.
+
+The two published summaries were written by an AI model (Claude) on 9 Dec 2026 from the papers' abstracts, not the full papers.
+Candidates came from searching titles and abstracts (the Paper Copilot list, see "Data"), and each abstract was read before the
+paper was placed. Papers with no abstract in that list are placed from the title alone and marked "title only" on the page.
+Numbers are the ones authors give in their abstracts.
 
 ## Third-party code
 

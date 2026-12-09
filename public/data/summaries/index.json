@@ -1,0 +1,16 @@
+[
+ {
+  "slug": "rlvr",
+  "tab": "RL with verifiable rewards",
+  "title": "Reinforcement learning with verifiable rewards (RLVR)",
+  "question": "How are papers training language models against rewards a program can check, where do the training tasks come from when they are generated instead of collected, and what are the known weaknesses of the recipe and the fixes on offer?",
+  "count": 144
+ },
+ {
+  "slug": "interpretability",
+  "tab": "Interpreting model decisions",
+  "title": "Interpreting how models and agents decide",
+  "question": "What can be learned about why a model or an agent did something by reading its thinking trace, its activations or its weights, which new methods do that, and how far can each be trusted?",
+  "count": 101
+ }
+]
