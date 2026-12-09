@@ -168,3 +168,5 @@ a{color:inherit}
 .sm-gaps tbody th{text-align:left;vertical-align:top;font-weight:var(--cds-font-weight-medium);white-space:normal;color:var(--color-fg);min-width:150px}
 .sm-gaps td{min-width:220px}
 .sm-how .nx-sub{margin-top:var(--cds-gap-sm);font-size:var(--cds-font-size-body)}
+.sm-download{align-self:flex-start}
+@media print{.sm-download,.sm-find,.nx-topbar{display:none}}

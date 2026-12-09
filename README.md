@@ -5,7 +5,8 @@ tutorials, Expo sessions and events, with the data stored in this repo.
 
 - **Post-conference summaries**: the tabs after "Program" each open a written summary of what the Sydney papers say about one
   topic (so far: RL with verifiable rewards, and interpreting model decisions). Each has the main findings, the techniques grouped
-  by what they do, a table of weaknesses and proposed fixes, and every paper it rests on with a one-line note. See "Summaries".
+  by what they do, a table of weaknesses and proposed fixes, and every paper it rests on with a one-line note.
+  **Download as Markdown** saves the whole summary as a `.md` file with links to each paper. See "Summaries".
 - **Calendar view** (the opening view, counting by agenda slot): every agenda slot placed by the hour, one day under another, so overlaps are visible.
 - **Past days**: a day that has ended in Sydney is left out of the calendar, the day filter and the list by default. **Show past days** brings them back with everything they had (who went, comments, upvotes). After the last day (Sat Dec 12) the whole program shows again.
 - **Back**: a bar fixed at the top has a Back button. Every filter, view change and opened panel is a step in the browser
