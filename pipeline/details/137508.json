@@ -1,0 +1,246 @@
+{
+ "id": "137508",
+ "title": "I Can’t Believe It’s Not Better (ICBINB): Failure Modes of AI in Biology",
+ "website": "https://icbinb-bio.github.io/",
+ "organizers": [
+  "Peter Koo",
+  "Maria Brbic",
+  "Su-In Lee",
+  "Bianca Dumitrascu",
+  "Siba Smarak Panigrahi",
+  "Masayuki Nagai",
+  "Soham Gadgil",
+  "Ozgur Beker"
+ ],
+ "source": "workshop website",
+ "schedule_source": "https://icbinb-bio.github.io/schedule/",
+ "papers_source": "https://icbinb-bio.github.io/papers/",
+ "retrieved": "2026-12-09",
+ "notes": "Schedule is the Sydney one (room MRC4.8, Dec 11, 'Australia time'). The site's papers page lists only the six spotlight papers and points to the sign-in NeurIPS portal for the full accepted list, so poster-only papers are missing. Speaker affiliations taken from the site's speakers page; panelists are not listed.",
+ "items": [
+  {
+   "start": "08:50",
+   "end": "09:00",
+   "type": "other",
+   "session": "Opening talk",
+   "title": "Opening talk",
+   "speakers": "",
+   "url": ""
+  },
+  {
+   "start": "09:00",
+   "end": "09:30",
+   "type": "talk",
+   "session": "Invited talk 1",
+   "title": "Causal principles for multi-modal data integration and translation",
+   "speakers": "Caroline Uhler (MIT - Broad Institute (EWSC))",
+   "url": "https://www.carolineuhler.com/caroline-uhler"
+  },
+  {
+   "start": "09:30",
+   "end": "10:00",
+   "type": "talk",
+   "session": "Invited talk 2",
+   "title": "Multi-task sequence-to-omics models learn spurious off-target motif associations across cell contexts",
+   "speakers": "Anshul Kundaje (Stanford University)",
+   "url": "https://profiles.stanford.edu/anshul-kundaje"
+  },
+  {
+   "start": "10:00",
+   "end": "10:30",
+   "type": "talk",
+   "session": "Invited talk 3",
+   "title": "Toward Virtual Patient: AI for Accelerating Biomedical Discovery",
+   "speakers": "Hoifung Poon (Microsoft Research)",
+   "url": "https://www.microsoft.com/en-us/research/people/hoifung/"
+  },
+  {
+   "start": "10:30",
+   "end": "10:45",
+   "type": "break",
+   "session": "Coffee break",
+   "title": "Coffee break",
+   "speakers": "",
+   "url": ""
+  },
+  {
+   "start": "10:45",
+   "end": "11:00",
+   "type": "talk",
+   "session": "Spotlight talk 1",
+   "title": "Knowledge graphs beat foundation models for gene perturbation prediction, but only the non-causal ones.",
+   "speakers": "Sebastien Boyer ⋅ AMIAUD--PLACHY Ilann ⋅ Oliver Bent",
+   "url": "https://neurips.cc/virtual/2026/169450"
+  },
+  {
+   "start": "11:00",
+   "end": "11:15",
+   "type": "talk",
+   "session": "Spotlight talk 2",
+   "title": "Open-Weight MLLMs Cannot Compare What They Cannot Name",
+   "speakers": "Wenxin Su ⋅ Anna Kreshuk",
+   "url": "https://neurips.cc/virtual/2026/169426"
+  },
+  {
+   "start": "11:15",
+   "end": "11:30",
+   "type": "talk",
+   "session": "Spotlight talk 3",
+   "title": "Treating the Symptom, Missing the Cause: Anatomy of a Scientific Reasoning Failure",
+   "speakers": "Anna Gogleva ⋅ Martin Balla ⋅ Thomas Charman ⋅ Karl Gemayel",
+   "url": "https://neurips.cc/virtual/2026/169436"
+  },
+  {
+   "start": "11:30",
+   "end": "11:40",
+   "type": "talk",
+   "session": "Sponsor talk",
+   "title": "Sponsor talk: Flagship Pioneering",
+   "speakers": "Flagship Pioneering",
+   "url": "https://www.flagshippioneering.com/"
+  },
+  {
+   "start": "11:40",
+   "end": "13:00",
+   "type": "posters",
+   "session": "Poster session",
+   "title": "Poster session",
+   "speakers": "",
+   "url": ""
+  },
+  {
+   "start": "13:00",
+   "end": "13:50",
+   "type": "break",
+   "session": "Lunch break",
+   "title": "Lunch break",
+   "speakers": "",
+   "url": ""
+  },
+  {
+   "start": "13:50",
+   "end": "14:00",
+   "type": "talk",
+   "session": "Short invited talk",
+   "title": "Short invited talk: Cradle",
+   "speakers": "Cradle",
+   "url": "https://www.cradle.bio/"
+  },
+  {
+   "start": "14:00",
+   "end": "14:30",
+   "type": "talk",
+   "session": "Invited talk 4",
+   "title": "When Do Protein Language Models Work Well?",
+   "speakers": "Mona Singh (Princeton - Lewis Sigler Institute for Integrative Genomics)",
+   "url": "https://www.cs.princeton.edu/~mona/"
+  },
+  {
+   "start": "14:30",
+   "end": "15:00",
+   "type": "talk",
+   "session": "Invited talk 5",
+   "title": "Designing antibiotics with AI: Progress, Challenges, and Next Steps",
+   "speakers": "Barbara Engelhardt (Stanford University - Gladstone Institutes)",
+   "url": "https://profiles.stanford.edu/barbara-engelhardt"
+  },
+  {
+   "start": "15:00",
+   "end": "15:15",
+   "type": "break",
+   "session": "Coffee break",
+   "title": "Coffee break",
+   "speakers": "",
+   "url": ""
+  },
+  {
+   "start": "15:15",
+   "end": "15:30",
+   "type": "talk",
+   "session": "Spotlight talk 4",
+   "title": "Causal variant underestimation is a major overlooked driver of sequence-to-function model underperformance",
+   "speakers": "Shiron Drusinsky ⋅ Katherine S Pollard",
+   "url": "https://neurips.cc/virtual/2026/169406"
+  },
+  {
+   "start": "15:30",
+   "end": "15:45",
+   "type": "talk",
+   "session": "Spotlight talk 5",
+   "title": "Misalignments in Generative Protein Design: Thermodynamic Filtering Fails to Predict Specificity",
+   "speakers": "Safwan Diwan ⋅ Mattias Tolhurst ⋅ Jeff Nivala",
+   "url": "https://neurips.cc/virtual/2026/169461"
+  },
+  {
+   "start": "15:45",
+   "end": "16:00",
+   "type": "talk",
+   "session": "Spotlight talk 6",
+   "title": "Sparse crosscoders identify antibody features gained during fine-tuning of protein language models",
+   "speakers": "Wiona Glänzer ⋅ Sai Reddy ⋅ Alexander Yermanos",
+   "url": "https://neurips.cc/virtual/2026/169457"
+  },
+  {
+   "start": "16:00",
+   "end": "16:45",
+   "type": "panel",
+   "session": "Panel discussion",
+   "title": "Panel discussion",
+   "speakers": "",
+   "url": ""
+  },
+  {
+   "start": "16:45",
+   "end": "17:00",
+   "type": "other",
+   "session": "Closing",
+   "title": "Closing",
+   "speakers": "",
+   "url": ""
+  }
+ ],
+ "papers": [
+  {
+   "title": "Knowledge graphs beat foundation models for gene perturbation prediction, but only the non-causal ones.",
+   "authors": "Sebastien Boyer ⋅ AMIAUD--PLACHY Ilann ⋅ Oliver Bent",
+   "url": "https://neurips.cc/virtual/2026/169450",
+   "session": "",
+   "award": "spotlight"
+  },
+  {
+   "title": "Open-Weight MLLMs Cannot Compare What They Cannot Name",
+   "authors": "Wenxin Su ⋅ Anna Kreshuk",
+   "url": "https://neurips.cc/virtual/2026/169426",
+   "session": "",
+   "award": "spotlight"
+  },
+  {
+   "title": "Treating the Symptom, Missing the Cause: Anatomy of a Scientific Reasoning Failure",
+   "authors": "Anna Gogleva ⋅ Martin Balla ⋅ Thomas Charman ⋅ Karl Gemayel",
+   "url": "https://neurips.cc/virtual/2026/169436",
+   "session": "",
+   "award": "spotlight"
+  },
+  {
+   "title": "Causal variant underestimation is a major overlooked driver of sequence-to-function model underperformance",
+   "authors": "Shiron Drusinsky ⋅ Katherine S Pollard",
+   "url": "https://neurips.cc/virtual/2026/169406",
+   "session": "",
+   "award": "spotlight"
+  },
+  {
+   "title": "Misalignments in Generative Protein Design: Thermodynamic Filtering Fails to Predict Specificity",
+   "authors": "Safwan Diwan ⋅ Mattias Tolhurst ⋅ Jeff Nivala",
+   "url": "https://neurips.cc/virtual/2026/169461",
+   "session": "",
+   "award": "spotlight"
+  },
+  {
+   "title": "Sparse crosscoders identify antibody features gained during fine-tuning of protein language models",
+   "authors": "Wiona Glänzer ⋅ Sai Reddy ⋅ Alexander Yermanos",
+   "url": "https://neurips.cc/virtual/2026/169457",
+   "session": "",
+   "award": "spotlight"
+  }
+ ]
+}

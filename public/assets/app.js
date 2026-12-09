@@ -41,6 +41,25 @@ window.NX = {
       document.querySelectorAll('#list').forEach((e) => e.scrollIntoView({behavior: 'smooth', block: 'start'}));
     }));
   },
+  // A workshop or competition is one agenda slot whose own row comes first, followed by what happens inside it
+  // (talks, panels, poster sessions, papers). head() is that own row when the slot has anything inside.
+  head(all, box) { return all && all.length > 1 ? all.find((r) => r.id === box) || null : null; },
+  isInside(r) { return r.id !== r.box && /^(Workshop|Competition) /.test(r.kind); },
+  // open one workshop: its own agenda in the calendar and everything inside it in the list
+  openBox(f) {
+    window.NX_LIMIT = 100;
+    dash.setParams({box: f.box, day: null, part: null, kind: null, unit: 'paper', view: 'calendar', chats: null, top: null});
+    requestAnimationFrame(() => requestAnimationFrame(() => {
+      document.querySelectorAll('#inside').forEach((e) => e.scrollIntoView({behavior: 'smooth', block: 'start'}));
+    }));
+  },
+  insideBtn(f, n) {
+    const b = document.createElement('button'); b.type = 'button'; b.className = 'nx-link';
+    b.textContent = 'See inside' + (n ? ' (' + NX.fmt(n) + ')' : '');
+    b.title = 'The talks, panels, poster sessions and papers inside ' + f.boxtitle;
+    b.onclick = () => NX.openBox(f);
+    return b;
+  },
   // Special lists: "Latest chats" (p.chats) and "Most upvoted" (p.top). Ids in the order they are shown.
   special(p) { return p.chats ? 'chats' : p.top ? 'top' : ''; },
   specialList(p) {
@@ -70,6 +89,7 @@ window.NX = {
       (skip.includes('day') || !p.day || r.day === p.day) &&
       (skip.includes('part') || !p.part || r.part === p.part) &&
       (!p.kind || r.kind === p.kind) &&
+      (!p.box || r.box === p.box) &&
       (!p.track || r.track === p.track) &&
       (!p.country || r.country === p.country) &&
       (skip.includes('industry') || !p.industry || r.industry === p.industry) &&
@@ -116,8 +136,8 @@ dash.calc('kpis', {
     const p = dash.params(), gm = NX.goingMap(picks);
     const m = NX.match(talks, p, gm);
     const c = (...k) => NX.count(m.filter((r) => k.includes(r.kind)), p);
-    return [{items: NX.special(p) ? NX.specialRows(talks, p, gm).length : NX.count(m, p), papers: c('Poster', 'Spotlight', 'Oral'), orals: c('Oral'), wst: c('Workshop', 'Tutorial'),
-      other: NX.count(m.filter((r) => !['Poster', 'Spotlight', 'Oral', 'Workshop', 'Tutorial'].includes(r.kind)), p),
+    return [{items: NX.special(p) ? NX.specialRows(talks, p, gm).length : NX.count(m, p), papers: c('Poster', 'Spotlight', 'Oral'), orals: c('Oral'), wst: NX.count(m.filter((r) => /^(Workshop|Tutorial)/.test(r.kind)), p),
+      other: NX.count(m.filter((r) => !/^(Poster|Spotlight|Oral|Workshop|Tutorial)/.test(r.kind)), p),
       people: NX.people(m, gm).length}];
   },
 });
@@ -626,9 +646,20 @@ dash.draw('calendar', (el) => {
     return [s, e];
   };
   const hhmm = (v) => String(Math.floor(v / 60)).padStart(2, '0') + ':' + String(v % 60).padStart(2, '0');
-  const byBox = d3.group(m, (r) => r.box);
-  slotChats.forEach((c) => { const box = c.slot[0].box; if (!byBox.has(box)) byBox.set(box, c.slot); });
-  const boxes = Array.from(byBox, ([box, rs]) => { const f = rs[0]; const [s, e] = span(f); return {box, rs, f, s, e}; });
+  // With one workshop open (p.box), the calendar is that workshop's own agenda: a card per talk or panel,
+  // and one card per poster session with its papers inside.
+  const open = p.box ? NX.head(allBy.get(p.box), p.box) : null;
+  const partKey = (r) => (/ (paper|session)$/.test(r.kind) ? 's:' + r.time + '|' + r.session : r.id);
+  const allParts = open ? d3.group(allBy.get(p.box).filter((r) => r !== open), partKey) : null;
+  const byBox = open ? d3.group(m.filter((r) => r !== open), partKey) : d3.group(m, (r) => r.box);
+  if (!open) slotChats.forEach((c) => { const box = c.slot[0].box; if (!byBox.has(box)) byBox.set(box, c.slot); });
+  if (open && !byBox.size) return msg('Nothing inside this workshop matches these filters.');
+  const boxes = Array.from(byBox, ([box, rs]) => {
+    const all = (open ? allParts.get(box) : allBy.get(box)) || rs;
+    const head = open ? null : NX.head(all, box);
+    const f = head || rs[0]; const [s, e] = span(f);
+    return {box, rs, f, s, e, all, head};
+  });
   const byDay = d3.group(boxes, (b) => b.f.day);
   const GUT = 46, MINW = 125, TOP = 10;
   NX.DAYS.filter((d) => byDay.has(d)).forEach((day) => {
@@ -652,7 +683,7 @@ dash.draw('calendar', (el) => {
     const end = Math.ceil(d3.max(evs, (e) => e.e) / 60) * 60;
 
     const wrap = document.createElement('div'); wrap.className = 'nx-cday';
-    const h = document.createElement('h3'); h.textContent = day + ' · ' + evs.length + (evs.length === 1 ? ' slot' : ' slots') + (maxLanes > 1 ? ', up to ' + maxLanes + ' at once' : '');
+    const h = document.createElement('h3'); h.textContent = day + ' · ' + (open ? open.boxtitle + ' · ' : '') + evs.length + (evs.length === 1 ? ' slot' : ' slots') + (maxLanes > 1 ? ', up to ' + maxLanes + ' at once' : '');
     const sc = document.createElement('div'); sc.className = 'nx-cscroll';
     sc.dataset.day = day;
     sc.addEventListener('scroll', () => { NX_CALX[day] = sc.scrollLeft; });
@@ -665,33 +696,45 @@ dash.draw('calendar', (el) => {
       line.append(lab); grid.append(line); hours.push([v, line]);
     }
     const cards = evs.map((ev) => {
-      const {box, rs, f} = ev;
-      const single = rs.length === 1 && f.boxtitle === f.title && f.kind !== 'Oral';
-      const all = allBy.get(box) || rs;
+      const {box, rs, f, all, head} = ev;
+      const part = !!open; // a part of the open workshop
+      const single = !head && rs.length === 1 && (part ? all.length === 1 : f.boxtitle === f.title && f.kind !== 'Oral');
       const ppl = NX.people(all, gm);
+      const kids = head ? all.length - 1 : 0, hits = head ? rs.filter((r) => r !== head).length : rs.length;
+      const papers = part ? all.filter((r) => / paper$/.test(r.kind)).length : 0;
       const card = document.createElement('div'); card.className = 'nx-ev';
       card.style.borderLeftColor = ppl.length ? NX.color(ppl[0].color) : 'var(--color-border-line)';
       card.style.left = `calc(${GUT}px + (100% - ${GUT}px) * ${ev.lane / ev.lanes})`;
       card.style.width = `calc((100% - ${GUT}px) * ${ev.span / ev.lanes} - 3px)`;
       const tm = document.createElement('div'); tm.className = 'nx-ev-time';
-      tm.textContent = hhmm(ev.s) + '–' + hhmm(ev.e) + ' · ' + (f.room || '') + ' · ' + (single ? f.kind : (f.kind === 'Oral' ? all.length + ' oral talks' : NX.fmt(all.length) + ' inside'));
+      tm.textContent = hhmm(ev.s) + '–' + hhmm(ev.e) + ' · ' + (part
+        ? (single ? [f.session !== f.title ? f.session : f.kind.replace(/^\S+ /, ''), f.authors].filter(Boolean).join(' · ') : NX.fmt(papers) + (papers === 1 ? ' paper' : ' papers'))
+        : (f.room || '') + ' · ' + (single ? f.kind : head ? f.kind + ' · ' + NX.fmt(kids) + ' inside' : (f.kind === 'Oral' ? all.length + ' oral talks' : NX.fmt(all.length) + ' inside')));
       const ti = document.createElement('div'); ti.className = 'nx-ev-title';
-      const url = single ? f.url : ((f.kind === 'Oral' || /Poster Session/.test(f.boxtitle)) ? 'https://neurips.cc/virtual/2026/session/' + box : f.url);
-      if (/^https?:\/\//.test(url || '')) { const a = document.createElement('a'); a.href = url; a.target = '_blank'; a.rel = 'noopener'; a.textContent = f.boxtitle; ti.append(a); }
-      else ti.textContent = f.boxtitle;
+      const name = part ? (single ? f.title : f.session) : f.boxtitle;
+      const url = single || head || part ? (single || head ? f.url : '') : ((f.kind === 'Oral' || /Poster Session/.test(f.boxtitle)) ? 'https://neurips.cc/virtual/2026/session/' + box : f.url);
+      if (/^https?:\/\//.test(url || '')) { const a = document.createElement('a'); a.href = url; a.target = '_blank'; a.rel = 'noopener'; a.textContent = name; ti.append(a); }
+      else ti.textContent = name;
       card.append(tm, ti);
       if (single && f.stars) ti.prepend(NX.stars(f), ' ');
       const inside = single ? null : NX.starsInside(rs);
       if (inside) card.append(inside);
-      if (!single && rs.length !== all.length) {
-        const k = document.createElement('div'); k.className = 'nx-ev-time'; k.textContent = NX.fmt(rs.length) + ' match your filters'; card.append(k);
+      if (!single && hits && hits !== (head ? kids : all.length)) {
+        const k = document.createElement('div'); k.className = 'nx-ev-time'; k.textContent = NX.fmt(hits) + (head ? ' inside' : '') + (hits === 1 ? ' matches your filters' : ' match your filters'); card.append(k);
       }
       const foot = document.createElement('div'); foot.className = 'nx-slot-foot';
       ppl.forEach((w) => foot.append(NX.chip(w, !single && w.n > 0 ? w.n : '')));
-      foot.append(voteBtn(single ? f.id : NX.slotId(box)));
-      foot.append(talkBtn(single ? itemThread(f) : slotThread(box, f.boxtitle, f, all.length)));
-      if (single) foot.append(goBtn(f.id));
-      else {
+      if (single || head) {
+        // a workshop keeps its own upvotes, comments and "Going", whatever is listed inside it
+        foot.append(voteBtn(f.id), talkBtn(itemThread(f)), goBtn(f.id));
+        if (head) foot.append(NX.insideBtn(f, kids));
+      } else if (part) {
+        const b = document.createElement('button'); b.type = 'button'; b.className = 'nx-link'; b.textContent = 'Pick in the list';
+        b.onclick = () => { window.NX_LIMIT = Math.max(window.NX_LIMIT || 100, 500); dash.draw('rows'); dash.draw('listnote'); NX.toList(); };
+        foot.append(b);
+      } else {
+        foot.append(voteBtn(NX.slotId(box)));
+        foot.append(talkBtn(slotThread(box, f.boxtitle, f, all.length)));
         const b = document.createElement('button'); b.type = 'button'; b.className = 'nx-link'; b.textContent = 'Pick inside';
         b.onclick = () => {
           window.NX_LIMIT = 100;
@@ -727,6 +770,35 @@ dash.draw('calendar', (el) => {
     sc.scrollLeft = NX_CALX[day] || 0;
   });
   el.style.minHeight = '';
+});
+
+// Shown while one workshop or competition is open: what it is, where its agenda came from, and the way out.
+dash.draw('inside', (el) => {
+  const t = dash.data('talks'), p = dash.params();
+  el.replaceChildren();
+  const all = p.box && t.status === 'ok' ? d3.group(t.data, (r) => r.box).get(p.box) : null;
+  el.classList.toggle('nx-off', !all); // not the hidden attribute: a hidden element is never redrawn
+  if (!all) return;
+  const f = NX.head(all, p.box) || all[0];
+  const link = (href, text) => { const a = document.createElement('a'); a.href = href; a.target = '_blank'; a.rel = 'noopener'; a.textContent = text; return a; };
+  const h = document.createElement('div'); h.className = 'nx-inside-title';
+  h.append('Inside: ', /^https?:\/\//.test(f.url || '') && f.id === p.box ? link(f.url, f.boxtitle) : f.boxtitle);
+  const sub = document.createElement('div'); sub.className = 'nx-muted';
+  const n = (re) => all.filter((r) => re.test(r.kind)).length;
+  const counts = [[n(/ talk$/), 'talk'], [n(/ panel$/), 'panel'], [n(/ session$/), 'session'], [n(/ paper$/), 'paper']]
+    .filter((c) => c[0]).map(([k, w]) => NX.fmt(k) + ' ' + w + (k === 1 ? '' : 's')).join(', ');
+  sub.append([f.day, f.time, f.room].filter(Boolean).join(' · ') + (counts ? ' · ' + counts : ''));
+  if (f.id === p.box && f.authors) { const o = document.createElement('div'); o.textContent = 'Organisers: ' + f.authors; sub.append(o); }
+  const src = document.createElement('div');
+  if (f.src) {
+    src.append('Agenda read from ' + (f.src === 'neurips.cc' ? 'neurips.cc' : "the workshop's own website") + (f.srcday ? ' on ' + f.srcday : '') + '. It may have changed since. ');
+    if (/^https?:\/\//.test(f.srcurl || '')) src.append(link(f.srcurl, 'Open the source'), ' ');
+  } else if (f.id === p.box && all.length === 1) src.append('No public agenda was found for this one. ');
+  if (/^https?:\/\//.test(f.site || '') && f.site !== f.srcurl) src.append(link(f.site, 'Workshop website'));
+  sub.append(src);
+  const b = document.createElement('button'); b.type = 'button'; b.className = 'nx-btn'; b.textContent = '✕ Back to the whole program';
+  b.onclick = () => { window.NX_LIMIT = 100; dash.setParams({box: null, unit: null}); };
+  el.append(h, sub, b);
 });
 
 dash.draw('listnote', (el) => {
@@ -766,6 +838,7 @@ dash.draw('rows', (tb) => {
       l3: ls.length > 1 ? ls.length + ' subtopics' : f.l3, l2: ls.length > 1 ? 'mixed topics' : ls[0],
       url: (f.kind === 'Oral' || /Poster Session/.test(f.boxtitle)) ? 'https://neurips.cc/virtual/2026/session/' + box : f.url};
   };
+  const allBy = d3.group(t.data, (r) => r.box);
   let m, groups = null;
   if (NX.special(p)) {
     // "Latest chats" (newest comment first) or "Most upvoted" (highest first): one row per listed paper, event or slot
@@ -781,8 +854,13 @@ dash.draw('rows', (tb) => {
       (kindOrder[a.kind] ?? 1) - (kindOrder[b.kind] ?? 1) || a.title.localeCompare(b.title));
     if (NX.agenda(p)) {
       groups = d3.group(m, (r) => r.box);
-      m = Array.from(groups, ([box, rs]) => (rs.length === 1 && rs[0].boxtitle === rs[0].title ? rs[0]
-        : groupRow(box, rs, ' matching ' + (rs.length === 1 ? 'item' : 'items') + ' inside')));
+      m = Array.from(groups, ([box, rs]) => {
+        // a workshop stays one row of its own, noting how much inside it matches
+        const head = NX.head(allBy.get(box), box);
+        if (head) return {...head, day: rs[0].day, _hits: rs.filter((r) => r.id !== box).length};
+        return rs.length === 1 && rs[0].boxtitle === rs[0].title ? rs[0]
+          : groupRow(box, rs, ' matching ' + (rs.length === 1 ? 'item' : 'items') + ' inside');
+      });
     }
   }
   const lim = window.NX_LIMIT || 100;
@@ -803,9 +881,22 @@ dash.draw('rows', (tb) => {
     const inside = r._group ? NX.starsInside(inner) : null;
     if (inside) c1.append(inside);
     if (r.authors) { const s = document.createElement('div'); s.className = 'nx-muted'; s.textContent = r.authors; c1.append(s); }
+    const head = r._group ? null : NX.head(allBy.get(r.box), r.box);
+    if (!r._group && NX.isInside(r)) {
+      // which workshop this talk or paper is in, and which part of it
+      const s = document.createElement('div'); s.className = 'nx-muted';
+      const b = document.createElement('button'); b.type = 'button'; b.className = 'nx-link'; b.textContent = r.boxtitle;
+      b.title = 'Open this workshop'; b.onclick = () => NX.openBox(r);
+      s.append((r.session && r.session !== r.title && !r.kind.toLowerCase().endsWith(' ' + r.session.toLowerCase()) ? r.session + ' · ' : '') + 'in ', b); c1.append(s);
+    } else if (head && head.id === r.id) {
+      const s = document.createElement('div'); s.className = 'nx-muted';
+      const kids = allBy.get(r.box).length - 1;
+      if (r._hits !== undefined && r._hits !== kids) s.append(NX.fmt(r._hits) + ' of ' + NX.fmt(kids) + ' inside match · ');
+      s.append(NX.insideBtn(r, kids)); c1.append(s);
+    }
     if (r._last) { const s = document.createElement('div'); s.className = 'nx-muted'; s.textContent = 'Latest comment: ' + NX.when(r._last); c1.append(s); }
     const pill = document.createElement('span');
-    pill.className = 'nx-pill' + (r.kind === 'Oral' ? ' o' : (r.kind === 'Workshop' || r.kind === 'Tutorial') ? ' w' : '');
+    pill.className = 'nx-pill' + (r.kind === 'Oral' ? ' o' : /^(Workshop|Tutorial)/.test(r.kind) ? ' w' : '');
     pill.textContent = r.kind; td().append(pill);
     const w = td(); w.textContent = r.day; const tt = document.createElement('div'); tt.className = 'nx-muted'; tt.textContent = r.time; w.append(tt);
     if (r.oral) { const o = document.createElement('div'); o.className = 'nx-muted'; o.textContent = r.oral; w.append(o); }

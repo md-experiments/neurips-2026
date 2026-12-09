@@ -1,0 +1,387 @@
+{
+ "id": "137511",
+ "title": "World Models in Physical AI",
+ "website": "https://www.worldmodels-physicalai.com/",
+ "organizers": [
+  "Jenny Schmalfuss",
+  "German Ros",
+  "Despoina Paschalidou",
+  "Roberto Martín-Martín",
+  "Jose M. Alvarez"
+ ],
+ "source": "workshop website",
+ "schedule_source": "https://www.worldmodels-physicalai.com/#schedule",
+ "papers_source": "https://www.worldmodels-physicalai.com/#accepted-papers",
+ "retrieved": "2026-12-09",
+ "notes": "Schedule is explicitly Sydney (Fri Dec 11, Room C4.1, AEDT). Danijar Hafner's talk title is 'to be announced'. The Debate / Panel lists its two questions but no participants. The site does not say which poster session each accepted paper is in (it points to the sign-in-only NeurIPS page for the paper schedule).",
+ "items": [
+  {
+   "start": "08:25",
+   "end": "08:30",
+   "type": "other",
+   "session": "Opening remarks",
+   "title": "Opening remarks",
+   "speakers": "",
+   "url": ""
+  },
+  {
+   "start": "08:30",
+   "end": "09:00",
+   "type": "talk",
+   "session": "Invited talk",
+   "title": "Watch Humans, Then Practise: 3D-Grounded World Models for Physical AI",
+   "speakers": "Gerard Pons-Moll (Professor of Computer Science, University of Tübingen)",
+   "url": ""
+  },
+  {
+   "start": "09:00",
+   "end": "09:30",
+   "type": "break",
+   "session": "Coffee break",
+   "title": "Coffee break",
+   "speakers": "",
+   "url": ""
+  },
+  {
+   "start": "09:30",
+   "end": "10:00",
+   "type": "talk",
+   "session": "Invited talk",
+   "title": "Tokenizing the 3D World",
+   "speakers": "Jan Eric Lenssen (Professor, Saarland University & MPI-INF)",
+   "url": ""
+  },
+  {
+   "start": "10:00",
+   "end": "10:30",
+   "type": "talk",
+   "session": "Invited talk",
+   "title": "From Causal Reasoning to Physical Intelligence",
+   "speakers": "Mengyue Yang (Assistant Professor, University of Bristol)",
+   "url": ""
+  },
+  {
+   "start": "10:30",
+   "end": "11:10",
+   "type": "other",
+   "session": "Challenge",
+   "title": "Challenge Results I: Results and winners · AV Causal Scenario Retrieval Challenge · AlpaSim Challenge 2026",
+   "speakers": "",
+   "url": ""
+  },
+  {
+   "start": "11:10",
+   "end": "12:00",
+   "type": "posters",
+   "session": "Poster session I",
+   "title": "Poster session I",
+   "speakers": "",
+   "url": ""
+  },
+  {
+   "start": "12:00",
+   "end": "13:00",
+   "type": "break",
+   "session": "Lunch",
+   "title": "Lunch",
+   "speakers": "",
+   "url": ""
+  },
+  {
+   "start": "13:00",
+   "end": "13:30",
+   "type": "talk",
+   "session": "Invited talk",
+   "title": "Closing the policy-simulation-evaluation autonomy loop with multimodal world action models",
+   "speakers": "Max Jiang (Staff Research Scientist, Waymo)",
+   "url": ""
+  },
+  {
+   "start": "13:30",
+   "end": "14:00",
+   "type": "talk",
+   "session": "Invited talk",
+   "title": "Invited talk: Danijar Hafner",
+   "speakers": "Danijar Hafner (CEO, Embo)",
+   "url": ""
+  },
+  {
+   "start": "14:00",
+   "end": "15:00",
+   "type": "panel",
+   "session": "Debate / Panel",
+   "title": "Debate / Panel: Pixels vs. latents: Should world models predict in observation space or in abstract latent space? / Evaluation: How should we evaluate world models for physical AI?",
+   "speakers": "",
+   "url": ""
+  },
+  {
+   "start": "15:00",
+   "end": "15:30",
+   "type": "posters",
+   "session": "Poster session II & coffee break",
+   "title": "Poster session II & coffee break",
+   "speakers": "",
+   "url": ""
+  },
+  {
+   "start": "15:30",
+   "end": "16:00",
+   "type": "talk",
+   "session": "Invited talk",
+   "title": "World Models: From Prediction to Action",
+   "speakers": "Elahe Arani (Director of AI, Wayve)",
+   "url": ""
+  },
+  {
+   "start": "16:00",
+   "end": "16:40",
+   "type": "other",
+   "session": "Challenge",
+   "title": "Challenge Results II: Results and winners · nuReasoning Challenge · KITScenes LongTail - World Modeling Challenge",
+   "speakers": "",
+   "url": ""
+  },
+  {
+   "start": "16:40",
+   "end": "17:00",
+   "type": "other",
+   "session": "Closing remarks",
+   "title": "Closing remarks",
+   "speakers": "",
+   "url": ""
+  }
+ ],
+ "papers": [
+  {
+   "title": "RoboCoach: World Models as Active Coaches for Compositional Robot Skills",
+   "authors": "Jiajun Liu, Yifan Chen, Yichao Liu, Jiayi Zhang, Ruoqu Chen, Shaoxuan Xie, Guocai Yao, Mengdi Xu, Sen Cui, Changshui Zhang",
+   "url": "https://arxiv.org/html/2609.39685v1",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "PhysWorldBench: Benchmarking Video Generators as Physical World Simulators",
+   "authors": "Yugang Wang, Xutao Guo, Haixin Luo, Menghan Chen, Zhijie Deng, Junchi Yan",
+   "url": "",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "Understanding and Mitigating the Video-Action Generalization Gap via Temporal Ratio",
+   "authors": "Utkarsh Aashu Mishra, Yongxin Chen, Danfei Xu, Yang Liu, Xi Chen, Jiayuan Mao",
+   "url": "https://arxiv.org/html/2607.08127",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "FactoryBench: Evaluating Industrial Machine Understanding",
+   "authors": "Yanis Reyan Merzouki, Coral Izquierdo Muniz, Matei C. Ignuta-Ciuncanu, Marcos Gómez-Bracamonte, Riccardo Maggioni, Gian-Alessandro Lombardi, Camilla Mazzoleni, Federico Martelli, Balázs Günther, Jonas Petersen, Philipp Christian Petersen",
+   "url": "https://arxiv.org/html/2605.07675v1",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "LeVLWM: Text-Goal Control with a Single Vision-Language World Model",
+   "authors": "Qiuyi Hua, Ahitagni Das, Vivek Boominathan, Randall Balestriero",
+   "url": "",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "Hydra-0: Action Flow for Generalist World Modeling and Control",
+   "authors": "Hongyu Li, Bowen Wen, Xinghao Zhu, Yixuan Wang, Yilun Du, Yunzhu Li, George Konidaris, Stan Birchfield, Soha Pouya, Chenran Li, Yan Chang",
+   "url": "https://arxiv.org/abs/2608.18077v1",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "Beyond Early Training, One-Step Prediction Fidelity Is an Unreliable Guide to Planning in JEPA World Models.",
+   "authors": "Joshua Cheung, He Zhang",
+   "url": "",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "JEPA-TTT: Persistent Test-Time Training of Latent World Models for Planning under Dynamics Shifts",
+   "authors": "Zheyuan Zhang, Suyu Ye, Nakul Agarwal, Hossein Nourkhiz Mahjoub, Ehsan Moradi Pari, Daniel Khashabi, Tianmin Shu, Vaishnav Tadiparthi",
+   "url": "https://arxiv.org/abs/2610.00722",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "How Do Video Foundation Models Encode Intuitive Physics? Probing Across Pretraining Paradigms",
+   "authors": "Samuele Punzo, Niccolò Caselli, Ippokratis Pantelidis, Francesco Massafra, Salvatore Lo Sardo, Mohammadreza Salehi",
+   "url": "https://arxiv.org/html/2606.09646v2",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "When Does Latent Prediction Error Support Physical Surprise Claims in Video World Models?",
+   "authors": "Anton Ivanov Hristov, Aleksandar Slavov, Vasil Vasilev",
+   "url": "",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "Risk Without Boxes: Task Grounding Elicits Hazard Localization in Driving-Video World Representations",
+   "authors": "Roni Goldshmidt, Lorenzo Niccolini, Hamish Scott",
+   "url": "",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "Probing Physical Readability Under Temporal Straightening in Visual World Models",
+   "authors": "Daniel Hacobian, Erin F. Lee, Utsav Sharma, Eeshan G Dandamudi, Mohammed Mahfoud, Anusha Mujumdar",
+   "url": "",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "World Models Need Not Be Right to Rank Policies Right: Relative Bounds and Audit Limits",
+   "authors": "Ahanaf Hasan Ariq, Hasaan Ahmad",
+   "url": "",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "IDM-JEPA: Semi-Supervised Action Inference via Inverse Dynamics in Joint-Embedding Predictive Architectures",
+   "authors": "Ludovic Perrier, Gaétan Marceau Caron",
+   "url": "",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "Wild-World: Spatially Grounded Action-Conditioned RGB-D-Semantic World Modeling for Field Robotics",
+   "authors": "Zihang Wang, Yuhang Chu, Wenkai Zhu, shuyuan Li, Peizhou Ni, Dong Kong",
+   "url": "",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "World Models for Active Measurement: Revealing Static Hidden Worlds and Planning What to Measure Next",
+   "authors": "Gerrit Olivier, Jack B Muir",
+   "url": "",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "Placing the Bottleneck: Spatial Latent Scene Representations for World Models",
+   "authors": "Maciej Lewandowski, Michael Arthur Leopold Pearce, Tsun-Yi Yang, Thomas J. Cashman",
+   "url": "",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "Interpreting Physics in Video Encoders using Multi-Object Interaction Videos",
+   "authors": "Ayushi Mehrotra, Sai Vidyaranya Nuthalapati",
+   "url": "https://arxiv.org/abs/2610.31983",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "Real-to-Sim-to-Real Geometry-Aware Fall Trajectory Augmentation for Spatially Robust UWB Fall Detection",
+   "authors": "Kamil Alp Çınar, Ahmet Gunes",
+   "url": "",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "SURVEYOR: Certified Speculative Plan Consumption for Latent World-Model Planning",
+   "authors": "Hasaan Ahmad, Gaojie Jin, ZEYU FU, Lu Yin, Tianjin Huang",
+   "url": "",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "Position: World Models of Physical Sites Must Discover Their Own State",
+   "authors": "Luc H. Leroy, Maximilien Leroy",
+   "url": "",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "Gated Transformer World Models for Model-Based Reinforcement Learning",
+   "authors": "Zina Kamel, Tabitha Edith Lee, Glen Berseth, Hsiu-Chin Lin, David Meger",
+   "url": "",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "Can World Models Play the Piano? Benchmarking Physical Consistency in Audio-Visual Generation",
+   "authors": "Amy Guan Wang, Haoyu Zhen, Jiaben Chen",
+   "url": "",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "Assessing the Gameability of Vision Language Model Judges for World Model Video Evaluation",
+   "authors": "James Kim, Neil Porwal, Rahul Bellam, Joseph Le Nevez, Nicholas Babey, Vasu Sharma",
+   "url": "",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "Where Structure Enters a World Model: From Predictive Fit to Physical Rollout",
+   "authors": "Panayiotis Christou, Satyapragnya Kar, Flavjo Xhelollari, Parijat Dube, Rajarshi Das",
+   "url": "",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "Closing the Train-Test Gap in World Models for Gradient-Based Planning",
+   "authors": "Rohun Agrawal, Nimit Kalra, Arjun Parthasarathy, Yann LeCun, Oumayma Bounou, Pavel Izmailov, Micah Goldblum",
+   "url": "https://www.arxiv.org/abs/2512.09929",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "Learning World Models with Joint-Embedding Prediction for Single- and Multi-Agent Reinforcement Learning",
+   "authors": "Brandon Gary Kaplowitz, Osaze James Obahor, Christian Schroeder de Witt",
+   "url": "",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "Geometry Beyond Symmetry On-Manifold Equivariant Graph Networks for Robot Dynamics",
+   "authors": "Minjong Kim, Eunseon Choi, Jiho Ryoo, Soohee Han",
+   "url": "",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "WOVEN: Weaving Visual World Modeling into Multimodal LLMs",
+   "authors": "Zheyu Fan, Yue Zhang, Mingkai Deng, Kangrui Wang, Qineng Wang, Canyu Chen, Jie Hao, Xing Fan, Chenlei Guo, Eric P. Xing, Mohit Bansal, Manling Li",
+   "url": "https://arxiv.org/abs/2610.12417",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "Planning with View World Models",
+   "authors": "Kangrui Wang, Linjie Li, Zhengyuan Yang, Shiqi Chen, Zihan Wang, Li Fei-Fei, Jiajun Wu, Leonidas Guibas, Lijuan Wang, Manling Li",
+   "url": "",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "Interpreting Ego-Motion in a Driving World Model",
+   "authors": "Erlis Lushtaku, Arian Mousakhan, Johannes Dienert, Simon Schrodi, Silvio Galesso, Thomas Brox",
+   "url": "",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "Dream to Explore: Discovering Latent Dynamical Regimes with Sticky Nonparametric World Models",
+   "authors": "Zahra Sheikhbahaee, Gopeshh Subbaraj, Adam Safron, Saurav Jha, Irina Rish, Sarath Chandar",
+   "url": "",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "Control-centric Representation Learning using Action-free Datasets with Distinct Policies",
+   "authors": "Max Rudolph, Rohan Patel, Alexander Levine, Peter Stone, Amy Zhang",
+   "url": "",
+   "session": "",
+   "award": ""
+  }
+ ]
+}

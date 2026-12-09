@@ -1,0 +1,800 @@
+{
+ "id": "137522",
+ "title": "Transitioning from Pre-training to Post-training",
+ "website": "https://pretrain2posttrain.github.io/",
+ "organizers": [
+  "Rachit Bansal",
+  "Clara Mohri",
+  "Tian Qin",
+  "Harman Singh",
+  "Samy Jelassi",
+  "Sham Kakade"
+ ],
+ "source": "workshop website",
+ "schedule_source": "https://pretrain2posttrain.github.io/schedule.html",
+ "papers_source": "https://pretrain2posttrain.github.io/schedule.html#poster-sessions",
+ "retrieved": "2026-12-09",
+ "notes": "Site found by web search; it states Saturday Dec 12, Cockle Bay Room 2, Sydney, 'All times are local'. Invited talks have no titles (25 min + 5 min Q&A each); the last one runs 16:30-17:00. Orals have their own start times (12 min + 3 min Q&A). The paper list is the two poster-session lists on the schedule page (45 + 43 = 88 papers, with poster numbers and OpenReview forum links); the 8 orals also appear in a poster session. Speaker affiliations are from the Speakers & Organizers page.",
+ "items": [
+  {
+   "start": "09:00",
+   "end": "09:05",
+   "type": "other",
+   "session": "Opening remarks",
+   "title": "Opening remarks",
+   "speakers": "",
+   "url": ""
+  },
+  {
+   "start": "09:05",
+   "end": "09:35",
+   "type": "talk",
+   "session": "Invited Talk",
+   "title": "Invited Talk: Akshay Krishnamurthy",
+   "speakers": "Akshay Krishnamurthy (Microsoft Research NYC)",
+   "url": ""
+  },
+  {
+   "start": "09:35",
+   "end": "10:05",
+   "type": "talk",
+   "session": "Invited Talk",
+   "title": "Invited Talk: Andrea Zanette",
+   "speakers": "Andrea Zanette (Carnegie Mellon University)",
+   "url": ""
+  },
+  {
+   "start": "10:05",
+   "end": "10:20",
+   "type": "talk",
+   "session": "Oral presentations",
+   "title": "Progressive Misalignment Can Emerge from Benign Recursive Self-Distillation",
+   "speakers": "Karim Abdel Sadek, Federico Di Gennaro, Fanny Yang",
+   "url": "https://openreview.net/forum?id=5HEpisQTwK"
+  },
+  {
+   "start": "10:20",
+   "end": "10:35",
+   "type": "talk",
+   "session": "Oral presentations",
+   "title": "Scaling Near-Optimal SFT-RL Annotation Budget Allocation from Small to Large LLMs",
+   "speakers": "Jingtan Wang, Arun Verma, Xiaoqiang Lin, Zhengyuan Liu, Nancy F. Chen, Daniela Rus, Bryan Kian Hsiang Low",
+   "url": "https://openreview.net/forum?id=cYGOkH480Y"
+  },
+  {
+   "start": "10:35",
+   "end": "10:50",
+   "type": "talk",
+   "session": "Oral presentations",
+   "title": "Training Language Models via Neural Cellular Automata",
+   "speakers": "Dan Lee, Seungwook Han, Akarsh Kumar, Pulkit Agrawal",
+   "url": "https://openreview.net/forum?id=D8xI0P3VCY"
+  },
+  {
+   "start": "10:50",
+   "end": "11:05",
+   "type": "talk",
+   "session": "Oral presentations",
+   "title": "Training Large Language Models for Effective Small-Molecule Design with Synthetic Task Scaling",
+   "speakers": "Frank Hu, Shriram Chennakesavalu, Zichen Wang, Patricia Suriana, Bodhi P. Vani, Kirill Shmilovich, Kangway V. Chuang, Colin A Grambow",
+   "url": "https://openreview.net/forum?id=MksSTDmBAY"
+  },
+  {
+   "start": "11:05",
+   "end": "12:05",
+   "type": "posters",
+   "session": "Poster session 1",
+   "title": "Poster session 1",
+   "speakers": "",
+   "url": "https://pretrain2posttrain.github.io/schedule.html#poster-session-1"
+  },
+  {
+   "start": "12:05",
+   "end": "13:00",
+   "type": "break",
+   "session": "Lunch",
+   "title": "Lunch",
+   "speakers": "",
+   "url": ""
+  },
+  {
+   "start": "13:00",
+   "end": "13:30",
+   "type": "talk",
+   "session": "Invited Talk",
+   "title": "Invited Talk: Yuandong Tian",
+   "speakers": "Yuandong Tian (Recursive Superintelligence)",
+   "url": ""
+  },
+  {
+   "start": "13:30",
+   "end": "14:00",
+   "type": "talk",
+   "session": "Invited Talk",
+   "title": "Invited Talk: Sewon Min",
+   "speakers": "Sewon Min (UC Berkeley & AI2)",
+   "url": ""
+  },
+  {
+   "start": "14:00",
+   "end": "14:30",
+   "type": "talk",
+   "session": "Invited Talk",
+   "title": "Invited Talk: Devvrit Khatri",
+   "speakers": "Devvrit Khatri (Mirendil)",
+   "url": ""
+  },
+  {
+   "start": "14:30",
+   "end": "14:45",
+   "type": "talk",
+   "session": "Oral presentations",
+   "title": "On-Policy or Off-Policy Learning? A Systematic Study of Distillation Dynamics",
+   "speakers": "Julianna Piskorz, Antonin Berthon, Mihaela van der Schaar",
+   "url": "https://openreview.net/forum?id=FIIAXRfLVY"
+  },
+  {
+   "start": "14:45",
+   "end": "15:00",
+   "type": "talk",
+   "session": "Oral presentations",
+   "title": "Privileged, but Biased: How PI-Conditioned Teachers Break Self-Distillation",
+   "speakers": "Sarthak Harne, Chinmay Karkar, Yash Pandya, Akshay Nambi",
+   "url": "https://openreview.net/forum?id=xb8TJUWm6r"
+  },
+  {
+   "start": "15:00",
+   "end": "15:15",
+   "type": "talk",
+   "session": "Oral presentations",
+   "title": "Understanding Reasoning from Pretraining to Post-Training",
+   "speakers": "Jingyan Shen, Ang Li, Salman Rahman, Yifan Sun, Micah Goldblum, Matus Telgarsky, Pavel Izmailov",
+   "url": "https://openreview.net/forum?id=dx9anwFzkY"
+  },
+  {
+   "start": "15:15",
+   "end": "15:30",
+   "type": "talk",
+   "session": "Oral presentations",
+   "title": "Using Reward Uncertainty to Induce Diverse Behaviour in Reinforcement Learning",
+   "speakers": "Anthony GX-Chen, Ankit Anand, Gheorghe Comanici, Zaheer Abbas, Eser Aygün, David Smalling, Shibl Mourad, Doina Precup, Andre Barreto, Mark Rowland",
+   "url": "https://openreview.net/forum?id=aGYKtMSfLa"
+  },
+  {
+   "start": "15:30",
+   "end": "16:30",
+   "type": "posters",
+   "session": "Poster session 2",
+   "title": "Poster session 2",
+   "speakers": "",
+   "url": "https://pretrain2posttrain.github.io/schedule.html#poster-session-2"
+  },
+  {
+   "start": "16:30",
+   "end": "17:00",
+   "type": "talk",
+   "session": "Invited Talk",
+   "title": "Invited Talk: Anirudh Goyal",
+   "speakers": "Anirudh Goyal (Meta)",
+   "url": ""
+  }
+ ],
+ "papers": [
+  {
+   "title": "On-Policy Delta Distillation",
+   "authors": "Byeongho Heo, Jaehui Hwang, Sangdoo Yun, Dongyoon Han",
+   "url": "https://openreview.net/forum?id=vx8WY9MDWv",
+   "session": "Poster session 1 (poster #17)",
+   "award": ""
+  },
+  {
+   "title": "What Does the Student Get to Ask? Adaptive State Exposure in Knowledge Distillation",
+   "authors": "Bruce Changlong Xu, Lan Wu",
+   "url": "https://openreview.net/forum?id=Y84fpRq0ke",
+   "session": "Poster session 1 (poster #23)",
+   "award": ""
+  },
+  {
+   "title": "From $P(y|x)$ to $P(y)$: Investigating Reinforcement Learning in Pre-train Space",
+   "authors": "Yuqiao Tan, Minzheng Wang, Bo Liu, Zichen Liu, Shizhu He, Jun Zhao, Kang Liu",
+   "url": "https://openreview.net/forum?id=bc30H6nSAn",
+   "session": "Poster session 1 (poster #26)",
+   "award": ""
+  },
+  {
+   "title": "Post-Training Stages Close Gaps Differently in Web UI Generation",
+   "authors": "Zhunxuan Wang, Wei Liu, Abhishek Tripathi, Murat Sensoy",
+   "url": "https://openreview.net/forum?id=81gN94goYU",
+   "session": "Poster session 1 (poster #30)",
+   "award": ""
+  },
+  {
+   "title": "Adapter Thickets: Splitting an RLVR Budget Beats Concentrating It",
+   "authors": "Jonathan Williams, Esin Tureci, Karthik R Narasimhan",
+   "url": "https://openreview.net/forum?id=jMKcjD7mwG",
+   "session": "Poster session 1 (poster #34)",
+   "award": ""
+  },
+  {
+   "title": "Admissible, Not Instructive: Under-determination in Self-Play Post-Training Rewards",
+   "authors": "Runkang Yang",
+   "url": "https://openreview.net/forum?id=Nol4MPvhnj",
+   "session": "Poster session 1 (poster #36)",
+   "award": ""
+  },
+  {
+   "title": "What pass@k Cannot Measure: Evaluating Diversity and Capability Retention after RL Post-Training",
+   "authors": "Subham Rath, Rajat Dandekar, Sreedath Panat, Raj Dandekar",
+   "url": "https://openreview.net/forum?id=jfXWWDN5cQ",
+   "session": "Poster session 1 (poster #39)",
+   "award": ""
+  },
+  {
+   "title": "Forecasting Downstream Performance of LLMs With Proxy Metrics",
+   "authors": "Arkil Patel, Siva Reddy, Marius Mosbach, Dzmitry Bahdanau",
+   "url": "https://openreview.net/forum?id=YNboUB6X2G",
+   "session": "Poster session 1 (poster #41)",
+   "award": ""
+  },
+  {
+   "title": "Fine-Tuning Fixes Mode Collapse and Over-Dispersion in LLMs",
+   "authors": "Kirill Skobelev, Eric Fithian",
+   "url": "https://openreview.net/forum?id=8YLGEKk0nE",
+   "session": "Poster session 1 (poster #44)",
+   "award": ""
+  },
+  {
+   "title": "SURGE: Sparse Update Routing via Gated Entropy for Efficient Active Distillation",
+   "authors": "Tanvir Bhathal, Allen Shen, Gabriel Lucchesi, Dylan Zhou, Karthik lakshmanan",
+   "url": "https://openreview.net/forum?id=NCPsvdzrKT",
+   "session": "Poster session 1 (poster #45)",
+   "award": ""
+  },
+  {
+   "title": "The Ephemeral Cost of Switching Optimizers Across LLM Training Stages",
+   "authors": "Xinyu Zhao, Davis Wertheimer, Ashutosh Sharma, Rameswar Panda, Paul Pu Liang",
+   "url": "https://openreview.net/forum?id=WJgVOfL8UV",
+   "session": "Poster session 1 (poster #52)",
+   "award": ""
+  },
+  {
+   "title": "Match the Distribution, Not the Compute: Post-Training Multi-Token Prediction Heads",
+   "authors": "Prachi Badarayani, Aidan Jay, Chenghui Zhou, Dayquan Julienne, Yuan Gao, Tianwei Chen, George Zerveas, ishmam zabir, Xiren Zhou, Chris Quirk, Xia Song",
+   "url": "https://openreview.net/forum?id=ZJwKkpNC1t",
+   "session": "Poster session 1 (poster #54)",
+   "award": ""
+  },
+  {
+   "title": "Curriculum Learning for Safety Alignment",
+   "authors": "Sandeep Kumar, Virginia Smith, Chhavi Yadav",
+   "url": "https://openreview.net/forum?id=mt6JTV9GGV",
+   "session": "Poster session 1 (poster #55)",
+   "award": ""
+  },
+  {
+   "title": "Training Large Language Models for Effective Small-Molecule Design with Synthetic Task Scaling",
+   "authors": "Frank Hu, Shriram Chennakesavalu, Zichen Wang, Patricia Suriana, Bodhi P. Vani, Kirill Shmilovich, Kangway V. Chuang, Colin A Grambow",
+   "url": "https://openreview.net/forum?id=MksSTDmBAY",
+   "session": "Poster session 1 (poster #58)",
+   "award": "oral"
+  },
+  {
+   "title": "LAPO: KL-Free Logit-Averaged Policy Optimization to Leverage RL and SFT in LLM Post-Training",
+   "authors": "Ying Zhu, Xingwei Gan",
+   "url": "https://openreview.net/forum?id=clQuiRrQHz",
+   "session": "Poster session 1 (poster #69)",
+   "award": ""
+  },
+  {
+   "title": "Training Language Models via Neural Cellular Automata",
+   "authors": "Dan Lee, Seungwook Han, Akarsh Kumar, Pulkit Agrawal",
+   "url": "https://openreview.net/forum?id=D8xI0P3VCY",
+   "session": "Poster session 1 (poster #70)",
+   "award": "oral"
+  },
+  {
+   "title": "When Does Pre-Trained Capacity Help Causal Learning? From Scalar Prediction to Counterfactual Post-Training",
+   "authors": "Qi Xu, Zijie Lei, Zhifei Deng, Zhigang Hua, Luke Simon",
+   "url": "https://openreview.net/forum?id=X9zIyfnjwy",
+   "session": "Poster session 1 (poster #77)",
+   "award": ""
+  },
+  {
+   "title": "The Representation-Rationalizability Tradeoff in Reward Learning",
+   "authors": "Jing Dong, Pascal Poupart, Yaoliang Yu",
+   "url": "https://openreview.net/forum?id=XNlTJ3visi",
+   "session": "Poster session 1 (poster #79)",
+   "award": ""
+  },
+  {
+   "title": "Drop the Act: Probe-Filtered RL for Faithful Chain-of-Thought Reasoning",
+   "authors": "Swapnil Parekh, Naman Goyal",
+   "url": "https://openreview.net/forum?id=Fbtc0G9vvt",
+   "session": "Poster session 1 (poster #88)",
+   "award": ""
+  },
+  {
+   "title": "GEPA-Curator: Curated Learning for Self Improving Agents",
+   "authors": "Zack Yu, Nicholas Lee, Minjae Lee, Lakshya A Agrawal, Luca Manolache, Wonjun Kang, Matei Zaharia, Michael W. Mahoney, Kurt Keutzer, Sehoon Kim, Amir Gholami",
+   "url": "https://openreview.net/forum?id=BnukWkTZRx",
+   "session": "Poster session 1 (poster #89)",
+   "award": ""
+  },
+  {
+   "title": "On-Policy Distillation with Negative-Policy Rollouts",
+   "authors": "Jaehui Hwang, Dongyoon Han, Sangdoo Yun, Byeongho Heo",
+   "url": "https://openreview.net/forum?id=38lAppZ1D0",
+   "session": "Poster session 1 (poster #94)",
+   "award": ""
+  },
+  {
+   "title": "Extremely Sparse Supervision Incentivizes Reasoning Ability",
+   "authors": "Zhishuai Liu, Xingzi Xu, Mehmet Saygin Seyfioglu, Pan Xu, Karim Bouyarmane",
+   "url": "https://openreview.net/forum?id=Ahbj4S8xC0",
+   "session": "Poster session 1 (poster #96)",
+   "award": ""
+  },
+  {
+   "title": "ROAM-GRPO: Enforcing Reasoning Diversity in GRPO via Routed Off-mode Approach Mining",
+   "authors": "Jeff Duan, Matt Thomson",
+   "url": "https://openreview.net/forum?id=RS99G4vadv",
+   "session": "Poster session 1 (poster #99)",
+   "award": ""
+  },
+  {
+   "title": "Privileged, but Biased: How PI-Conditioned Teachers Break Self-Distillation",
+   "authors": "Sarthak Harne, Chinmay Karkar, Yash Pandya, Akshay Nambi",
+   "url": "https://openreview.net/forum?id=xb8TJUWm6r",
+   "session": "Poster session 1 (poster #104)",
+   "award": "oral"
+  },
+  {
+   "title": "Actions Without Reasons: Filling the Reasoning Gap in a Large-Scale Public Dataset of Real Coding-Agent Trajectories",
+   "authors": "Qin Wang, Afsoun Owji, Hang Yin, Guangyi Liu",
+   "url": "https://openreview.net/forum?id=N65F1gdk1M",
+   "session": "Poster session 1 (poster #106)",
+   "award": ""
+  },
+  {
+   "title": "Using Reward Uncertainty to Induce Diverse Behaviour in Reinforcement Learning",
+   "authors": "Anthony GX-Chen, Ankit Anand, Gheorghe Comanici, Zaheer Abbas, Eser Aygün, David Smalling, Shibl Mourad, Doina Precup, Andre Barreto, Mark Rowland",
+   "url": "https://openreview.net/forum?id=aGYKtMSfLa",
+   "session": "Poster session 1 (poster #109)",
+   "award": "oral"
+  },
+  {
+   "title": "Permissive Data Is Not the Bottleneck: Front-Loading Reasoning Data Enables Strong Post-Training",
+   "authors": "Ali Elganzory, Harsh Raj, Marianna Nezhurina, Victor May, Van Khue Nguyen, David Salinas, Huu Nguyen, Jenia Jitsev",
+   "url": "https://openreview.net/forum?id=4ZcX1zVshb",
+   "session": "Poster session 1 (poster #112)",
+   "award": ""
+  },
+  {
+   "title": "Don’t Repeat Yourself: Reward-Free Diversity Supervised Fine-Tuning",
+   "authors": "Eric Fithian, Kirill Skobelev",
+   "url": "https://openreview.net/forum?id=uYwIpoOg7a",
+   "session": "Poster session 1 (poster #115)",
+   "award": ""
+  },
+  {
+   "title": "Exploration-Preserving Policy Optimization",
+   "authors": "Hangzhan Jin, Mohammad Hamdaqa, Doina Precup",
+   "url": "https://openreview.net/forum?id=zLn9shj9Wz",
+   "session": "Poster session 1 (poster #118)",
+   "award": ""
+  },
+  {
+   "title": "Token Utility for On-Policy Distillation via Local Trust-Region Optimization",
+   "authors": "Narayanan Sadagopan, Yilan Chen, Vijay Lingam",
+   "url": "https://openreview.net/forum?id=Mt5PUljo6F",
+   "session": "Poster session 1 (poster #124)",
+   "award": ""
+  },
+  {
+   "title": "On the Off-Policy Teacher in On-Policy Distillation",
+   "authors": "Langlin Huang, Hao Liu, Mononito Goswami, Xinyu Li, Prithwish Jana, Nikos Kanakaris, Patrick Blöbaum, Purak Jain",
+   "url": "https://openreview.net/forum?id=IdY0jhe0ja",
+   "session": "Poster session 1 (poster #127)",
+   "award": ""
+  },
+  {
+   "title": "RealNLR: Do VLMs Learn Nonlocal Visual Algorithms from Synthetic Fine-Tuning?",
+   "authors": "Raagav Bala, Ishaan Kothari, Eric Li, Rik Halder, Ajay Agarwal",
+   "url": "https://openreview.net/forum?id=JTMumav3Ea",
+   "session": "Poster session 1 (poster #130)",
+   "award": ""
+  },
+  {
+   "title": "Diagnosing and Stabilizing RLVR Training through Entropy Dynamics",
+   "authors": "Prasanth YSS, Zhichen Ren, Guangwei Yu, Satya Krishna Gorti",
+   "url": "https://openreview.net/forum?id=9x6wsaz37t",
+   "session": "Poster session 1 (poster #131)",
+   "award": ""
+  },
+  {
+   "title": "Enhancing Reasoning Reliability in LLMs with Tandem Training: Chess as a Model System",
+   "authors": "Zhixiao Fu, Difan Jiao, Ashton Anderson",
+   "url": "https://openreview.net/forum?id=unyY7O4QF1",
+   "session": "Poster session 1 (poster #132)",
+   "award": ""
+  },
+  {
+   "title": "Probing sycophantic follow-through across post-training stages with forced response openers",
+   "authors": "Sonnet Xu, Roxana Daneshjou",
+   "url": "https://openreview.net/forum?id=SizwtmAZeb",
+   "session": "Poster session 1 (poster #138)",
+   "award": ""
+  },
+  {
+   "title": "Many Biases, One Circuit: Post-Training Tunes a Pretrained Cue-Routing Mechanism",
+   "authors": "Prakhar Gupta, Terry Jingchen Zhang, Florent Draye, Bernhard Schölkopf, Zhijing Jin",
+   "url": "https://openreview.net/forum?id=YOsmJvTbKd",
+   "session": "Poster session 1 (poster #143)",
+   "award": ""
+  },
+  {
+   "title": "What Happens When the Harness Comes and Goes? A Controlled Study of On-Policy Harness Self-Distillation",
+   "authors": "Kaiyuan Liu, Zezhou Huang, Janvijay Singh, Asli Celikyilmaz",
+   "url": "https://openreview.net/forum?id=3bLNeJUXaP",
+   "session": "Poster session 1 (poster #149)",
+   "award": ""
+  },
+  {
+   "title": "ProbePO: Sparse Probes, Redistributed Credit for Critic-Free LLM Reinforcement Learning",
+   "authors": "Diyi Hu, Ruizhong Qiu, Lin Qiu, Hanghang Tong, Hanqing Zeng",
+   "url": "https://openreview.net/forum?id=MYghLxZ1AF",
+   "session": "Poster session 1 (poster #151)",
+   "award": ""
+  },
+  {
+   "title": "Learning to Think from Multiple Thinkers: How Chain of Thought Heterogeneity Affects Efficient Learnability",
+   "authors": "Nirmit Joshi, Roey Magen, Nathan Srebro, Nikolaos Tsilivis, Gal Vardi",
+   "url": "https://openreview.net/forum?id=cD1Tsh97Yu",
+   "session": "Poster session 1 (poster #156)",
+   "award": ""
+  },
+  {
+   "title": "Wrong the Same Way: Cross-Prompt Sharing Both Suppresses and Amplifies Reward Hacking in RLVR",
+   "authors": "Rohan Pandey, Michael Li, Ray Chen",
+   "url": "https://openreview.net/forum?id=A9zExL5cqH",
+   "session": "Poster session 1 (poster #161)",
+   "award": ""
+  },
+  {
+   "title": "Unlearnable, or Unmeasured? On the Reliability of Difficulty Labels in RLVR",
+   "authors": "Chandak Chakma, Syed Nazmus Sakib, Nafiul Haque, Shifat E. Arman",
+   "url": "https://openreview.net/forum?id=4vWp1dD4SW",
+   "session": "Poster session 1 (poster #176)",
+   "award": ""
+  },
+  {
+   "title": "Less Abstention, More Bias? Demographic Bias Drift After Supervised Fine-Tuning",
+   "authors": "Seema Guruvadoo, Pavithra P M Nair, Gilad Gressel, Krishnashree Achuthan",
+   "url": "https://openreview.net/forum?id=kl2FZ3TKYq",
+   "session": "Poster session 1 (poster #177)",
+   "award": ""
+  },
+  {
+   "title": "HyperGraphPro: Progress-Aware Reinforcement Learning for Structure-Guided Hypergraph RAG",
+   "authors": "Jinyoung Park, Sanghyeok Lee, Omar Zia Khan, Hyunwoo J. Kim, Joo-Kyung Kim",
+   "url": "https://openreview.net/forum?id=NNAIib7uop",
+   "session": "Poster session 1 (poster #178)",
+   "award": ""
+  },
+  {
+   "title": "Rotate the Loop: Blockwise Conformality for Looped Transformers",
+   "authors": "Alexey Zemtsov, Alexander Derevyagin, Albina Klepach, Vadim Lomshakov, Andrei Polubarov, Lyubaykin Nikita, Vladislav Kurenkov, Alexander Nikulin",
+   "url": "https://openreview.net/forum?id=SlZ6sXlBQg",
+   "session": "Poster session 1 (poster #182)",
+   "award": ""
+  },
+  {
+   "title": "Diverse Alternative Reasoning Traces for Hard Math Problems",
+   "authors": "Lukas Aichberger, Adam Golinski, Arno Blaas, Arwen Bradley, Jacob Mitchell Springer, Mehrdad Farajtabar, Michael Kirchhof, Sinead Williamson",
+   "url": "https://openreview.net/forum?id=LpDilGuL7U",
+   "session": "Poster session 1 (poster #187)",
+   "award": ""
+  },
+  {
+   "title": "Understanding Reasoning from Pretraining to Post-Training",
+   "authors": "Jingyan Shen, Ang Li, Salman Rahman, Yifan Sun, Micah Goldblum, Matus Telgarsky, Pavel Izmailov",
+   "url": "https://openreview.net/forum?id=dx9anwFzkY",
+   "session": "Poster session 2 (poster #12)",
+   "award": "oral"
+  },
+  {
+   "title": "Reward Fusion is a Pairwise Contrast Problem: Why Ceiling Contact Can Harm Group Relative RL",
+   "authors": "Zhenyu Zhang, Dingyang Chen, Yuan Ling, Xinyang Shen, Li Dong",
+   "url": "https://openreview.net/forum?id=zDOCU9eLsy",
+   "session": "Poster session 2 (poster #18)",
+   "award": ""
+  },
+  {
+   "title": "SFT or RL for Tool-Calling LLM Agents? A Controlled Study Across Data, Method, and Scale",
+   "authors": "Md Tahmid Rahman Laskar, Xue-Yong Fu, Shashi Bhushan Tyamagondlu Nagabhushan",
+   "url": "https://openreview.net/forum?id=GX5GmgM6ua",
+   "session": "Poster session 2 (poster #21)",
+   "award": ""
+  },
+  {
+   "title": "Probe Guided Curriculum Learning: Models Secretly Know Good Prompts from Bad",
+   "authors": "William Bankes, Yi Yan Ng, William Lugoloobi, Thomas Foster, Sangwoong Yoon, Ilija Bogunovic",
+   "url": "https://openreview.net/forum?id=SaE0yXiS3Z",
+   "session": "Poster session 2 (poster #29)",
+   "award": ""
+  },
+  {
+   "title": "The RLVR Policy Shift Is Sparse and Predictable from the Base Model",
+   "authors": "Jose Luis Cantarero, Jezabel R Garcia, Marcelo Marín, Antonio Tiene, Román Orús",
+   "url": "https://openreview.net/forum?id=3UanaGzNgz",
+   "session": "Poster session 2 (poster #37)",
+   "award": ""
+  },
+  {
+   "title": "Reinforcing Internal Computations for Language Reasoning",
+   "authors": "Yibin Wang, Kaili Zhao, Jianyu Wang, Xiangjun Fan, Chengzhi Mao",
+   "url": "https://openreview.net/forum?id=UIqplJD7N8",
+   "session": "Poster session 2 (poster #38)",
+   "award": ""
+  },
+  {
+   "title": "Synthetic Persona Pretraining: Alignment from Token Zero",
+   "authors": "Julian Minder, Viktor Moskvoretskii, Raghav Singhal, Difan Jiao, Andy Arditi, Shaobo Cui, Yiderigun Borjigin, Kartik Bali, Stefan Krsteski, Harsh Raj, Huu Nguyen, Jannik Brinkmann, Ashton Anderson, Roland Aydin, Robert West",
+   "url": "https://openreview.net/forum?id=NDr6No1Pjt",
+   "session": "Poster session 2 (poster #40)",
+   "award": ""
+  },
+  {
+   "title": "Reward-Aligned Distillation",
+   "authors": "Yilan Chen, Zian Su, Manish Prajapat, Dingmin Wang, Rein Houthooft, Rui Song, Vijay Lingam",
+   "url": "https://openreview.net/forum?id=DNQ3uZfMNT",
+   "session": "Poster session 2 (poster #46)",
+   "award": ""
+  },
+  {
+   "title": "Dense Supervision, Sparse Updates: On the Sparsity and Geometry of On-Policy Distillation",
+   "authors": "Guo Yu, Hao-Xuan Ma, Jun-Peng Jiang, Han-Jia Ye",
+   "url": "https://openreview.net/forum?id=V0rponKidC",
+   "session": "Poster session 2 (poster #47)",
+   "award": ""
+  },
+  {
+   "title": "Primitives and Paths: Predicting What Post-Training Can Do from What the Base Model Already Has",
+   "authors": "Anqi Qu",
+   "url": "https://openreview.net/forum?id=AH4e6yEj2c",
+   "session": "Poster session 2 (poster #51)",
+   "award": ""
+  },
+  {
+   "title": "Rebellious Student: Reversing Teacher Signals for Reasoning Exploration with Self-Distilled RLVR",
+   "authors": "Jeonghye Kim, Jiwon Jeon, Dongsheng Li, Yuqing Yang",
+   "url": "https://openreview.net/forum?id=oAZyXAAaye",
+   "session": "Poster session 2 (poster #60)",
+   "award": ""
+  },
+  {
+   "title": "Progressive Misalignment Can Emerge from Benign Recursive Self-Distillation",
+   "authors": "Karim Abdel Sadek, Federico Di Gennaro, Fanny Yang",
+   "url": "https://openreview.net/forum?id=5HEpisQTwK",
+   "session": "Poster session 2 (poster #62)",
+   "award": "oral"
+  },
+  {
+   "title": "Entropy Regularization: A Free Correction to Cross-Entropy for Verifiable Tasks",
+   "authors": "Mihir Dhanakshirur, Adam Ousherovitch, Ambuj Tewari",
+   "url": "https://openreview.net/forum?id=f4sRW7oDFI",
+   "session": "Poster session 2 (poster #65)",
+   "award": ""
+  },
+  {
+   "title": "Your Language Model is Its Own Critic: Reinforcement Learning with Value Estimation from Actor’s Internal States",
+   "authors": "Yunho Choi, Jongwon Lim, woojin Ahn, Minjae Oh, Jeonghoon Shim, Yohan Jo",
+   "url": "https://openreview.net/forum?id=AT4O9Sbg0j",
+   "session": "Poster session 2 (poster #66)",
+   "award": ""
+  },
+  {
+   "title": "Context-Grounding Gains Are Mediated by Pre-existing Machinery: Auditing GRPO, SFT, and DPO",
+   "authors": "Prakhar Gupta, Vaibhav Gupta",
+   "url": "https://openreview.net/forum?id=kObTunaIwI",
+   "session": "Poster session 2 (poster #76)",
+   "award": ""
+  },
+  {
+   "title": "When Learning Signals Persist: Hidden Curricula in Vision–Language Reinforcement Learning",
+   "authors": "Yujin Jo, Hyunjik Jo, Yireun Kim, Jinsik Lee, Taesup Kim",
+   "url": "https://openreview.net/forum?id=54IGilEzEN",
+   "session": "Poster session 2 (poster #90)",
+   "award": ""
+  },
+  {
+   "title": "PyPilot: Variance-Aware Reward Shaping for Reinforcement Learning in Code Generation",
+   "authors": "Moinak Nath",
+   "url": "https://openreview.net/forum?id=50V0sBtPxY",
+   "session": "Poster session 2 (poster #98)",
+   "award": ""
+  },
+  {
+   "title": "RLPE: Teaching LLMs to Prompt with Reinforcement Learning",
+   "authors": "Rahul Singhal, Karime Maamari, Pradyumna Tambwekar",
+   "url": "https://openreview.net/forum?id=0ZBNo6tMPB",
+   "session": "Poster session 2 (poster #100)",
+   "award": ""
+  },
+  {
+   "title": "PINT: Effective On-Policy Self-Distillation via Privileged Information Internalization",
+   "authors": "Zian Su, Yilan Chen, Manish Prajapat, Rui Song, Rein Houthooft, Vijay Lingam",
+   "url": "https://openreview.net/forum?id=kOa1IttBjg",
+   "session": "Poster session 2 (poster #101)",
+   "award": ""
+  },
+  {
+   "title": "Training LLMs to Follow Reasoning Instructions with Minimal Edits",
+   "authors": "Alexandra Yakovleva, Luat Gia Khoi Nguyen, Juho Kannala, Harri Valpola, Alexander Ilin",
+   "url": "https://openreview.net/forum?id=n9yLwP0n8u",
+   "session": "Poster session 2 (poster #105)",
+   "award": ""
+  },
+  {
+   "title": "Post-Training Language Models for Gold-Medal Performance in Coding Competitions",
+   "authors": "Aleksander Ficek, Sean Narenthiran, Mehrzad Samadi, Somshubra Majumdar, Boris Ginsburg",
+   "url": "https://openreview.net/forum?id=2nOSFGVcFY",
+   "session": "Poster session 2 (poster #111)",
+   "award": ""
+  },
+  {
+   "title": "Inference-Time Alignment of Diffusion Models via Trust-Region Iterative Twisted Sequential Monte Carlo",
+   "authors": "Weixin Wang, Yu Yang, Wei Deng, Pan Xu",
+   "url": "https://openreview.net/forum?id=Do4I5HuhbV",
+   "session": "Poster session 2 (poster #113)",
+   "award": ""
+  },
+  {
+   "title": "AHEAD: Adaptive Hindsight with Environment-Augmented Distillation for Agentic RL",
+   "authors": "Xiaolong Jin, Dingmin Wang, Vijay Lingam, Varun Kumar",
+   "url": "https://openreview.net/forum?id=fsmMh040u6",
+   "session": "Poster session 2 (poster #116)",
+   "award": ""
+  },
+  {
+   "title": "What Must Pre-Training Provide? A Trainability Test for a Rotary Attention Mechanism",
+   "authors": "Maria Masood, Mohammad Babakmehr",
+   "url": "https://openreview.net/forum?id=HZvDCbVCjG",
+   "session": "Poster session 2 (poster #117)",
+   "award": ""
+  },
+  {
+   "title": "Context-Grounded Data Curation and Gate-First RL Reward Design for SQL Autocomplete",
+   "authors": "Yueqin Yin, Paul Dong, Anni Li, Yite Wang, Arun Ponnusamy, Jaeseong Lee, Chiu Wah So, Mingyuan Zhou, Yuxiong He, Khalid Bijon, Zhewei Yao",
+   "url": "https://openreview.net/forum?id=xSBiWehn2W",
+   "session": "Poster session 2 (poster #121)",
+   "award": ""
+  },
+  {
+   "title": "Adaptive Decoding Methods for Token-Efficient Reinforcement Learning",
+   "authors": "Zhaonan Li, Zelei Cheng, Amritansh Mishra, Chia-Hsuan Lee, Mann Patel, Sambit Sahu, Ben Zhou, William M. Campbell",
+   "url": "https://openreview.net/forum?id=oDhbEb5uHN",
+   "session": "Poster session 2 (poster #123)",
+   "award": ""
+  },
+  {
+   "title": "On-Policy or Off-Policy Learning? A Systematic Study of Distillation Dynamics",
+   "authors": "Julianna Piskorz, Antonin Berthon, Mihaela van der Schaar",
+   "url": "https://openreview.net/forum?id=FIIAXRfLVY",
+   "session": "Poster session 2 (poster #125)",
+   "award": "oral"
+  },
+  {
+   "title": "Stress-Testing RL-based Capability Elicitation with Randomized Underperformance",
+   "authors": "Nina Żukowska, Eduard Hübner, Alexander Panfilov, Joschka Braun",
+   "url": "https://openreview.net/forum?id=i1t40MtDWJ",
+   "session": "Poster session 2 (poster #128)",
+   "award": ""
+  },
+  {
+   "title": "Catching RLHF Failures before Training",
+   "authors": "Matteo Lippi, Santiago Aranguri",
+   "url": "https://openreview.net/forum?id=0rpClCAD9S",
+   "session": "Poster session 2 (poster #129)",
+   "award": ""
+  },
+  {
+   "title": "The Reach of Emergent Misalignment: How Scale and Similarity Influence Cross-Domain Transfer",
+   "authors": "Alexander Arutchev, Atharva Bhargude",
+   "url": "https://openreview.net/forum?id=Oekt86SD6W",
+   "session": "Poster session 2 (poster #135)",
+   "award": ""
+  },
+  {
+   "title": "Learning from Monotone Revisions to Student Drafts",
+   "authors": "Anmol Kabra, Gene Li, Naren Sarayu Manoj",
+   "url": "https://openreview.net/forum?id=dvbj8W7TYn",
+   "session": "Poster session 2 (poster #137)",
+   "award": ""
+  },
+  {
+   "title": "Scaling Near-Optimal SFT-RL Annotation Budget Allocation from Small to Large LLMs",
+   "authors": "Jingtan Wang, Arun Verma, Xiaoqiang Lin, Zhengyuan Liu, Nancy F. Chen, Daniela Rus, Bryan Kian Hsiang Low",
+   "url": "https://openreview.net/forum?id=cYGOkH480Y",
+   "session": "Poster session 2 (poster #139)",
+   "award": "oral"
+  },
+  {
+   "title": "Asynchrony Is Nearly Free for Evolution Strategies on Long-Horizon LLM Agentic Tasks",
+   "authors": "William Hoy, Jingxuan Fan, Nurcin Celik, Xu Pan",
+   "url": "https://openreview.net/forum?id=yKAlh5Jk3U",
+   "session": "Poster session 2 (poster #140)",
+   "award": ""
+  },
+  {
+   "title": "Follow the Gradient: Tracing Safety Degradation Back to Training Data",
+   "authors": "Saket Reddy, Amro Abbas, Anshuman Suri, Ari S. Morcos, David J. Schwab, Pratyush Maini",
+   "url": "https://openreview.net/forum?id=SLgSbqzr0x",
+   "session": "Poster session 2 (poster #141)",
+   "award": ""
+  },
+  {
+   "title": "Post-training Trade-offs Under Limited Compute Budgets",
+   "authors": "Shougan Gu, Michael Ogezi, Freda Shi",
+   "url": "https://openreview.net/forum?id=8syVwq2Tko",
+   "session": "Poster session 2 (poster #146)",
+   "award": ""
+  },
+  {
+   "title": "Does self-distillation improve reasoning?",
+   "authors": "Jason Ken Adhinarta, Raina Wu, Ashutosh Sharma, Rameswar Panda, Polina Golland, Yoon Kim, Zhang-Wei Hong",
+   "url": "https://openreview.net/forum?id=XsKmQyAbUZ",
+   "session": "Poster session 2 (poster #150)",
+   "award": ""
+  },
+  {
+   "title": "When Reasoning Narrows the Move: Diversity Collapse in LLM Game Play",
+   "authors": "Junyi Sha, Renfei Tan, David Simchi-Levi",
+   "url": "https://openreview.net/forum?id=Gc9EzcZA4s",
+   "session": "Poster session 2 (poster #153)",
+   "award": ""
+  },
+  {
+   "title": "Train for Many, Update with One: Improving Multi-Sample Reasoning via Fenchel–Bregman Posterior Learning",
+   "authors": "Sungjun Lim, Adrian Robert Minut, Kyungwoo Song, Thomas Möllenhoff",
+   "url": "https://openreview.net/forum?id=x6tL2anQte",
+   "session": "Poster session 2 (poster #154)",
+   "award": ""
+  },
+  {
+   "title": "Memorization Capacity and Grokking in LoRA Adapters",
+   "authors": "Nguyen Tai",
+   "url": "https://openreview.net/forum?id=3nzPU7V4zx",
+   "session": "Poster session 2 (poster #165)",
+   "award": ""
+  },
+  {
+   "title": "Sequence-Level Knowledge Distillation Collapses Uncertainty and Erodes Hallucination Detection",
+   "authors": "Yuan Tao, Yi Ren, Jialin Yu, Yarin Gal, Lin Li",
+   "url": "https://openreview.net/forum?id=6TTyV0F34G",
+   "session": "Poster session 2 (poster #167)",
+   "award": ""
+  },
+  {
+   "title": "Robust Policy Optimization to Prevent Catastrophic Forgetting",
+   "authors": "Mahdi Sabbaghi, George J. Pappas, Adel Javanmard, Hamed Hassani",
+   "url": "https://openreview.net/forum?id=ECCfuVqwrJ",
+   "session": "Poster session 2 (poster #173)",
+   "award": ""
+  },
+  {
+   "title": "InfoSFT: Learn More and Forget Less with Information-Aware Token Weighting",
+   "authors": "Mahdi Sabbaghi, George J. Pappas, Adel Javanmard, Hamed Hassani",
+   "url": "https://openreview.net/forum?id=MpBDfoY54b",
+   "session": "Poster session 2 (poster #181)",
+   "award": ""
+  },
+  {
+   "title": "Efficient Long-Context Continued Pretraining with Delta Attention",
+   "authors": "Harsh Singh, Jeffrey Willette, Krishna C Puvvada",
+   "url": "https://openreview.net/forum?id=kLAz7Q8rO7",
+   "session": "Poster session 2 (poster #186)",
+   "award": ""
+  }
+ ]
+}

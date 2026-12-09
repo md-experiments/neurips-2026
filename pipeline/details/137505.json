@@ -1,0 +1,442 @@
+{
+ "id": "137505",
+ "title": "NEmo: Neuro-Symbolic Embodied Intelligence",
+ "website": "https://nemo.semantic.review/",
+ "organizers": [
+  "Elena Umili",
+  "Emanuele Musumeci",
+  "Vincenzo Suriani",
+  "Daniel Dobriy",
+  "Anna Sofia Lippolis"
+ ],
+ "source": "workshop website",
+ "schedule_source": "https://nemo.semantic.review/#programme",
+ "papers_source": "https://nemo.semantic.review/#accepted-papers",
+ "retrieved": "2026-12-09",
+ "notes": "Site found by web search (nemo.semantic.review, NEmo 2026); it states Friday December 11 2026, 09:00-17:00 AEDT, MR E5.4 & 5, ICC Sydney. Programme rows give paper numbers; titles/authors taken from the accepted-papers section of the same page. Keynotes 1 and 2 and the talks for papers 29 and 47 are marked Online. 8 orals + 29 posters (15 in poster session 1, 14 in session 2); paper links are the site's camera-ready PDFs.",
+ "items": [
+  {
+   "start": "09:00",
+   "end": "09:10",
+   "type": "other",
+   "session": "Opening",
+   "title": "Opening",
+   "speakers": "",
+   "url": ""
+  },
+  {
+   "start": "09:10",
+   "end": "09:50",
+   "type": "talk",
+   "session": "Keynote 1",
+   "title": "Embodied AI in Human-shared Environments",
+   "speakers": "Luigi Palmieri (Bosch Research, Online)",
+   "url": ""
+  },
+  {
+   "start": "09:50",
+   "end": "10:05",
+   "type": "talk",
+   "session": "Contributed talk (Online)",
+   "title": "Safe Reinforcement Learning via Probabilistic Option Shielding",
+   "speakers": "Gian Luca Ascari, Isidoro Tamassia, Ying Jiao, Luc De Raedt, Giuseppe Marra",
+   "url": "https://nemo.semantic.review/papers/29.pdf"
+  },
+  {
+   "start": "10:05",
+   "end": "10:20",
+   "type": "talk",
+   "session": "Contributed talk (Online)",
+   "title": "Meta-Ctrl: Guaranteed Plan Generation by Decoupling Syntactic and Semantic Constraints",
+   "speakers": "Gwen Yidou-Weng, Edward Sun, Tianyi Ma, Metin Alp Dogan, Benjie Wang, Allen Peng, Guy Van den Broeck, Yuchen Cui",
+   "url": "https://nemo.semantic.review/papers/47.pdf"
+  },
+  {
+   "start": "10:20",
+   "end": "10:35",
+   "type": "talk",
+   "session": "Contributed talk",
+   "title": "Semantic Parsing and Grounding of Assembly Instructions With Ontologies",
+   "speakers": "Jona Thai, Michael Gruninger",
+   "url": "https://nemo.semantic.review/papers/66.pdf"
+  },
+  {
+   "start": "10:35",
+   "end": "10:50",
+   "type": "talk",
+   "session": "Contributed talk",
+   "title": "LLM-Symbolic PDDL Model Repair",
+   "speakers": "Nader Karimi Bavandpour, Nir Lipovetzky, Pascal Bercher",
+   "url": "https://nemo.semantic.review/papers/43.pdf"
+  },
+  {
+   "start": "10:50",
+   "end": "11:05",
+   "type": "talk",
+   "session": "Contributed talk",
+   "title": "House Rules: A Benchmark for Agents under Changing Requirements",
+   "speakers": "Rahul Vimalkanth, Harsh Sharma, Vedant Khandelwal, Amit Sheth",
+   "url": "https://nemo.semantic.review/papers/52.pdf"
+  },
+  {
+   "start": "11:05",
+   "end": "11:20",
+   "type": "talk",
+   "session": "Contributed talk",
+   "title": "MindTopo: Can Foundation Models Reason in Topological Space?",
+   "speakers": "Yunfei Ge, ANBANG LIU, Qineng Wang, Johnalbert Garnica, Jianwen Lyu, Zihan Wang, Reuben Tan, Jianfeng Gao, Ruohan Zhang, Yining Hong, Jiajun Wu, Manling Li",
+   "url": "https://nemo.semantic.review/papers/16.pdf"
+  },
+  {
+   "start": "11:20",
+   "end": "12:00",
+   "type": "talk",
+   "session": "Keynote 2",
+   "title": "Reasoning Models are already Neuro-Symbolic",
+   "speakers": "Subbarao Kambhampati (Arizona State University, Online)",
+   "url": ""
+  },
+  {
+   "start": "12:00",
+   "end": "13:00",
+   "type": "break",
+   "session": "Lunch",
+   "title": "Lunch",
+   "speakers": "",
+   "url": ""
+  },
+  {
+   "start": "13:00",
+   "end": "13:45",
+   "type": "posters",
+   "session": "Poster session 1",
+   "title": "Poster session 1: World models, plan generation and repair (15 posters)",
+   "speakers": "",
+   "url": ""
+  },
+  {
+   "start": "13:45",
+   "end": "14:20",
+   "type": "talk",
+   "session": "Keynote 3",
+   "title": "What Makes a (Planning) Model Correct? Specifying, Verifying, and Repairing Models",
+   "speakers": "Pascal Bercher (Australian National University)",
+   "url": ""
+  },
+  {
+   "start": "14:20",
+   "end": "14:35",
+   "type": "talk",
+   "session": "Contributed talk",
+   "title": "Iterative Policy Structure Refinement through Semantic Rollout Analysis",
+   "speakers": "Feiyu Gavin Zhu, Qi Xu, Zhifei Deng, Zhigang Hua, Luke Simon, Jean Oh, Reid Simmons",
+   "url": "https://nemo.semantic.review/papers/41.pdf"
+  },
+  {
+   "start": "14:35",
+   "end": "14:50",
+   "type": "talk",
+   "session": "Contributed talk",
+   "title": "Discrete Actions for Naturalistic Behavior in Embodied Biomechanical Animal Models",
+   "speakers": "Kaiwen Bian, Charles Y. Zhang, Yuanjia Yang, Aidan Sirbu, Eric Leonardis, Blake Aaron Richards, Bence Olveczky, Talmo Pereira",
+   "url": "https://nemo.semantic.review/papers/30.pdf"
+  },
+  {
+   "start": "14:50",
+   "end": "15:35",
+   "type": "posters",
+   "session": "Poster session 2",
+   "title": "Poster session 2: Grounding, perception, memory and control (14 posters)",
+   "speakers": "",
+   "url": ""
+  },
+  {
+   "start": "15:35",
+   "end": "16:15",
+   "type": "talk",
+   "session": "Keynote 4",
+   "title": "Safe and Efficient Planning and Learning for Embodied Agents: A Neuro-Symbolic Perspective",
+   "speakers": "Alberto Castellini (University of Verona)",
+   "url": ""
+  },
+  {
+   "start": "16:15",
+   "end": "16:50",
+   "type": "panel",
+   "session": "Structured discussion and breakouts",
+   "title": "Structured discussion and breakouts",
+   "speakers": "",
+   "url": ""
+  },
+  {
+   "start": "16:50",
+   "end": "17:00",
+   "type": "other",
+   "session": "Closing",
+   "title": "Closing and best contribution award",
+   "speakers": "",
+   "url": ""
+  }
+ ],
+ "papers": [
+  {
+   "title": "Safe Reinforcement Learning via Probabilistic Option Shielding",
+   "authors": "Gian Luca Ascari, Isidoro Tamassia, Ying Jiao, Luc De Raedt, Giuseppe Marra",
+   "url": "https://nemo.semantic.review/papers/29.pdf",
+   "session": "Oral Presentations",
+   "award": "oral"
+  },
+  {
+   "title": "Meta-Ctrl: Guaranteed Plan Generation by Decoupling Syntactic and Semantic Constraints",
+   "authors": "Gwen Yidou-Weng, Edward Sun, Tianyi Ma, Metin Alp Dogan, Benjie Wang, Allen Peng, Guy Van den Broeck, Yuchen Cui",
+   "url": "https://nemo.semantic.review/papers/47.pdf",
+   "session": "Oral Presentations",
+   "award": "oral"
+  },
+  {
+   "title": "Semantic Parsing and Grounding of Assembly Instructions With Ontologies",
+   "authors": "Jona Thai, Michael Gruninger",
+   "url": "https://nemo.semantic.review/papers/66.pdf",
+   "session": "Oral Presentations",
+   "award": "oral"
+  },
+  {
+   "title": "LLM-Symbolic PDDL Model Repair",
+   "authors": "Nader Karimi Bavandpour, Nir Lipovetzky, Pascal Bercher",
+   "url": "https://nemo.semantic.review/papers/43.pdf",
+   "session": "Oral Presentations",
+   "award": "oral"
+  },
+  {
+   "title": "House Rules: A Benchmark for Agents under Changing Requirements",
+   "authors": "Rahul Vimalkanth, Harsh Sharma, Vedant Khandelwal, Amit Sheth",
+   "url": "https://nemo.semantic.review/papers/52.pdf",
+   "session": "Oral Presentations",
+   "award": "oral"
+  },
+  {
+   "title": "MindTopo: Can Foundation Models Reason in Topological Space?",
+   "authors": "Yunfei Ge, ANBANG LIU, Qineng Wang, Johnalbert Garnica, Jianwen Lyu, Zihan Wang, Reuben Tan, Jianfeng Gao, Ruohan Zhang, Yining Hong, Jiajun Wu, Manling Li",
+   "url": "https://nemo.semantic.review/papers/16.pdf",
+   "session": "Oral Presentations",
+   "award": "oral"
+  },
+  {
+   "title": "Iterative Policy Structure Refinement through Semantic Rollout Analysis",
+   "authors": "Feiyu Gavin Zhu, Qi Xu, Zhifei Deng, Zhigang Hua, Luke Simon, Jean Oh, Reid Simmons",
+   "url": "https://nemo.semantic.review/papers/41.pdf",
+   "session": "Oral Presentations",
+   "award": "oral"
+  },
+  {
+   "title": "Discrete Actions for Naturalistic Behavior in Embodied Biomechanical Animal Models",
+   "authors": "Kaiwen Bian, Charles Y. Zhang, Yuanjia Yang, Aidan Sirbu, Eric Leonardis, Blake Aaron Richards, Bence Olveczky, Talmo Pereira",
+   "url": "https://nemo.semantic.review/papers/30.pdf",
+   "session": "Oral Presentations",
+   "award": "oral"
+  },
+  {
+   "title": "LeVLWM: Text-Goal Control with a Single Vision-Language World Model",
+   "authors": "Qiuyi Hua, Ahitagni Das, Vivek Boominathan, Randall Balestriero",
+   "url": "https://nemo.semantic.review/papers/1.pdf",
+   "session": "Poster Session 1",
+   "award": ""
+  },
+  {
+   "title": "Four Planners, One Building: Shared-Task Benchmarking of Neural and Neurosymbolic World Models, and Three Ways It Misleads",
+   "authors": "Aslan Satary Dizaji",
+   "url": "https://nemo.semantic.review/papers/9.pdf",
+   "session": "Poster Session 1",
+   "award": ""
+  },
+  {
+   "title": "Roz: A Taste Test for World Model Latents",
+   "authors": "Kenneth Ge, Dhruv Sheth, Kunvar Thaman",
+   "url": "https://nemo.semantic.review/papers/10.pdf",
+   "session": "Poster Session 1",
+   "award": ""
+  },
+  {
+   "title": "From Embodied Contingency to Arbitrary Symbols? A Diagnose-Repair-Retest Benchmark",
+   "authors": "Yuhao Xu",
+   "url": "https://nemo.semantic.review/papers/11.pdf",
+   "session": "Poster Session 1",
+   "award": ""
+  },
+  {
+   "title": "Existence Before Relevance: Same-Category Demonstrations Narrow a Prerequisite-Chain Gap in LLM Plan Generation, and Pass On Their Defects",
+   "authors": "Zixuan Wang, Ziming Dai, Yu Wu, Li Ning",
+   "url": "https://nemo.semantic.review/papers/21.pdf",
+   "session": "Poster Session 1",
+   "award": ""
+  },
+  {
+   "title": "Learning Symbolic Task Grounding for Temporally Structured Reinforcement Learning",
+   "authors": "Pranav Tiwari, Dominik Wagner, Debraj Chakraborty, Franka van Jaarsveld, Luke Ong",
+   "url": "https://nemo.semantic.review/papers/22.pdf",
+   "session": "Poster Session 1",
+   "award": ""
+  },
+  {
+   "title": "Prove Before You Move: Retrieval-Augmented Deduction for Embodied Agents",
+   "authors": "Markus Bertl, Salvatore Sinno",
+   "url": "https://nemo.semantic.review/papers/25.pdf",
+   "session": "Poster Session 1",
+   "award": ""
+  },
+  {
+   "title": "Policy-Induced Blind Spots in Symbolic Action-Model Repair",
+   "authors": "Poojak Patel, Kaustubh S. Bukkapatnam",
+   "url": "https://nemo.semantic.review/papers/35.pdf",
+   "session": "Poster Session 1",
+   "award": ""
+  },
+  {
+   "title": "ModelForge: Test-Guided Generation and Repair of Planning Domains from Natural Language",
+   "authors": "Asa Ta'ala, Nader Karimi Bavandpour, Pascal Bercher",
+   "url": "https://nemo.semantic.review/papers/39.pdf",
+   "session": "Poster Session 1",
+   "award": ""
+  },
+  {
+   "title": "Neuro-Symbolic Validation for Multi-Robot Task Updates from Human Language",
+   "authors": "Yanran Jiang, Bin Tang, Ronak Tah, Roshan Raj Saravanan, Kartik Yellapantula, Dana Kulic, Leimin Tian",
+   "url": "https://nemo.semantic.review/papers/48.pdf",
+   "session": "Poster Session 1",
+   "award": ""
+  },
+  {
+   "title": "Recursive World-Model Self-Repair in PDDL Domains: Verifier Coverage Is the Binding Constraint, and Under-Verified Loops Stall Rather Than Diverge",
+   "authors": "Enrique Zueco, David Scott Lewis, Haley Yi",
+   "url": "https://nemo.semantic.review/papers/49.pdf",
+   "session": "Poster Session 1",
+   "award": ""
+  },
+  {
+   "title": "Which Predictions Are Worth Updating? Budgeted Predictive Knowledge for Long-Horizon Agents",
+   "authors": "Ayush Bodade",
+   "url": "https://nemo.semantic.review/papers/68.pdf",
+   "session": "Poster Session 1",
+   "award": ""
+  },
+  {
+   "title": "Embodiment Breaks the Tie: Identifying Whether the Model or the Grounder Failed in Neuro-Symbolic Planning",
+   "authors": "Shulin Lu",
+   "url": "https://nemo.semantic.review/papers/76.pdf",
+   "session": "Poster Session 1",
+   "award": ""
+  },
+  {
+   "title": "Evaluating LLM-Generated World Models for Neuro-Symbolic Reasoning",
+   "authors": "Souhaila Djaffal, Amna Jamal, Gagana Madhugiri Devaraja, Anidipta Pal, Jobst Heitzig",
+   "url": "https://nemo.semantic.review/papers/80.pdf",
+   "session": "Poster Session 1",
+   "award": ""
+  },
+  {
+   "title": "Verifiable Step-Wise Planning: Cost-to-Go Reward Design for Language Model Planners",
+   "authors": "Yash Kareer, Nicasio David, Vir Kareer, Vyom Singh, Jerome Francis",
+   "url": "https://nemo.semantic.review/papers/83.pdf",
+   "session": "Poster Session 1",
+   "award": ""
+  },
+  {
+   "title": "Minimal Particle Set Tracking with Neurosymbolic State Estimation for Robust Planning and Execution",
+   "authors": "Guy Azran, Sarah Keren",
+   "url": "https://nemo.semantic.review/papers/8.pdf",
+   "session": "Poster Session 2",
+   "award": ""
+  },
+  {
+   "title": "[short] Observable Symbolic Validation and Capacity-Aware Recovery for Vision–Language Robotic Sorting",
+   "authors": "Xinyi Wang, Zhanqin Ai, Jiazhou Liu, Fucai Ke",
+   "url": "https://nemo.semantic.review/papers/23.pdf",
+   "session": "Poster Session 2",
+   "award": ""
+  },
+  {
+   "title": "ARIS: Agentic and Relationship Intelligence System for Social Robots",
+   "authors": "Stavya Datta, Fucai Ke, Leimin Tian, Hamid Rezatofighi",
+   "url": "https://nemo.semantic.review/papers/31.pdf",
+   "session": "Poster Session 2",
+   "award": ""
+  },
+  {
+   "title": "DISEIL: Demonstration Distillation for Sample-Efficient Imitation Learning",
+   "authors": "Suyog Khanal, Arun Kumar A V, Santu Rana",
+   "url": "https://nemo.semantic.review/papers/32.pdf",
+   "session": "Poster Session 2",
+   "award": ""
+  },
+  {
+   "title": "OCC4M: Grounded Object-Centric Memory for Neuro-Symbolic Manipulation",
+   "authors": "Jack B. Jedlicki, Tanguy Dieudonné, Heng Yang",
+   "url": "https://nemo.semantic.review/papers/33.pdf",
+   "session": "Poster Session 2",
+   "award": ""
+  },
+  {
+   "title": "Managing Action Preconditions in Neuro-Symbolic RL: Three Placement Strategies for Embodied Agents",
+   "authors": "Norbert Oswald, Fabian Deuser",
+   "url": "https://nemo.semantic.review/papers/42.pdf",
+   "session": "Poster Session 2",
+   "award": ""
+  },
+  {
+   "title": "PRAXIS over Theoria: Self-Exposure in Place of Scale for Efficient Manipulation",
+   "authors": "Alejandro Hernandez Gomez, Luis Fernando Sandoval Silva, Marco Ottavio Podesta Vezzali, Nezih Nieto Gutierrez, Luis Alberto Muñoz Ubando",
+   "url": "https://nemo.semantic.review/papers/50.pdf",
+   "session": "Poster Session 2",
+   "award": ""
+  },
+  {
+   "title": "Symbolic Command Grounding over Frozen Neural Perception: When Does a Rule Layer Help Referring Segmentation?",
+   "authors": "Yağız Ekrem Dalar, Nedim Mutlu Sezer, Ömer Faruk Aksoy, Ahmet Rıfat Öztürk, Feyzi Arda Salihoğlu",
+   "url": "https://nemo.semantic.review/papers/54.pdf",
+   "session": "Poster Session 2",
+   "award": ""
+  },
+  {
+   "title": "Answering Without Arriving: An Evidence Audit for Embodied Question Answering",
+   "authors": "Shubh Garg, Divyansh Pandey, Niyati Rawal, Vedant Khandelwal, Amit Sheth",
+   "url": "https://nemo.semantic.review/papers/62.pdf",
+   "session": "Poster Session 2",
+   "award": ""
+  },
+  {
+   "title": "Planning Guided Option Critic",
+   "authors": "Renos Zabounidis, Roy Siegelmann, Yash Jangir, Simon Stepputtis, Katia P. Sycara",
+   "url": "https://nemo.semantic.review/papers/69.pdf",
+   "session": "Poster Session 2",
+   "award": ""
+  },
+  {
+   "title": "Human-Grounded Representations for Neuro-Symbolic Monitoring of Multi-Agent Coordination",
+   "authors": "Donggun Lee, Kyungyoon Jung, Hyun Seung Moon, Jaywoong Jeong, Eunji Shin, Seon Gyeom Kim, SeongWon Hong, Juho Kim, Tak Yeon Lee",
+   "url": "https://nemo.semantic.review/papers/71.pdf",
+   "session": "Poster Session 2",
+   "award": ""
+  },
+  {
+   "title": "What Does an Assembly Monitor Need to Remember?",
+   "authors": "Akshat Agarwal",
+   "url": "https://nemo.semantic.review/papers/73.pdf",
+   "session": "Poster Session 2",
+   "award": ""
+  },
+  {
+   "title": "Track-and-Complete: Learning Humanoid Skills from a Single Failed Human Video",
+   "authors": "Sarmad Idrees, Jongeun Choi",
+   "url": "https://nemo.semantic.review/papers/81.pdf",
+   "session": "Poster Session 2",
+   "award": ""
+  },
+  {
+   "title": "Causal Calibration of Symbolic State in Embodied Language Agents",
+   "authors": "Roy Vaid",
+   "url": "https://nemo.semantic.review/papers/82.pdf",
+   "session": "Poster Session 2",
+   "award": ""
+  }
+ ]
+}

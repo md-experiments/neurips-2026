@@ -1,0 +1,669 @@
+{
+ "id": "137530",
+ "title": "Foundation Models for the Brain and Body",
+ "website": "https://brainbodyfm-workshop.github.io",
+ "organizers": [
+  "Mehdi Azabou",
+  "Nanda H Krishna",
+  "Pierre Guetschel",
+  "Jonathan McCart",
+  "Alexandre Andre",
+  "Melanie Segado"
+ ],
+ "source": "workshop website",
+ "schedule_source": "https://brainbodyfm-workshop.github.io/#schedule",
+ "papers_source": "https://brainbodyfm-workshop.github.io/call-for-papers.html",
+ "retrieved": "2026-12-09",
+ "notes": "Schedule from the home page (Saturday, December 12 · Hall 1, Sydney); times printed in 12-hour form without am/pm and converted to 24-hour. 49 accepted papers (8 spotlight, 41 poster) come from the CSV the accepted-papers page loads (brainbodyfm_accepted_submissions.csv); it gives no paper links and does not assign papers to a poster session. The last 19 entries in papers are accepted demos from call-for-demos.html (session = Demo Session I / II), not papers.",
+ "items": [
+  {
+   "start": "08:00",
+   "end": "08:10",
+   "type": "other",
+   "session": "Introduction & Opening Remarks",
+   "title": "Introduction & Opening Remarks",
+   "speakers": "Mehdi Azabou (Organizer)",
+   "url": ""
+  },
+  {
+   "start": "08:10",
+   "end": "08:40",
+   "type": "talk",
+   "session": "Session I: Brain Signal Foundation Models",
+   "title": "Foundation Models for EEG",
+   "speakers": "Giulia Lioi (IMT Atlantique)",
+   "url": ""
+  },
+  {
+   "start": "08:40",
+   "end": "09:10",
+   "type": "talk",
+   "session": "Spotlight Talks",
+   "title": "The Platonic Brain: Representational Convergence in EEG Foundation Models",
+   "speakers": "Nicolas Waehner, Enzo Tagliazucchi, Jacobo Sitt, Demian Wassermann, Giovanni Franco Gabriel Marraffini, Trinidad Borrell",
+   "url": ""
+  },
+  {
+   "start": "08:40",
+   "end": "09:10",
+   "type": "talk",
+   "session": "Spotlight Talks",
+   "title": "Pretraining for Sample-Efficient Neural Interfaces",
+   "speakers": "Ben Tang, Zachary Spalding, Gregory B. Cogan",
+   "url": ""
+  },
+  {
+   "start": "09:10",
+   "end": "09:40",
+   "type": "talk",
+   "session": "Session I: Brain Signal Foundation Models",
+   "title": "Foundation Models for fMRI",
+   "speakers": "Simon Dahan (Meta)",
+   "url": ""
+  },
+  {
+   "start": "09:40",
+   "end": "10:10",
+   "type": "talk",
+   "session": "Spotlight Talks",
+   "title": "Scaling fMRI Foundation Models with Native-Space Data from Heterogeneous Public Studies",
+   "speakers": "Xujin Chris Liu, Connor Lane, Hassan Muhammad, Tanishq Mathew Abraham, Paul Steven Scotti",
+   "url": ""
+  },
+  {
+   "start": "09:40",
+   "end": "10:10",
+   "type": "talk",
+   "session": "Spotlight Talks",
+   "title": "Decoding Unseen Concepts from fMRI to Image via Encoder-generated fMRI Training",
+   "speakers": "Peter Yongho Kim, Juhyeon Park, Dongsheng Li, Yansen Wang, Dongqi Han, Mingqing Xiao, Taesup Moon",
+   "url": ""
+  },
+  {
+   "start": "09:40",
+   "end": "10:10",
+   "type": "talk",
+   "session": "Spotlight Talks",
+   "title": "CorticAll: A Universal Cortical Decoder",
+   "speakers": "Michał Olak, Margarida Sousa, Tommaso Boccato, Forough Habibollahi, Moein Khajehnejad, Matteo Ferrante",
+   "url": ""
+  },
+  {
+   "start": "10:10",
+   "end": "10:40",
+   "type": "talk",
+   "session": "Session I: Brain Signal Foundation Models",
+   "title": "Foundation Models for Invasive Electrophysiology and BCI",
+   "speakers": "Chethan Pandarinath (Emory, Georgia Tech)",
+   "url": ""
+  },
+  {
+   "start": "10:40",
+   "end": "12:00",
+   "type": "posters",
+   "session": "Poster Session + Demo Session I",
+   "title": "Poster Session + Demo Session I",
+   "speakers": "",
+   "url": "https://brainbodyfm-workshop.github.io/call-for-papers.html#accepted-papers"
+  },
+  {
+   "start": "12:00",
+   "end": "12:30",
+   "type": "other",
+   "session": "EEG/EMG Foundation Challenge 2026",
+   "title": "EEG/EMG Foundation Challenge 2026: Results Announcement & Winners' Talks",
+   "speakers": "",
+   "url": "https://neural-interfaces26.github.io"
+  },
+  {
+   "start": "12:30",
+   "end": "13:30",
+   "type": "break",
+   "session": "Lunch Break",
+   "title": "Lunch Break",
+   "speakers": "",
+   "url": ""
+  },
+  {
+   "start": "13:30",
+   "end": "14:00",
+   "type": "talk",
+   "session": "Session II: Wearables & Physiological Signals",
+   "title": "Foundation Models for Wearable Physiological Sensing",
+   "speakers": "A. Ali Heydari (Google)",
+   "url": ""
+  },
+  {
+   "start": "14:00",
+   "end": "14:30",
+   "type": "talk",
+   "session": "Spotlight Talks",
+   "title": "Decoding financial trading decisions in the wild with physiological foundation models and LLMs",
+   "speakers": "James Orme-Rogers, Jacek Dmochowski, Paul Sajda",
+   "url": ""
+  },
+  {
+   "start": "14:00",
+   "end": "14:30",
+   "type": "talk",
+   "session": "Spotlight Talks",
+   "title": "Mighty Mouse: A Pose Foundation Model That Remembers What You Never Labeled",
+   "speakers": "Lenny Aharon, Kyle Daruwalla, Xun Helen Hou, Masashi Kondo, Masanori Matsuzaki, Keisuke Sehara, Fanny Cazettes, Aberlenc Aurelien, International Brain Laboratory, Liam Paninski, Matthew R Whiteway",
+   "url": ""
+  },
+  {
+   "start": "14:00",
+   "end": "14:30",
+   "type": "talk",
+   "session": "Spotlight Talks",
+   "title": "Scaling Whole-Body Human Musculoskeletal Behavior Emulation for Specificity and Diversity",
+   "speakers": "Yunyue Wei, Chenhui Zuo, Shanning Zhuang, Haixin Gong, Yaming Liu, Yanan Sui",
+   "url": ""
+  },
+  {
+   "start": "14:30",
+   "end": "15:15",
+   "type": "panel",
+   "session": "Session III: Panel Discussion",
+   "title": "Evaluations and Benchmarks for Brain & Body Foundation Models",
+   "speakers": "Hubert J. Banville (Meta), Konstantinos Kontras (KU Leuven, MIT), Maitreyee Wairagkar (UC Davis) (moderator: Pierre Guetschel (Organizer))",
+   "url": ""
+  },
+  {
+   "start": "15:15",
+   "end": "15:30",
+   "type": "break",
+   "session": "Coffee Break",
+   "title": "Coffee Break",
+   "speakers": "",
+   "url": ""
+  },
+  {
+   "start": "15:30",
+   "end": "17:00",
+   "type": "posters",
+   "session": "Poster Session + Demo Session II",
+   "title": "Poster Session + Demo Session II",
+   "speakers": "",
+   "url": "https://brainbodyfm-workshop.github.io/call-for-papers.html#accepted-papers"
+  }
+ ],
+ "papers": [
+  {
+   "title": "A Common Measure of Communication for Speech Brain–Computer Interfaces",
+   "authors": "Dulhan Jayalath, Benjamin Ballyk, Oiwi Parker Jones",
+   "url": "",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "A Deep Neural Network for Predicting Continuous Human EEG Across the Auditory Pathway in Response to Sound",
+   "authors": "Thomas J Stoll, Ross K Maddox",
+   "url": "",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "An Exact Linear Solver for Content-Loss Neural Code Conversion",
+   "authors": "Hideki Izumi, Haibao Wang, Yukiyasu Kamitani",
+   "url": "",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "An Open, Diverse and Multi-Purpose P300 Brain-Computer Interface Dataset",
+   "authors": "Boyla Mainsah, Riyadh Alghamdi, Xinlin J Chen, Yuchu Guo, Arnav Gupta, Chance Fleeting, Thomas Balmat, Eric Jiayuan Qi, William Y Luqiu, Wei Wu, Eric W Sellers, Leslie M. Collins",
+   "url": "",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "Backpropagation Misaligns with the Hierarchical Organization of Brain Responses to Images",
+   "authors": "Joséphine Raugel, Maximilian Seitzer, Marc Szafraniec, Huy V. Vo, Jérémy Rapin, Patrick Labatut, Piotr Bojanowski, Valentin Wyart, Jean-Remi King",
+   "url": "",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "Behavior-derived social gain shapes multi-region subcortical dynamics in a low-rank recurrent model",
+   "authors": "Dexter Tsin, Jorge M. Iravedra-García, Annegret Falkner, Tatiana A Engel",
+   "url": "",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "Benchmarking EEG Foundation Models for Decoding Alzheimer’s Disease–Relevant Neural Dynamics",
+   "authors": "Konstantinos Barmpas, Na Lee, Yannis Panagakis, Nikolaos Laskaris, Shibeshih Mitiku Belachew, Dimitrios Adamos, Stefanos Zafeiriou",
+   "url": "",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "BioSynergy: Component-Structured Representation Learning for Multimodal Physiological Signals",
+   "authors": "Byeongyeon So, Hyunwoo Seo, Woon-Hong Yeo, Chiehyeon Lim",
+   "url": "",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "BraVista: A Visual Language Framework for Multi-Task EEG Decoding",
+   "authors": "Parastoo Azizeddin, Omid Sharafi, Maryam M. Shanechi",
+   "url": "",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "Contextualized Self-supervised Learning with data2vec in P300 Brain-Computer Interfaces",
+   "authors": "Boyla Mainsah, Xinlin J Chen, Leslie M. Collins",
+   "url": "",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "CorticAll: A Universal Cortical Decoder",
+   "authors": "Michał Olak, Margarida Sousa, Tommaso Boccato, Forough Habibollahi, Moein Khajehnejad, Matteo Ferrante",
+   "url": "",
+   "session": "",
+   "award": "spotlight"
+  },
+  {
+   "title": "DANCE: Detect and Classify Events in EEG",
+   "authors": "Jarod Levy, Hubert Banville, Jérémy Rapin, Jean-Remi King, Thomas Moreau, Stéphane d'Ascoli",
+   "url": "",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "Decoding financial trading decisions in the wild with physiological foundation models and LLMs",
+   "authors": "James Orme-Rogers, Jacek Dmochowski, Paul Sajda",
+   "url": "",
+   "session": "",
+   "award": "spotlight"
+  },
+  {
+   "title": "Decoding Unseen Concepts from fMRI to Image via Encoder-generated fMRI Training",
+   "authors": "Peter Yongho Kim, Juhyeon Park, Dongsheng Li, Yansen Wang, Dongqi Han, Mingqing Xiao, Taesup Moon",
+   "url": "",
+   "session": "",
+   "award": "spotlight"
+  },
+  {
+   "title": "Decomposing Brain-LLM Alignment with Interpretable Semantic Representations",
+   "authors": "Camila Kolling, Mariya Toneva",
+   "url": "",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "Do Neural Foundation Models Help Yet? Comparison of Self-Supervised Objectives for Intracortical Decoding",
+   "authors": "Sara Cammarota, Tommaso Boccato, Nicola Toschi, Matteo Ferrante",
+   "url": "",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "Do sEMG Foundation Models Improve Cross-Subject Generalisation?",
+   "authors": "William Raftery, Dario Farina",
+   "url": "",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "Error Geometry Shapes Modular Sensorimotor Representations",
+   "authors": "A. Carolina Filipe, Rui Ponte Costa, Claudia Soares",
+   "url": "",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "Evaluating TRIBE v2 Beyond Its Original Benchmarks: From Functional Localizers to Naturalistic Emotion",
+   "authors": "Elena Skoullou, Gasser Elbanna, Colin Conwell, Yasuo Kuniyoshi",
+   "url": "",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "Foundation Models as Modular Tools for fMRI Analysis",
+   "authors": "Joseph Kilgore, Noemia Luai Mahmud, Shinjae Yoo, David Keetae Park",
+   "url": "",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "From Clever Hans to Hypotheses: Interpreting EEG Foundational Transformers",
+   "authors": "Justus Meyer zu Bexten, Nico Scherf, Bogdan Franczyk, Simon M. Hofmann",
+   "url": "",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "iMINDBench: iEEG Multi-Institution Neural Decoding Benchmark",
+   "authors": "Geeling Chau, Saba Hashemi, Yonghyeon Gwon, Eshani Patel, Jan DeWitt, Christopher Wang, Andrii Zahorodnii, Sabera J Talukder, Danny Dongyeop Han, Chun Kee Chung, Maryam M. Shanechi, Yisong Yue",
+   "url": "",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "Induced T1 Degradation Selectively Destabilizes Surface-Mapped fMRI Representations",
+   "authors": "Aakash Patel, Panayiotis Ketonis, Smita Krishnaswamy, David van Dijk",
+   "url": "",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "Inverse reinforcement learning for naturalistic behavior with evolving objectives",
+   "authors": "Aditi Jha, Keyue Sky Shi, Kara A Fulton, Sandeep R. Datta, Lisa Giocomo, Scott Linderman",
+   "url": "",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "LFP2Gene: Recovering Local Molecular Composition from Local Field Potentials",
+   "authors": "Ping-Jung Lu, Subhrajit Dey, Visweswar Sirish Parupudi, Erdem Varol",
+   "url": "",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "Linear NeuroPaint: An Efficient Baseline for Cross-Session Neural Alignment and Inpainting",
+   "authors": "Yuxing Jared Yao, Ji Xia, Liam Paninski, Kenneth D. Miller",
+   "url": "",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "Making Neural Decoders Robust to Variable SNR",
+   "authors": "Hin Liu, Oiwi Parker Jones, Dulhan Jayalath",
+   "url": "",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "MANAS-2: Constrained Reconstruction for EEG Foundation Models",
+   "authors": "Arvasu Kulkarni, Aditya Ray Mishra, Mahir Jain, Jeet Bandhu Lahiri, Parshva Runwal, Lakshya Saini, Sandeep Singh, Siddharth Panwar",
+   "url": "",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "Many Brains, One Geometry: A Shared Visual-Semantic Space for Cross-Dataset fMRI Decoding",
+   "authors": "Moein Khajehnejad, Michelangelo Tronti, Forough Habibollahi, Tommaso Boccato, Matteo Ferrante, Nicola Toschi",
+   "url": "",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "Mighty Mouse: A Pose Foundation Model That Remembers What You Never Labeled",
+   "authors": "Lenny Aharon, Kyle Daruwalla, Xun Helen Hou, Masashi Kondo, Masanori Matsuzaki, Keisuke Sehara, Fanny Cazettes, Aberlenc Aurelien, International Brain Laboratory, Liam Paninski, Matthew R Whiteway",
+   "url": "",
+   "session": "",
+   "award": "spotlight"
+  },
+  {
+   "title": "Multi-Scale Self-Supervised Pretraining on Neuronal Morphology Transfers Across Laboratories and Imaging Modalities",
+   "authors": "Yasser Binbisher, Michael S. Bienkowski",
+   "url": "",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "NeuroStimFlow: A Conditional Flow Matching Emulator for Biophysical Neural Circuit Dynamics in Depression and Brain Stimulation",
+   "authors": "Chirath Hettiarachchi, Neil W. Bailey, Paul B Fitzgerald, Hanna Suominen",
+   "url": "",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "PACE-ECG: Patient-Aware Contrastive ECG Pretraining for Transferable Representations",
+   "authors": "Riccardo Cavarra, Shaheim Ogbomo-Harmitt, Jakub Grzelak, Andrew P. King, Oleg Aslanidi",
+   "url": "",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "PPG-Bench: A Unified Evaluation Framework for PPG Foundation Models",
+   "authors": "Arvasu Kulkarni, Mahir Jain, Aditya Ray Mishra, Sandeep Singh, Siddharth Panwar",
+   "url": "",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "PRADA: Phase-Rhythm Adaptation of Time Series Foundation Models for ECG",
+   "authors": "Hyunwoo Seo, Chiehyeon Lim",
+   "url": "",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "Pretraining for Sample-Efficient Neural Interfaces",
+   "authors": "Ben Tang, Zachary Spalding, Gregory B. Cogan",
+   "url": "",
+   "session": "",
+   "award": "spotlight"
+  },
+  {
+   "title": "Representational and Functional Robustness to Electrode Montages in EEG Foundation Models",
+   "authors": "Jakob Steglich, Justus Meyer zu Bexten, Shakiba Moradi, Laure Ciernik, Simon M. Hofmann, Mina Jamshidi Idaji",
+   "url": "",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "Role-agnostic latent decoding of ACC and caudate multi-unit activity dissociates target-feature information across learning",
+   "authors": "Charles Grimes Gerrity, Thilo Womelsdorf",
+   "url": "",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "Scaling fMRI Foundation Models with Native-Space Data from Heterogeneous Public Studies",
+   "authors": "Xujin Chris Liu, Connor Lane, Hassan Muhammad, Tanishq Mathew Abraham, Paul Steven Scotti",
+   "url": "",
+   "session": "",
+   "award": "spotlight"
+  },
+  {
+   "title": "Scaling Whole-Body Human Musculoskeletal Behavior Emulation for Specificity and Diversity",
+   "authors": "Yunyue Wei, Chenhui Zuo, Shanning Zhuang, Haixin Gong, Yaming Liu, Yanan Sui",
+   "url": "",
+   "session": "",
+   "award": "spotlight"
+  },
+  {
+   "title": "Self-Supervised Learning with Recursive Quadrature Filters for Neural Time Series",
+   "authors": "Mirko Morello, Shivang Rawat, David Heeger",
+   "url": "",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "STARK: A Skeleton-Coupled Transition Autoregressive Kernel for Multi-Hypothesis Monocular 3D Human Pose Estimation",
+   "authors": "Amirhossein Mohammadi, Pooria Azami, Navid Ghassemi, Majid Mohajerani",
+   "url": "",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "Structured Learning of Behaviorally Relevant Neural Dynamics in Multimodal Neural Time-series",
+   "authors": "Parastoo Azizeddin, Eray Erturk, Maryam M. Shanechi",
+   "url": "",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "The AI Neuroscientist: An Interactive Agentic Interface for Neuroimaging Analysis",
+   "authors": "Aakash Patel, Panayiotis Ketonis, Shreya Saxena, J. Adam Noah, Smita Krishnaswamy, David van Dijk",
+   "url": "",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "The Oracle Knows: Learning to Aggregate Temporal Flow Matching Hypotheses for Monocular 3D Pose Estimation",
+   "authors": "Amirhossein Mohammadi, Navid Ghassemi, Pooria Azami, Majid Mohajerani",
+   "url": "",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "The Platonic Brain: Representational Convergence in EEG Foundation Models",
+   "authors": "Nicolas Waehner, Enzo Tagliazucchi, Jacobo Sitt, Demian Wassermann, Giovanni Franco Gabriel Marraffini, Trinidad Borrell",
+   "url": "",
+   "session": "",
+   "award": "spotlight"
+  },
+  {
+   "title": "Training-Target Spectra Induce Graded Shrinkage in Brain Decoder Predictions",
+   "authors": "Kenya Otsuka, Yoshihiro Nagano, Yukiyasu Kamitani",
+   "url": "",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "W-JEPA: Wavelet Joint-Embedding Predictive Architecture for Wearable Activity Recognition",
+   "authors": "Yogesh Prabhu, Loki Natarajan, Jingjing Zou",
+   "url": "",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "ZarrFM: A Canonical Tensor Storage Architecture for EEG Foundation-Model Pretraining",
+   "authors": "Sunkalp Chandra, Dheeraj Chintapalli",
+   "url": "",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "A 600 channel wearable multimodal fNIRS-EEG headband with real-time attention decoding",
+   "authors": "Nathalie Gouailhardou, Damian Sofrevski, Joshua Vinson",
+   "url": "",
+   "session": "Demo Session I",
+   "award": ""
+  },
+  {
+   "title": "Decoding Mental State in Real Time with Multimodal Foundation Models",
+   "authors": "Tehila Pelled, Carmit Sahar, Roy Segal, Roy Urbach, Tomer Fekete",
+   "url": "",
+   "session": "Demo Session I",
+   "award": ""
+  },
+  {
+   "title": "Does Denoising Matter? An Interactive Two-Brain Decoder That Shows What Artifacts Cost",
+   "authors": "Kung-Yi Chang, Tzyy-Ping Jung, Chun-Hsiang Chuang, Ying Choon Wu",
+   "url": "",
+   "session": "Demo Session I",
+   "award": ""
+  },
+  {
+   "title": "ECG Delineation with Deep Learning",
+   "authors": "Joseph Scharpf, William Han, Chaojing Duan, Michael A. Rosenberg, Emerson Liu, Ding Zhao",
+   "url": "",
+   "session": "Demo Session I",
+   "award": ""
+  },
+  {
+   "title": "Exploring brain network cycling in real time",
+   "authors": "Alex R Qin, Cameron Higgins",
+   "url": "",
+   "session": "Demo Session I",
+   "award": ""
+  },
+  {
+   "title": "Lightning Pose: software for 2D and 3D animal pose estimation",
+   "authors": "Matthew Whiteway, Lenny Aharon",
+   "url": "",
+   "session": "Demo Session I",
+   "award": ""
+  },
+  {
+   "title": "NeuroOS",
+   "authors": "Dai Shimizu",
+   "url": "",
+   "session": "Demo Session I",
+   "award": ""
+  },
+  {
+   "title": "Neurostrip",
+   "authors": "Alex Alvarado, Georgia Fagan, Dylan Barnaby",
+   "url": "",
+   "session": "Demo Session I",
+   "award": ""
+  },
+  {
+   "title": "Bio-electric recordings in fungi",
+   "authors": "Dwij Dutt, Shafa Mulia, Matthew D'Souza, Marie Boden, Mitchell Bradshaw, Bianca Tainsh, Ellis Lange, Clarissa Whitmire, Connor Weekes, Janet Wiles, Karl Bertling",
+   "url": "",
+   "session": "Demo Session II",
+   "award": ""
+  },
+  {
+   "title": "Bring Your Own EEG: Auditable Curation for Neuro-FM",
+   "authors": "Ghazaleh Ranjbaran, Mahta Ramezanian",
+   "url": "",
+   "session": "Demo Session II",
+   "award": ""
+  },
+  {
+   "title": "edfcore: Random-Access EDF/BDF Infrastructure for Large Biosignal Models",
+   "authors": "Sarthak Tayal",
+   "url": "",
+   "session": "Demo Session II",
+   "award": ""
+  },
+  {
+   "title": "ExoHand: Turning Intent into Assisted Motion for Stroke Rehabilitation",
+   "authors": "Anshvardhan Shetty, Adhiraiyan Sasikumar",
+   "url": "",
+   "session": "Demo Session II",
+   "award": ""
+  },
+  {
+   "title": "From Raw Recordings to Model-Ready Batches: Unifying BCI Datasets for Foundation Models",
+   "authors": "Francesco Jamal Sheiban, Luiz Tauffer, Tommaso Boccato, Heberto Mayorquin, Michal Olak, Matteo Ferrante, Ben Dichter",
+   "url": "",
+   "session": "Demo Session II",
+   "award": ""
+  },
+  {
+   "title": "Interactive 3D Brain Explorer",
+   "authors": "Nasimuddin Ahmed",
+   "url": "",
+   "session": "Demo Session II",
+   "award": ""
+  },
+  {
+   "title": "Meta Neural Band",
+   "authors": "Dan Hill, Alex Gramfort",
+   "url": "",
+   "session": "Demo Session II",
+   "award": ""
+  },
+  {
+   "title": "RABBiT: Interactive speech-to-fMRI prediction and in-silico fMRI experiments",
+   "authors": "Omer Moussa, Mariya Toneva",
+   "url": "",
+   "session": "Demo Session II",
+   "award": ""
+  },
+  {
+   "title": "Rhythm: A Consumer Wearable Ear-Worn Platform for Real-Time Multimodal Biosignal Decoding and Closed-Loop Interaction",
+   "authors": "Tristan Ranee, Christina Maher, Shanaa Modchalingam, Robert Edgington",
+   "url": "",
+   "session": "Demo Session II",
+   "award": ""
+  },
+  {
+   "title": "TorchBrain",
+   "authors": "Colleen J. Gillon, Vinam Arora, Milo Sobral, Alexandre Andre, Blake A. Richards, Eva Dyer, Mehdi Azabou",
+   "url": "",
+   "session": "Demo Session II",
+   "award": ""
+  },
+  {
+   "title": "Zero-Calibration Attention Decoding by Cogitat",
+   "authors": "Siegfried Ludwig, Stylianos Bakas, Konstantinos Barmpas, Antonis Karantonis, Na Lee, Anastasios Loudovikos, Nikolaos Laskaris, Yannis Panagakis, Stefanos Zafeiriou, Dimitrios Adamos, Allan Ponniah",
+   "url": "",
+   "session": "Demo Session II",
+   "award": ""
+  }
+ ]
+}

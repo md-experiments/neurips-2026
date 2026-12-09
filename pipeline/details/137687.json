@@ -1,0 +1,263 @@
+{
+ "id": "137687",
+ "title": "RoboSynChallenge: Mastering Real-World Dexterity via Generalizing Synthesized Manipulation Skills",
+ "website": "https://robosyn-bench.net/#/workshop",
+ "organizers": [
+  "Runyi Zhao",
+  "Ruixin Wu",
+  "Hongrui Zhang",
+  "Chengkun Li",
+  "Ang Li",
+  "Ruixing Jin",
+  "Yueci Deng",
+  "Yingying Guo",
+  "Lihe Ding",
+  "Shaocong Dong",
+  "Tianfan Xue",
+  "Yanjun Gao",
+  "Yudong Luo",
+  "Simo Wu",
+  "Kui Jia",
+  "Wei-Shi Zheng",
+  "Guiliang Liu",
+  "Robosynchallenge",
+  "Pascal Poupart"
+ ],
+ "source": "neurips.cc",
+ "schedule_source": "https://neurips.cc/virtual/2026/competition/137687",
+ "papers_source": "https://neurips.cc/virtual/2026/competition/137687",
+ "retrieved": "2026-12-09",
+ "notes": "",
+ "items": [
+  {
+   "id": "181210",
+   "start": "10:30",
+   "end": "10:40",
+   "type": "other",
+   "title": "Opening Remarks & Competition Introduction",
+   "speakers": "",
+   "url": "https://neurips.cc/virtual/2026/181210",
+   "link": "",
+   "session": "Opening Remarks & Competition Introduction"
+  },
+  {
+   "id": "181211",
+   "start": "10:40",
+   "end": "11:10",
+   "type": "talk",
+   "title": "Invited Talk by Stone Tao",
+   "speakers": "Stone Tao",
+   "url": "https://neurips.cc/virtual/2026/181211",
+   "link": "",
+   "session": "Talk"
+  },
+  {
+   "id": "181212",
+   "start": "11:10",
+   "end": "11:40",
+   "type": "talk",
+   "title": "Invited Talk by Yueci Deng",
+   "speakers": "Yueci Deng",
+   "url": "https://neurips.cc/virtual/2026/181212",
+   "link": "",
+   "session": "Talk"
+  },
+  {
+   "id": "181213",
+   "start": "11:40",
+   "end": "12:00",
+   "type": "talk",
+   "title": "Competition Results & Key Insights",
+   "speakers": "",
+   "url": "https://neurips.cc/virtual/2026/181213",
+   "link": "",
+   "session": "Talk"
+  },
+  {
+   "id": "181214",
+   "start": "12:00",
+   "end": "12:35",
+   "type": "talk",
+   "title": "Finalist Presentations",
+   "speakers": "",
+   "url": "https://neurips.cc/virtual/2026/181214",
+   "link": "",
+   "session": "Talk"
+  },
+  {
+   "id": "181215",
+   "start": "12:35",
+   "end": "",
+   "type": "other",
+   "title": "Awards & Closing Remarks",
+   "speakers": "",
+   "url": "https://neurips.cc/virtual/2026/181215",
+   "link": "",
+   "session": "Awards & Closing Remarks"
+  }
+ ],
+ "papers": [
+  {
+   "id": "181216",
+   "title": "Failure-Driven Flywheel: A RoboSynChallenge Technical Report",
+   "authors": "Heliang Pu",
+   "url": "https://neurips.cc/virtual/2026/181216",
+   "link": "https://drive.google.com/file/d/1iczq_0mI9VVPF6U5-ri2w16Qz1uiGCAW/view",
+   "session": "Awards & Closing Remarks",
+   "award": ""
+  },
+  {
+   "id": "181217",
+   "title": "Synthetic Demonstration Design and Real-World Policy Adaptation for Bimanual Manipulation",
+   "authors": "Xianda Guo",
+   "url": "https://neurips.cc/virtual/2026/181217",
+   "link": "https://drive.google.com/file/d/1AOQpyB_Gh0cgKNRKXbvSB-7pEfXgkVjO/view",
+   "session": "Awards & Closing Remarks",
+   "award": ""
+  },
+  {
+   "id": "181218",
+   "title": "Synthetic Data Coverage and Two Stage Adaptation of π₀.₅ for RoboSynChallenge",
+   "authors": "Zeshi Zhang",
+   "url": "https://neurips.cc/virtual/2026/181218",
+   "link": "https://drive.google.com/file/d/1riP1ym7e7l8F_nkCALRV_kAsuk7GcCab/view",
+   "session": "Awards & Closing Remarks",
+   "award": ""
+  },
+  {
+   "id": "181219",
+   "title": "Keypoint Perception and Expert-Chain Planning with Sim–Real Co-Training for Dual-Arm Manipulation",
+   "authors": "Yongbin Chen",
+   "url": "https://neurips.cc/virtual/2026/181219",
+   "link": "https://drive.google.com/file/d/1TyJKSwr3vKET17N1zVbYqifBdVJ0Qxox/view",
+   "session": "Awards & Closing Remarks",
+   "award": ""
+  },
+  {
+   "id": "181220",
+   "title": "WAM with Corrective Helpers: A RoboSynChallenge Technical Report",
+   "authors": "Yi Li",
+   "url": "https://neurips.cc/virtual/2026/181220",
+   "link": "https://drive.google.com/file/d/12HifPZje9iXBJESIPFaIJ6bbF_HFCAFr/view",
+   "session": "Awards & Closing Remarks",
+   "award": ""
+  },
+  {
+   "id": "181221",
+   "title": "Time-Aligned Sim-Real Co-Training and Guarded Execution for Dual-Arm Manipulation",
+   "authors": "Wenhao Li",
+   "url": "https://neurips.cc/virtual/2026/181221",
+   "link": "https://drive.google.com/file/d/17PhMhyXlbNhbAGI6D2aZTVeAIr82F-Du/view",
+   "session": "Awards & Closing Remarks",
+   "award": ""
+  },
+  {
+   "id": "181222",
+   "title": "Domain Alignment and Action Supervision for RoboSynChallenge 2026",
+   "authors": "Jiapeng Xie",
+   "url": "https://neurips.cc/virtual/2026/181222",
+   "link": "https://drive.google.com/file/d/1gE1Td9OZ2S2zclwqE3mrKvQqF4DaqFC2/view",
+   "session": "Awards & Closing Remarks",
+   "award": ""
+  },
+  {
+   "id": "181223",
+   "title": "Initial RGB Perception and Template-Based Planning for RoboSynChallenge",
+   "authors": "Zhenjie Liu",
+   "url": "https://neurips.cc/virtual/2026/181223",
+   "link": "https://drive.google.com/file/d/1PahUikXmV-gxXVHKgVLmoD5Hyqcr00B5/view",
+   "session": "Awards & Closing Remarks",
+   "award": ""
+  },
+  {
+   "id": "181224",
+   "title": "Intelligent Dual-Arm Manipulation through Vision–Language Planning and Skill Execution",
+   "authors": "Fangnian Chen",
+   "url": "https://neurips.cc/virtual/2026/181224",
+   "link": "https://drive.google.com/file/d/1ncucosumyTY_tlthZpgKpBTNtb-iUioD/view",
+   "session": "Awards & Closing Remarks",
+   "award": ""
+  },
+  {
+   "id": "181225",
+   "title": "Data Curation and Stage-wise Policies for RoboSynChallenge 2026",
+   "authors": "Jiong Liu",
+   "url": "https://neurips.cc/virtual/2026/181225",
+   "link": "https://drive.google.com/file/d/1ezLW_RmiPM77JFvXSwwVt4cB7QRNqBOd/view",
+   "session": "Awards & Closing Remarks",
+   "award": ""
+  },
+  {
+   "id": "181226",
+   "title": "SLA-TriMix: A RoboSynChallenge Technical Report",
+   "authors": "Yinuo Ge",
+   "url": "https://neurips.cc/virtual/2026/181226",
+   "link": "https://drive.google.com/file/d/1dOGF3pwm0eSZGjZWqAaxotnijmsIJqAM/view",
+   "session": "Awards & Closing Remarks",
+   "award": ""
+  },
+  {
+   "id": "181227",
+   "title": "Two-Stage DM0.5 Adaptation with Verified Recovery Demonstrations",
+   "authors": "Keyi Li",
+   "url": "https://neurips.cc/virtual/2026/181227",
+   "link": "https://drive.google.com/file/d/1eAaBjPGIKd2qZe0GOg3LhsXFMDNikX97/view",
+   "session": "Awards & Closing Remarks",
+   "award": ""
+  },
+  {
+   "id": "181228",
+   "title": "TüRbo-π: Adapting Vision-Language-Action Policies with Targeted Synthetic Demonstrations",
+   "authors": "Wenjing Bian",
+   "url": "https://neurips.cc/virtual/2026/181228",
+   "link": "https://drive.google.com/file/d/1hySPut9WR9NCXnKMRf5ReeMUNhwuRHDh/view",
+   "session": "Awards & Closing Remarks",
+   "award": ""
+  },
+  {
+   "id": "181229",
+   "title": "Phoenix: A Unified Visual Policy Pipeline for RoboSynChallenge",
+   "authors": "Siqi Luo",
+   "url": "https://neurips.cc/virtual/2026/181229",
+   "link": "https://drive.google.com/file/d/1dRfs1Lw_2bKF9zlNGRka6DV-soUpjKO7/view",
+   "session": "Awards & Closing Remarks",
+   "award": ""
+  },
+  {
+   "id": "181230",
+   "title": "Per-Task π₀.₅ with Targeted Synthetic Data: A RoboSynChallenge Technical Report",
+   "authors": "Wenjie Ouyang",
+   "url": "https://neurips.cc/virtual/2026/181230",
+   "link": "https://drive.google.com/file/d/1aLDbxSwvVcDvGgHX34by2CjDyGtHUooB/view",
+   "session": "Awards & Closing Remarks",
+   "award": ""
+  },
+  {
+   "id": "181231",
+   "title": "SZU-VCC Synapse: Adapting π₀.₅ for Bimanual Manipulation",
+   "authors": "Jiahao Li",
+   "url": "https://neurips.cc/virtual/2026/181231",
+   "link": "https://drive.google.com/file/d/1cKKYHipCWsl2ZLk_q6c19QemqcznLAos/view",
+   "session": "Awards & Closing Remarks",
+   "award": ""
+  },
+  {
+   "id": "181232",
+   "title": "Task-Specific ACT Policies with Recovery Supervision and Deployment Alignment for RoboSynChallenge 2026",
+   "authors": "Shinan Yin",
+   "url": "https://neurips.cc/virtual/2026/181232",
+   "link": "https://drive.google.com/file/d/1QmgeQiqYbKbtarKGDHeaLVsJv6dIA6nc/view",
+   "session": "Awards & Closing Remarks",
+   "award": ""
+  },
+  {
+   "id": "181233",
+   "title": "HiPA: History-Aware Policy Adaptation for the NeurIPS 2026 RoboSynChallenge",
+   "authors": "Wenbo Wang",
+   "url": "https://neurips.cc/virtual/2026/181233",
+   "link": "https://drive.google.com/file/d/1QZ1oPftqdE7jU9IMpxfklpNHSm6AxZxH/view",
+   "session": "Awards & Closing Remarks",
+   "award": ""
+  }
+ ]
+}

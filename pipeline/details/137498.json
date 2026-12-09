@@ -1,0 +1,253 @@
+{
+ "id": "137498",
+ "title": "Agentic AI for Biological Discovery: Toward Closed-Loop Life-Science Intelligence",
+ "website": "https://agenticls.github.io",
+ "organizers": [
+  "Mengdi Wang",
+  "Le Song",
+  "Masatoshi Uehara",
+  "Xiner Li",
+  "Ehsan Hajiramezanali",
+  "Philipp S. L. Schäfer"
+ ],
+ "source": "workshop website",
+ "schedule_source": "https://agenticls.github.io/schedule.html",
+ "papers_source": "https://agenticls.github.io/schedule.html",
+ "retrieved": "2026-12-09",
+ "notes": "Schedule is marked tentative (Dec 11, Grand Ballroom B1, Sydney, local times). Invited-talk titles are the text in the schedule's \"topic\" column; for Shanehsazzadeh, Jiao and Lee these read as topic descriptions rather than confirmed titles. The site has no accepted-papers page: papers holds only the six oral papers named in the schedule, with the presenter names shown there (not full author lists). Panel themes listed: generalist vs. specialist models, AI-driven discovery, the future of scientists in biology; no moderator named.",
+ "items": [
+  {
+   "start": "09:00",
+   "end": "09:10",
+   "type": "other",
+   "session": "Opening Remarks",
+   "title": "Opening Remarks",
+   "speakers": "Organizers",
+   "url": ""
+  },
+  {
+   "start": "09:10",
+   "end": "09:40",
+   "type": "talk",
+   "session": "Invited talk",
+   "title": "Agentic AI for life sciences",
+   "speakers": "Amir Shanehsazzadeh (Anthropic)",
+   "url": ""
+  },
+  {
+   "start": "09:40",
+   "end": "10:10",
+   "type": "talk",
+   "session": "Invited talk",
+   "title": "Agentic AI for life sciences",
+   "speakers": "Joy Jiao (Life Sciences Research Lead, OpenAI)",
+   "url": ""
+  },
+  {
+   "start": "10:10",
+   "end": "10:20",
+   "type": "break",
+   "session": "Break",
+   "title": "Break",
+   "speakers": "",
+   "url": ""
+  },
+  {
+   "start": "10:20",
+   "end": "11:10",
+   "type": "talk",
+   "session": "Oral Presentations",
+   "title": "Generalizable and Agent-Contextualized Metagenomic Viral Detection with Viromancer",
+   "speakers": "Jonathan Feldman",
+   "url": ""
+  },
+  {
+   "start": "10:20",
+   "end": "11:10",
+   "type": "talk",
+   "session": "Oral Presentations",
+   "title": "Evaluating and improving AI agents for sequencing protocol understanding",
+   "speakers": "Chi-Lam Poon",
+   "url": ""
+  },
+  {
+   "start": "10:20",
+   "end": "11:10",
+   "type": "talk",
+   "session": "Oral Presentations",
+   "title": "Agentic Discovery in RNA Editing",
+   "speakers": "Gal Oren",
+   "url": ""
+  },
+  {
+   "start": "10:20",
+   "end": "11:10",
+   "type": "talk",
+   "session": "Oral Presentations",
+   "title": "Are We Measuring Scientific Intelligence? Rethinking the Evaluation of AI Scientists",
+   "speakers": "Kate Zhang, Yuante Li",
+   "url": ""
+  },
+  {
+   "start": "10:20",
+   "end": "11:10",
+   "type": "talk",
+   "session": "Oral Presentations",
+   "title": "Beyond Action Entropy: Quotient-Space Exploration for Biological Hypotheses in Genome-Scale Metabolic Model Repair",
+   "speakers": "Xuan Gong",
+   "url": ""
+  },
+  {
+   "start": "10:20",
+   "end": "11:10",
+   "type": "talk",
+   "session": "Oral Presentations",
+   "title": "When Metropolis and Hastings Meet Bradley and Terry: Exact MCMC From Preference Voting",
+   "speakers": "Ariel Smogorghevski",
+   "url": ""
+  },
+  {
+   "start": "11:10",
+   "end": "11:40",
+   "type": "talk",
+   "session": "Invited talk",
+   "title": "Physical-AI scientist platform; robotic closed-loop biology",
+   "speakers": "Michelle Lee (CEO & Founder, Medra AI)",
+   "url": ""
+  },
+  {
+   "start": "11:40",
+   "end": "12:30",
+   "type": "posters",
+   "session": "Poster Session I",
+   "title": "Poster Session I",
+   "speakers": "",
+   "url": ""
+  },
+  {
+   "start": "12:30",
+   "end": "13:00",
+   "type": "break",
+   "session": "Lunch Break",
+   "title": "Lunch Break",
+   "speakers": "",
+   "url": ""
+  },
+  {
+   "start": "13:00",
+   "end": "13:30",
+   "type": "talk",
+   "session": "Invited talk",
+   "title": "Scalable AI-driven Genome Technology for Programming Immune and Stem Cells",
+   "speakers": "Le Cong (Professor, Stanford University; Acelegen)",
+   "url": ""
+  },
+  {
+   "start": "13:30",
+   "end": "14:00",
+   "type": "talk",
+   "session": "Invited talk",
+   "title": "Autonomous Drug Discovery as an Environment for Intelligence",
+   "speakers": "Will Hua (Head of AI research, Aureka Biotechnologies)",
+   "url": ""
+  },
+  {
+   "start": "14:00",
+   "end": "14:10",
+   "type": "break",
+   "session": "Break",
+   "title": "Break",
+   "speakers": "",
+   "url": ""
+  },
+  {
+   "start": "14:10",
+   "end": "15:10",
+   "type": "panel",
+   "session": "Panel Discussion",
+   "title": "Panel Discussion",
+   "speakers": "Le Cong (Professor, Stanford University; Acelegen), Eli Carrami (Staff Research Scientist, Isomorphic Labs), Tommaso Biancalani (SVP, Generative Biology, Lila Sciences), Michelle Lee (CEO & Founder, Medra AI)",
+   "url": ""
+  },
+  {
+   "start": "15:10",
+   "end": "15:20",
+   "type": "break",
+   "session": "Break",
+   "title": "Break",
+   "speakers": "",
+   "url": ""
+  },
+  {
+   "start": "15:20",
+   "end": "15:50",
+   "type": "other",
+   "session": "Competition Announcement and Talk",
+   "title": "Competition Announcement and Talk — BioReasoning Challenge",
+   "speakers": "",
+   "url": "https://genentech.github.io/BioReasoningChallenge/"
+  },
+  {
+   "start": "15:50",
+   "end": "16:50",
+   "type": "posters",
+   "session": "Poster Session II",
+   "title": "Poster Session II",
+   "speakers": "",
+   "url": ""
+  },
+  {
+   "start": "16:50",
+   "end": "17:00",
+   "type": "other",
+   "session": "Closing Remarks",
+   "title": "Closing Remarks",
+   "speakers": "Organizers",
+   "url": ""
+  }
+ ],
+ "papers": [
+  {
+   "title": "Generalizable and Agent-Contextualized Metagenomic Viral Detection with Viromancer",
+   "authors": "Jonathan Feldman",
+   "url": "",
+   "session": "Oral Presentations",
+   "award": "oral"
+  },
+  {
+   "title": "Evaluating and improving AI agents for sequencing protocol understanding",
+   "authors": "Chi-Lam Poon",
+   "url": "",
+   "session": "Oral Presentations",
+   "award": "oral"
+  },
+  {
+   "title": "Agentic Discovery in RNA Editing",
+   "authors": "Gal Oren",
+   "url": "",
+   "session": "Oral Presentations",
+   "award": "oral"
+  },
+  {
+   "title": "Are We Measuring Scientific Intelligence? Rethinking the Evaluation of AI Scientists",
+   "authors": "Kate Zhang, Yuante Li",
+   "url": "",
+   "session": "Oral Presentations",
+   "award": "oral"
+  },
+  {
+   "title": "Beyond Action Entropy: Quotient-Space Exploration for Biological Hypotheses in Genome-Scale Metabolic Model Repair",
+   "authors": "Xuan Gong",
+   "url": "",
+   "session": "Oral Presentations",
+   "award": "oral"
+  },
+  {
+   "title": "When Metropolis and Hastings Meet Bradley and Terry: Exact MCMC From Preference Voting",
+   "authors": "Ariel Smogorghevski",
+   "url": "",
+   "session": "Oral Presentations",
+   "award": "oral"
+  }
+ ]
+}

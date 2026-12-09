@@ -1,0 +1,1280 @@
+{
+ "id": "137487",
+ "title": "AI4Mat-NeurIPS-2026: NeurIPS-2026 Workshop on AI for Accelerated Materials Design",
+ "website": "https://sites.google.com/view/ai4mat",
+ "organizers": [
+  "Santiago Miret",
+  "Mara Schilling-Wilhelmi",
+  "N M Anoop Krishnan",
+  "Vijay K Narasimhan",
+  "Stefano Martiniani"
+ ],
+ "source": "workshop website",
+ "schedule_source": "https://sites.google.com/view/ai4mat/schedule",
+ "papers_source": "https://sites.google.com/view/ai4mat/accepted-work",
+ "retrieved": "2026-12-09",
+ "notes": "Site found by web search (AI4Mat Google Site, headed AI4Mat-NeurIPS 2026, December 12 2026, Sydney). Schedule is an embedded table headed 'Time (Sydney)', read with a browser. The invited talks of Julie Shah and Zeyuan Ni are printed with the session theme as their title (same title as the town hall); copied as printed. Julie Shah and Savannah Thais are marked Virtual. The accepted-work page lists titles and OpenReview links only (no authors); authors are filled only for the spotlights, from the schedule table.",
+ "items": [
+  {
+   "start": "08:00",
+   "end": "08:15",
+   "type": "other",
+   "session": "Opening Remarks",
+   "title": "Opening Remarks",
+   "speakers": "Santiago Miret, Mara Schilling-Wilhelmi, N M Anoop Krishnan, Vijay K Narasimhan, Stefano Martiniani",
+   "url": ""
+  },
+  {
+   "start": "08:15",
+   "end": "08:45",
+   "type": "talk",
+   "session": "Invited Talk",
+   "title": "Do We Need All This Data? From Data to Agency in the Age of Automated Instrumentation",
+   "speakers": "Sergey Kalinin, Professor, University of Tennessee, Knoxville",
+   "url": ""
+  },
+  {
+   "start": "08:45",
+   "end": "08:55",
+   "type": "talk",
+   "session": "Spotlight",
+   "title": "Human–AI Discovery of Governing Reaction Principles for Geological Hydrogen Production",
+   "speakers": "Abhishek Soni, Merrill K Chiang, Nicky Evans, Bachu Sravan Kumar, Jakob Nielsen, Haihui Lan, Tonio Buonasissi, Iwnetim Abate",
+   "url": "https://openreview.net/forum?id=WRZxgviHdQ"
+  },
+  {
+   "start": "08:55",
+   "end": "09:30",
+   "type": "break",
+   "session": "Coffee Break",
+   "title": "Coffee Break",
+   "speakers": "",
+   "url": ""
+  },
+  {
+   "start": "09:30",
+   "end": "10:00",
+   "type": "talk",
+   "session": "Invited Talk",
+   "title": "Automating Discovery That Delivers: When AI Meets the Messiness of Real Experiments",
+   "speakers": "Julie Shah (Virtual), Chief Robotics Officer, Lila Sciences",
+   "url": ""
+  },
+  {
+   "start": "10:00",
+   "end": "10:30",
+   "type": "talk",
+   "session": "Invited Talk",
+   "title": "Automating Discovery That Delivers: When AI Meets the Messiness of Real Experiments",
+   "speakers": "Zeyuan Ni, Scientist, Tokyo Electron Technology Solutions Ltd.",
+   "url": ""
+  },
+  {
+   "start": "10:30",
+   "end": "11:15",
+   "type": "panel",
+   "session": "Town Hall",
+   "title": "Automating Discovery That Delivers: When AI Meets the Messiness of Real Experiments",
+   "speakers": "Sergey Kalinin, Zeyuan Ni",
+   "url": ""
+  },
+  {
+   "start": "11:15",
+   "end": "11:25",
+   "type": "talk",
+   "session": "Spotlight",
+   "title": "Benchmarking featurisation methods for segmenting HRTEM images",
+   "speakers": "Alexandros Dimitrios Keros, Thiara de Alwis, Ben D. Rowlinson, Themis Prodromakis",
+   "url": "https://openreview.net/forum?id=eOMyieohDN"
+  },
+  {
+   "start": "11:25",
+   "end": "11:35",
+   "type": "talk",
+   "session": "Spotlight",
+   "title": "FrOGS: Discrete Neural Sampler for Independent Alloy Configurations Across Chemical Conditions",
+   "speakers": "Kyucheol Min, Elyssa Hofgard, Tess Smidt",
+   "url": "https://openreview.net/forum?id=BX8GI9qgRS"
+  },
+  {
+   "start": "11:35",
+   "end": "12:30",
+   "type": "break",
+   "session": "Lunch",
+   "title": "Lunch",
+   "speakers": "",
+   "url": ""
+  },
+  {
+   "start": "12:30",
+   "end": "13:30",
+   "type": "posters",
+   "session": "Poster Session",
+   "title": "Poster Session",
+   "speakers": "",
+   "url": ""
+  },
+  {
+   "start": "13:30",
+   "end": "14:00",
+   "type": "talk",
+   "session": "Invited Talk",
+   "title": "Scaling Laws for Materials Reasoning: From Compute to Scientific Discovery",
+   "speakers": "Yatao Bian, Assistant Professor, National University of Singapore",
+   "url": ""
+  },
+  {
+   "start": "14:00",
+   "end": "14:10",
+   "type": "talk",
+   "session": "Spotlight",
+   "title": "Out-of-training properties in frozen interatomic potential embeddings are decodable and ordered by physical scale",
+   "speakers": "Natalija Stepurko, Joonatan E. M. Laulainen",
+   "url": "https://openreview.net/forum?id=rC9qDvZRrz"
+  },
+  {
+   "start": "14:10",
+   "end": "14:20",
+   "type": "talk",
+   "session": "Spotlight",
+   "title": "Let CSP Be Your ANCHOR: Adaptive Crystal Search over Frozen Structure Priors",
+   "speakers": "Emma Lei Hovmand, Jonas Elsborg, Melih Kandemir, Arghya Bhowmik",
+   "url": "https://openreview.net/forum?id=mo35WcGaYS"
+  },
+  {
+   "start": "14:20",
+   "end": "14:30",
+   "type": "talk",
+   "session": "Spotlight",
+   "title": "DISTINCTA: Separating Distribution Matching from Discovery in Crystal Generation",
+   "speakers": "Andrey Okhotin, Mikhail Lazarev",
+   "url": "https://openreview.net/forum?id=rUwSfuUI0E"
+  },
+  {
+   "start": "14:30",
+   "end": "15:00",
+   "type": "talk",
+   "session": "Invited Talk",
+   "title": "Scaling Laws for Materials Reasoning: From Compute to Scientific Discovery",
+   "speakers": "Savannah Thais (Virtual), Assistant Professor, Hunter College, CUNY",
+   "url": ""
+  },
+  {
+   "start": "15:00",
+   "end": "15:30",
+   "type": "break",
+   "session": "Coffee Break",
+   "title": "Coffee Break",
+   "speakers": "",
+   "url": ""
+  },
+  {
+   "start": "15:30",
+   "end": "15:40",
+   "type": "talk",
+   "session": "Spotlight",
+   "title": "Synthetic Crystal Data Generation for Diffusion Pretraining in Material Property Prediction",
+   "speakers": "Aamod Varma, Shuyi Jia, Victor Fung",
+   "url": "https://openreview.net/forum?id=QylqJp2R6Q"
+  },
+  {
+   "start": "15:40",
+   "end": "15:50",
+   "type": "talk",
+   "session": "Spotlight",
+   "title": "Towards a General-Purpose Model for the Chemistry Discovery Workflow",
+   "speakers": "Laura Mismetti, Mariana Alves, Carlo Baldassari, Rhyan Barrett, Sarah de Ruiter, Serafina Di Gioia, Mara Graziani, Flavia Iovane, Anna Kelmanson, Rémi Schlama, Federico Zipoli, Uros Zivanovic, Andreas Krause, Rui Moreira, Cecilia M. P. Rodrigues, Philippe Schwaller, Tiago Rodrigues, Teodoro Laino, Jannis Born, Marvin Alberts",
+   "url": "https://openreview.net/forum?id=5gjvtlqmMn"
+  },
+  {
+   "start": "15:50",
+   "end": "16:00",
+   "type": "talk",
+   "session": "Spotlight",
+   "title": "Atomistic Language Models Understand and Generate Materials",
+   "speakers": "Sathya Edamadaka, Krithik Ramesh, Ju Li, Rafael Gomez-Bombarelli",
+   "url": "https://openreview.net/forum?id=ePdNPWrnVt"
+  },
+  {
+   "start": "16:00",
+   "end": "16:10",
+   "type": "talk",
+   "session": "Spotlight",
+   "title": "Verifiable pXRD: Hill-climbing pXRD structure determination with LLM agents",
+   "speakers": "Samuel Chen, Jiaru Bai, Austin Henry Cheng, Alan Aspuru-Guzik",
+   "url": "https://openreview.net/forum?id=qIdRYok3Vi"
+  },
+  {
+   "start": "16:10",
+   "end": "16:20",
+   "type": "talk",
+   "session": "Spotlight",
+   "title": "Developing a Crystal Structure Prediction Algorithm with Agent-Guided Search",
+   "speakers": "Kiyoung Seong, Nayoung Kim, Sungsoo Ahn",
+   "url": "https://openreview.net/forum?id=IUljCqRQWR"
+  },
+  {
+   "start": "16:20",
+   "end": "16:50",
+   "type": "talk",
+   "session": "Invited Talk",
+   "title": "Scaling Atomistic Simulations for Materials, Chemistry and Biology",
+   "speakers": "Stefano Falletta, Research Scientist, FAIR Chemistry Team",
+   "url": ""
+  },
+  {
+   "start": "16:50",
+   "end": "17:00",
+   "type": "other",
+   "session": "Closing Remarks",
+   "title": "Closing Remarks",
+   "speakers": "Santiago Miret, Mara Schilling-Wilhelmi, N M Anoop Krishnan, Vijay K Narasimhan, Stefano Martiniani",
+   "url": ""
+  }
+ ],
+ "papers": [
+  {
+   "title": "Symmetry-Breaking De Novo Crystal Generation via Markovian Jump Diffusion",
+   "authors": "",
+   "url": "https://openreview.net/forum?id=Kbogk21Ret",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "Structure-Adaptive Generative Atom Substitution",
+   "authors": "",
+   "url": "https://openreview.net/forum?id=HVfN2c3fMs",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "LLMs as Acquisition Policies for Finite-Pool Materials Optimization: A Controlled Study",
+   "authors": "",
+   "url": "https://openreview.net/forum?id=v4mjRe6zw5",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "XRDiff: Crystal Structure Prediction from Powder X-Ray Diffraction Data Using Diffusion Models",
+   "authors": "",
+   "url": "https://openreview.net/forum?id=k7TBj2kCgL",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "uMOF: A Universal Database, Benchmark, and Machine-Learning Interatomic Potentials for Metal–Organic Frameworks",
+   "authors": "",
+   "url": "https://openreview.net/forum?id=uBtgNvcBVB",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "Out-of-training properties in frozen interatomic potential embeddings are decodable and ordered by physical scale",
+   "authors": "Natalija Stepurko, Joonatan E. M. Laulainen",
+   "url": "https://openreview.net/forum?id=rC9qDvZRrz",
+   "session": "",
+   "award": "spotlight"
+  },
+  {
+   "title": "Preference-Aware Multi-Objective Bayesian Optimization for AI-Guided Polymer Design",
+   "authors": "",
+   "url": "https://openreview.net/forum?id=yed1JdNMGy",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "POETS: Uncertainty-Aware LLM Optimization via Compute-Efficient Policy Ensembles",
+   "authors": "",
+   "url": "https://openreview.net/forum?id=C4BOi6IbZp",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "Experimental validation of an LLM-hypothesized Fe-Mn-Al-Ni-Si-C alloy: phase stability governs the absence of super-elasticity",
+   "authors": "",
+   "url": "https://openreview.net/forum?id=ooSVX0pBZN",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "Fully Symmetry-Conditioned Rigid-Body Flow Matching for Molecular-Crystal Structure Prediction",
+   "authors": "",
+   "url": "https://openreview.net/forum?id=au2ov7PrzY",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "Which alloy composition, what process parameters? Inferring the recipe from optimized metallic microstructure and texture",
+   "authors": "",
+   "url": "https://openreview.net/forum?id=FAyxVDIWuJ",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "MiAD: Mirage Atom Diffusion for De Novo Crystal Generation",
+   "authors": "",
+   "url": "https://openreview.net/forum?id=uv3WHucuDn",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "MOFSeq-2: A Space-Group-Aware MOF Sequence Representation for Free Energy Prediction",
+   "authors": "",
+   "url": "https://openreview.net/forum?id=T5rgwFU35W",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "Bridging Prediction and Planning: From Synthesis Temperature Distributions to Optimization-Guided Experiments",
+   "authors": "",
+   "url": "https://openreview.net/forum?id=ejiO19khuO",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "Generative Pipeline for the Discovery of Single-Phase Immersion Coolants for Data Centres",
+   "authors": "",
+   "url": "https://openreview.net/forum?id=P0Pi9zGRjU",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "SprayBench: Benchmarking LLMs on Open-Ended Materials Reasoning in Additive Manufacturing",
+   "authors": "",
+   "url": "https://openreview.net/forum?id=VrnSPEdfTc",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "Evaluating LLMs for Automated SEM Powder Characterization Workflows",
+   "authors": "",
+   "url": "https://openreview.net/forum?id=teLgOBTGpf",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "The A to D in DMTA (Design, Make, Test, and Analyze): Agentic Analysis for Self-Driving Labs",
+   "authors": "",
+   "url": "https://openreview.net/forum?id=tRtcZdVEnh",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "RetroMol: Knowledge Distillation of Energy-Based Retrosynthesis Models",
+   "authors": "",
+   "url": "https://openreview.net/forum?id=XvwiTOBjSH",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "Gauge Informed Gating for Conservative Machine Learning Interatomic Potentials",
+   "authors": "",
+   "url": "https://openreview.net/forum?id=HHMwnXsyb1",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "Manufacturability-Constrained Surrogate Inverse Design of Disordered Photonic Crystals for Ultrathin Silicon Photovoltaics",
+   "authors": "",
+   "url": "https://openreview.net/forum?id=ARidRCN1Iu",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "Curated Knowledge is the Critical Path to an AI Co-Scientist for Materials Discovery",
+   "authors": "",
+   "url": "https://openreview.net/forum?id=8OwJXVQwlR",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "GXTNet: Balancing Accuracy and Cost for Molecular Dynamics",
+   "authors": "",
+   "url": "https://openreview.net/forum?id=a7V0RFClGu",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "MFM: Evidence-Aware Material Representations for Industrial Materials Discovery",
+   "authors": "",
+   "url": "https://openreview.net/forum?id=b8peGBYYL9",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "Chemical Out-of-Distribution Reliability of Tabular Foundation Models for Small-Data Materials Prediction",
+   "authors": "",
+   "url": "https://openreview.net/forum?id=SJ1jhWdhhV",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "Long Horizon Resilience Optimization as an AI Challenge: A Soft Actuator Case Study",
+   "authors": "",
+   "url": "https://openreview.net/forum?id=s6MpWqYRS7",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "Are Scaling Laws of Universal MLIPs Universal?",
+   "authors": "",
+   "url": "https://openreview.net/forum?id=m2bsKW7r5c",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "Chemical filters for ultra-high-throughput materials screening and generation",
+   "authors": "",
+   "url": "https://openreview.net/forum?id=Qh5WUSfazF",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "Reducing cross-sample prediction churn in scientific machine learning",
+   "authors": "",
+   "url": "https://openreview.net/forum?id=kPNui2SFvE",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "RiskTriage: Calibrating When Physical Validation Is Needed in Computational Catalyst Discovery",
+   "authors": "",
+   "url": "https://openreview.net/forum?id=X9Xlmk62hC",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "AMAM-128: A Segmentation Benchmark for Annotated Metallic Alloy Microstructures",
+   "authors": "",
+   "url": "https://openreview.net/forum?id=PR7odPliaL",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "Attributing MLIP Force Predictions to Atom Groups via Model-Deviation-Gated Deletion",
+   "authors": "",
+   "url": "https://openreview.net/forum?id=5GQGp0kPSg",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "Designing Ligated Nanoclusters with Flow Matching and Natural Language",
+   "authors": "",
+   "url": "https://openreview.net/forum?id=GGgy70kNf7",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "PROBIXI - Self-Calibrating (PROB)ab(I)listic Peak Detection for Serial (X)-Ray Crystallograph(I)c Data",
+   "authors": "",
+   "url": "https://openreview.net/forum?id=5UuCD5Qy54",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "Towards a General-Purpose Model for the Chemistry Discovery Workflow",
+   "authors": "Laura Mismetti, Mariana Alves, Carlo Baldassari, Rhyan Barrett, Sarah de Ruiter, Serafina Di Gioia, Mara Graziani, Flavia Iovane, Anna Kelmanson, Rémi Schlama, Federico Zipoli, Uros Zivanovic, Andreas Krause, Rui Moreira, Cecilia M. P. Rodrigues, Philippe Schwaller, Tiago Rodrigues, Teodoro Laino, Jannis Born, Marvin Alberts",
+   "url": "https://openreview.net/forum?id=5gjvtlqmMn",
+   "session": "",
+   "award": "spotlight"
+  },
+  {
+   "title": "Towards a universal model for spin–orbit coupled Wannier Hamiltonians",
+   "authors": "",
+   "url": "https://openreview.net/forum?id=arjUr0yOvY",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "Diversity Sampling Can Cost Labels Near the Training Pool and Save Them Far From It",
+   "authors": "",
+   "url": "https://openreview.net/forum?id=RfjoCZTuYa",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "Out-of-the-Box Tabular Foundation Models for Bayesian Optimization in Materials Discovery",
+   "authors": "",
+   "url": "https://openreview.net/forum?id=y7ZFsfh2Uy",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "Topology-Informed Active Learning for Sequential Materials Screening",
+   "authors": "",
+   "url": "https://openreview.net/forum?id=by7vVrBNmh",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "Evidence-Gated Dynamic Campaign Control for Materials Discovery",
+   "authors": "",
+   "url": "https://openreview.net/forum?id=ZVZ4z3RMK2",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "DynaCrys: Crystal Generation with Dynamic Space-Group Diffusion",
+   "authors": "",
+   "url": "https://openreview.net/forum?id=6ZcOEwDnqX",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "Evaluating Conditioning of a Vision-Language Model for SEM Fractography",
+   "authors": "",
+   "url": "https://openreview.net/forum?id=D9kTNx8wAV",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "Extending Phase-Diagram Screening for Silicon Metallurgy: a Compact Pipeline Co-designed with a Ferroalloys Manufacturer",
+   "authors": "",
+   "url": "https://openreview.net/forum?id=8nCYX5S5vz",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "Autonomous Experiments in Infinite Dimensions: A Case Study in Bioformulation Phase Mapping",
+   "authors": "",
+   "url": "https://openreview.net/forum?id=j8ksINkHDq",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "Accelerating Materials Discovery With Active Thermodynamic Surface Shape Mapping",
+   "authors": "",
+   "url": "https://openreview.net/forum?id=8hSxhqE9f9",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "FrOGS: Discrete Neural Sampler for Independent Alloy Configurations Across Chemical Conditions",
+   "authors": "Kyucheol Min, Elyssa Hofgard, Tess Smidt",
+   "url": "https://openreview.net/forum?id=BX8GI9qgRS",
+   "session": "",
+   "award": "spotlight"
+  },
+  {
+   "title": "Resonance: From Teacher to Self-Distillation in LLMs for Reaction Prediction",
+   "authors": "",
+   "url": "https://openreview.net/forum?id=3Yr0CESraT",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "Simulation Based Inference for Multi-component Nanoparticle Scattering",
+   "authors": "",
+   "url": "https://openreview.net/forum?id=QX7nZPkR2u",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "Structure–Curvature Proposal Learning for Potential-Energy-Landscape Graph Construction",
+   "authors": "",
+   "url": "https://openreview.net/forum?id=niJboPIsW0",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "ComMat: Complex Material Datasets and Benchmarks for Graph Machine Learning",
+   "authors": "",
+   "url": "https://openreview.net/forum?id=XfgLmC92LR",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "Does Geometry Matter? Comparing Fingerprint, Graph, and 3D Pretraining for Molecular Property Prediction",
+   "authors": "",
+   "url": "https://openreview.net/forum?id=6Yo4EKsemf",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "Multimodal Fusion for Accurate Molecular Property Prediction",
+   "authors": "",
+   "url": "https://openreview.net/forum?id=haGZ2c1XX5",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "A Representation Problem: Discretization Enables Band Gap Steering in Crystal-Generating LLMs",
+   "authors": "",
+   "url": "https://openreview.net/forum?id=1cp35jSRZ8",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "HALLMARK: Benchmarking AI for Materials Selection and Design by Regret Against Known Optima",
+   "authors": "",
+   "url": "https://openreview.net/forum?id=iNVjb6XhT3",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "Higher-Order Materials Synthesis: From Provenance Completion to Resource-Constrained Planning",
+   "authors": "",
+   "url": "https://openreview.net/forum?id=20AwewSFH7",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "DFT-Agent Bench: Scaffold Effects and Execution Provenance in Autonomous DFT",
+   "authors": "",
+   "url": "https://openreview.net/forum?id=EU3DeqSorV",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "MOF-VERIFY: A Failure-Aware Agentic Harness for MOF Hypothesis Verification",
+   "authors": "",
+   "url": "https://openreview.net/forum?id=NRGY7xAd4I",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "Let CSP Be Your ANCHOR: Adaptive Crystal Search over Frozen Structure Priors",
+   "authors": "Emma Lei Hovmand, Jonas Elsborg, Melih Kandemir, Arghya Bhowmik",
+   "url": "https://openreview.net/forum?id=mo35WcGaYS",
+   "session": "",
+   "award": "spotlight"
+  },
+  {
+   "title": "How Large Language Models Learn Materials Science",
+   "authors": "",
+   "url": "https://openreview.net/forum?id=igzU4STLWo",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "Do Scientific Inductive Biases Help? Validation for Low-Data Mixture Property Prediction",
+   "authors": "",
+   "url": "https://openreview.net/forum?id=VJclIAQsQR",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "CatEdit: A Generative Editing Framework for Heterogeneous Catalyst Discovery",
+   "authors": "",
+   "url": "https://openreview.net/forum?id=CCdwnNzREA",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "IonBind: RL-aligned Generative Cascade for Selective Ion Binder Design",
+   "authors": "",
+   "url": "https://openreview.net/forum?id=JdvNYJc6OX",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "A Three-Stage, Expert-in-the-Loop AI Pipeline for Selecting a Cobalt- and Nickel-Free Rock-Salt Li-ion Cathode: A Campaign Report",
+   "authors": "",
+   "url": "https://openreview.net/forum?id=OVaT81CX2r",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "Atomistic Language Models Understand and Generate Materials",
+   "authors": "Sathya Edamadaka, Krithik Ramesh, Ju Li, Rafael Gomez-Bombarelli",
+   "url": "https://openreview.net/forum?id=ePdNPWrnVt",
+   "session": "",
+   "award": "spotlight"
+  },
+  {
+   "title": "A Prototype-Guided Solver for Crystal Structure Determination from Powder X-ray Diffraction",
+   "authors": "",
+   "url": "https://openreview.net/forum?id=azBYe3Yuux",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "DISTINCTA: Separating Distribution Matching from Discovery in Crystal Generation",
+   "authors": "Andrey Okhotin, Mikhail Lazarev",
+   "url": "https://openreview.net/forum?id=rUwSfuUI0E",
+   "session": "",
+   "award": "spotlight"
+  },
+  {
+   "title": "Combining Physical and Retrieved Empirical Priors for Solid-State Synthesis Condition Prediction",
+   "authors": "",
+   "url": "https://openreview.net/forum?id=1iIIhYysZd",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "A Structure-to-Density Model for Trajectory-Free Lithium Transport Screening",
+   "authors": "",
+   "url": "https://openreview.net/forum?id=xGh4ujasyi",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "UMA-DOS: Transfer Learning from Pretrained Atomistic Models for Density of States Prediction",
+   "authors": "",
+   "url": "https://openreview.net/forum?id=3sYMCugFMW",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "Does System Size Matter in Uncertainty Quantification for Machine Learning Interatomic Potentials?",
+   "authors": "",
+   "url": "https://openreview.net/forum?id=AvDqabihUw",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "Grounding Materials-AI Evaluation in Experimental Outcomes: An Open Challenge for Materials Discovery Benchmarks",
+   "authors": "",
+   "url": "https://openreview.net/forum?id=YRvHE3CWGu",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "MatHarness: Towards Long-Horizon Open-ended AutoResearch for Computational Materials Science",
+   "authors": "",
+   "url": "https://openreview.net/forum?id=rVMoTFVu1Y",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "Generative Molecular Morphing for Flexible-Size Design via Unbalanced Optimal Transport",
+   "authors": "",
+   "url": "https://openreview.net/forum?id=OQ7QKfIHPb",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "Bridging First-Principles Material Property Predictions and Experimental Solar Cell Performance using a Multiscale Bayesian Optimization Framework",
+   "authors": "",
+   "url": "https://openreview.net/forum?id=50Etw0SEKD",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "Representing Molecules in Their Physical Context through Molecular Dynamics",
+   "authors": "",
+   "url": "https://openreview.net/forum?id=QdLYlEjIJk",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "ASE-Bench: An Atomic Simulation Benchmark for Agentic Materials Discovery",
+   "authors": "",
+   "url": "https://openreview.net/forum?id=xVtkCA6vBM",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "Diagnostic Accuracy Is Not Deployment Value: Decision-Aligned Reliability Evaluation for Foundation MLIPs in Materials Discovery",
+   "authors": "",
+   "url": "https://openreview.net/forum?id=mJOOP6TuM8",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "Scalable Bayesian Optimization of Composite Functions for Image-Based Inverse Problems in Materials Characterization",
+   "authors": "",
+   "url": "https://openreview.net/forum?id=nTPaxfXJVr",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "Steering Flexible-Size Molecular Generation via RL on Trans-Dimensional Flows",
+   "authors": "",
+   "url": "https://openreview.net/forum?id=0e0aQopHg1",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "Self-Supervised Pretraining for Instrument-Robust Representations of Scattering Data",
+   "authors": "",
+   "url": "https://openreview.net/forum?id=U2GVkKhkGD",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "Multimodal LLM-Assisted Diagnosis of Cryptic Failure Modes in High-Throughput Experimentation: A Case Study in Gold Nanorod Synthesis",
+   "authors": "",
+   "url": "https://openreview.net/forum?id=GrWUK7sOk6",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "MLIP Embeddings Predict Extraordinary Material Properties",
+   "authors": "",
+   "url": "https://openreview.net/forum?id=k5JP9mSwc8",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "A symmetry-informed active-configuration search tool for equilibrium surface coverage prediction in materials discovery",
+   "authors": "",
+   "url": "https://openreview.net/forum?id=lVxsOi75if",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "Tape-Free Interatomic Potentials: Exact Conservative Forces without Automatic Differentiation",
+   "authors": "",
+   "url": "https://openreview.net/forum?id=cK6phzk4at",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "PolyGLOT: Graph-Token Language Modeling for Unified Polymer Property Prediction and Programmable Generation",
+   "authors": "",
+   "url": "https://openreview.net/forum?id=RuEUiudbwL",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "STEM-Bank-26: An Open Dataset of Analytical Scanning Transmission Electron Microscopy Images and Spectra",
+   "authors": "",
+   "url": "https://openreview.net/forum?id=m4iCgi3tnC",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "Benchmarking Bayesian optimization strategies across compositional landscapes",
+   "authors": "",
+   "url": "https://openreview.net/forum?id=x7vlLQW6uX",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "What Do LLMs Use to Judge Synthesis Recipes? An Experimental Analysis on 240 Solid-State Syntheses",
+   "authors": "",
+   "url": "https://openreview.net/forum?id=NKb27h9OC5",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "LLM Agents for Hypotheses Generation and Experimental Design in Heterogeneous Catalysis",
+   "authors": "",
+   "url": "https://openreview.net/forum?id=xJ19Crzd4e",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "Human–AI Discovery of Governing Reaction Principles for Geological Hydrogen Production",
+   "authors": "Abhishek Soni, Merrill K Chiang, Nicky Evans, Bachu Sravan Kumar, Jakob Nielsen, Haihui Lan, Tonio Buonasissi, Iwnetim Abate",
+   "url": "https://openreview.net/forum?id=WRZxgviHdQ",
+   "session": "",
+   "award": "spotlight"
+  },
+  {
+   "title": "On the Theoretical Limits of Learning Unconstrained Interatomic Potentials",
+   "authors": "",
+   "url": "https://openreview.net/forum?id=GLHoOKWtJW",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "BranchIP: Learning Adaptive Equivariant Computation for Interatomic Potentials",
+   "authors": "",
+   "url": "https://openreview.net/forum?id=h0Jb3GzGI6",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "Choosing the Right Representations: Task-Aware Fusion for Multimodal Materials Language Models",
+   "authors": "",
+   "url": "https://openreview.net/forum?id=SXtuqVXC9u",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "Openclatura: An Open and Inspectable IUPAC Naming Tool for Molecular Discovery Workflows",
+   "authors": "",
+   "url": "https://openreview.net/forum?id=BEbIrIUEWh",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "EMOS: A Modular Framework for Interoperable AI Workflows in Electronic Materials Discovery",
+   "authors": "",
+   "url": "https://openreview.net/forum?id=jRpiD1AnK4",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "SIGMol: Enabling Molecular Design with Flow Map Chemical Language Models",
+   "authors": "",
+   "url": "https://openreview.net/forum?id=7FFSPsNyfd",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "Curriculum Learning for Nonlinear Mixture Modeling",
+   "authors": "",
+   "url": "https://openreview.net/forum?id=X42g0zeZi9",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "Benchmarking featurisation methods for segmenting HRTEM images",
+   "authors": "Alexandros Dimitrios Keros, Thiara de Alwis, Ben D. Rowlinson, Themis Prodromakis",
+   "url": "https://openreview.net/forum?id=eOMyieohDN",
+   "session": "",
+   "award": "spotlight"
+  },
+  {
+   "title": "Disentangling Distribution Shifts in Polymer Property Prediction with Metadata, Physical Descriptors, and Group-Aware Evaluation",
+   "authors": "",
+   "url": "https://openreview.net/forum?id=wxpr9YiYy8",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "Training Large Language Models for Effective Small-Molecule Design with Synthetic Task Scaling",
+   "authors": "",
+   "url": "https://openreview.net/forum?id=ayjLS0NYuw",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "TRACE: Adaptive Trust-Region Bayesian Optimization for Open-Ended Molecular Design",
+   "authors": "",
+   "url": "https://openreview.net/forum?id=HdTlzVfvTU",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "Constrained Multiphysics Inverse Design of Two-Phase Composites with Differentiable Surrogates",
+   "authors": "",
+   "url": "https://openreview.net/forum?id=ar20iimOvI",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "Verifiable pXRD: Hill-climbing pXRD structure determination with LLM agents",
+   "authors": "Samuel Chen, Jiaru Bai, Austin Henry Cheng, Alan Aspuru-Guzik",
+   "url": "https://openreview.net/forum?id=qIdRYok3Vi",
+   "session": "",
+   "award": "spotlight"
+  },
+  {
+   "title": "ROBAT: A Hierarchical Transformer with Rotary Position Embeddings for Generalizable Battery Health Prediction",
+   "authors": "",
+   "url": "https://openreview.net/forum?id=1DLrTtwVQB",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "Carrier-Limited Release Risk in Electrospun Nanofibers for Regenerative Endodontics: Constraint Discovery from 25 Formulations",
+   "authors": "",
+   "url": "https://openreview.net/forum?id=24yCrgGzGd",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "When More Domain Data Is Not Enough: Continual Pretraining for Protected-Peptide Solubility",
+   "authors": "",
+   "url": "https://openreview.net/forum?id=ZrPfRBNQbf",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "ReaXpert: A Synthesis Condition Design Agent Built with Evolutionary Prompt Optimization",
+   "authors": "",
+   "url": "https://openreview.net/forum?id=kiShrlWIAz",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "When Do Compact Knowledge Graphs Suffice for Battery-Materials Hypothesis Generation?",
+   "authors": "",
+   "url": "https://openreview.net/forum?id=aB0Ql35vQI",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "Risk-Controlled DFT Selection for Machine-Learned Interatomic Potentials",
+   "authors": "",
+   "url": "https://openreview.net/forum?id=V5oyL85HS8",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "Riemannian Flow Models with Reinforcement Learning for Molecular Crystal Structure Prediction",
+   "authors": "",
+   "url": "https://openreview.net/forum?id=90Gcap3MYA",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "Ghost Atoms: Flexible Crystal Generation With Voronoi Tessellations",
+   "authors": "",
+   "url": "https://openreview.net/forum?id=OIOA98A5r1",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "High-fidelity Off-equilibrium Dataset and Universal Interatomic Potentials for Li-Halide Solid-State Electrolytes",
+   "authors": "",
+   "url": "https://openreview.net/forum?id=ynyhgADO6u",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "Multi-Objective Generative Discovery of Liquid Organic Hydrogen Carriers",
+   "authors": "",
+   "url": "https://openreview.net/forum?id=3MzfYA6lPy",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "From Recipes to Transitions: An Observability Audit for Materials World Models",
+   "authors": "",
+   "url": "https://openreview.net/forum?id=s9kOfhQVZe",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "OMatG-flash: An All-Atom Flow Map with Reinforce Adjoint Matching for Scalable Materials Discovery",
+   "authors": "",
+   "url": "https://openreview.net/forum?id=6zwp08pJHO",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "Duhamel Neural Operator for Learning Phase-Field Dynamics",
+   "authors": "",
+   "url": "https://openreview.net/forum?id=b634v2zBG0",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "Robot Foundation Models in the Materials Lab: Benchmarks, Embodiments, and Open Challenges",
+   "authors": "",
+   "url": "https://openreview.net/forum?id=f20usUpD66",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "Investigating Composite Modeling in Multi-Objective Bayesian Optimization for Scientific Design",
+   "authors": "",
+   "url": "https://openreview.net/forum?id=YrWpteFSZU",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "Bayesian Optimisation for Automated Nuclear Magnetic Resonance Shimming",
+   "authors": "",
+   "url": "https://openreview.net/forum?id=SmjcDNoISg",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "Blind spots and strengths of LLMs in predicting chemical reaction conditions and incompatibilities",
+   "authors": "",
+   "url": "https://openreview.net/forum?id=9Naw6uaCso",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "Rank-optimal neural representation of EBSD resolves subgrains and enables their quantitative analysis",
+   "authors": "",
+   "url": "https://openreview.net/forum?id=1w5bB2RRUh",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "Synthetic Crystal Data Generation for Diffusion Pretraining in Material Property Prediction",
+   "authors": "Aamod Varma, Shuyi Jia, Victor Fung",
+   "url": "https://openreview.net/forum?id=QylqJp2R6Q",
+   "session": "",
+   "award": "spotlight"
+  },
+  {
+   "title": "On the Uncertainty in Atomistic Diffusion Models",
+   "authors": "",
+   "url": "https://openreview.net/forum?id=HD8mqOgyKM",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "When Simulation Bias Breaks Conformal Coverage",
+   "authors": "",
+   "url": "https://openreview.net/forum?id=hbCMfiJmlJ",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "Charge-aware knowledge distillation of foundation interatomic potentials",
+   "authors": "",
+   "url": "https://openreview.net/forum?id=8mJvRygooy",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "HEAgent: Autonomous Large Language Model-Driven Framework for High-Entropy Alloy Electrocatalyst Discovery",
+   "authors": "",
+   "url": "https://openreview.net/forum?id=oJnnHWLDZp",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "Overlap-Aware Clean-Region Prediction for Autonomous STEM",
+   "authors": "",
+   "url": "https://openreview.net/forum?id=a0EjTlpsJK",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "Beyond Static Accuracy: Ensemble-Dependent Reliability of Universal Machine-Learned Interatomic Potentials in Hybrid Amorphous Membranes",
+   "authors": "",
+   "url": "https://openreview.net/forum?id=fPbCy1cWOF",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "TAME: Element-wise Mixture-of-Experts Fusion for Reliable and Interpretable Molecular Property Prediction",
+   "authors": "",
+   "url": "https://openreview.net/forum?id=HzYKHTkXbj",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "Overcoming Diffusion Underestimation in Generative Molecular Dynamics of TiO2-SiO2 Membranes via Displacement-Weighted Fine-Tuning",
+   "authors": "",
+   "url": "https://openreview.net/forum?id=9p6tOmV6m4",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "Towards Agentic AI for Homogeneous Catalyst Design",
+   "authors": "",
+   "url": "https://openreview.net/forum?id=5VvaoWO3Mt",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "MatTRACE: End-to-End Materials Database Construction with Prediction-Based OOD Detection",
+   "authors": "",
+   "url": "https://openreview.net/forum?id=pUGUaDg1Mh",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "Why Did Bayesian Optimization Recommend This Material Recipe? Separating Value and Uncertainty for Each Recipe Change",
+   "authors": "",
+   "url": "https://openreview.net/forum?id=vue5xnRBo0",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "Developing a Crystal Structure Prediction Algorithm with Agent-Guided Search",
+   "authors": "Kiyoung Seong, Nayoung Kim, Sungsoo Ahn",
+   "url": "https://openreview.net/forum?id=IUljCqRQWR",
+   "session": "",
+   "award": "spotlight"
+  },
+  {
+   "title": "Difference Transition Matching for Crystal Structure Generation",
+   "authors": "",
+   "url": "https://openreview.net/forum?id=gmMhl5SfTo",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "ePattern: More Views Improve Composition-Free Crystal Retrieval from Sparse Electron Diffraction",
+   "authors": "",
+   "url": "https://openreview.net/forum?id=zRh3oYaYSC",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "Beyond the Computed: Calibrated Quasiparticle Band Gaps for 2D Semiconductors",
+   "authors": "",
+   "url": "https://openreview.net/forum?id=MnKEUk0UvK",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "Position: Agentic AI Scientists Are Not Built For Autonomous Scientific Discovery",
+   "authors": "",
+   "url": "https://openreview.net/forum?id=Zmxno3PqER",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "MDGYM: Benchmarking AI Agents on Molecular Simulations",
+   "authors": "",
+   "url": "https://openreview.net/forum?id=TZbmo1Ak1D",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "What Structure Adds to Band-Gap Prediction, and What SHAP Does Not Tell Us",
+   "authors": "",
+   "url": "https://openreview.net/forum?id=ch3GOnxjlf",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "ED-CSP: Crystal Structure Prediction from Electron Diffraction",
+   "authors": "",
+   "url": "https://openreview.net/forum?id=MmXZDZrg06",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "CaNMR: Element-Specific Spectral Conditioning for NMR Structure Elucidation with Graph Diffusion",
+   "authors": "",
+   "url": "https://openreview.net/forum?id=gowSeNLZYY",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "Curriculum, Corpus, or RL? Matched-Budget Training Levers for LLM-Driven Crystal Structure Generation with Qwen",
+   "authors": "",
+   "url": "https://openreview.net/forum?id=E7jpySqkxq",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "Agentic Retrieval for Bio-Based Recovery of Critical and Near-Critical Minerals",
+   "authors": "",
+   "url": "https://openreview.net/forum?id=zbZMIaPSqN",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "Learning Shared Crystal-Language Representations through Progressive Alignment",
+   "authors": "",
+   "url": "https://openreview.net/forum?id=AV6JdZzehB",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "Surrogate Models for Stochastic Al–Cu Phase-Field Solidification",
+   "authors": "",
+   "url": "https://openreview.net/forum?id=T84SGeqf5I",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "Decision-Time Representations in Closed-Loop Bimetallic Nanoparticle Design",
+   "authors": "",
+   "url": "https://openreview.net/forum?id=RTQSTVPHJ9",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "Navigating Literature Retrieval in Material Space",
+   "authors": "",
+   "url": "https://openreview.net/forum?id=ESBD9bPA1y",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "Beyond Number Extraction: Scientific Fidelity of Local Language Models for XRD Crystallite-Size Extraction",
+   "authors": "",
+   "url": "https://openreview.net/forum?id=VavDnh8rF3",
+   "session": "",
+   "award": ""
+  }
+ ]
+}

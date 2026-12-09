@@ -1,0 +1,384 @@
+{
+ "id": "137509",
+ "title": "Workshop for Autonomous Machine Learning Research",
+ "website": "https://automlr.com/",
+ "organizers": [
+  "Arjun Prakash",
+  "Aditya Iyer",
+  "Jack Liell-Cock",
+  "Hamish Ivison",
+  "Amy Greenwald",
+  "Nora Ayanian",
+  "Kevin A Wang"
+ ],
+ "source": "workshop website",
+ "schedule_source": "https://automlr.com/#practical",
+ "papers_source": "https://automlr.com/papers/",
+ "retrieved": "2026-12-09",
+ "notes": "Site found by search: automlr.com (same title, organisers, room MR C3.6, Dec 11, times stated as AEDT). Keynote titles come from the site's Keynotes section; the three flash talks are the papers marked Spotlight. One oral is titled '…in Large-scale Recommendation Systems' in the schedule but '…in Production Recommendation Systems' on the papers page; each list keeps its own wording. The last item has no printed end (workshop runs to 17:00).",
+ "items": [
+  {
+   "start": "08:00",
+   "end": "08:15",
+   "type": "other",
+   "session": "Opening Remarks",
+   "title": "Opening Remarks",
+   "speakers": "Arjun Prakash",
+   "url": ""
+  },
+  {
+   "start": "08:15",
+   "end": "09:00",
+   "type": "talk",
+   "session": "Keynote 1",
+   "title": "LabOS: The AI-XR Co-Scientist That Sees and Works With Humans",
+   "speakers": "Mengdi Wang (Princeton University)",
+   "url": ""
+  },
+  {
+   "start": "09:00",
+   "end": "09:20",
+   "type": "break",
+   "session": "Coffee",
+   "title": "Coffee",
+   "speakers": "",
+   "url": ""
+  },
+  {
+   "start": "09:20",
+   "end": "09:30",
+   "type": "talk",
+   "session": "Orals",
+   "title": "Formally Verified Autoresearch for Analyzing the Expressivity of Multi-Head Attention",
+   "speakers": "Karthik Viswanathan, Plamen Dimitrov, Stefano Rocca, Sarayu Sirikonda",
+   "url": "https://openreview.net/forum?id=IPgMLHyml8"
+  },
+  {
+   "start": "09:30",
+   "end": "09:40",
+   "type": "talk",
+   "session": "Orals",
+   "title": "Discussant response to presentation 1",
+   "speakers": "",
+   "url": ""
+  },
+  {
+   "start": "09:40",
+   "end": "09:50",
+   "type": "talk",
+   "session": "Orals",
+   "title": "MLE Agents: Autonomous ML Engineering in Large-scale Recommendation Systems",
+   "speakers": "Matthew Li, Albert Jiongqian Liang, Dilip Raj",
+   "url": "https://openreview.net/forum?id=b2UcmSJTPK"
+  },
+  {
+   "start": "09:50",
+   "end": "10:00",
+   "type": "talk",
+   "session": "Orals",
+   "title": "Discussant response to presentation 2",
+   "speakers": "",
+   "url": ""
+  },
+  {
+   "start": "10:00",
+   "end": "10:10",
+   "type": "talk",
+   "session": "Orals",
+   "title": "Agora: Git as Shared Memory for Collective AutoResearch",
+   "speakers": "Yifan Zhang, Yunheng Zou, Shaokun Zhang, Jian Hu, Hao Zhang, Binfeng Xu, Jan Kautz, Yi Dong",
+   "url": "https://openreview.net/forum?id=bo0YSJq0YZ"
+  },
+  {
+   "start": "10:10",
+   "end": "10:20",
+   "type": "talk",
+   "session": "Orals",
+   "title": "Discussant response to presentation 3",
+   "speakers": "",
+   "url": ""
+  },
+  {
+   "start": "10:20",
+   "end": "10:30",
+   "type": "talk",
+   "session": "Orals",
+   "title": "The Fundamental Theorem of Statistical Learning in Three Weeks",
+   "speakers": "Dhruv Gupta",
+   "url": "https://openreview.net/forum?id=Q12q9GTGKY"
+  },
+  {
+   "start": "10:30",
+   "end": "10:40",
+   "type": "talk",
+   "session": "Orals",
+   "title": "Discussant response to presentation 4",
+   "speakers": "",
+   "url": ""
+  },
+  {
+   "start": "10:40",
+   "end": "10:50",
+   "type": "break",
+   "session": "Orals",
+   "title": "Slack time",
+   "speakers": "",
+   "url": ""
+  },
+  {
+   "start": "10:50",
+   "end": "10:55",
+   "type": "talk",
+   "session": "Flash Talks",
+   "title": "Coding Agents as Autonomous World-Model Researchers",
+   "speakers": "Marjan Moodi, Xuankang Zhu, Fernando de Mesentier Silva, Harold Chaput, Mohammad Reza Taesiri",
+   "url": "https://openreview.net/forum?id=FVBbSry3gO"
+  },
+  {
+   "start": "10:55",
+   "end": "11:00",
+   "type": "talk",
+   "session": "Flash Talks",
+   "title": "A Label-Noise-Gated Sign Flip in Validation-Based Early Stopping",
+   "speakers": "Sharath T S, Sumukh M G, Pramodh Krishna, Anshul, Shreyas Lal, Praneeth Kashyap Ramesh Naga",
+   "url": "https://openreview.net/forum?id=iAiIQlwfZi"
+  },
+  {
+   "start": "11:00",
+   "end": "11:05",
+   "type": "talk",
+   "session": "Flash Talks",
+   "title": "AUTOEMBED: Can Coding Agents Train Text Embedding Models?",
+   "speakers": "Adnan El Assadi, Isaac Chung, Deep Shah",
+   "url": "https://openreview.net/forum?id=NMDYzF40v3"
+  },
+  {
+   "start": "11:10",
+   "end": "12:00",
+   "type": "posters",
+   "session": "Posters",
+   "title": "Posters",
+   "speakers": "",
+   "url": ""
+  },
+  {
+   "start": "12:00",
+   "end": "13:00",
+   "type": "posters",
+   "session": "Posters and Lunch",
+   "title": "Posters and Lunch",
+   "speakers": "",
+   "url": ""
+  },
+  {
+   "start": "13:00",
+   "end": "13:45",
+   "type": "talk",
+   "session": "Keynote 2",
+   "title": "Time-Aware Reinforcement Learning and World Modeling for Autoresearch",
+   "speakers": "Sherry Yang (NYU Courant · Google DeepMind)",
+   "url": ""
+  },
+  {
+   "start": "13:45",
+   "end": "14:25",
+   "type": "panel",
+   "session": "Breakout",
+   "title": "Breakout",
+   "speakers": "",
+   "url": ""
+  },
+  {
+   "start": "14:25",
+   "end": "14:45",
+   "type": "break",
+   "session": "Coffee",
+   "title": "Coffee",
+   "speakers": "",
+   "url": ""
+  },
+  {
+   "start": "14:45",
+   "end": "15:30",
+   "type": "talk",
+   "session": "Keynote 3",
+   "title": "Research as a Random Walk: What Junior Researchers Lose When AI Does the Thinking",
+   "speakers": "Marian-Andrei Rizoiu (University of Technology Sydney)",
+   "url": ""
+  },
+  {
+   "start": "15:30",
+   "end": "16:15",
+   "type": "panel",
+   "session": "Panel",
+   "title": "Panel",
+   "speakers": "Devvrit Khatri (Mirendil · UT Austin), Sewon Min (UC Berkeley · Allen Institute for AI), Sherry Yang (NYU Courant · Google DeepMind), Marian-Andrei Rizoiu (University of Technology Sydney)",
+   "url": ""
+  },
+  {
+   "start": "16:15",
+   "end": "",
+   "type": "other",
+   "session": "Town Hall and Closing Remarks",
+   "title": "Town Hall and Closing Remarks",
+   "speakers": "",
+   "url": ""
+  }
+ ],
+ "papers": [
+  {
+   "title": "Agora: Git as Shared Memory for Collective AutoResearch",
+   "authors": "Yifan Zhang, Yunheng Zou, Shaokun Zhang, Jian Hu, Hao Zhang, Binfeng Xu, Jan Kautz, Yi Dong",
+   "url": "https://openreview.net/forum?id=bo0YSJq0YZ",
+   "session": "",
+   "award": "oral"
+  },
+  {
+   "title": "Formally Verified Autoresearch for Analyzing the Expressivity of Multi-Head Attention",
+   "authors": "Karthik Viswanathan, Plamen Dimitrov, Stefano Rocca, Sarayu Sirikonda",
+   "url": "https://openreview.net/forum?id=IPgMLHyml8",
+   "session": "",
+   "award": "oral"
+  },
+  {
+   "title": "MLE Agents: Autonomous ML Engineering in Production Recommendation Systems",
+   "authors": "Matthew Li, Albert Jiongqian Liang, Dilip Raj",
+   "url": "https://openreview.net/forum?id=b2UcmSJTPK",
+   "session": "",
+   "award": "oral"
+  },
+  {
+   "title": "The Fundamental Theorem of Statistical Learning in Three Weeks",
+   "authors": "Dhruv Gupta",
+   "url": "https://openreview.net/forum?id=Q12q9GTGKY",
+   "session": "",
+   "award": "oral"
+  },
+  {
+   "title": "A Label-Noise-Gated Sign Flip in Validation-Based Early Stopping",
+   "authors": "Sharath T S, Sumukh M G, Pramodh Krishna, Anshul, Shreyas Lal, Praneeth Kashyap Ramesh Naga",
+   "url": "https://openreview.net/forum?id=iAiIQlwfZi",
+   "session": "",
+   "award": "spotlight"
+  },
+  {
+   "title": "AUTOEMBED: Can Coding Agents Train Text Embedding Models?",
+   "authors": "Adnan El Assadi, Isaac Chung, Deep Shah",
+   "url": "https://openreview.net/forum?id=NMDYzF40v3",
+   "session": "",
+   "award": "spotlight"
+  },
+  {
+   "title": "Coding Agents as Autonomous World-Model Researchers",
+   "authors": "Marjan Moodi, Xuankang Zhu, Fernando de Mesentier Silva, Harold Chaput, Mohammad Reza Taesiri",
+   "url": "https://openreview.net/forum?id=FVBbSry3gO",
+   "session": "",
+   "award": "spotlight"
+  },
+  {
+   "title": "Agentic Data Engineering for LLMs: System Design and a Controlled Empirical Study",
+   "authors": "Ruomeng Ding, Qianli Shen, ZhaoYang Han, Meixin Chen, Daoyuan Chen, Yaliang Li",
+   "url": "https://openreview.net/forum?id=bTVUsrguDi",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "Agreement-Gated Distillation for Selective Forgetting in Knowledge Revision",
+   "authors": "Yaqian Zhang, Bernhard Pfahringer, Eibe Frank, Albert Bifet",
+   "url": "https://openreview.net/forum?id=7Bq6Ety61d",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "AutoLMCompress: A Composable Framework for Autonomous Research on Language Model Compression",
+   "authors": "Jiacheng Liu, Yaxin Luo, Xiaohan Zhao, Peng Sun, Xinyi Shang, Jiacheng Cui, Yonina C. Eldar, Zhiqiang Shen",
+   "url": "https://openreview.net/forum?id=nFuxyp3nhu",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "Autonomous Research for Open-Ended Problems: A Case Study on Telecom Ticket Retrieval",
+   "authors": "Junghyun Min, Mohamed Trabelsi",
+   "url": "https://openreview.net/forum?id=OfC1Ihfkic",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "Autonomous Research Project Management as an Agent Skill",
+   "authors": "Alexander Chen, Jeffrey Meng, Bram Hoex, Tong Xie",
+   "url": "https://openreview.net/forum?id=Itxiyziugi",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "AutoPareto: Auditing Fixed-Time Autonomous Transformer Search with Matched-Exposure Verification",
+   "authors": "Rami Alobaidy",
+   "url": "https://openreview.net/forum?id=U9ICjFvtN8",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "Behavioural Signatures of a Language-Model Agent in Autonomous Vision-Architecture Research",
+   "authors": "Aon Safdar, Mohamed Saadeldin",
+   "url": "https://openreview.net/forum?id=WfnY5As5bf",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "Born, Not Trained: Zero-Training Programs Out-Explore Reinforcement Learning for Game Testing at Equal Budget",
+   "authors": "Andy Ye",
+   "url": "https://openreview.net/forum?id=6mlR7pHsR8",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "Forking Fast: Efficiently Estimating Uncertainty Dynamics in Text Generation",
+   "authors": "Eric Bigelow, Amir Zur, Satchel Grant, Tal Haklay, Can Rager, Owen Lewis, Thomas McGrath, Jack Merullo, Ekdeep Singh Lubana, Atticus Geiger",
+   "url": "https://openreview.net/forum?id=uPT3pMf8jF",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "Geometric Attention Fine-Tuning Is Representation-Relative: Autonomous ML Research with AI-Native Workflow",
+   "authors": "Yuhe Sui, Jianing Zhang, SHUFANG CHEN, 李晓彤, Wang Zimeng",
+   "url": "https://openreview.net/forum?id=9PwlVQ3gyj",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "Mapping LLM-Agent Engineering Decisions from the Literature with an Autonomous Research System",
+   "authors": "Bryan Lincoln Marques de Oliveira, Daniel Machado Pedrozo, Luana Guedes Barros Martins, Telma Woerle de Lima Soares",
+   "url": "https://openreview.net/forum?id=N8xVrefQXq",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "Open-Ended Autonomous Model Research for Recommendation Systems",
+   "authors": "Ziqi Chen, Mohamed Hammad",
+   "url": "https://openreview.net/forum?id=91mjHN3kDp",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "Separating Real Improvements from Lucky Runs in Autonomous ML Research",
+   "authors": "Pratham Grover",
+   "url": "https://openreview.net/forum?id=x3lY2QO0Xe",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "SixthView: Verified Hidden-View Reconstruction Reveals a Geometry Extraction Bottleneck",
+   "authors": "Pooya Khosravi, Fnu pramono, Jen-Feng Chang, Da Kuang, Shuo Tang, Fangcheng Sun, Jiazhou Wang",
+   "url": "https://openreview.net/forum?id=5bmTbyKmIt",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "When Does a VAE Mix? Aggregate-Posterior KL, Mutual Information, and Encode--Decode Gibbs Chains",
+   "authors": "Ahmad Ayaz Amin, Guanghui Wang",
+   "url": "https://openreview.net/forum?id=iQUzeulBou",
+   "session": "",
+   "award": ""
+  }
+ ]
+}

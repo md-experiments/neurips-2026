@@ -1,0 +1,218 @@
+{
+ "id": "137519",
+ "title": "AI for Stochastic Dynamics: From Theoretical Foundations to Scientific Applications",
+ "website": "https://eethanshi.github.io/stochastic-dynamics-2026/",
+ "organizers": [
+  "Dai Shi",
+  "Andi Han",
+  "Bingxin Zhou",
+  "Luke Thompson",
+  "Valentin De Bortoli",
+  "Junbin Gao",
+  "José Miguel Hernández-Lobato"
+ ],
+ "source": "workshop website",
+ "schedule_source": "https://eethanshi.github.io/stochastic-dynamics-2026/#schedule",
+ "papers_source": "https://eethanshi.github.io/stochastic-dynamics-2026/#schedule",
+ "retrieved": "2026-12-09",
+ "notes": "Site found by web search (same title and organisers; Dec 11, Room C3.2, AEDT, matching the batch). Invited talks have no titles on the site. No accepted-paper list is published; papers holds only the 6 oral presentations named in the schedule (no authors given).",
+ "items": [
+  {
+   "start": "09:00",
+   "end": "09:10",
+   "type": "other",
+   "session": "Opening",
+   "title": "Opening",
+   "speakers": "",
+   "url": ""
+  },
+  {
+   "start": "09:10",
+   "end": "09:45",
+   "type": "talk",
+   "session": "Invited Talk",
+   "title": "Invited talk: Anima Anandkumar",
+   "speakers": "Anima Anandkumar (Caltech)",
+   "url": ""
+  },
+  {
+   "start": "09:45",
+   "end": "10:20",
+   "type": "talk",
+   "session": "Invited Talk",
+   "title": "Invited talk: Zongyi Li",
+   "speakers": "Zongyi Li (MIT/NYU)",
+   "url": ""
+  },
+  {
+   "start": "10:20",
+   "end": "11:05",
+   "type": "posters",
+   "session": "Poster Session 1",
+   "title": "Poster Session 1",
+   "speakers": "",
+   "url": ""
+  },
+  {
+   "start": "11:05",
+   "end": "11:40",
+   "type": "talk",
+   "session": "Invited Talk",
+   "title": "Invited talk: Gary Froyland",
+   "speakers": "Gary Froyland (UNSW Sydney)",
+   "url": ""
+  },
+  {
+   "start": "11:40",
+   "end": "12:00",
+   "type": "talk",
+   "session": "Oral Presentation",
+   "title": "StochLOB: Heavy-Tailed Score Matching for Robust Limit Order Book Trend Prediction",
+   "speakers": "",
+   "url": ""
+  },
+  {
+   "start": "12:00",
+   "end": "12:20",
+   "type": "talk",
+   "session": "Oral Presentation",
+   "title": "SHIFT: Stochastic Hidden-Trajectory Deflection for Removing Diffusion-based Watermarks",
+   "speakers": "",
+   "url": ""
+  },
+  {
+   "start": "12:20",
+   "end": "13:00",
+   "type": "break",
+   "session": "Lunch Break",
+   "title": "Lunch Break",
+   "speakers": "",
+   "url": ""
+  },
+  {
+   "start": "13:00",
+   "end": "13:35",
+   "type": "talk",
+   "session": "Invited Talk",
+   "title": "Invited talk: Nikola Kovachki",
+   "speakers": "Nikola Kovachki (NVIDIA)",
+   "url": ""
+  },
+  {
+   "start": "13:35",
+   "end": "14:10",
+   "type": "talk",
+   "session": "Invited Talk",
+   "title": "Invited talk: Liang Hong",
+   "speakers": "Liang Hong (Shanghai Jiao Tong University)",
+   "url": ""
+  },
+  {
+   "start": "14:10",
+   "end": "14:55",
+   "type": "posters",
+   "session": "Poster Session 2",
+   "title": "Poster Session 2",
+   "speakers": "",
+   "url": ""
+  },
+  {
+   "start": "14:55",
+   "end": "15:30",
+   "type": "talk",
+   "session": "Invited Talk",
+   "title": "Invited talk: Hao Ni",
+   "speakers": "Hao Ni (UCL)",
+   "url": ""
+  },
+  {
+   "start": "15:30",
+   "end": "15:50",
+   "type": "talk",
+   "session": "Oral Presentation",
+   "title": "SDECast: Probabilistic Weather Forecasting in Continuous Time with Neural SDEs",
+   "speakers": "",
+   "url": ""
+  },
+  {
+   "start": "15:50",
+   "end": "16:10",
+   "type": "talk",
+   "session": "Oral Presentation",
+   "title": "Steering Diffusion Models to Rare Events with Sequential Monte Carlo",
+   "speakers": "",
+   "url": ""
+  },
+  {
+   "start": "16:10",
+   "end": "16:30",
+   "type": "talk",
+   "session": "Oral Presentation",
+   "title": "Normalizing Flow Maps",
+   "speakers": "",
+   "url": ""
+  },
+  {
+   "start": "16:30",
+   "end": "16:50",
+   "type": "talk",
+   "session": "Oral Presentation",
+   "title": "Numerical Integration on Bounded Domains via Learned Reflected Diffusions",
+   "speakers": "",
+   "url": ""
+  },
+  {
+   "start": "16:50",
+   "end": "17:00",
+   "type": "other",
+   "session": "Awards & Closing",
+   "title": "Awards & Closing",
+   "speakers": "",
+   "url": ""
+  }
+ ],
+ "papers": [
+  {
+   "title": "StochLOB: Heavy-Tailed Score Matching for Robust Limit Order Book Trend Prediction",
+   "authors": "",
+   "url": "",
+   "session": "Oral Presentation",
+   "award": "oral"
+  },
+  {
+   "title": "SHIFT: Stochastic Hidden-Trajectory Deflection for Removing Diffusion-based Watermarks",
+   "authors": "",
+   "url": "",
+   "session": "Oral Presentation",
+   "award": "oral"
+  },
+  {
+   "title": "SDECast: Probabilistic Weather Forecasting in Continuous Time with Neural SDEs",
+   "authors": "",
+   "url": "",
+   "session": "Oral Presentation",
+   "award": "oral"
+  },
+  {
+   "title": "Steering Diffusion Models to Rare Events with Sequential Monte Carlo",
+   "authors": "",
+   "url": "",
+   "session": "Oral Presentation",
+   "award": "oral"
+  },
+  {
+   "title": "Normalizing Flow Maps",
+   "authors": "",
+   "url": "",
+   "session": "Oral Presentation",
+   "award": "oral"
+  },
+  {
+   "title": "Numerical Integration on Bounded Domains via Learned Reflected Diffusions",
+   "authors": "",
+   "url": "",
+   "session": "Oral Presentation",
+   "award": "oral"
+  }
+ ]
+}

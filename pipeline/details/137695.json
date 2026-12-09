@@ -1,0 +1,275 @@
+{
+ "id": "137695",
+ "title": "NeurIPS 2026 RealPDE Competition: Scientific ML for Real-world Physical Systems",
+ "website": "",
+ "organizers": [
+  "Tailin Wu",
+  "Wenhao Deng",
+  "Haodong Feng",
+  "Ruiqi Feng",
+  "Tianrun Gao",
+  "Peiyan Hu",
+  "Hongyuan Liu",
+  "Tengfei Xu",
+  "Xinyu Yang",
+  "LEI BAI",
+  "Zongyi Li",
+  "Johannes Brandstetter",
+  "Nils Thuerey",
+  "Rose Yu",
+  "Animashree Anandkumar"
+ ],
+ "source": "neurips.cc",
+ "schedule_source": "https://neurips.cc/virtual/2026/competition/137695",
+ "papers_source": "https://neurips.cc/virtual/2026/competition/137695",
+ "retrieved": "2026-12-09",
+ "notes": "",
+ "items": [
+  {
+   "id": "180851",
+   "start": "13:00",
+   "end": "13:05",
+   "type": "talk",
+   "title": "Competition Overview, Results and Awards",
+   "speakers": "Haodong Feng",
+   "url": "https://neurips.cc/virtual/2026/180851",
+   "link": "",
+   "session": "Talk"
+  },
+  {
+   "id": "181394",
+   "start": "13:05",
+   "end": "13:08",
+   "type": "other",
+   "title": "Award Ceremony",
+   "speakers": "Haodong Feng, Peiyan Hu, Ruiqi Feng",
+   "url": "https://neurips.cc/virtual/2026/181394",
+   "link": "",
+   "session": "Award Ceremony"
+  },
+  {
+   "id": "180852",
+   "start": "13:08",
+   "end": "13:10",
+   "type": "other",
+   "title": "Workshop Agenda Introduction",
+   "speakers": "Peiyan Hu",
+   "url": "https://neurips.cc/virtual/2026/180852",
+   "link": "",
+   "session": "Workshop Agenda Introduction"
+  },
+  {
+   "id": "180996",
+   "start": "13:10",
+   "end": "13:15",
+   "type": "talk",
+   "title": "Industry Talk by UniforceAI: AI-Powered Physics Simulation for Real-World Engineering",
+   "speakers": "Zhuo Cao",
+   "url": "https://neurips.cc/virtual/2026/180996",
+   "link": "",
+   "session": "Talk"
+  },
+  {
+   "id": "180988",
+   "start": "13:15",
+   "end": "13:30",
+   "type": "talk",
+   "title": "On Pretraining Scientific Foundation Models",
+   "speakers": "Nils Thuerey",
+   "url": "https://neurips.cc/virtual/2026/180988",
+   "link": "",
+   "session": "Talk"
+  },
+  {
+   "id": "180989",
+   "start": "13:30",
+   "end": "13:45",
+   "type": "talk",
+   "title": "A Foundation Model for Full Vehicle Crash Simulation",
+   "speakers": "Johannes Brandstetter",
+   "url": "https://neurips.cc/virtual/2026/180989",
+   "link": "",
+   "session": "Talk"
+  },
+  {
+   "id": "180990",
+   "start": "13:45",
+   "end": "14:00",
+   "type": "talk",
+   "title": "Neuro-Symbolic Learning for Complex Engineering Systems",
+   "speakers": "Yuntian Chen",
+   "url": "https://neurips.cc/virtual/2026/180990",
+   "link": "",
+   "session": "Talk"
+  },
+  {
+   "id": "180861",
+   "start": "14:00",
+   "end": "14:15",
+   "type": "talk",
+   "title": "SciVerse: Scientific Data Platform for AI4S",
+   "speakers": "Lijun Wu",
+   "url": "https://neurips.cc/virtual/2026/180861",
+   "link": "",
+   "session": "Talk"
+  },
+  {
+   "id": "180991",
+   "start": "14:15",
+   "end": "14:25",
+   "type": "talk",
+   "title": "Light ViT and Careful Transfer for Sim-to-Real Flow Forecasting",
+   "speakers": "Benjamin Adjadj, Bruno Régaldo-Saint Blancard",
+   "url": "https://neurips.cc/virtual/2026/180991",
+   "link": "https://github.com/npcompany/neurips2026-realpde",
+   "session": "Talk"
+  },
+  {
+   "id": "180992",
+   "start": "14:25",
+   "end": "14:35",
+   "type": "talk",
+   "title": "Agentic exploration for real-flow test-time adaptation: Sim-to-Real Souping, Gradient-Free Correction, and Self-Tuning Intervals",
+   "speakers": "Nikolaj Takata Mücke, Syver Døving Agdestein",
+   "url": "https://neurips.cc/virtual/2026/180992",
+   "link": "https://github.com/nmucke/RealPDE",
+   "session": "Talk"
+  },
+  {
+   "id": "180993",
+   "start": "14:35",
+   "end": "14:45",
+   "type": "talk",
+   "title": "Beyond the Last Frame: Forecasting Real Fluid Flows",
+   "speakers": "Roy Segal, Amit Aharoni",
+   "url": "https://neurips.cc/virtual/2026/180993",
+   "link": "https://github.com/seroy123/realpde-pistachio",
+   "session": "Talk"
+  },
+  {
+   "id": "180994",
+   "start": "14:45",
+   "end": "14:55",
+   "type": "talk",
+   "title": "TrussNet: Physics-Grounded Axial Transformers for Probabilistic Real-World Flow Forecasting",
+   "speakers": "Samet Kocbay, Maximilian Leutschafft, Oscar Breiner",
+   "url": "https://neurips.cc/virtual/2026/180994",
+   "link": "https://github.com/sametkocbay/TrussNet",
+   "session": "Talk"
+  },
+  {
+   "id": "180995",
+   "start": "14:55",
+   "end": "15:05",
+   "type": "talk",
+   "title": "Gradient-Free Test-Time Adaptation with Evidence-Gated Online Memories for Long-Horizon Flow Forecasting",
+   "speakers": "Sanjayan Pradeep Kumar Sreekala, Chinmayan Pradeep Kumar Sreekala",
+   "url": "https://neurips.cc/virtual/2026/180995",
+   "link": "https://github.com/spsanps/realpde-axistilted2",
+   "session": "Talk"
+  },
+  {
+   "id": "180854",
+   "start": "15:05",
+   "end": "",
+   "type": "posters",
+   "title": "Poster",
+   "speakers": "",
+   "url": "https://neurips.cc/virtual/2026/180854",
+   "link": "",
+   "session": "Poster"
+  }
+ ],
+ "papers": [
+  {
+   "id": "180997",
+   "title": "Distilled Neural Operators for Efficient Sim-to-Real Flow Forecasting with Prediction Intervals",
+   "authors": "Syouya Tobita",
+   "url": "https://neurips.cc/virtual/2026/180997",
+   "link": "https://github.com/skiteta/distilled-neural-operators-sim2real",
+   "session": "Poster",
+   "award": ""
+  },
+  {
+   "id": "180998",
+   "title": "Out-of-Fold Calibrated U-Net Ensembles for Sim-to-Real Flow Forecasting with Reliable Prediction Intervals",
+   "authors": "Tianyu Li, Chengyun Wang, Shule Zhao",
+   "url": "https://neurips.cc/virtual/2026/180998",
+   "link": "https://github.com/Litianyu141/RealPDEcompetition-Aminos",
+   "session": "Poster",
+   "award": ""
+  },
+  {
+   "id": "180999",
+   "title": "A Compact, Calibrated Sim-to-Real Flow Forecaster Trained by Iterated Self-Distillation",
+   "authors": "Sanjayan Pradeep Kumar Sreekala, Chinmayan Pradeep Kumar Sreekala",
+   "url": "https://neurips.cc/virtual/2026/180999",
+   "link": "https://github.com/spsanps/realpde-axistilted2",
+   "session": "Poster",
+   "award": ""
+  },
+  {
+   "id": "181000",
+   "title": "Realistix: Interpolation vs. Bridging the Gap in Sim2real",
+   "authors": "Leonard Storcks",
+   "url": "https://neurips.cc/virtual/2026/181000",
+   "link": "",
+   "session": "Poster",
+   "award": ""
+  },
+  {
+   "id": "181001",
+   "title": "Test-Time Adaptation via Fast Online Calibration",
+   "authors": "Junru Wang, Shuhong Wang",
+   "url": "https://neurips.cc/virtual/2026/181001",
+   "link": "https://github.com/GasZooWang/realpde-track2-online-calibration",
+   "session": "Poster",
+   "award": ""
+  },
+  {
+   "id": "181002",
+   "title": "Cupid: Uncertainty-Aware Flow Forecasting with Causal Online Calibration",
+   "authors": "Yaoyu Chang, Wenhao Liu, Hao Shi",
+   "url": "https://neurips.cc/virtual/2026/181002",
+   "link": "https://github.com/andychangyy-maker/Cupid-RealPDE",
+   "session": "Poster",
+   "award": ""
+  },
+  {
+   "id": "181003",
+   "title": "Calibrated Intervals and Distilled Ensembles: A Flower Neural Operator for Airfoil Wakes",
+   "authors": "Simon Kempf",
+   "url": "https://neurips.cc/virtual/2026/181003",
+   "link": "https://github.com/SimonJKempf/realpde-math4ai",
+   "session": "Poster",
+   "award": ""
+  },
+  {
+   "id": "181041",
+   "title": "Metric-Aware Ensembling of ConvNeXt Forecasters for Real-World Turbulent Flows",
+   "authors": "Joshua Stiller",
+   "url": "https://neurips.cc/virtual/2026/181041",
+   "link": "",
+   "session": "Poster",
+   "award": ""
+  },
+  {
+   "id": "181042",
+   "title": "Calibrated Sim-to-Real Flow Forecasting: Point-Token Transformer with Learned Uncertainty Intervals",
+   "authors": "Pengyuan Zhu, Yueming LYU",
+   "url": "https://neurips.cc/virtual/2026/181042",
+   "link": "",
+   "session": "Poster",
+   "award": ""
+  },
+  {
+   "id": "181053",
+   "title": "Sim2Real Without the Sim",
+   "authors": "Junlong Shen",
+   "url": "https://neurips.cc/virtual/2026/181053",
+   "link": "https://github.com/jlshen025/competition_solutions/tree/main/realpde_t1",
+   "session": "Poster",
+   "award": ""
+  }
+ ]
+}

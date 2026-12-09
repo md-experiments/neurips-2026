@@ -1,0 +1,112 @@
+{
+ "id": "137504",
+ "title": "Self-Evolving Diversity-Driven Search for Robust AI Systems",
+ "website": "https://liuj-2023.github.io/EvoRobust-NeurIPS2026/",
+ "organizers": [
+  "Jiao Liu",
+  "Haofeng Wu",
+  "Seyed-Mohsen Moosavi-Dezfooli",
+  "Chaoqi Chen",
+  "Catherine Huang",
+  "Sergio Escalera",
+  "Yew Soon Ong"
+ ],
+ "source": "workshop website",
+ "schedule_source": "https://liuj-2023.github.io/EvoRobust-NeurIPS2026/#schedule",
+ "papers_source": "",
+ "retrieved": "2026-12-09",
+ "notes": "Site found by web search (EvoRobust, same title and organisers). Its schedule is headed \"Tentative Schedule\", in Sydney AEDT, Room C4.2 on Dec 11, matching the batch room and day; it starts 10:25 and runs to 17:00 with a printed 13:00–15:30 break, whereas the batch file gives 10:15–11:15. Bengio's title is marked \"(Tentative Title)\" on the site. No contributed talks, poster session or accepted papers are listed.",
+ "items": [
+  {
+   "start": "10:25",
+   "end": "10:30",
+   "type": "other",
+   "session": "Opening Remarks",
+   "title": "Opening Remarks",
+   "speakers": "",
+   "url": ""
+  },
+  {
+   "start": "10:30",
+   "end": "11:00",
+   "type": "talk",
+   "session": "Keynote",
+   "title": "Scientist AI (Tentative Title)",
+   "speakers": "Yoshua Bengio (Mila – Quebec AI Institute / University of Montreal)",
+   "url": ""
+  },
+  {
+   "start": "11:00",
+   "end": "11:30",
+   "type": "talk",
+   "session": "Invited Talk",
+   "title": "Global Perspectives in AI Safety - Evaluating AI Robustness Across Languages & Cultures",
+   "speakers": "Lora Aroyo (Google DeepMind)",
+   "url": ""
+  },
+  {
+   "start": "11:30",
+   "end": "12:00",
+   "type": "talk",
+   "session": "Invited Talk",
+   "title": "Codify, Don't Classify — Robust AI for Cybersecurity",
+   "speakers": "David Wagner (University of California, Berkeley)",
+   "url": ""
+  },
+  {
+   "start": "12:00",
+   "end": "12:30",
+   "type": "talk",
+   "session": "Invited Talk",
+   "title": "Complexity-Aware and Time-Aware Benchmarks for Testing AI Agents",
+   "speakers": "Hussein Abbass (University of New South Wales, Canberra)",
+   "url": ""
+  },
+  {
+   "start": "12:30",
+   "end": "13:00",
+   "type": "talk",
+   "session": "Invited Talk",
+   "title": "Diversity Optimization for Combinatorial Optimization Problems",
+   "speakers": "Frank Neumann (Adelaide University)",
+   "url": ""
+  },
+  {
+   "start": "13:00",
+   "end": "15:30",
+   "type": "break",
+   "session": "Break",
+   "title": "Break",
+   "speakers": "",
+   "url": ""
+  },
+  {
+   "start": "15:30",
+   "end": "16:00",
+   "type": "talk",
+   "session": "Invited Talk",
+   "title": "Many Facets of Robustness and Diversity in AI Systems",
+   "speakers": "Xin Yao (Lingnan University)",
+   "url": ""
+  },
+  {
+   "start": "16:00",
+   "end": "16:30",
+   "type": "talk",
+   "session": "Invited Talk",
+   "title": "Self-Improving Agents Through Failure Discovery and Feedback",
+   "speakers": "Ismini Lourentzou (University of Illinois Urbana-Champaign)",
+   "url": ""
+  },
+  {
+   "start": "16:30",
+   "end": "17:00",
+   "type": "panel",
+   "session": "Panel",
+   "title": "How Safe Is Safe Enough? Governing the Next Generation of AI",
+   "speakers": "Zhu Sun, Zi Wang, Tim Willed, Nicholas Davis",
+   "url": ""
+  }
+ ],
+ "papers": []
+}

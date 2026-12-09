@@ -1,0 +1,247 @@
+{
+ "id": "137517",
+ "title": "Robot Learning with World Models: Capabilities, Frontiers, and Challenges",
+ "website": "https://robowm-ws.github.io/",
+ "organizers": [
+  "Kuang-Huei Lee",
+  "Hiroki Furuta",
+  "Homanga Bharadhwaj",
+  "Wenhao Yu",
+  "Joycelyn (Jing-Wen) Chen",
+  "Ruoshi Liu",
+  "Zeyi Liu",
+  "Yifu QIU",
+  "Kuang-Huei Lee"
+ ],
+ "source": "workshop website",
+ "schedule_source": "https://robowm-ws.github.io/#schedule",
+ "papers_source": "https://robowm-ws.github.io/#schedule",
+ "retrieved": "2026-12-09",
+ "notes": "Schedule from the home page, located at ICC Sydney Level 2 Parkside 2 (matches the batch room). The site labels the times \"AEST\"; Sydney is on AEDT in December, and the 8:00–17:00 span matches the NeurIPS slot, so times are kept as printed as Sydney local time, not shifted. Max Jiang's title is \"TBD\" on the site. No accepted-paper list is published; papers holds only the 6 orals named in the schedule (no authors given). The site says the demo session includes an on-site demo by the NVIDIA Cosmos team.",
+ "items": [
+  {
+   "start": "08:00",
+   "end": "08:10",
+   "type": "other",
+   "session": "Opening Remarks",
+   "title": "Opening Remarks",
+   "speakers": "",
+   "url": ""
+  },
+  {
+   "start": "08:10",
+   "end": "08:20",
+   "type": "talk",
+   "session": "Oral",
+   "title": "Adaptive Rollout Truncation Based on Epistemic Uncertainty for Efficient Offline World Model Training",
+   "speakers": "",
+   "url": ""
+  },
+  {
+   "start": "08:20",
+   "end": "08:30",
+   "type": "talk",
+   "session": "Oral",
+   "title": "ThinkWorld: World Imagination Reinforces Embodied Action Reasoning",
+   "speakers": "",
+   "url": ""
+  },
+  {
+   "start": "08:30",
+   "end": "09:00",
+   "type": "talk",
+   "session": "Invited Talk",
+   "title": "World Models Beyond the Visible",
+   "speakers": "Kristen Grauman (UT Austin)",
+   "url": ""
+  },
+  {
+   "start": "09:00",
+   "end": "09:30",
+   "type": "break",
+   "session": "Coffee Break",
+   "title": "Coffee Break",
+   "speakers": "",
+   "url": ""
+  },
+  {
+   "start": "09:30",
+   "end": "10:00",
+   "type": "talk",
+   "session": "Invited Talk",
+   "title": "What research should we do in the fast changing world of robotics?",
+   "speakers": "Jie Tan (Google DeepMind)",
+   "url": ""
+  },
+  {
+   "start": "10:00",
+   "end": "10:10",
+   "type": "talk",
+   "session": "Oral",
+   "title": "LIBERO-MAX: Do Robot Policies Adapt When the World Changes?",
+   "speakers": "",
+   "url": ""
+  },
+  {
+   "start": "10:10",
+   "end": "10:20",
+   "type": "talk",
+   "session": "Oral",
+   "title": "PointZero: 3D Point Track Completion as a Spatiotemporal Pre-Training Objective",
+   "speakers": "",
+   "url": ""
+  },
+  {
+   "start": "10:20",
+   "end": "10:30",
+   "type": "talk",
+   "session": "Oral",
+   "title": "Hydra-0: Action Flow for Generalist World Modeling and Control",
+   "speakers": "",
+   "url": ""
+  },
+  {
+   "start": "10:30",
+   "end": "10:40",
+   "type": "talk",
+   "session": "Oral",
+   "title": "Multisensory Continual Learning: Adapting Pretrained Visuomotor Policies to Force",
+   "speakers": "",
+   "url": ""
+  },
+  {
+   "start": "10:40",
+   "end": "11:00",
+   "type": "other",
+   "session": "Best Paper Award Ceremony",
+   "title": "Best Paper Award Ceremony",
+   "speakers": "",
+   "url": ""
+  },
+  {
+   "start": "11:00",
+   "end": "11:30",
+   "type": "talk",
+   "session": "Invited Talk",
+   "title": "Invited talk: Max Jiang",
+   "speakers": "Max Jiang (Waymo)",
+   "url": ""
+  },
+  {
+   "start": "11:30",
+   "end": "12:00",
+   "type": "talk",
+   "session": "Invited Talk",
+   "title": "Making Robot Foundation Models Fast",
+   "speakers": "Hang Zhao (Tsinghua University / Galaxea AI)",
+   "url": ""
+  },
+  {
+   "start": "12:00",
+   "end": "13:00",
+   "type": "break",
+   "session": "Lunch",
+   "title": "Lunch",
+   "speakers": "",
+   "url": ""
+  },
+  {
+   "start": "13:00",
+   "end": "14:00",
+   "type": "posters",
+   "session": "Poster Session",
+   "title": "Poster Session",
+   "speakers": "",
+   "url": ""
+  },
+  {
+   "start": "14:00",
+   "end": "14:30",
+   "type": "talk",
+   "session": "Invited Talk",
+   "title": "Explorations in Tactile and Olfactory Sensing",
+   "speakers": "Paul Liang (MIT)",
+   "url": ""
+  },
+  {
+   "start": "14:30",
+   "end": "15:00",
+   "type": "talk",
+   "session": "Invited Talk",
+   "title": "Physical AI Learns across Language, Vision, and Action",
+   "speakers": "Tsung-Yi Lin (NVIDIA Research)",
+   "url": ""
+  },
+  {
+   "start": "15:00",
+   "end": "15:15",
+   "type": "break",
+   "session": "Coffee Break and Demo Setup",
+   "title": "Coffee Break and Demo Setup",
+   "speakers": "",
+   "url": ""
+  },
+  {
+   "start": "15:15",
+   "end": "16:15",
+   "type": "other",
+   "session": "Demo & Networking",
+   "title": "Demo & Networking",
+   "speakers": "",
+   "url": ""
+  },
+  {
+   "start": "16:15",
+   "end": "17:00",
+   "type": "panel",
+   "session": "Panel Discussion",
+   "title": "Panel Discussion",
+   "speakers": "Tsung-Yi Lin, Paul Liang, Max Jiang, Jie Tan",
+   "url": ""
+  }
+ ],
+ "papers": [
+  {
+   "title": "Adaptive Rollout Truncation Based on Epistemic Uncertainty for Efficient Offline World Model Training",
+   "authors": "",
+   "url": "",
+   "session": "Oral",
+   "award": "oral"
+  },
+  {
+   "title": "ThinkWorld: World Imagination Reinforces Embodied Action Reasoning",
+   "authors": "",
+   "url": "",
+   "session": "Oral",
+   "award": "oral"
+  },
+  {
+   "title": "LIBERO-MAX: Do Robot Policies Adapt When the World Changes?",
+   "authors": "",
+   "url": "",
+   "session": "Oral",
+   "award": "oral"
+  },
+  {
+   "title": "PointZero: 3D Point Track Completion as a Spatiotemporal Pre-Training Objective",
+   "authors": "",
+   "url": "",
+   "session": "Oral",
+   "award": "oral"
+  },
+  {
+   "title": "Hydra-0: Action Flow for Generalist World Modeling and Control",
+   "authors": "",
+   "url": "",
+   "session": "Oral",
+   "award": "oral"
+  },
+  {
+   "title": "Multisensory Continual Learning: Adapting Pretrained Visuomotor Policies to Force",
+   "authors": "",
+   "url": "",
+   "session": "Oral",
+   "award": "oral"
+  }
+ ]
+}

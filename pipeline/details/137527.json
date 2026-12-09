@@ -1,0 +1,240 @@
+{
+ "id": "137527",
+ "title": "Interpretability as a Science: Toward Rigorous Foundations for Understanding LLMs",
+ "website": "https://interpscience.github.io/",
+ "organizers": [
+  "Dhanya Sridhar",
+  "Navita Goyal",
+  "Shruti Joshi",
+  "Patrik Reizinger",
+  "Gemma Moran",
+  "David Klindt",
+  "Hal Daumé"
+ ],
+ "source": "workshop website",
+ "schedule_source": "https://interpscience.github.io/program",
+ "papers_source": "https://interpscience.github.io/program",
+ "retrieved": "2026-12-09",
+ "notes": "Program page states Dec 11 in Sydney and that the schedule is subject to change. Talk titles are not published; affiliations come from the home page speaker list (listed there as \"Viki Schuster\" and \"Sarah M. Erfani\"). No accepted-paper list on the site; the 4 papers are the contributed talks named in the schedule, with no authors given.",
+ "items": [
+  {
+   "start": "08:10",
+   "end": "08:20",
+   "type": "other",
+   "session": "Opening remarks",
+   "title": "Opening remarks",
+   "speakers": "",
+   "url": ""
+  },
+  {
+   "start": "08:20",
+   "end": "09:00",
+   "type": "talk",
+   "session": "Invited talk",
+   "title": "Invited talk: Pradeep Ravikumar",
+   "speakers": "Pradeep Ravikumar (Carnegie Mellon University)",
+   "url": ""
+  },
+  {
+   "start": "09:00",
+   "end": "09:30",
+   "type": "break",
+   "session": "Coffee break",
+   "title": "Coffee break",
+   "speakers": "",
+   "url": ""
+  },
+  {
+   "start": "09:30",
+   "end": "10:10",
+   "type": "talk",
+   "session": "Invited talk",
+   "title": "Invited talk: Been Kim",
+   "speakers": "Been Kim (Google DeepMind)",
+   "url": ""
+  },
+  {
+   "start": "10:10",
+   "end": "10:20",
+   "type": "talk",
+   "session": "Lightning talk",
+   "title": "Lightning talk: Francesco Montagna",
+   "speakers": "Francesco Montagna (Institute of Science and Technology Austria)",
+   "url": ""
+  },
+  {
+   "start": "10:20",
+   "end": "10:30",
+   "type": "talk",
+   "session": "Lightning talk",
+   "title": "Lightning talk: Viktoria Schuster",
+   "speakers": "Viktoria Schuster (MIT and EWSC (Broad Institute))",
+   "url": ""
+  },
+  {
+   "start": "10:30",
+   "end": "11:05",
+   "type": "panel",
+   "session": "Breakout sessions",
+   "title": "Breakout sessions I and II (parallel)",
+   "speakers": "",
+   "url": ""
+  },
+  {
+   "start": "11:05",
+   "end": "11:15",
+   "type": "break",
+   "session": "Bio break",
+   "title": "Bio break",
+   "speakers": "",
+   "url": ""
+  },
+  {
+   "start": "11:15",
+   "end": "12:15",
+   "type": "talk",
+   "session": "Contributed talks",
+   "title": "Explaining Attention with Program Synthesis",
+   "speakers": "",
+   "url": ""
+  },
+  {
+   "start": "11:15",
+   "end": "12:15",
+   "type": "talk",
+   "session": "Contributed talks",
+   "title": "Mechanistic Interpretability Needs Philosophy",
+   "speakers": "",
+   "url": ""
+  },
+  {
+   "start": "11:15",
+   "end": "12:15",
+   "type": "talk",
+   "session": "Contributed talks",
+   "title": "Reward Basis Decomposition for Interpreting Preference Heterogeneity",
+   "speakers": "",
+   "url": ""
+  },
+  {
+   "start": "11:15",
+   "end": "12:15",
+   "type": "talk",
+   "session": "Contributed talks",
+   "title": "Causal Chain of Thought: Mitigating Attention Leakage via Context Isolation",
+   "speakers": "",
+   "url": ""
+  },
+  {
+   "start": "12:15",
+   "end": "13:30",
+   "type": "break",
+   "session": "Lunch (Hosted by the workshop)",
+   "title": "Lunch (Hosted by the workshop)",
+   "speakers": "",
+   "url": ""
+  },
+  {
+   "start": "13:30",
+   "end": "14:10",
+   "type": "talk",
+   "session": "Invited talk",
+   "title": "Invited talk: Peter Koo",
+   "speakers": "Peter Koo (Cold Spring Harbor Laboratory)",
+   "url": ""
+  },
+  {
+   "start": "14:10",
+   "end": "14:50",
+   "type": "talk",
+   "session": "Invited talk",
+   "title": "Invited talk: Surya Ganguli",
+   "speakers": "Surya Ganguli (Stanford University)",
+   "url": ""
+  },
+  {
+   "start": "14:50",
+   "end": "15:00",
+   "type": "break",
+   "session": "Bio break",
+   "title": "Bio break",
+   "speakers": "",
+   "url": ""
+  },
+  {
+   "start": "15:00",
+   "end": "16:00",
+   "type": "posters",
+   "session": "Poster session",
+   "title": "Poster session (coffee available)",
+   "speakers": "",
+   "url": ""
+  },
+  {
+   "start": "16:00",
+   "end": "16:10",
+   "type": "talk",
+   "session": "Lightning talk",
+   "title": "Lightning talk: Chandler Squires",
+   "speakers": "Chandler Squires (Carnegie Mellon University)",
+   "url": ""
+  },
+  {
+   "start": "16:10",
+   "end": "16:20",
+   "type": "talk",
+   "session": "Lightning talk",
+   "title": "Lightning talk: Sarah Erfani",
+   "speakers": "Sarah Erfani (University of Melbourne)",
+   "url": ""
+  },
+  {
+   "start": "16:20",
+   "end": "16:55",
+   "type": "panel",
+   "session": "Breakout sessions",
+   "title": "Breakout sessions III and IV (parallel)",
+   "speakers": "",
+   "url": ""
+  },
+  {
+   "start": "16:55",
+   "end": "17:00",
+   "type": "other",
+   "session": "Closing remarks & roadmap",
+   "title": "Closing remarks & roadmap",
+   "speakers": "",
+   "url": ""
+  }
+ ],
+ "papers": [
+  {
+   "title": "Explaining Attention with Program Synthesis",
+   "authors": "",
+   "url": "",
+   "session": "Contributed talks",
+   "award": "oral"
+  },
+  {
+   "title": "Mechanistic Interpretability Needs Philosophy",
+   "authors": "",
+   "url": "",
+   "session": "Contributed talks",
+   "award": "oral"
+  },
+  {
+   "title": "Reward Basis Decomposition for Interpreting Preference Heterogeneity",
+   "authors": "",
+   "url": "",
+   "session": "Contributed talks",
+   "award": "oral"
+  },
+  {
+   "title": "Causal Chain of Thought: Mitigating Attention Leakage via Context Isolation",
+   "authors": "",
+   "url": "",
+   "session": "Contributed talks",
+   "award": "oral"
+  }
+ ]
+}

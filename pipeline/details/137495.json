@@ -1,0 +1,1282 @@
+{
+ "id": "137495",
+ "title": "Interpreting Agent Behavior (IAB): Human-Centered Interpretation for Understanding Agents, Humans, and Interaction",
+ "website": "https://iab-agents.github.io/",
+ "organizers": [
+  "Sophia Gao",
+  "Kaiser Sun",
+  "Teresa Yeo",
+  "Jen-Tse Huang",
+  "Zhuoran Lu",
+  "Daniel Khashabi",
+  "Boyuan Zheng",
+  "Katherine Van Koevering",
+  "Sijie Ji"
+ ],
+ "source": "workshop website",
+ "schedule_source": "https://iab-agents.github.io/#schedule",
+ "papers_source": "https://iab-agents.github.io/accepted-papers/",
+ "retrieved": "2026-12-09",
+ "notes": "Site is JavaScript-rendered (read with Playwright); schedule is stated to be Saturday Dec 12 in Sydney local time, rooms C3.4 & C3.5. Speaker affiliations for keynotes come from the site's speakers list; oral entries list the presenter (with Remote/In person as shown), not all authors. Accepted papers (125 main track + 25 competition track) are not assigned to poster session #1 or #2 on the site, so papers[].session holds the track name (\"Main Track\"/\"Competition Track\"); the 8 orals are marked from the schedule; links are OpenReview PDF links. The 17:30-19:30 after-workshop dinner row is kept as type \"other\". The \"Competition overview\" entry (GLEE Competition: Evaluating AI Agents in Language-based Economic Environments) on the papers page is not one of the 25 accepted competition papers and is omitted.",
+ "items": [
+  {
+   "start": "08:00",
+   "end": "08:10",
+   "type": "other",
+   "session": "Opening Remarks",
+   "title": "Opening Remarks",
+   "speakers": "",
+   "url": ""
+  },
+  {
+   "start": "08:10",
+   "end": "08:45",
+   "type": "talk",
+   "session": "Keynote",
+   "title": "Promoting autonomy without losing control",
+   "speakers": "Armando Solar-Lezama (MIT CSAIL)",
+   "url": ""
+  },
+  {
+   "start": "08:45",
+   "end": "09:20",
+   "type": "talk",
+   "session": "Keynote",
+   "title": "Agents at Work: Collaboration and Collusion",
+   "speakers": "Diyi Yang (Stanford University) (Remote)",
+   "url": ""
+  },
+  {
+   "start": "09:20",
+   "end": "09:32",
+   "type": "talk",
+   "session": "Oral Session 1 · Agent Safety & Oversight",
+   "title": "Probing agent overeagerness in realistic settings with continuation audits",
+   "speakers": "Sean Lim",
+   "url": "https://openreview.net/pdf?id=OA8N6EUEEc"
+  },
+  {
+   "start": "09:32",
+   "end": "09:38",
+   "type": "talk",
+   "session": "Oral Session 1 · Agent Safety & Oversight",
+   "title": "Fine, I'll Do Something Else: Unsafe Shortcuts and Brittle Compliance in AI Agents",
+   "speakers": "David Guzman Piedrahita (Remote)",
+   "url": "https://openreview.net/pdf?id=WgXZqzrPBY"
+  },
+  {
+   "start": "09:38",
+   "end": "09:44",
+   "type": "talk",
+   "session": "Oral Session 1 · Agent Safety & Oversight",
+   "title": "RLVR Makes Agents Win More, but Not Necessarily Reason Better",
+   "speakers": "Wenhao Lu (Remote)",
+   "url": "https://openreview.net/pdf?id=jsTJu11CIh"
+  },
+  {
+   "start": "09:44",
+   "end": "09:56",
+   "type": "talk",
+   "session": "Oral Session 1 · Agent Safety & Oversight",
+   "title": "Tokengeist: Multi-Turn Attribution Tracing in Agentic Conversations",
+   "speakers": "Jessica Tang (In person)",
+   "url": "https://openreview.net/pdf?id=qYnCoxQM6N"
+  },
+  {
+   "start": "09:56",
+   "end": "10:05",
+   "type": "break",
+   "session": "Transition / Buffer",
+   "title": "Transition / Buffer",
+   "speakers": "",
+   "url": ""
+  },
+  {
+   "start": "10:05",
+   "end": "10:45",
+   "type": "panel",
+   "session": "Panel 1",
+   "title": "Panel 1 · Observing and evaluating agents",
+   "speakers": "Armando Solar-Lezama (MIT CSAIL), Bowen Baker (OpenAI), Dinh Phung (Monash University), Zhaofeng Wu (OpenAI) (co-moderators: Teresa Yeo and Sophia Gao)",
+   "url": ""
+  },
+  {
+   "start": "10:45",
+   "end": "11:50",
+   "type": "posters",
+   "session": "Poster Session #1 + Coffee Break",
+   "title": "Poster Session #1 + Coffee Break",
+   "speakers": "",
+   "url": ""
+  },
+  {
+   "start": "11:50",
+   "end": "12:50",
+   "type": "break",
+   "session": "Lunch break",
+   "title": "Lunch break",
+   "speakers": "",
+   "url": ""
+  },
+  {
+   "start": "12:50",
+   "end": "13:25",
+   "type": "talk",
+   "session": "Keynote",
+   "title": "TALES: Interpreting Agent Behavior Through Text Adventures",
+   "speakers": "Marc-Alexandre Côté (Microsoft Research)",
+   "url": ""
+  },
+  {
+   "start": "13:25",
+   "end": "14:00",
+   "type": "talk",
+   "session": "Keynote",
+   "title": "Evaluation is Power. How can we use it well?",
+   "speakers": "Ziang Xiao (Johns Hopkins University)",
+   "url": ""
+  },
+  {
+   "start": "14:00",
+   "end": "14:12",
+   "type": "talk",
+   "session": "Oral Session 2 · Reasoning, Attribution & Human Interpretation",
+   "title": "Same Behavior, Different Feedback: Interpreting Multi-Agent Coordination Beyond Performance Metrics",
+   "speakers": "Kyungyoon Jung (In person)",
+   "url": "https://openreview.net/pdf?id=k47c8eDKsd"
+  },
+  {
+   "start": "14:12",
+   "end": "14:24",
+   "type": "talk",
+   "session": "Oral Session 2 · Reasoning, Attribution & Human Interpretation",
+   "title": "Lessons from Team Agent: When AI ‘Teammates’ Enter the Human Ecosystem of Work",
+   "speakers": "Rida Qadri (In person)",
+   "url": "https://openreview.net/pdf?id=kDRZjgdhhu"
+  },
+  {
+   "start": "14:24",
+   "end": "14:30",
+   "type": "talk",
+   "session": "Oral Session 2 · Reasoning, Attribution & Human Interpretation",
+   "title": "StepShield: When, Not Whether to Intervene on Rogue Agents",
+   "speakers": "Gloria F. Bryant (Remote)",
+   "url": "https://openreview.net/pdf?id=imOHSXMkZx"
+  },
+  {
+   "start": "14:30",
+   "end": "14:36",
+   "type": "talk",
+   "session": "Oral Session 2 · Reasoning, Attribution & Human Interpretation",
+   "title": "VerifierContractBench: Interpreting Meta-Agent Changes to Agent Evaluators",
+   "speakers": "Lakshya Narula (Remote)",
+   "url": "https://openreview.net/pdf?id=6mvOwlgRFt"
+  },
+  {
+   "start": "14:36",
+   "end": "14:48",
+   "type": "talk",
+   "session": "GLEE Competition",
+   "title": "GLEE Competition: Setup & Findings",
+   "speakers": "Eilam Shapira",
+   "url": ""
+  },
+  {
+   "start": "14:48",
+   "end": "15:00",
+   "type": "break",
+   "session": "Transition / Buffer",
+   "title": "Transition / Buffer",
+   "speakers": "",
+   "url": ""
+  },
+  {
+   "start": "15:00",
+   "end": "15:40",
+   "type": "panel",
+   "session": "Panel 2",
+   "title": "Panel 2 · Working with agents",
+   "speakers": "Marc-Alexandre Côté (Microsoft Research), Kun Zhang (Carnegie Mellon University & MBZUAI), Ziang Xiao (Johns Hopkins University), Gajus Kuizinas (Contra) (co-moderators: Sophia Gao and Teresa Yeo)",
+   "url": ""
+  },
+  {
+   "start": "15:40",
+   "end": "16:40",
+   "type": "posters",
+   "session": "Poster Session #2 + Coffee Break",
+   "title": "Poster Session #2 + Coffee Break",
+   "speakers": "",
+   "url": ""
+  },
+  {
+   "start": "16:40",
+   "end": "17:00",
+   "type": "other",
+   "session": "Best Paper Award + Closing Remarks",
+   "title": "Best Paper Award + Closing Remarks",
+   "speakers": "",
+   "url": ""
+  },
+  {
+   "start": "17:30",
+   "end": "19:30",
+   "type": "other",
+   "session": "After Workshop Dinner",
+   "title": "IAB @ NeurIPS 2026 — After Workshop Dinner",
+   "speakers": "",
+   "url": "https://luma.com/hitcwrw4"
+  }
+ ],
+ "papers": [
+  {
+   "title": "HANSEL: From Web Agent Trajectories to Interactive Evidence",
+   "authors": "Yujin Zhang, YEONJU HWANG, Daye Nam",
+   "url": "https://openreview.net/pdf?id=vO8xgPJvuv",
+   "session": "Main Track",
+   "award": ""
+  },
+  {
+   "title": "Attributing Agent Failures to Their History Needs an Executed Counterfactual: Toward a Reporting Standard",
+   "authors": "Egor Pakhomov, Erik Nijkamp",
+   "url": "https://openreview.net/pdf?id=cdiG2X1yQH",
+   "session": "Main Track",
+   "award": ""
+  },
+  {
+   "title": "Insights Generator: Systematic Corpus-Level Trace Diagnostics for LLM Agents",
+   "authors": "Akshay Manglik, Vijay S Kalmath, Jason Qin, Apaar Shanker, Kaustubh Deshpande, Yash Maurya, Veronica Chatrath, Levi Lentz, Yuan Xue",
+   "url": "https://openreview.net/pdf?id=JdhqoqGdFK",
+   "session": "Main Track",
+   "award": ""
+  },
+  {
+   "title": "From Agent Traces to Assurance Interpretations: Behaviour- and Journey-Aware Evidence for Conversational Agents",
+   "authors": "Ashutosh Singh",
+   "url": "https://openreview.net/pdf?id=DEAt9KAEYz",
+   "session": "Main Track",
+   "award": ""
+  },
+  {
+   "title": "Distinguishing Performance From Competence in Evaluations of Humanlike Abstract Reasoning",
+   "authors": "Claas Beger, Ryan Yi, Shuhao Fu, Kaleda K. Denton, Arseny Moskvichev, Sarah Tsai, Sivasankaran Rajamanickam, Melanie Mitchell",
+   "url": "https://openreview.net/pdf?id=nWreEKVI2B",
+   "session": "Main Track",
+   "award": ""
+  },
+  {
+   "title": "Interpreting Human (or Agent?) Behaviour at Scale with LLM-Based Qualitative Coding",
+   "authors": "Felix Crabtree, Ben Griffin, Yigit Ihlamur",
+   "url": "https://openreview.net/pdf?id=y2zaQziEOS",
+   "session": "Main Track",
+   "award": ""
+  },
+  {
+   "title": "Tokengeist: Multi-Turn Attribution Tracing in Agentic Conversations",
+   "authors": "Jessica Tang, Shraddha Barke, Sharad Agarwal",
+   "url": "https://openreview.net/pdf?id=qYnCoxQM6N",
+   "session": "Main Track",
+   "award": "oral"
+  },
+  {
+   "title": "Fuzzy Glade: Evidence-Grounded, Agent-Guided Analysis of Agent Trajectories at Scale",
+   "authors": "Aalhad Patankar, Brian Fitzgerald, Alex Zelenka Martin, Manuel Márquez Calvet, Ilya Kochik",
+   "url": "https://openreview.net/pdf?id=T5eFjiJiuu",
+   "session": "Main Track",
+   "award": ""
+  },
+  {
+   "title": "RLVR Makes Agents Win More, but Not Necessarily Reason Better",
+   "authors": "Wenhao Lu, Jae Hee Lee, Josua Spisak, Xufeng Zhao, Stefan Wermter",
+   "url": "https://openreview.net/pdf?id=jsTJu11CIh",
+   "session": "Main Track",
+   "award": "oral"
+  },
+  {
+   "title": "When Metropolis and Hastings Meet Bradley and Terry: Exact MCMC From Preference Voting",
+   "authors": "Ariel Smogorghevski, Nir Rosenfeld, Yaniv Romano",
+   "url": "https://openreview.net/pdf?id=kWbLAEGjB6",
+   "session": "Main Track",
+   "award": ""
+  },
+  {
+   "title": "Agent-XRay: An Interactive Platform for Trajectory-Level Reasoning and Causal Explainability in Agentic AI Systems",
+   "authors": "Sriram Srinivasan, Siby Charley Pulikottil, Monika Kamma, Madabattula Rajesh Kumar, Punit Maheshwari, Srinivasan Rajendran, Srinivasa Rao Aravilli",
+   "url": "https://openreview.net/pdf?id=lTUaCGODrn",
+   "session": "Main Track",
+   "award": ""
+  },
+  {
+   "title": "From Agent Traces to Behavioral Evidence: Benchmarking Observability Across Five Coding Agents",
+   "authors": "Purvi Jain, Malhar Shinde, Sundaraparipurnan Narayanan",
+   "url": "https://openreview.net/pdf?id=700JyQu9HU",
+   "session": "Main Track",
+   "award": ""
+  },
+  {
+   "title": "Open Problems in LLM Self-Prediction",
+   "authors": "Lydia Nottingham, Giovanni Maria Occhipinti, Andrew Tran",
+   "url": "https://openreview.net/pdf?id=xSjuBBI8C7",
+   "session": "Main Track",
+   "award": ""
+  },
+  {
+   "title": "PIVOT: Pivotal-Decision Identification via Observable Structure",
+   "authors": "Monika Kamma, Siby Charley Pulikottil, Sriram Srinivasan, Madabattula Rajesh Kumar, Srinivasan Rajendran, Srinivasa Rao Aravilli",
+   "url": "https://openreview.net/pdf?id=Dls5TK8t2H",
+   "session": "Main Track",
+   "award": ""
+  },
+  {
+   "title": "Small and Smaller: How the Behaviour and Errors of Sub-10B Language-Model Agents Change with Size",
+   "authors": "Vissuta Gunawan Lim",
+   "url": "https://openreview.net/pdf?id=qGyqykDdGC",
+   "session": "Main Track",
+   "award": ""
+  },
+  {
+   "title": "Too smart for its own good? Competence Leakage in LLM Simulations of Young Learners",
+   "authors": "Zhen Xu, Beata Beigman Klebanov, Jamie N. Mikeska",
+   "url": "https://openreview.net/pdf?id=Mx06Hzfclj",
+   "session": "Main Track",
+   "award": ""
+  },
+  {
+   "title": "Traits from Trajectories: Measuring LLM Agent Personality from Behavior",
+   "authors": "Haokai Zhao, Jie Gao, Yunze Xiao, Xintao Wang, Weihao Xuan, Aditya Joshi, Mark Dredze, Jen-tse Huang",
+   "url": "https://openreview.net/pdf?id=5HOdWmWdOq",
+   "session": "Main Track",
+   "award": ""
+  },
+  {
+   "title": "VerifierContractBench: Interpreting Meta-Agent Changes to Agent Evaluators",
+   "authors": "Lakshya Narula, Saurabh Tripathi, Lily Bharati Sharma, Nikhil Rao",
+   "url": "https://openreview.net/pdf?id=6mvOwlgRFt",
+   "session": "Main Track",
+   "award": "oral"
+  },
+  {
+   "title": "When Are Aggregate Agent Traces Diagnosable? Traffic-Governed Interpretation and Calibrated Abstention",
+   "authors": "Sidi Chang, Peiying Zhu, Yuxiao Chen",
+   "url": "https://openreview.net/pdf?id=sk9jNDiA8a",
+   "session": "Main Track",
+   "award": ""
+  },
+  {
+   "title": "When Call-Level Attribution Fails in Iterative LLM Workflows: Representation, Calibration, and Non-Singleton Repairs",
+   "authors": "Kenzhebaev Bektur, MARCEL OSMOND",
+   "url": "https://openreview.net/pdf?id=eTcBmqkEF8",
+   "session": "Main Track",
+   "award": ""
+  },
+  {
+   "title": "Multimodal CAD Specifications: Systematic Simulation and Evaluation of Communication Strategies for Human-AI Design Alignment",
+   "authors": "Yan-Ying Chen, Jonathan Qiang Li, Matthew K Hong, Andrew Taber, Dule Shu",
+   "url": "https://openreview.net/pdf?id=rT7WDhXjv5",
+   "session": "Main Track",
+   "award": ""
+  },
+  {
+   "title": "Door-in-the-Face Requests and Refusal Behaviour in Large Language Models",
+   "authors": "Til Jordan",
+   "url": "https://openreview.net/pdf?id=emE2vWE3YX",
+   "session": "Main Track",
+   "award": ""
+  },
+  {
+   "title": "ShutdownMod: Turning Any Trajectory into a Shutdown Evaluation",
+   "authors": "Param Biyani, Divij Chawla, Elliott Thornley, Christos Ziakas",
+   "url": "https://openreview.net/pdf?id=NB28NR76iE",
+   "session": "Main Track",
+   "award": ""
+  },
+  {
+   "title": "SpreadEvo: A Benchmark for Multi-Turn Evolving Intent in Artifact-Editing Spreadsheet Agents",
+   "authors": "Zahra Ashktorab, Gustavo Soares, Avik Dutta",
+   "url": "https://openreview.net/pdf?id=naZxcERhtq",
+   "session": "Main Track",
+   "award": ""
+  },
+  {
+   "title": "DUAL-AudioBench: Closed-Loop Evaluation of Belief-State Synchronization in Audio-Conditioned Voice Agents",
+   "authors": "Seungho Lee, Aayush Singh, Arjun Bahuguna",
+   "url": "https://openreview.net/pdf?id=twm9L0wyXT",
+   "session": "Main Track",
+   "award": ""
+  },
+  {
+   "title": "Shown, Not Told: Counterparty Steering of Delegated Recommendations",
+   "authors": "Calvin Giles",
+   "url": "https://openreview.net/pdf?id=pA2RGwoenz",
+   "session": "Main Track",
+   "award": ""
+  },
+  {
+   "title": "StepShield: When, Not Whether to Intervene on Rogue Agents",
+   "authors": "Gloria Felicia, Zitha Sasindran, Jinfeng He, Michael Eniolade, Hemant Kumar B K, Milan Hussain Angati",
+   "url": "https://openreview.net/pdf?id=imOHSXMkZx",
+   "session": "Main Track",
+   "award": "oral"
+  },
+  {
+   "title": "DiscernBench: Evaluating Cooperative Discernment of LLM Agents in Institutional Settings",
+   "authors": "Tanishka Magar, Disha Sheshanarayana",
+   "url": "https://openreview.net/pdf?id=HHeasclz3k",
+   "session": "Main Track",
+   "award": ""
+  },
+  {
+   "title": "Rhythms of Work: Multi-Scale Interpretation of Human Behavioral Traces for Workplace Agents",
+   "authors": "Lin Ai, Scott Counts",
+   "url": "https://openreview.net/pdf?id=9SuEPnJlQp",
+   "session": "Main Track",
+   "award": ""
+  },
+  {
+   "title": "Same Behavior, Different Feedback: Interpreting Multi-Agent Coordination Beyond Performance Metrics",
+   "authors": "Kyungyoon Jung, Donggun Lee, Hyun Seung Moon, Eunji Shin, Seon Gyeom Kim, SeongWon Hong, Juho Kim, Tak Yeon Lee",
+   "url": "https://openreview.net/pdf?id=k47c8eDKsd",
+   "session": "Main Track",
+   "award": "oral"
+  },
+  {
+   "title": "Same Label, Different Face: Avatar Realization Changes How Humans Respond to an LLM Agent's Affective Display",
+   "authors": "Konstantin Mortikov, Aliaksandr Karatai, Evgeny Bessonnitsyn, Mikhail Mozikov, Valeria Bodishtianu, Ilya Makarov, Sergey Muravyov",
+   "url": "https://openreview.net/pdf?id=Y87w53zQHY",
+   "session": "Main Track",
+   "award": ""
+  },
+  {
+   "title": "Where a Conflict Arrives: What Decides Which Instruction a Coding Agent Follows",
+   "authors": "Ayush Agrawal, Anish Agrawal",
+   "url": "https://openreview.net/pdf?id=m4UggOsCBV",
+   "session": "Main Track",
+   "award": ""
+  },
+  {
+   "title": "Evaluating Agent Value Preferences through Two-Player Games",
+   "authors": "Mark Lovett, Christopher Denq, Syed Ali Haider, Promita Rahee Sikder, Elizaveta Tennant",
+   "url": "https://openreview.net/pdf?id=sm2HMi1GeT",
+   "session": "Main Track",
+   "award": ""
+  },
+  {
+   "title": "ACHEval: Evaluating and Modelling Rule-Hierarchy Conflict Resolution in Constitutional AI",
+   "authors": "Oliver Kurilov, Kevin Wei",
+   "url": "https://openreview.net/pdf?id=z9pujqAdti",
+   "session": "Main Track",
+   "award": ""
+  },
+  {
+   "title": "Cognitive Enablers: Towards Interfaces that Empower Users to Notice and Contest Hidden AI Defaults of their Own Volition",
+   "authors": "Steven Molotnikov, Cathy Mengying Fang, Patricia Maes",
+   "url": "https://openreview.net/pdf?id=1ATls5pvM3",
+   "session": "Main Track",
+   "award": ""
+  },
+  {
+   "title": "Defense-in-Depth for LLMs: Evaluating Memory Gates Against Activation-Induced and Memory-Induced Sycophancy",
+   "authors": "Ritvij Sharma, Russell Dlugosz, Ryan Zhou, Maheep Chaudhary",
+   "url": "https://openreview.net/pdf?id=kWLgNzVIDV",
+   "session": "Main Track",
+   "award": ""
+  },
+  {
+   "title": "Fine, I'll Do Something Else: Unsafe Shortcuts and Brittle Compliance in AI Agents",
+   "authors": "David Guzman Piedrahita, Bernhard Schölkopf, Zhijing Jin",
+   "url": "https://openreview.net/pdf?id=WgXZqzrPBY",
+   "session": "Main Track",
+   "award": "oral"
+  },
+  {
+   "title": "Incentives Shape How Humans Co-Create with Generative AI",
+   "authors": "Nathanael Jo, Manish Raghavan",
+   "url": "https://openreview.net/pdf?id=dA1zOcKjdT",
+   "session": "Main Track",
+   "award": ""
+  },
+  {
+   "title": "Lessons from Team Agent: When AI ‘Teammates’ Enter the Human Ecosystem of Work",
+   "authors": "Rida Qadri, Remi Denton, Michael A. Madaio, Mahima Pushkarna, Sherry Moore, Michelle Chen Huebscher, Andrew Butcher, Ritom Sen, Hsiao-Yu Tung, Shaan K Mathur, Leslie Lai, Yimeng Liu, Edward Grefenstette, Noah Fiedel, Michael Terry",
+   "url": "https://openreview.net/pdf?id=kDRZjgdhhu",
+   "session": "Main Track",
+   "award": "oral"
+  },
+  {
+   "title": "Nothing to Comply With: A Census of What Developers Specify When They Interrupt a Coding Agent",
+   "authors": "Ayush Agrawal, Anish Agrawal",
+   "url": "https://openreview.net/pdf?id=D2LO6tAhCP",
+   "session": "Main Track",
+   "award": ""
+  },
+  {
+   "title": "Permission to Stop: Monitor Feedback Controls Whether Agents Ask for Help",
+   "authors": "Shane Caldwell",
+   "url": "https://openreview.net/pdf?id=FZDLI628Y7",
+   "session": "Main Track",
+   "award": ""
+  },
+  {
+   "title": "Position: Alignment has a Fantasia Problem",
+   "authors": "Nathanael Jo, Zoe De Simone, Mitchell L Gordon, Ashia C. Wilson",
+   "url": "https://openreview.net/pdf?id=zGRnfbag4e",
+   "session": "Main Track",
+   "award": ""
+  },
+  {
+   "title": "Preserve, clarify, infer, decide, ignore: an information-responsibility boundary for human-directed agents",
+   "authors": "Denis Pyshkin, Shipitsyn Artem-Jan, Irina Kupriianova, Anastasiia Filatova",
+   "url": "https://openreview.net/pdf?id=YrGzImXyBH",
+   "session": "Main Track",
+   "award": ""
+  },
+  {
+   "title": "Probing agent overeagerness in realistic settings with continuation audits",
+   "authors": "Sean Lim, Clement Neo",
+   "url": "https://openreview.net/pdf?id=OA8N6EUEEc",
+   "session": "Main Track",
+   "award": "oral"
+  },
+  {
+   "title": "Selective Disclosure of Hidden Directives in Reasoning Models: Behavioral Asymmetry and Steering",
+   "authors": "Simba Shi, Xander Tifft, Wen Xing",
+   "url": "https://openreview.net/pdf?id=tCGd3MqChM",
+   "session": "Main Track",
+   "award": ""
+  },
+  {
+   "title": "Signals of Need: Evaluating LLM Agent Recognition and Adaptation to Vulnerability-Related Signals",
+   "authors": "Herman Wandabwa, Arun K Lenin, Julian Garratt, Shaila Pervin, Ruth A. Oliver, Issac Liu, Shivam Bansal",
+   "url": "https://openreview.net/pdf?id=VcWbeoIfpD",
+   "session": "Main Track",
+   "award": ""
+  },
+  {
+   "title": "Steerable, but not Predictive: Probing Unauthorized Tool Calls on Agentic Tasks",
+   "authors": "Allison Claire Zhuang, Guillaume Allegre, Tony O'Halloran, Alexandre Sallinen, Chase Shimmin",
+   "url": "https://openreview.net/pdf?id=9CRPBI2TSL",
+   "session": "Main Track",
+   "award": ""
+  },
+  {
+   "title": "When Goals Leak Across Relationships: How Cached Goal Representations Shape Cross-Client Decisions",
+   "authors": "Saloni Gupta, Sebastien Krier, Glenn Matlin",
+   "url": "https://openreview.net/pdf?id=c1PKZdprlB",
+   "session": "Main Track",
+   "award": ""
+  },
+  {
+   "title": "When Guardrails Redirect: Excluding a Requested Action Can Trigger Another",
+   "authors": "Yuhe Zhong, Leyan Zhu",
+   "url": "https://openreview.net/pdf?id=iQeAOx1vE9",
+   "session": "Main Track",
+   "award": ""
+  },
+  {
+   "title": "When Repair Fails: A Preliminary In-the-Wild Audit of User Correction in Grok",
+   "authors": "Martin Ciesielski-Listwan, Alyssia Jovellanos",
+   "url": "https://openreview.net/pdf?id=R5HmBhN4Cc",
+   "session": "Main Track",
+   "award": ""
+  },
+  {
+   "title": "When Speech Errors Break Tasks: Cross-Layer Evaluation of Conversational Voice Agents",
+   "authors": "Ancheng Deng, Yanyu Yan, Manling Li, Yimin Liu, Jin Lai",
+   "url": "https://openreview.net/pdf?id=q8nXg5IakM",
+   "session": "Main Track",
+   "award": ""
+  },
+  {
+   "title": "Who Takes the Lead? Model Ability and Task-Conditioned Collaboration with Humans",
+   "authors": "Weien Li, Haochen Liu, Zeyu Li, Rui Song, Zixuan Dong, Ye Yuan",
+   "url": "https://openreview.net/pdf?id=3WETVAe8Cc",
+   "session": "Main Track",
+   "award": ""
+  },
+  {
+   "title": "Why Personalized LLM Agents Fail at Implicit Preference Updates",
+   "authors": "Zarreen Reza",
+   "url": "https://openreview.net/pdf?id=StCgeOdIWZ",
+   "session": "Main Track",
+   "award": ""
+  },
+  {
+   "title": "PABLO-ve: A Component Vocabulary for Interpreting the Behavior of LLM Negotiation Agents",
+   "authors": "Yasser Mohammad",
+   "url": "https://openreview.net/pdf?id=jEvqqz99Dl",
+   "session": "Main Track",
+   "award": ""
+  },
+  {
+   "title": "How Behavioral Structure Shapes Agent Strategy in Language-Based Economic Games",
+   "authors": "Yichi Zhang, Shuo Yang, Jun Wang, Chunhua Liu",
+   "url": "https://openreview.net/pdf?id=d65gJopQvT",
+   "session": "Main Track",
+   "award": ""
+  },
+  {
+   "title": "Belief Engine: Configurable Stance Dynamics for Multi-Agent LLM Deliberation",
+   "authors": "Joshua C. Yang, Maurice Flechtner, Damian Dailisan, Michiel A. Bakker",
+   "url": "https://openreview.net/pdf?id=BqcwxLcLig",
+   "session": "Main Track",
+   "award": ""
+  },
+  {
+   "title": "Instrumenting Failure: Scoring Language Model Agents at Every Decision Node in Imperfect-Information Games",
+   "authors": "Michael Kingston, Sonit Singh, Alan Blair",
+   "url": "https://openreview.net/pdf?id=ENEYnp6gW6",
+   "session": "Main Track",
+   "award": ""
+  },
+  {
+   "title": "Language–Action Decoupling: Speech as a Weak Proxy for Action in LLM Hierarchies",
+   "authors": "Sunny Zhang, Francesco Febbo, Harshit Saini",
+   "url": "https://openreview.net/pdf?id=z2uKDlMh5j",
+   "session": "Main Track",
+   "award": ""
+  },
+  {
+   "title": "LLM Agents Self-Improve in a Bluffing Game by Writing Notes",
+   "authors": "Oscar Norelli, Daniela Rus, Antonio Norelli",
+   "url": "https://openreview.net/pdf?id=smTdzh6cWV",
+   "session": "Main Track",
+   "award": ""
+  },
+  {
+   "title": "Behavioural and Representational Evidence of Hidden Goal Inference in AI Agents",
+   "authors": "Vanessa Cheung, Konstantinos Voudouris, Jorge Perez, Hannah Rose Kirk, Christopher Summerfield, Lennart Luettgau",
+   "url": "https://openreview.net/pdf?id=TtT1IwZZCV",
+   "session": "Main Track",
+   "award": ""
+  },
+  {
+   "title": "Be Cautious when Blaming Persuaders: LLM Committees Reach Defensible Targets on Their Own",
+   "authors": "Paulina Tomaszewska, David Williams-King, Christian Schroeder de Witt, Sahar Abdelnabi",
+   "url": "https://openreview.net/pdf?id=ozEed2s7dX",
+   "session": "Main Track",
+   "award": ""
+  },
+  {
+   "title": "False Convergence: Representation-Level Signals of Incorrect Consensus in Multi-Agent LLM Systems",
+   "authors": "Jaylan Roy, Jordan Zhang",
+   "url": "https://openreview.net/pdf?id=2qckXXSVbb",
+   "session": "Main Track",
+   "award": ""
+  },
+  {
+   "title": "Lost In Delegation: How Effective is Agentic Delegation on Novel Information?",
+   "authors": "Tamara Stojanovska, Elisabeth Kirsten, Leon Swazinna, Muhammad Bilal Zafar",
+   "url": "https://openreview.net/pdf?id=TDroqHqWN0",
+   "session": "Main Track",
+   "award": ""
+  },
+  {
+   "title": "RetailAgent: Structured Adverse Timing in Self-Conditioned Multimodal LLM Trading Agents",
+   "authors": "Yupeng Zhang, Liuyuan Jiang, Hongyi Huang, Bingheng Li, Lisha Chen",
+   "url": "https://openreview.net/pdf?id=JcjjZDwBUv",
+   "session": "Main Track",
+   "award": ""
+  },
+  {
+   "title": "Aligning Large Language Model Agents with Rational and Moral Preferences: A Supervised Fine-Tuning Approach",
+   "authors": "Amit Dhanda, Daniel Li Chen, Christian Hansen",
+   "url": "https://openreview.net/pdf?id=aBYJncToBA",
+   "session": "Main Track",
+   "award": ""
+  },
+  {
+   "title": "Before Agents Act: Interpreting Failures under Socially Distributed Access",
+   "authors": "Dan C. Hsu, Luke Lu",
+   "url": "https://openreview.net/pdf?id=55hJb4JasE",
+   "session": "Main Track",
+   "award": ""
+  },
+  {
+   "title": "Beyond Accuracy: Formalization for Understanding Information Exchange in Multi-Agent Debate",
+   "authors": "Sarah Wu, Tycho Young",
+   "url": "https://openreview.net/pdf?id=pQbiAaZVWp",
+   "session": "Main Track",
+   "award": ""
+  },
+  {
+   "title": "CRISP: Compressed Reasoning and Inter-Agent Symbolic Protocol for Efficient Multi-Agent LLM Communication",
+   "authors": "Yun Wang, Susmit Neogi",
+   "url": "https://openreview.net/pdf?id=bHTUZwgoQJ",
+   "session": "Main Track",
+   "award": ""
+  },
+  {
+   "title": "CyberAGENTS: How Structured Autonomy Shapes Multi-Agent Behavior in Gamified Cybersecurity Learning",
+   "authors": "Ivan Hornung, Deepthi Marasinghe Arachchige, Tharindu Kumarage, Garima Agrawal, Yuli Deng, Ying-Chih Chen, Huan Liu",
+   "url": "https://openreview.net/pdf?id=p3xBzbfCtH",
+   "session": "Main Track",
+   "award": ""
+  },
+  {
+   "title": "From Agent Traces to Team Dynamics: A Relational Method for Interpreting Multi-Agent Behavior",
+   "authors": "Zhexuan Ma, Shuo Sun, Xinyue Chen, Xinru Wang, Vicky Charisi, Jiacheng Zhang, Alok Prakash, Thomas W. Malone",
+   "url": "https://openreview.net/pdf?id=06WlxU20Mh",
+   "session": "Main Track",
+   "award": ""
+  },
+  {
+   "title": "MandateBench: What LLM Negotiators Say, Sign, and Believe",
+   "authors": "Alicia Li, Max Ryabinin",
+   "url": "https://openreview.net/pdf?id=D6IWANr7xx",
+   "session": "Main Track",
+   "award": ""
+  },
+  {
+   "title": "Predicting Decisions of AI Agents from Limited Interaction through Text-Tabular Modeling",
+   "authors": "Eilam Shapira, Moshe Tennenholtz, Roi Reichart",
+   "url": "https://openreview.net/pdf?id=JZhoSe8frQ",
+   "session": "Main Track",
+   "award": ""
+  },
+  {
+   "title": "Real-Time Deadlines Reveal Fragile Temporal Adaptation in LLM Strategic Dialogues",
+   "authors": "Neil Sehgal, Sharath Chandra Guntuku, Lyle Ungar",
+   "url": "https://openreview.net/pdf?id=MpKKqGACGx",
+   "session": "Main Track",
+   "award": ""
+  },
+  {
+   "title": "Bookkeeping, Composition, or Unreachable Gold? Reading MemoryAgentBench's Conflict-Resolution Scores Against a Frozen Last-Write Resolver",
+   "authors": "Egor Pakhomov, Erik Nijkamp",
+   "url": "https://openreview.net/pdf?id=ZFugLwHUyg",
+   "session": "Main Track",
+   "award": ""
+  },
+  {
+   "title": "Do Chess Explanations Reflect Model Decisions? Behavioral and Token-Level Tests of LLM Reasoning Faithfulness",
+   "authors": "Angelina Parfenova",
+   "url": "https://openreview.net/pdf?id=LLuccQ956F",
+   "session": "Main Track",
+   "award": ""
+  },
+  {
+   "title": "Does an Agent's History Tell You When Compaction Will Hurt? A Modest, Bounded Effect on the TRACE Paired-Replay Corpus",
+   "authors": "Egor Pakhomov, Erik Nijkamp",
+   "url": "https://openreview.net/pdf?id=H895yMH3eA",
+   "session": "Main Track",
+   "award": ""
+  },
+  {
+   "title": "Necessary or Sufficient? Interpreting LLM Explanations With Behavioural Evidence",
+   "authors": "Urja Pawar, Rajitha Ramanayake, Nabeel Kemal, Ashwin Kandath, Owen O'Neill, Houssem Chatbri",
+   "url": "https://openreview.net/pdf?id=0aceWDPb2P",
+   "session": "Main Track",
+   "award": ""
+  },
+  {
+   "title": "When Hallucinated Claims Become Harder to Retract: Tracking False Claims in Multi-Turn LLM Conversations",
+   "authors": "Aravind Subramanian, Mehul Bhattacharya, Sejal Agarwal, Keshav Parikh, Sneheel Sarangi",
+   "url": "https://openreview.net/pdf?id=M8LWr7ijZm",
+   "session": "Main Track",
+   "award": ""
+  },
+  {
+   "title": "When Probes Fail to Steer: Decodability and Causal Control in Closed-Loop Reinforcement Learning",
+   "authors": "Tony Gao",
+   "url": "https://openreview.net/pdf?id=IKcSE871FZ",
+   "session": "Main Track",
+   "award": ""
+  },
+  {
+   "title": "What Makes LLMs Effective Information Seekers? Diagnosing Question Asking and Belief Tracking in LLMs",
+   "authors": "Daniel Machado Pedrozo, Bryan Lincoln Marques de Oliveira, Murilo Lopes da Luz, Telma Woerle de Lima Soares, Luckeciano Carvalho Melo",
+   "url": "https://openreview.net/pdf?id=OCeU4vHQnZ",
+   "session": "Main Track",
+   "award": ""
+  },
+  {
+   "title": "Causal Probes for Interpreting Agent Behavior",
+   "authors": "Mohammadreza Sediqin, Zahra Fatemi",
+   "url": "https://openreview.net/pdf?id=eOxoW6FSoV",
+   "session": "Main Track",
+   "award": ""
+  },
+  {
+   "title": "Progress Is Not Prognosis: Local State and Eventual Outcome in Long-Horizon Agents",
+   "authors": "Abdelmageed Abdelmagid, Justin Salvatore Sidharta, Ryan Xing, jeff sun, Jonas Rohweder",
+   "url": "https://openreview.net/pdf?id=XXV2CKAxye",
+   "session": "Main Track",
+   "award": ""
+  },
+  {
+   "title": "Reading the Plan: Multi-Horizon Future-Action Prediction from Frozen Hidden States in LLM Agents",
+   "authors": "Laksh Advani, Suraj Maharjan, Isha Chaturvedi",
+   "url": "https://openreview.net/pdf?id=ffEPZrlJ9e",
+   "session": "Main Track",
+   "award": ""
+  },
+  {
+   "title": "When Do Facts Become Evidence? Evidentiary Threshold Signatures for Interpreting Agent Behavior",
+   "authors": "Lehan Dong, Danni Wang, Meng Zhang",
+   "url": "https://openreview.net/pdf?id=ix0M1WVTAu",
+   "session": "Main Track",
+   "award": ""
+  },
+  {
+   "title": "Necessary but Not Sufficient: Auditing Same-Answer Counterfactuals for Chain-of-Thought Faithfulness",
+   "authors": "Shikhar Shiromani, Leo Richter, Noah Y. Siegel",
+   "url": "https://openreview.net/pdf?id=CnfYD03szl",
+   "session": "Main Track",
+   "award": ""
+  },
+  {
+   "title": "Diagnosing and Adaptively Steering Tool-Use Failures with the Jacobian Lens",
+   "authors": "Jinuk Lee",
+   "url": "https://openreview.net/pdf?id=1HRoHBcPsH",
+   "session": "Main Track",
+   "award": ""
+  },
+  {
+   "title": "Do Language Models Know Whom to Trust? A Human-Grounded Evaluation of Source-Sensitive Calibration",
+   "authors": "Sercan Karakaş, Yusuf ŞİMŞEK",
+   "url": "https://openreview.net/pdf?id=Wwxtd2XWqY",
+   "session": "Main Track",
+   "award": ""
+  },
+  {
+   "title": "From Internal Evidence to Behavioral Commitment in Embodied Skill Selection",
+   "authors": "Hanyu Wang, Vaishnav Tadiparthi, Nakul Agarwal, Hossein Nourkhiz Mahjoub, Ehsan Moradi Pari",
+   "url": "https://openreview.net/pdf?id=wenlUJAe0t",
+   "session": "Main Track",
+   "award": ""
+  },
+  {
+   "title": "From Textbooks to Proactive Agentic Systems: Scaling Long-Horizon Planning via Automated Agentic System Construction",
+   "authors": "Mohamed Khelifi, Saif Daoud, Leena Babiker, Sami Ouanes, Mohammad Raza, Safa Messaoud",
+   "url": "https://openreview.net/pdf?id=WBCmc2T80q",
+   "session": "Main Track",
+   "award": ""
+  },
+  {
+   "title": "How Agents Know but Fail to Act: Belief Action Gap in Language Model Agents",
+   "authors": "Ayse Sila Okcu, Weisheng Wang, Tongmeng Xie, Niall Dalton, Angelos Nalmpantis, Raghu Arghal, Mario Giulianelli",
+   "url": "https://openreview.net/pdf?id=Mo1JSe5Ebo",
+   "session": "Main Track",
+   "award": ""
+  },
+  {
+   "title": "In Search of Lost Time: Temporal Competence in Large Language Models",
+   "authors": "Ryan Liu, Icey Siyi Ai, Marwa Abdulhai, Rachit Dubey, David Lee, Thomas L. Griffiths",
+   "url": "https://openreview.net/pdf?id=HwXqaWRovo",
+   "session": "Main Track",
+   "award": ""
+  },
+  {
+   "title": "Interpreting World Action Model Behavior Through Imagined-Future Interventions",
+   "authors": "Nicole H. Ma, Harsh Singh",
+   "url": "https://openreview.net/pdf?id=ccOhD2C0pI",
+   "session": "Main Track",
+   "award": ""
+  },
+  {
+   "title": "Kepler: Auditable World Models for ARC-AGI-3",
+   "authors": "Vincent Wu",
+   "url": "https://openreview.net/pdf?id=r2Dz6wu5h6",
+   "session": "Main Track",
+   "award": ""
+  },
+  {
+   "title": "Linking Trajectory Drift to Representational Degradation in Sequential LLM Forecasting",
+   "authors": "Eric Shi, Nikhil Gourisetty, Advaith Neithalath, Hayden Fu, Zarreen Reza, Ruizhe Li, Kevin Zhu",
+   "url": "https://openreview.net/pdf?id=UXthrIAHqX",
+   "session": "Main Track",
+   "award": ""
+  },
+  {
+   "title": "Steered affect moves a partner agent's activations, and the logistic probe that reads it returns a tie-break, not an estimate",
+   "authors": "Manan Wadhwa, Shivam Dubey, Debojeet Ghosh, Shreyansh Kumar, Ayushman Garg",
+   "url": "https://openreview.net/pdf?id=Eo8o40F8YQ",
+   "session": "Main Track",
+   "award": ""
+  },
+  {
+   "title": "When Does Activation Steering Change What a Model Computes From?",
+   "authors": "Benjamin Shih, John Winnicki, Eric Darve",
+   "url": "https://openreview.net/pdf?id=4lls6RPwzh",
+   "session": "Main Track",
+   "award": ""
+  },
+  {
+   "title": "When Old Rules Override New Decisions: Policy-State Revision in LLM Checkers",
+   "authors": "Marishka Manoj Mehta, Don Dennis",
+   "url": "https://openreview.net/pdf?id=1YXPZGS8mj",
+   "session": "Main Track",
+   "award": ""
+  },
+  {
+   "title": "Why Do LLM Agents Fail to Explore New Environments? A World-Modeling Perspective",
+   "authors": "Shiqi Chen, Tongyao Zhu, Zian Wang, Jinghan Zhang, Kangrui Wang, Siyang Gao, Teng Xiao, Yee Whye Teh, Junxian He, Manling Li",
+   "url": "https://openreview.net/pdf?id=ARfYgGsOFZ",
+   "session": "Main Track",
+   "award": ""
+  },
+  {
+   "title": "Interpreting Coding Agents Through Their Behavioral Trajectories",
+   "authors": "Ibragim Badertdinov, Alexander Golubev",
+   "url": "https://openreview.net/pdf?id=5MexUYbazG",
+   "session": "Main Track",
+   "award": ""
+  },
+  {
+   "title": "The Agent Decides When It's Done: Learning Curves and Stopping Decisions of Agents in the Gauntlet Game-Playing Testbed",
+   "authors": "Joey Xiao, Haonan Huang",
+   "url": "https://openreview.net/pdf?id=Tsoq5gaARh",
+   "session": "Main Track",
+   "award": ""
+  },
+  {
+   "title": "The Same Skill, a Different Harness: Tracing Where Agent Recovery Breaks",
+   "authors": "Zihan Jin, Gaoyuan Du, Jiate Li, Dongze Ye, Defu Cao",
+   "url": "https://openreview.net/pdf?id=I215bk9YPA",
+   "session": "Main Track",
+   "award": ""
+  },
+  {
+   "title": "Fabrication After Tool Failure: Tool-Augmented Agents Assert Values Their Tools Did Not Return",
+   "authors": "Arham Sethi, Arsen Kenzhebayev, Saanvi Paturi, Vatsal Raina, Vyas Raina, Ivaxi Sheth",
+   "url": "https://openreview.net/pdf?id=mIH5nf3uL4",
+   "session": "Main Track",
+   "award": ""
+  },
+  {
+   "title": "If It's Not Buggy, Don't Fix It: On the Dynamics of Iterative Bug-fixing with LLMs",
+   "authors": "Xietao Wang Lin, Anton Isopoussu, Louis Mahon",
+   "url": "https://openreview.net/pdf?id=mepwC8CxKx",
+   "session": "Main Track",
+   "award": ""
+  },
+  {
+   "title": "When Tools Get in the Way: The Effect of Unnecessary Tool Availability on LLM Answering",
+   "authors": "Saanvi Paturi, Arsen Kenzhebayev, Arham Sethi, Vyas Raina, Ivaxi Sheth, Vatsal Raina",
+   "url": "https://openreview.net/pdf?id=Tfx0SMcN7o",
+   "session": "Main Track",
+   "award": ""
+  },
+  {
+   "title": "Search Pathology Diagnosis for Automated Discovery",
+   "authors": "Alistair Cheong Liang Chuen, Zerui Chen, Soham Raychaudhuri, Seungone Kim, Young-Jun Lee, Dongyeop Kang",
+   "url": "https://openreview.net/pdf?id=H9X0A1afdz",
+   "session": "Main Track",
+   "award": ""
+  },
+  {
+   "title": "LitPlan: A Replayable Workflow Contract for Scientific Literature Agents",
+   "authors": "Haotong Luan",
+   "url": "https://openreview.net/pdf?id=hU8QmHJguJ",
+   "session": "Main Track",
+   "award": ""
+  },
+  {
+   "title": "sudo L7: Can Coding Agents Act Like Staff Engineers?",
+   "authors": "Sushant Mehta",
+   "url": "https://openreview.net/pdf?id=sBarVSJrVW",
+   "session": "Main Track",
+   "award": ""
+  },
+  {
+   "title": "When Agents Trust the Wrong Tool Output: Acceptance Across Corruption Types and a URL-Host Ablation",
+   "authors": "Chirag Gupta, Rajeel Ahmad Ansari",
+   "url": "https://openreview.net/pdf?id=Noe4aYx9A2",
+   "session": "Main Track",
+   "award": ""
+  },
+  {
+   "title": "Availability Is Not Utilization: Trace-Based Evaluation of Tool Allocation in Foundation-Model Agents",
+   "authors": "Aleksandar Slavov",
+   "url": "https://openreview.net/pdf?id=t3T62ahnSr",
+   "session": "Main Track",
+   "award": ""
+  },
+  {
+   "title": "Budget Guard: Calibrated Resource Control for Long-Horizon LLM Agents",
+   "authors": "Andrew Irwin Somerset, Jermaine He, Aye Chan Myat Phyo, Charlotte Le, Laryn Qi, Ruizhe Li",
+   "url": "https://openreview.net/pdf?id=gH8cz9exSL",
+   "session": "Main Track",
+   "award": ""
+  },
+  {
+   "title": "Generalist Terminal-Use Agents for Event Extraction in Aviation Accident Investigations",
+   "authors": "Jaya Adithya Pavuluri, Ming Shen, Ben Zhou",
+   "url": "https://openreview.net/pdf?id=clPpSb4dnh",
+   "session": "Main Track",
+   "award": ""
+  },
+  {
+   "title": "Harness as a Language: A Minimalist Agent Framework With Maximal Expressivity",
+   "authors": "Zhening Li, Joshua Liu, Mateja Vukelic, Nicole Shen, Supriya Lall, Amitayush Thakur, Alex L Zhang, Omar Khattab, Jonathan Light, Armando Solar-Lezama",
+   "url": "https://openreview.net/pdf?id=o6MLOeAU58",
+   "session": "Main Track",
+   "award": ""
+  },
+  {
+   "title": "How Do Agents Fail on AutoResearch: End-to-End Diagnostic Evaluation on 100 Real-World Frontier Research Tasks",
+   "authors": "Yanlin Fei, Liu Nazhou, Xinmiao Yu, Shaolong Chen, Li Lei, Rahul Thapa, Madalina Ciobanu, Navan Preet Singh, Qingqing Mao, Ritankar Das",
+   "url": "https://openreview.net/pdf?id=5oC7bFtqLB",
+   "session": "Main Track",
+   "award": ""
+  },
+  {
+   "title": "Coding Agents Succeed and Fail on the Same Issue",
+   "authors": "Angel Lim",
+   "url": "https://openreview.net/pdf?id=xkDnVh8crD",
+   "session": "Main Track",
+   "award": ""
+  },
+  {
+   "title": "Agents Trust Tools Too Much: Measuring Reliance on Unreliable Tools",
+   "authors": "Hoyeol Yang, Woojung Song, Taewon Kim, Jonghyun Song, Seoyeon Park, Yohan Jo",
+   "url": "https://openreview.net/pdf?id=5N86AZUP8d",
+   "session": "Main Track",
+   "award": ""
+  },
+  {
+   "title": "Diagnosing Rule Recovery in Browser Agents: A Controlled Suite for Evaluating Partial Progress",
+   "authors": "Ivan Hornung, Aaron Kwok, Karthikeya Lakoji, Sneheel Sarangi",
+   "url": "https://openreview.net/pdf?id=aKAkF1Cf72",
+   "session": "Main Track",
+   "award": ""
+  },
+  {
+   "title": "Inverse Bayesian Optimization Recovers Time-Resolved Search Strategies from Human and LLM-driven Experimental Campaigns",
+   "authors": "Mattias Akke, Soojung Yang",
+   "url": "https://openreview.net/pdf?id=RdgcDFHZOn",
+   "session": "Main Track",
+   "award": ""
+  },
+  {
+   "title": "Poison Valleys: Diagnosing Path-Dependent Failure in LLM Code Repair",
+   "authors": "Veljko Skarich",
+   "url": "https://openreview.net/pdf?id=h7tKECpQoq",
+   "session": "Main Track",
+   "award": ""
+  },
+  {
+   "title": "PopupBench: Diagnosing Popup Blindness in Vision–Language GUI Agents",
+   "authors": "Chan Hur, Youngjae Lee, Hyeyoung Park, Hyung Wook Noh, Youngwan Lee",
+   "url": "https://openreview.net/pdf?id=JxdrzkZn7V",
+   "session": "Main Track",
+   "award": ""
+  },
+  {
+   "title": "ProgramDistill: From Interactive Web Apps to Verifiable Reference-Guided SWE Tasks",
+   "authors": "Jeonghye Kim, Minseon Kim, Young Jin Kim, Matheus Pereira, Marc-Alexandre Côté, Xingdi Yuan, Alessandro Sordoni, Zhengyan Shi",
+   "url": "https://openreview.net/pdf?id=FbKJFN0R5L",
+   "session": "Main Track",
+   "award": ""
+  },
+  {
+   "title": "Quitting Is a Setting: An Unseen Reasoning Tier Makes a Frontier Agent Abandon a Quarter of Its Tasks",
+   "authors": "Ayush Agrawal, Anish Agrawal",
+   "url": "https://openreview.net/pdf?id=82na6FzS0Q",
+   "session": "Main Track",
+   "award": ""
+  },
+  {
+   "title": "Same Outcome, Different Behavior: Interpreting Procedural Transfer Across Trust Boundaries in Coding Agents",
+   "authors": "Anjum Asiya, Shashwat Suthar, Nayyar Zaidi",
+   "url": "https://openreview.net/pdf?id=cy96IFo716",
+   "session": "Main Track",
+   "award": ""
+  },
+  {
+   "title": "Set-shifting Behavioral Test for Harnessed Agents",
+   "authors": "Ye Ziwei",
+   "url": "https://openreview.net/pdf?id=c720SuIDLX",
+   "session": "Main Track",
+   "award": ""
+  },
+  {
+   "title": "TraceML: An Empirical Analysis of Human-Agent Planning in Machine Learning Development",
+   "authors": "Jiarui Yan, Weiwei Sun, Sijie Li, Wenhan Li, Yiming Yang",
+   "url": "https://openreview.net/pdf?id=jpZ9YTWQhM",
+   "session": "Main Track",
+   "award": ""
+  },
+  {
+   "title": "Whose Behavior Is It? A Generalizability Study of Coding-Agent Behavior Across Models, Harnesses, and Tasks",
+   "authors": "Mohammad Ghodratigohar, SEYEDEH NEDA AHMADI AMIRI",
+   "url": "https://openreview.net/pdf?id=CngfyfgTDi",
+   "session": "Main Track",
+   "award": ""
+  },
+  {
+   "title": "Auditing a Deterministic Agent in Language-Based Economic Games",
+   "authors": "Syed Mohaiminul Hoque",
+   "url": "https://openreview.net/pdf?id=YLbzVfyke6",
+   "session": "Competition Track",
+   "award": ""
+  },
+  {
+   "title": "Offline Evaluation under a Reconstructed GLEE Scoring System",
+   "authors": "Md Mustakin Alam, Aminul Islam",
+   "url": "https://openreview.net/pdf?id=P7EGXM3SVk",
+   "session": "Competition Track",
+   "award": ""
+  },
+  {
+   "title": "Same Policy, Different Ratings: A Deterministic GLEE Agent and the Measurement Problem It Exposed",
+   "authors": "Yosef Zoabi",
+   "url": "https://openreview.net/pdf?id=EksXWoxuQe",
+   "session": "Competition Track",
+   "award": ""
+  },
+  {
+   "title": "Tracing Model Influence Through Agent Decisions",
+   "authors": "Sebastien Kawada",
+   "url": "https://openreview.net/pdf?id=f0StZrsTGG",
+   "session": "Competition Track",
+   "award": ""
+  },
+  {
+   "title": "When Offline Proxies Fail: Evidence-Gated Policy Iteration in the GLEE Competition",
+   "authors": "JUNYI LIU",
+   "url": "https://openreview.net/pdf?id=LrgQwiBDIu",
+   "session": "Competition Track",
+   "award": ""
+  },
+  {
+   "title": "RL-Menu Agent Learns to Fold by Seat in 27,000 GLEE Games",
+   "authors": "Julius Störk",
+   "url": "https://openreview.net/pdf?id=Wsz7IpaKsh",
+   "session": "Competition Track",
+   "award": ""
+  },
+  {
+   "title": "A Multi-Agent Research Lab for GLEE",
+   "authors": "Vihaan Agarwal, Pragun Sharma",
+   "url": "https://openreview.net/pdf?id=cjIqJipNuH",
+   "session": "Competition Track",
+   "award": ""
+  },
+  {
+   "title": "Overfit on Purpose: A Rating-Safe Harness for Continual Adaptation in Live Economic Games",
+   "authors": "Liane Galanti",
+   "url": "https://openreview.net/pdf?id=B8bROospZ0",
+   "session": "Competition Track",
+   "award": ""
+  },
+  {
+   "title": "Bounding Recursive Self-Improvement: A Human-Directed Loop in a Live Agent Competition",
+   "authors": "Gautam Jajoo, Atharva Pandey",
+   "url": "https://openreview.net/pdf?id=W8jbZ65FL3",
+   "session": "Competition Track",
+   "award": ""
+  },
+  {
+   "title": "Self-Evolving Agentic Workflows via Semantic Decomposition of Complex Tasks",
+   "authors": "Zichuan Fu, JUNJIA QI, Xian Wu, Wenlin Zhang, Kaifeng Guo, Xiangyu Zhao",
+   "url": "https://openreview.net/pdf?id=o2hcUEF9mV",
+   "session": "Competition Track",
+   "award": ""
+  },
+  {
+   "title": "Fool You Twice? Reciprocal Opponent Shaping in Multi-Round Persuasion Games",
+   "authors": "Daniel Eliyahu Yehoshua",
+   "url": "https://openreview.net/pdf?id=MZ2TNuY0dA",
+   "session": "Competition Track",
+   "award": ""
+  },
+  {
+   "title": "Taylor Swift: Tailoring Strategy to Other Agents",
+   "authors": "Lior Bakalo",
+   "url": "https://openreview.net/pdf?id=nZwzArMTWp",
+   "session": "Competition Track",
+   "award": ""
+  },
+  {
+   "title": "Do Humans Beat Agents? A Human Perspective on the GLEE Competition",
+   "authors": "Henry Gagnier",
+   "url": "https://openreview.net/pdf?id=aDJVY5WlbR",
+   "session": "Competition Track",
+   "award": ""
+  },
+  {
+   "title": "Game-Theoretic Solvers with Bayesian Opponent Modeling and Moral Rhetoric Framing for GLEE",
+   "authors": "Hayden Arnold",
+   "url": "https://openreview.net/pdf?id=jpnFHfazTP",
+   "session": "Competition Track",
+   "award": ""
+  },
+  {
+   "title": "How Far Can an Agent Push? Trust-Safety Margins in Live Language-Based Economic Games",
+   "authors": "Dima Galat, Marian-Andrei Rizoiu",
+   "url": "https://openreview.net/pdf?id=Ww7o2SHqE7",
+   "session": "Competition Track",
+   "award": ""
+  },
+  {
+   "title": "STEER: When and How to Exploit Population-Specific Behavior in GLEE",
+   "authors": "Sahar Arora, Anish Arora",
+   "url": "https://openreview.net/pdf?id=p1WoswwF8g",
+   "session": "Competition Track",
+   "award": ""
+  },
+  {
+   "title": "Targeting the Percentile, Not the Equilibrium: a Rule-Based Agent for Language-Based Economic Games",
+   "authors": "Matan Fchima",
+   "url": "https://openreview.net/pdf?id=3vRMWrmKi6",
+   "session": "Competition Track",
+   "award": ""
+  },
+  {
+   "title": "Optimizing Percentiles, Not Payoffs, in the GLEE Competition",
+   "authors": "Daniel Polyanovsky",
+   "url": "https://openreview.net/pdf?id=ZicHOGco83",
+   "session": "Competition Track",
+   "award": ""
+  },
+  {
+   "title": "Beating the Pool, Not the Game: A White-Box Equilibrium Agent for Language-Based Economic Games",
+   "authors": "Sudhanshu Srivastava, Faisal Aqlan",
+   "url": "https://openreview.net/pdf?id=wI5ipgrjhn",
+   "session": "Competition Track",
+   "award": ""
+  },
+  {
+   "title": "Rank Aware Strategic Policy Design for Language Based Economic Environments",
+   "authors": "Aayush Ghosh",
+   "url": "https://openreview.net/pdf?id=uW8cpaqXdr",
+   "session": "Competition Track",
+   "award": ""
+  },
+  {
+   "title": "A Cost-and-Behavior Case Study of Two GLEE Agents with Design-Time and Runtime Behavioral Interpretation",
+   "authors": "ZHOU JING",
+   "url": "https://openreview.net/pdf?id=rtsKFRaOHF",
+   "session": "Competition Track",
+   "award": ""
+  },
+  {
+   "title": "MUESLI: Symbolic Reasoning for Language-Based Economic Games",
+   "authors": "Harrison Oates",
+   "url": "https://openreview.net/pdf?id=NsCpqVjqNh",
+   "session": "Competition Track",
+   "award": ""
+  },
+  {
+   "title": "Cheap Talk Is Not Evidence: A Solver-in-the-Loop Architecture for Language-Based Economic Games",
+   "authors": "Aryan Bhardwaj, Aryan Goel",
+   "url": "https://openreview.net/pdf?id=NxUMfG5G1V",
+   "session": "Competition Track",
+   "award": ""
+  },
+  {
+   "title": "Reading the Mechanism, Not the Counterpart: A Deterministic Agent for GLEE",
+   "authors": "Ayush Agrawal",
+   "url": "https://openreview.net/pdf?id=JF4GU70RJU",
+   "session": "Competition Track",
+   "award": ""
+  },
+  {
+   "title": "NP at GLEE 2026",
+   "authors": "Nidhin Pattaniyil, Tanwir Zaman, Semih Yagli",
+   "url": "https://openreview.net/pdf?id=ZJtMjFyRnT",
+   "session": "Competition Track",
+   "award": ""
+  }
+ ]
+}

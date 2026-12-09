@@ -1,0 +1,144 @@
+{
+ "id": "137692",
+ "title": "QuantiPhy Challenge: Quantitative Physical Reasoning for VLMs",
+ "website": "",
+ "organizers": [
+  "Li Puyin",
+  "Tiange Xiang",
+  "Ella Mao",
+  "Shirley J Wei",
+  "Xinye Chen",
+  "Carl Liu",
+  "Fei-Fei Li",
+  "Ehsan Adeli"
+ ],
+ "source": "neurips.cc",
+ "schedule_source": "https://neurips.cc/virtual/2026/competition/137692",
+ "papers_source": "",
+ "retrieved": "2026-12-09",
+ "notes": "",
+ "items": [
+  {
+   "id": "181678",
+   "start": "13:00",
+   "end": "13:10",
+   "type": "other",
+   "title": "Opening Remarks & Challenge Overview",
+   "speakers": "",
+   "url": "https://neurips.cc/virtual/2026/181678",
+   "link": "",
+   "session": "Opening Remarks & Challenge Overview"
+  },
+  {
+   "id": "181679",
+   "start": "13:10",
+   "end": "13:20",
+   "type": "talk",
+   "title": "Main Track 1st Place: Perch AI",
+   "speakers": "",
+   "url": "https://neurips.cc/virtual/2026/181679",
+   "link": "",
+   "session": "Talk"
+  },
+  {
+   "id": "181680",
+   "start": "13:20",
+   "end": "13:25",
+   "type": "talk",
+   "title": "Main Track 2nd Place: Cookie",
+   "speakers": "",
+   "url": "https://neurips.cc/virtual/2026/181680",
+   "link": "",
+   "session": "Talk"
+  },
+  {
+   "id": "181681",
+   "start": "13:25",
+   "end": "13:30",
+   "type": "talk",
+   "title": "Main Track 3rd Place: Code42",
+   "speakers": "",
+   "url": "https://neurips.cc/virtual/2026/181681",
+   "link": "",
+   "session": "Talk"
+  },
+  {
+   "id": "181682",
+   "start": "13:30",
+   "end": "13:40",
+   "type": "talk",
+   "title": "Open-Weight Track 1st Place: JX intelligence",
+   "speakers": "",
+   "url": "https://neurips.cc/virtual/2026/181682",
+   "link": "",
+   "session": "Talk"
+  },
+  {
+   "id": "181683",
+   "start": "13:40",
+   "end": "13:45",
+   "type": "talk",
+   "title": "Open-Weight Track 2nd Place: IIIXR Lab",
+   "speakers": "",
+   "url": "https://neurips.cc/virtual/2026/181683",
+   "link": "",
+   "session": "Talk"
+  },
+  {
+   "id": "181684",
+   "start": "13:45",
+   "end": "13:50",
+   "type": "talk",
+   "title": "Open-Weight Track 3rd Place: Cookie",
+   "speakers": "",
+   "url": "https://neurips.cc/virtual/2026/181684",
+   "link": "",
+   "session": "Talk"
+  },
+  {
+   "id": "181685",
+   "start": "13:50",
+   "end": "13:55",
+   "type": "break",
+   "title": "Break",
+   "speakers": "",
+   "url": "https://neurips.cc/virtual/2026/181685",
+   "link": "",
+   "session": "Break"
+  },
+  {
+   "id": "181686",
+   "start": "13:55",
+   "end": "14:25",
+   "type": "talk",
+   "title": "Invited Talk: Ranjay Krishna",
+   "speakers": "",
+   "url": "https://neurips.cc/virtual/2026/181686",
+   "link": "",
+   "session": "Talk"
+  },
+  {
+   "id": "181687",
+   "start": "14:25",
+   "end": "14:55",
+   "type": "talk",
+   "title": "Invited Talk: Jiajun Wu",
+   "speakers": "",
+   "url": "https://neurips.cc/virtual/2026/181687",
+   "link": "",
+   "session": "Talk"
+  },
+  {
+   "id": "181688",
+   "start": "14:55",
+   "end": "",
+   "type": "other",
+   "title": "Awards Ceremony & Closing Remarks",
+   "speakers": "",
+   "url": "https://neurips.cc/virtual/2026/181688",
+   "link": "",
+   "session": "Awards Ceremony & Closing Remarks"
+  }
+ ],
+ "papers": []
+}

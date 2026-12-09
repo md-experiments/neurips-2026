@@ -89,6 +89,7 @@
     <button type="button" class="nx-btn nx-toggle" id="nx-top" aria-pressed="false" hidden>▲ Most upvoted</button>
   </div>
   <p class="nx-note" data-draw="unitnote">—</p>
+  <div class="nx-card nx-inside" id="inside" data-draw="inside" data-source="talks"></div>
 
   <section class="nx-kpis" id="kpis" aria-label="Totals for the current selection">
     <div class="nx-card"><div class="nx-kpi-label">Shown</div><div class="nx-kpi-val dash-skeleton" data-draw="k-items" data-source="kpis" data-field="items" data-row="0">—</div></div>
@@ -123,7 +124,7 @@
 
   <section class="nx-card" id="calendar">
     <h2 class="nx-h">Calendar</h2>
-    <p class="nx-sub">Every agenda slot that matches the filters, one day under another, placed by the hour (AEDT) so you can see what overlaps. Events at the same time sit side by side; scroll sideways on busy days. Names show who is going, with the number of papers they picked inside a session. Mark single events here, and papers in the list below.</p>
+    <p class="nx-sub">Every agenda slot that matches the filters, one day under another, placed by the hour (AEDT) so you can see what overlaps. Events at the same time sit side by side; scroll sideways on busy days. Names show who is going, with the number of papers they picked inside a session. Mark single events here, and papers in the list below. On a workshop or competition, <b>See inside</b> opens its own agenda: its talks, panels, poster sessions and papers.</p>
     <div class="nx-cal" data-draw="calendar" data-source="talks picks"></div>
   </section>
 
@@ -151,6 +152,7 @@
   <details id="notes" class="nx-card">
     <summary>How the topic tree, schedule and picks work</summary>
     <p class="nx-sub" style="margin-top:var(--cds-gap-sm)">Everything comes from the official NeurIPS 2026 Sydney calendar on neurips.cc (saved 30 Nov 2026; this site does not update itself): the 6,075 papers in Sydney poster sessions 1–6, the 92 oral talks in oral sessions 1A–3F, workshops, tutorials, Expo talks, demos and workshops, invited talks, competitions, Creative AI, the Education Track, MLRC, affinity events and socials. Breaks and registration desks are left out. Each paper is counted once. An oral paper is shown at its talk slot (3:30–5pm), and its poster session is noted under it. Duplicate calendar entries are counted once: one workshop listed twice, and Education Track pieces that appear both as a talk and as a poster.</p>
+    <p class="nx-sub">Inside workshops and competitions (Fri Dec 11 and Sat Dec 12): each one is a single slot on the calendar, and <b>See inside</b> opens its talks, panels, poster sessions and accepted papers, which also turn up in search and in the Type filter. Competition agendas are from neurips.cc. neurips.cc shows a workshop's agenda only to signed-in attendees, so workshop agendas were read from each workshop's own website on 9 Dec 2026 by an AI model; many sites call their schedule tentative, some list no paper titles or only the papers given a talk, and one workshop's site could not be reached. A paper is shown at its poster session's time where the site says which, otherwise at the first poster session. The bar above an opened workshop links to the page its agenda came from. Check there before relying on a time.</p>
     <p class="nx-sub">Authors, track, spotlight status and country come from the public NeurIPS 2026 paper list (Paper Copilot, from OpenReview). 1,734 calendar papers aren't in that list. They show with no authors or country, under the track "Not in paper list", and are labelled from their title only, so they have a higher chance of being misplaced or unclassified.</p>
     <p class="nx-sub">NeurIPS has no official topic label on most 2026 papers. The first two levels are a keyword taxonomy applied to each title (and abstract where known). The third level is an automatic clustering inside each subtopic, named by its most distinctive terms. Non-research events sit under "Community &amp; Events". "Country" is the country of the first listed affiliation.</p>
     <p class="nx-sub">Industry: each item gets one industry tag from keywords in its title (and abstract where known), such as healthcare, robotics or finance. Most papers are general methods with no single industry, so they are tagged "General AI/ML (no specific industry)". The tag is automatic, so expect some misses.</p>

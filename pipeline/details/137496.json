@@ -1,0 +1,867 @@
+{
+ "id": "137496",
+ "title": "On-Device Intelligence: Foundation Models under Real-World Constraints",
+ "website": "https://odi2026.github.io/",
+ "organizers": [
+  "Niao He",
+  "Bingcong Li",
+  "Shiwei Liu",
+  "Hao Ma",
+  "Michael Muehlebach",
+  "Daniela Rus",
+  "Marko Zaric",
+  "Melanie Zeilinger",
+  "Zhuxiu Xu",
+  "Sergii Kryvoblotskyi"
+ ],
+ "source": "workshop website",
+ "schedule_source": "https://odi2026.github.io/#schedule",
+ "papers_source": "https://odi2026.github.io/posters.html",
+ "retrieved": "2026-12-09",
+ "notes": "Schedule is explicitly Sydney (Sat Dec 12, MR C3.6, AEDT), marked 'Program subject to change'. Only one invited talk (Tianyi Chen) has a published title. Papers come from the poster-session list, which gives titles, OpenReview links and session but no authors; oral speakers are the presenter names printed in the schedule. The 'Best Paper Award & Talk' slot does not name the paper.",
+ "items": [
+  {
+   "start": "08:00",
+   "end": "08:05",
+   "type": "other",
+   "session": "Opening Remarks",
+   "title": "Opening Remarks",
+   "speakers": "",
+   "url": ""
+  },
+  {
+   "start": "08:05",
+   "end": "08:20",
+   "type": "talk",
+   "session": "Oral Presentation 1",
+   "title": "Multi-Mixer Models: Flexible Sequence Modeling with Shared Representations",
+   "speakers": "Kevin Y. Li",
+   "url": "https://openreview.net/forum?id=JvKMM3X2WJ"
+  },
+  {
+   "start": "08:20",
+   "end": "08:35",
+   "type": "talk",
+   "session": "Oral Presentation 2",
+   "title": "Quantization-Aware Distillation for 4-Bit On-Device Language Models",
+   "speakers": "Aditya Tadimeti",
+   "url": "https://openreview.net/forum?id=Lc5ByfbARS"
+  },
+  {
+   "start": "08:35",
+   "end": "09:10",
+   "type": "talk",
+   "session": "Invited Talk",
+   "title": "Learning with Imperfect Physics: Rethinking Optimization for Analog On-Device AI",
+   "speakers": "Tianyi Chen (Cornell Tech & Cornell University)",
+   "url": ""
+  },
+  {
+   "start": "09:10",
+   "end": "09:25",
+   "type": "break",
+   "session": "Coffee Break",
+   "title": "Coffee Break",
+   "speakers": "",
+   "url": ""
+  },
+  {
+   "start": "09:25",
+   "end": "10:00",
+   "type": "talk",
+   "session": "Invited Talk",
+   "title": "Invited Talk: Aishwarya Kamath",
+   "speakers": "Aishwarya Kamath (Research Scientist, Google DeepMind)",
+   "url": ""
+  },
+  {
+   "start": "10:00",
+   "end": "10:35",
+   "type": "talk",
+   "session": "Invited Talk",
+   "title": "Invited Talk: Yi Ma",
+   "speakers": "Yi Ma (The University of Hong Kong & UC Berkeley)",
+   "url": ""
+  },
+  {
+   "start": "10:35",
+   "end": "11:35",
+   "type": "posters",
+   "session": "Poster Session I",
+   "title": "Poster Session I",
+   "speakers": "",
+   "url": ""
+  },
+  {
+   "start": "11:35",
+   "end": "12:35",
+   "type": "break",
+   "session": "Lunch",
+   "title": "Lunch",
+   "speakers": "",
+   "url": ""
+  },
+  {
+   "start": "12:35",
+   "end": "13:10",
+   "type": "talk",
+   "session": "Invited Talk",
+   "title": "Invited Talk: Chelsea Finn",
+   "speakers": "Chelsea Finn (Stanford University & Physical Intelligence)",
+   "url": ""
+  },
+  {
+   "start": "13:10",
+   "end": "13:45",
+   "type": "talk",
+   "session": "Invited Talk",
+   "title": "Invited Talk: Pavlo Molchanov",
+   "speakers": "Pavlo Molchanov (NVIDIA)",
+   "url": ""
+  },
+  {
+   "start": "13:45",
+   "end": "14:00",
+   "type": "other",
+   "session": "Best Paper Award & Talk",
+   "title": "Best Paper Award & Talk",
+   "speakers": "",
+   "url": ""
+  },
+  {
+   "start": "14:00",
+   "end": "15:00",
+   "type": "panel",
+   "session": "Panel Discussion",
+   "title": "Panel Discussion",
+   "speakers": "Asher Labovich (Research Engineer, Liquid AI), Pavlo Molchanov (NVIDIA), Aishwarya Kamath (Research Scientist, Google DeepMind), Yanchao Yang (TranscEngram · The University of Hong Kong) (moderator: Bingcong Li, ETH Zurich)",
+   "url": ""
+  },
+  {
+   "start": "15:00",
+   "end": "15:15",
+   "type": "break",
+   "session": "Coffee Break",
+   "title": "Coffee Break",
+   "speakers": "",
+   "url": ""
+  },
+  {
+   "start": "15:15",
+   "end": "16:15",
+   "type": "posters",
+   "session": "Poster Session II",
+   "title": "Poster Session II",
+   "speakers": "",
+   "url": ""
+  },
+  {
+   "start": "16:15",
+   "end": "16:30",
+   "type": "talk",
+   "session": "Oral Presentation 3",
+   "title": "Benchmarking Human-Video-Prompted Robot Adaptation under Deployment Scene Constraints",
+   "speakers": "Xunzhe Zhou",
+   "url": "https://openreview.net/forum?id=Bm5ppipQbN"
+  },
+  {
+   "start": "16:30",
+   "end": "16:45",
+   "type": "talk",
+   "session": "Oral Presentation 4",
+   "title": "LoopSpec: Pipelined Self-Speculative Decoding for Looped Transformers",
+   "speakers": "Langqing Cui",
+   "url": "https://openreview.net/forum?id=u1R10tk7hW"
+  },
+  {
+   "start": "16:45",
+   "end": "16:50",
+   "type": "other",
+   "session": "Closing Remarks",
+   "title": "Closing Remarks",
+   "speakers": "",
+   "url": ""
+  }
+ ],
+ "papers": [
+  {
+   "title": "Analysis of Input Samples and Internal Representations in Spiking Neural Networks from the Perspective of the Frequency Domain",
+   "authors": "",
+   "url": "https://openreview.net/forum?id=7PepDHEMQc",
+   "session": "Poster Session I",
+   "award": ""
+  },
+  {
+   "title": "Scaling Context Down for On-Device Tabular Foundation Models",
+   "authors": "",
+   "url": "https://openreview.net/forum?id=8HEQ3sN5Sx",
+   "session": "Poster Session I",
+   "award": ""
+  },
+  {
+   "title": "Multi-Mixer Models: Flexible Sequence Modeling with Shared Representations",
+   "authors": "",
+   "url": "https://openreview.net/forum?id=JvKMM3X2WJ",
+   "session": "Poster Session I",
+   "award": "oral"
+  },
+  {
+   "title": "Revisiting the Shape Convention of Transformer Language Models",
+   "authors": "",
+   "url": "https://openreview.net/forum?id=ufmWnfxOUE",
+   "session": "Poster Session I",
+   "award": ""
+  },
+  {
+   "title": "AlterNet: Adaptive-Depth Mixture-of-Experts with Learned Halting for Elastic Inference",
+   "authors": "",
+   "url": "https://openreview.net/forum?id=mgftm7A3Ii",
+   "session": "Poster Session I",
+   "award": ""
+  },
+  {
+   "title": "The Recurrent Transformer: Greater Effective Depth and Reduced KV-Cache Footprint",
+   "authors": "",
+   "url": "https://openreview.net/forum?id=hkglM6NMqa",
+   "session": "Poster Session I",
+   "award": ""
+  },
+  {
+   "title": "Reconfigurable On-Chip AI for Particle Physics Detectors with Logic Neural Networks",
+   "authors": "",
+   "url": "https://openreview.net/forum?id=irRbrhOgpH",
+   "session": "Poster Session I",
+   "award": ""
+  },
+  {
+   "title": "Turnip: Tokenizers Are Secretly Context Compressors for Transformers",
+   "authors": "",
+   "url": "https://openreview.net/forum?id=He8w9GBiKF",
+   "session": "Poster Session I",
+   "award": ""
+  },
+  {
+   "title": "Parameter Scope Matters: MNE-L2 for Reliable Low-Latency ANN-to-SNN Conversion",
+   "authors": "",
+   "url": "https://openreview.net/forum?id=qCG8Xjx4P7",
+   "session": "Poster Session I",
+   "award": ""
+  },
+  {
+   "title": "Opt.Gear: Designing Hybrid Language Models for Device-Native Inference",
+   "authors": "",
+   "url": "https://openreview.net/forum?id=ZlkUDPtO1w",
+   "session": "Poster Session I",
+   "award": ""
+  },
+  {
+   "title": "Memory-based Self-Explainable Early Exit Networks",
+   "authors": "",
+   "url": "https://openreview.net/forum?id=XsCpAL988F",
+   "session": "Poster Session I",
+   "award": ""
+  },
+  {
+   "title": "Improving Efficient Recurrent Depth Via Next-Latent Alignment",
+   "authors": "",
+   "url": "https://openreview.net/forum?id=KuM2k2fB0C",
+   "session": "Poster Session I",
+   "award": ""
+  },
+  {
+   "title": "Whole-Model Quantization Below 4 Bits Per Weight for On-Device Multimodal Models",
+   "authors": "",
+   "url": "https://openreview.net/forum?id=Q6FcVpI1SO",
+   "session": "Poster Session I",
+   "award": ""
+  },
+  {
+   "title": "Below One Bit: Training Route and Budget Shape Robustness Under On-Device Storage Constraints",
+   "authors": "",
+   "url": "https://openreview.net/forum?id=uGyEuoSW6N",
+   "session": "Poster Session I",
+   "award": ""
+  },
+  {
+   "title": "EfficientXpert: Efficient Domain Adaptation for Large Language Models via Propagation-Aware Pruning",
+   "authors": "",
+   "url": "https://openreview.net/forum?id=MvxkXn7NxU",
+   "session": "Poster Session I",
+   "award": ""
+  },
+  {
+   "title": "Which Tokens Can a Device Afford to Score? Vocabulary Pruning by Log-Mass Maximization",
+   "authors": "",
+   "url": "https://openreview.net/forum?id=saxZ5CemdG",
+   "session": "Poster Session I",
+   "award": ""
+  },
+  {
+   "title": "UniCache: Adaptive Task- and Type-Aware KV Cache Compression for Unified Multimodal Models",
+   "authors": "",
+   "url": "https://openreview.net/forum?id=fvqucJnE1G",
+   "session": "Poster Session I",
+   "award": ""
+  },
+  {
+   "title": "Llama-Mobile: Efficient 2.7-Bit Quantization of VLMs",
+   "authors": "",
+   "url": "https://openreview.net/forum?id=XVKWZ1RqgH",
+   "session": "Poster Session I",
+   "award": ""
+  },
+  {
+   "title": "Linear-Time Non-Local Codec Placement for Machine Learning Model Compression",
+   "authors": "",
+   "url": "https://openreview.net/forum?id=RCtiS1lEfk",
+   "session": "Poster Session I",
+   "award": ""
+  },
+  {
+   "title": "Which Transformer Blocks Should You Keep? An Exhaustive Map of Layer-Subset Selection in a Pretrained ViT",
+   "authors": "",
+   "url": "https://openreview.net/forum?id=YOQiEN1fCo",
+   "session": "Poster Session I",
+   "award": ""
+  },
+  {
+   "title": "Quantization of Large Models with Weight Outliers and Sparsity",
+   "authors": "",
+   "url": "https://openreview.net/forum?id=2IIRCnAFch",
+   "session": "Poster Session I",
+   "award": ""
+  },
+  {
+   "title": "One Loss Is Not Enough: Cross-Objective Structured Pruning for Reasoning Vision–Language–Action Models",
+   "authors": "",
+   "url": "https://openreview.net/forum?id=NI0RSMg5MJ",
+   "session": "Poster Session I",
+   "award": ""
+  },
+  {
+   "title": "Extreme Low-Bit Inference in Reasoning Models: Failure Modes and Targeted Recovery",
+   "authors": "",
+   "url": "https://openreview.net/forum?id=GxjWtL7yqQ",
+   "session": "Poster Session I",
+   "award": ""
+  },
+  {
+   "title": "When Load-Balancing Goes Too Far: Expert Pruning in Over-Dispersed Mixture-of-Experts Models",
+   "authors": "",
+   "url": "https://openreview.net/forum?id=WG8rzkNs5w",
+   "session": "Poster Session I",
+   "award": ""
+  },
+  {
+   "title": "Knowledge Distillation from a Raw-Signal Foundation Model to a Feature-Based On-Device Sleep Stager",
+   "authors": "",
+   "url": "https://openreview.net/forum?id=HCVisKoari",
+   "session": "Poster Session I",
+   "award": ""
+  },
+  {
+   "title": "GPR: Grounding-Preserving Recovery for Quantized Vision-Language Models in Edge Deployments",
+   "authors": "",
+   "url": "https://openreview.net/forum?id=qcjddsfLU3",
+   "session": "Poster Session I",
+   "award": ""
+  },
+  {
+   "title": "The Prefill Ceiling: Quantizing the KV Cache Shortens Usable Context on Apple Silicon",
+   "authors": "",
+   "url": "https://openreview.net/forum?id=kxyJaW0y3A",
+   "session": "Poster Session I",
+   "award": ""
+  },
+  {
+   "title": "Quantization-Aware Distillation for 4-Bit On-Device Language Models",
+   "authors": "",
+   "url": "https://openreview.net/forum?id=Lc5ByfbARS",
+   "session": "Poster Session I",
+   "award": "oral"
+  },
+  {
+   "title": "A Coherent Encoder for Q2_0, and the Limits of Free Permutations",
+   "authors": "",
+   "url": "https://openreview.net/forum?id=z0OQZ9D9IW",
+   "session": "Poster Session I",
+   "award": ""
+  },
+  {
+   "title": "Teachers as Modalities: Shared–Private Factorization for Multi-Teacher Distillation",
+   "authors": "",
+   "url": "https://openreview.net/forum?id=53anfpzbYQ",
+   "session": "Poster Session I",
+   "award": ""
+  },
+  {
+   "title": "Disaggregated Quantization: Specializing LLM Prefill and Decode",
+   "authors": "",
+   "url": "https://openreview.net/forum?id=9RJBPgmGcU",
+   "session": "Poster Session I",
+   "award": ""
+  },
+  {
+   "title": "Video Token Compression via Formation and Selection Distillation in Large Vision Language Models",
+   "authors": "",
+   "url": "https://openreview.net/forum?id=dVFY6gULYT",
+   "session": "Poster Session I",
+   "award": ""
+  },
+  {
+   "title": "SLORR: Simple and Efficient In-Training Low-Rank Regularization",
+   "authors": "",
+   "url": "https://openreview.net/forum?id=XIeDzHyiaE",
+   "session": "Poster Session I",
+   "award": ""
+  },
+  {
+   "title": "Efficient and Robust Drafting with Multi-Token Prediction",
+   "authors": "",
+   "url": "https://openreview.net/forum?id=nBWPsxIeIe",
+   "session": "Poster Session I",
+   "award": ""
+  },
+  {
+   "title": "Multi-Resolution Flow Matching: Training-Free Diffusion Acceleration via Staged Sampling",
+   "authors": "",
+   "url": "https://openreview.net/forum?id=KDo9vmxv3b",
+   "session": "Poster Session I",
+   "award": ""
+  },
+  {
+   "title": "PROTEUS: Agentic Microarchitecture Search for FPGA Language-Model Accelerators",
+   "authors": "",
+   "url": "https://openreview.net/forum?id=IrM10qAFAB",
+   "session": "Poster Session I",
+   "award": ""
+  },
+  {
+   "title": "PHASEGATE: Phase-Aware CPU Retrieval Scheduling for On-Device LLMs on Unified Memory",
+   "authors": "",
+   "url": "https://openreview.net/forum?id=WMWuZwnJQi",
+   "session": "Poster Session I",
+   "award": ""
+  },
+  {
+   "title": "MemEdge: Dual-Temperature Edge-Cloud Orchestration for On-Device Persistent Memory",
+   "authors": "",
+   "url": "https://openreview.net/forum?id=wiDI2tITG2",
+   "session": "Poster Session I",
+   "award": ""
+  },
+  {
+   "title": "Certified Continuation and the Contraction Spectrum: Output-Certified Head–Block Routing for Long-Context Decoding",
+   "authors": "",
+   "url": "https://openreview.net/forum?id=qas58udFE9",
+   "session": "Poster Session I",
+   "award": ""
+  },
+  {
+   "title": "Temporal Mixture-of-Experts: Serving Memory that Scales with Active Parameters",
+   "authors": "",
+   "url": "https://openreview.net/forum?id=H55eYjDYiG",
+   "session": "Poster Session I",
+   "award": ""
+  },
+  {
+   "title": "LoopSpec: Pipelined Self-Speculative Decoding for Looped Transformers",
+   "authors": "",
+   "url": "https://openreview.net/forum?id=u1R10tk7hW",
+   "session": "Poster Session I",
+   "award": "oral"
+  },
+  {
+   "title": "StallBound: The Memory-Bandwidth Limit of Chunked Prefill",
+   "authors": "",
+   "url": "https://openreview.net/forum?id=tPo1AvXUfm",
+   "session": "Poster Session I",
+   "award": ""
+  },
+  {
+   "title": "Where Edge VLA Latency Actually Goes: Measured Scaling Laws and Staleness Admissibility for a 450M Vision–Language–Action Model",
+   "authors": "",
+   "url": "https://openreview.net/forum?id=akbJwJE2wo",
+   "session": "Poster Session I",
+   "award": ""
+  },
+  {
+   "title": "Evaluating the Applicability of LLM Inference Optimizations on Apple Silicon",
+   "authors": "",
+   "url": "https://openreview.net/forum?id=Y6fgNlFNL6",
+   "session": "Poster Session I",
+   "award": ""
+  },
+  {
+   "title": "The Price of Precision: A Calibrated Cost Model for Mixed-Precision LLM Serving",
+   "authors": "",
+   "url": "https://openreview.net/forum?id=4VoMlQdwvT",
+   "session": "Poster Session I",
+   "award": ""
+  },
+  {
+   "title": "Intelligence per Watt: Measuring Intelligence Efficiency of Local AI",
+   "authors": "",
+   "url": "https://openreview.net/forum?id=wOIDFKX1vd",
+   "session": "Poster Session I",
+   "award": ""
+  },
+  {
+   "title": "DualVLN on Jetson Thor: Measuring Inference Cost, Observation Freshness, and Navigation Quality",
+   "authors": "",
+   "url": "https://openreview.net/forum?id=Ei1Wgdo2I0",
+   "session": "Poster Session I",
+   "award": ""
+  },
+  {
+   "title": "Benchmarking Human-Video-Prompted Robot Adaptation under Deployment Scene Constraints",
+   "authors": "",
+   "url": "https://openreview.net/forum?id=Bm5ppipQbN",
+   "session": "Poster Session I",
+   "award": "oral"
+  },
+  {
+   "title": "Forward-Only Test-Time Adaptation for Spiking Neural Networks",
+   "authors": "",
+   "url": "https://openreview.net/forum?id=AifoLsFO76",
+   "session": "Poster Session II",
+   "award": ""
+  },
+  {
+   "title": "Signal-Driven Fusion for Stable Federated Vision-Language Model Personalization",
+   "authors": "",
+   "url": "https://openreview.net/forum?id=0PrDpnW20P",
+   "session": "Poster Session II",
+   "award": ""
+  },
+  {
+   "title": "Agents unlock new capabilities through Switching LoRA Adapters as a Tool (SLAaaT)",
+   "authors": "",
+   "url": "https://openreview.net/forum?id=PXO9Qvr7cw",
+   "session": "Poster Session II",
+   "award": ""
+  },
+  {
+   "title": "FedSym: A Symbolic Framework for Communication-Efficient Federated Learning",
+   "authors": "",
+   "url": "https://openreview.net/forum?id=ySMLagfDVE",
+   "session": "Poster Session II",
+   "award": ""
+  },
+  {
+   "title": "When Does Fine-Tuning Overtake Prompting? An Accuracy and Cost Analysis of Small Language Models on Narrow Tasks",
+   "authors": "",
+   "url": "https://openreview.net/forum?id=XFSEKRwBKO",
+   "session": "Poster Session II",
+   "award": ""
+  },
+  {
+   "title": "Robust Parameter-Efficient LLM Adaptation on Analog Hardware",
+   "authors": "",
+   "url": "https://openreview.net/forum?id=lexgaqOvuC",
+   "session": "Poster Session II",
+   "award": ""
+  },
+  {
+   "title": "On-Device FoRA: Native Device Fine-Tuning with Selective Riemannian Adaptation",
+   "authors": "",
+   "url": "https://openreview.net/forum?id=dvjBouWow5",
+   "session": "Poster Session II",
+   "award": ""
+  },
+  {
+   "title": "DCM-SAM: Defect-Conditioned Mixture of LoRA Experts for NPU-Deployed AM Defect Segmentation",
+   "authors": "",
+   "url": "https://openreview.net/forum?id=Ehh5nUkKCM",
+   "session": "Poster Session II",
+   "award": ""
+  },
+  {
+   "title": "A Neighbor-based Expansion Approach to Graph Federated Recommendation",
+   "authors": "",
+   "url": "https://openreview.net/forum?id=qxSOKF3wRg",
+   "session": "Poster Session II",
+   "award": ""
+  },
+  {
+   "title": "Self-Growing On-Device AI Model Expanding Parametric Memory Without Rewriting Factual Knowledge",
+   "authors": "",
+   "url": "https://openreview.net/forum?id=knujCoKDD3",
+   "session": "Poster Session II",
+   "award": ""
+  },
+  {
+   "title": "On-Device Omni-Modal Search on Apple Silicon",
+   "authors": "",
+   "url": "https://openreview.net/forum?id=FrCqpd5qck",
+   "session": "Poster Session II",
+   "award": ""
+  },
+  {
+   "title": "Group Think: Collaborative Parallel Reasoning Model",
+   "authors": "",
+   "url": "https://openreview.net/forum?id=TSrcywxnPM",
+   "session": "Poster Session II",
+   "award": ""
+  },
+  {
+   "title": "Towards Lightweight Visual Routing for Mobile Agents via Fine-Grained Screenshot Synthesis",
+   "authors": "",
+   "url": "https://openreview.net/forum?id=umdC2BfHOe",
+   "session": "Poster Session II",
+   "award": ""
+  },
+  {
+   "title": "OpenJarvis: Personal AI, On Personal Devices",
+   "authors": "",
+   "url": "https://openreview.net/forum?id=hUgNr4vy9w",
+   "session": "Poster Session II",
+   "award": ""
+  },
+  {
+   "title": "LFM2.5 Encoders: On-Device Retrieval, Reranking, and Routing for Agentic Workflows",
+   "authors": "",
+   "url": "https://openreview.net/forum?id=z3PExaqttL",
+   "session": "Poster Session II",
+   "award": ""
+  },
+  {
+   "title": "Lightweight, Provenance-Aware Retrieval Gating for Vision–Language Inference on Resource-Constrained Devices",
+   "authors": "",
+   "url": "https://openreview.net/forum?id=0myfekX40D",
+   "session": "Poster Session II",
+   "award": ""
+  },
+  {
+   "title": "Agentic RF Intelligence: Multi-Timescale 6G Sensing and Reasoning with On-Device Foundation Models",
+   "authors": "",
+   "url": "https://openreview.net/forum?id=szZygD4bTa",
+   "session": "Poster Session II",
+   "award": ""
+  },
+  {
+   "title": "ixi-sLM: On-Device sLM for AI Call Agent Service",
+   "authors": "",
+   "url": "https://openreview.net/forum?id=PrK01zEfOJ",
+   "session": "Poster Session II",
+   "award": ""
+  },
+  {
+   "title": "On-Device Financial Claim Verification at Cloud-Level Accuracy",
+   "authors": "",
+   "url": "https://openreview.net/forum?id=8h77fyEdCu",
+   "session": "Poster Session II",
+   "award": ""
+  },
+  {
+   "title": "Selective On-Device File Routing over User Defined Taxonomies",
+   "authors": "",
+   "url": "https://openreview.net/forum?id=6XqaiCIgft",
+   "session": "Poster Session II",
+   "award": ""
+  },
+  {
+   "title": "Efficient Local Vocabulary Selection for Context-Aware Augmentative Communication",
+   "authors": "",
+   "url": "https://openreview.net/forum?id=WOxRzXaGrs",
+   "session": "Poster Session II",
+   "award": ""
+  },
+  {
+   "title": "Depth-Aware Hybrid On-Device/Cloud Perception for Controllable Mobile Photo Editing",
+   "authors": "",
+   "url": "https://openreview.net/forum?id=5lm5aFB4pm",
+   "session": "Poster Session II",
+   "award": ""
+  },
+  {
+   "title": "A Study of Accelerating Flow-Based VLA Inference via a Plug-and-Play Episodic Cache",
+   "authors": "",
+   "url": "https://openreview.net/forum?id=IvRAGEgQwU",
+   "session": "Poster Session II",
+   "award": ""
+  },
+  {
+   "title": "GLIMPSE: Real-Time Text Recognition and Contextual Understanding for VQA in Wearables",
+   "authors": "",
+   "url": "https://openreview.net/forum?id=V19iypCwrR",
+   "session": "Poster Session II",
+   "award": ""
+  },
+  {
+   "title": "Progressive UAV Video Token Communication for Bandwidth-Limited Wireless Transmission",
+   "authors": "",
+   "url": "https://openreview.net/forum?id=Osw4wzeF6r",
+   "session": "Poster Session II",
+   "award": ""
+  },
+  {
+   "title": "Tap2Listen: Instant Target Switching for Streaming Audio-Visual Speaker Extraction",
+   "authors": "",
+   "url": "https://openreview.net/forum?id=RmadaYLE5i",
+   "session": "Poster Session II",
+   "award": ""
+  },
+  {
+   "title": "StreamSE: Neural Audio Codec-based Streaming Speech Enhancement for On-device Inference",
+   "authors": "",
+   "url": "https://openreview.net/forum?id=zazT7Ceq5W",
+   "session": "Poster Session II",
+   "award": ""
+  },
+  {
+   "title": "Input-Adaptive Gating of a Dehazing Front-End for On-Device Perception in Smoke-Obscured Environments",
+   "authors": "",
+   "url": "https://openreview.net/forum?id=GsLvy6gcvM",
+   "session": "Poster Session II",
+   "award": ""
+  },
+  {
+   "title": "Spatial Temporal Reasoning Models for Accurate and Efficient Vision-Based Localization",
+   "authors": "",
+   "url": "https://openreview.net/forum?id=psxhBbWDFZ",
+   "session": "Poster Session II",
+   "award": ""
+  },
+  {
+   "title": "DexHoldem: Playing Texas Hold'em with Dexterous Embodied System",
+   "authors": "",
+   "url": "https://openreview.net/forum?id=xGYUK3jl7s",
+   "session": "Poster Session II",
+   "award": ""
+  },
+  {
+   "title": "Measured Structure as Self-Supervision: Phase-Equivariant Latent Dynamics for Cyclic Biosignals",
+   "authors": "",
+   "url": "https://openreview.net/forum?id=9EAzzUWo9V",
+   "session": "Poster Session II",
+   "award": ""
+  },
+  {
+   "title": "AffordVLA: Implicit Affordance Representation Alignment for Vision-Language-Action Models",
+   "authors": "",
+   "url": "https://openreview.net/forum?id=yZxqtQuB1h",
+   "session": "Poster Session II",
+   "award": ""
+  },
+  {
+   "title": "The Optimal Brain Size for a Body",
+   "authors": "",
+   "url": "https://openreview.net/forum?id=UZULYA92uZ",
+   "session": "Poster Session II",
+   "award": ""
+  },
+  {
+   "title": "History-Augmented Temporal Attention for Waypoint Handoff in NMPC Policy Distillation",
+   "authors": "",
+   "url": "https://openreview.net/forum?id=u5TutTz3Fh",
+   "session": "Poster Session II",
+   "award": ""
+  },
+  {
+   "title": "Geometry-Preserving Inference for Multi-Agent Motion Models",
+   "authors": "",
+   "url": "https://openreview.net/forum?id=q2oAq1ap5q",
+   "session": "Poster Session II",
+   "award": ""
+  },
+  {
+   "title": "FirmVLA: Sequence-SLO Serving for Heterogeneous VLA Fleets",
+   "authors": "",
+   "url": "https://openreview.net/forum?id=lW9ZhfLCOK",
+   "session": "Poster Session II",
+   "award": ""
+  },
+  {
+   "title": "Eliminating Nondeterminism in LLM Inference via Integer-Only Arithmetic",
+   "authors": "",
+   "url": "https://openreview.net/forum?id=yCJPh9NkW1",
+   "session": "Poster Session II",
+   "award": ""
+  },
+  {
+   "title": "Where Privacy Noise Belongs in On-Device AI: Rare-Signal Measurement in Conversational Advertising",
+   "authors": "",
+   "url": "https://openreview.net/forum?id=TZEzjsl6YQ",
+   "session": "Poster Session II",
+   "award": ""
+  },
+  {
+   "title": "Confidently Wrong, Silently So: Auditing Undetectable Failures of a Deployed On-Device Language Model",
+   "authors": "",
+   "url": "https://openreview.net/forum?id=IawfA3tqNt",
+   "session": "Poster Session II",
+   "award": ""
+  },
+  {
+   "title": "Right Tool, Wrong Arguments: Permission Drift in Quantized Tool-Calling LLMs",
+   "authors": "",
+   "url": "https://openreview.net/forum?id=KSOsUTVeAe",
+   "session": "Poster Session II",
+   "award": ""
+  },
+  {
+   "title": "Compression has an accent: aggregate PTQ benchmarks hide who pays for on-device speech recognition",
+   "authors": "",
+   "url": "https://openreview.net/forum?id=ZfTgHjTHWZ",
+   "session": "Poster Session II",
+   "award": ""
+  },
+  {
+   "title": "Same Text, Different Prediction: Serving-Context Nondeterminism in Text Classifiers",
+   "authors": "",
+   "url": "https://openreview.net/forum?id=XY1Po1fvoq",
+   "session": "Poster Session II",
+   "award": ""
+  },
+  {
+   "title": "Models that Miss Together: Dependence-Aware Conformal Routing for Language Models",
+   "authors": "",
+   "url": "https://openreview.net/forum?id=wkzOiJ835S",
+   "session": "Poster Session II",
+   "award": ""
+  },
+  {
+   "title": "ElasticInfer: Safe Contextual Model Routing under Dynamic Edge-Resource Constraints",
+   "authors": "",
+   "url": "https://openreview.net/forum?id=JqMwrLoK5i",
+   "session": "Poster Session II",
+   "award": ""
+  },
+  {
+   "title": "Evaluating Agent Fidelity Beyond Capability for Local Multi-Agent Decisions",
+   "authors": "",
+   "url": "https://openreview.net/forum?id=AY0R7aimNg",
+   "session": "Poster Session II",
+   "award": ""
+  },
+  {
+   "title": "Same Policy, Different Artifacts: Paired Task Audits for On-Device Neural Control",
+   "authors": "",
+   "url": "https://openreview.net/forum?id=gvQyNdXzRc",
+   "session": "Poster Session II",
+   "award": ""
+  },
+  {
+   "title": "Quantizing Pathology Foundation Models for Local Deployment: Clinical Robustness and Backend-Dependent Efficiency",
+   "authors": "",
+   "url": "https://openreview.net/forum?id=0nLGovAsKv",
+   "session": "Poster Session II",
+   "award": ""
+  },
+  {
+   "title": "Beyond the Emulator: Bridging the Sim-to-Real Gap in Mobile Agent Benchmarking",
+   "authors": "",
+   "url": "https://openreview.net/forum?id=0rA1AvKI8I",
+   "session": "Poster Session II",
+   "award": ""
+  },
+  {
+   "title": "The Gap Is the Loop: What Background Work Really Costs On-Device LLM Decode on Apple Silicon",
+   "authors": "",
+   "url": "https://openreview.net/forum?id=W6ubMJ6Mnj",
+   "session": "Poster Session II",
+   "award": ""
+  }
+ ]
+}

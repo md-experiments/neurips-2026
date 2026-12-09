@@ -1,0 +1,203 @@
+{
+ "id": "137489",
+ "title": "ML for Systems",
+ "website": "https://mlforsystems.org/",
+ "organizers": [
+  "Dan Zhang",
+  "Xinlei XU",
+  "Mangpo Phothilimthana",
+  "Divya Mahajan",
+  "Haoran Qiu",
+  "Patrick Musau"
+ ],
+ "source": "workshop website",
+ "schedule_source": "https://mlforsystems.org/schedule.html",
+ "papers_source": "https://mlforsystems.org/schedule.html",
+ "retrieved": "2026-12-09",
+ "notes": "Site found at mlforsystems.org (2026 edition, Dec 12, ICC Sydney MR C4.5). No accepted-papers list is published for 2026; papers holds only the four spotlight talks, and their 'authors' are the presenters named in the schedule, not full author lists. The panel has no title on the site.",
+ "items": [
+  {
+   "start": "08:30",
+   "end": "08:40",
+   "type": "other",
+   "session": "Opening Remarks",
+   "title": "Opening Remarks",
+   "speakers": "",
+   "url": ""
+  },
+  {
+   "start": "08:40",
+   "end": "09:25",
+   "type": "talk",
+   "session": "Keynote",
+   "title": "Codesign Powering the Intelligence Era",
+   "speakers": "Partha Ranganathan (Google)",
+   "url": ""
+  },
+  {
+   "start": "09:25",
+   "end": "09:55",
+   "type": "talk",
+   "session": "Invited",
+   "title": "High-Level Kernel Programming Meets Agents and Megakernels",
+   "speakers": "Jason Ansel (Meta)",
+   "url": ""
+  },
+  {
+   "start": "09:55",
+   "end": "10:25",
+   "type": "talk",
+   "session": "Invited",
+   "title": "Physical Intelligence: Algorithm to Hardware",
+   "speakers": "Saibal Mukhopadhyay (Georgia Tech)",
+   "url": ""
+  },
+  {
+   "start": "10:25",
+   "end": "10:40",
+   "type": "break",
+   "session": "Coffee Break",
+   "title": "Coffee Break",
+   "speakers": "",
+   "url": ""
+  },
+  {
+   "start": "10:40",
+   "end": "11:40",
+   "type": "panel",
+   "session": "Panel",
+   "title": "Panel",
+   "speakers": "Azalia Mirhoseini (Ricursive), Ion Stoica (UC Berkeley), Partha Ranganathan (Google), Saibal Mukhopadhyay (Georgia Tech)",
+   "url": ""
+  },
+  {
+   "start": "11:40",
+   "end": "12:30",
+   "type": "posters",
+   "session": "Poster Session 1",
+   "title": "Poster Session 1",
+   "speakers": "",
+   "url": ""
+  },
+  {
+   "start": "12:30",
+   "end": "13:30",
+   "type": "break",
+   "session": "Lunch Break",
+   "title": "Lunch Break",
+   "speakers": "",
+   "url": ""
+  },
+  {
+   "start": "13:30",
+   "end": "14:15",
+   "type": "panel",
+   "session": "Fireside Chat",
+   "title": "Fireside Chat: Behnam Neyshabur",
+   "speakers": "Behnam Neyshabur (Mirendil)",
+   "url": ""
+  },
+  {
+   "start": "14:15",
+   "end": "14:45",
+   "type": "talk",
+   "session": "Invited",
+   "title": "Towards a Learning-Directed Operating System",
+   "speakers": "Aditya Akella (UT Austin)",
+   "url": ""
+  },
+  {
+   "start": "14:45",
+   "end": "15:00",
+   "type": "break",
+   "session": "Coffee Break",
+   "title": "Coffee Break",
+   "speakers": "",
+   "url": ""
+  },
+  {
+   "start": "15:00",
+   "end": "15:30",
+   "type": "talk",
+   "session": "Invited",
+   "title": "Security in the Age of Agentic AI",
+   "speakers": "Katherine Lee (OpenAI)",
+   "url": ""
+  },
+  {
+   "start": "15:30",
+   "end": "15:40",
+   "type": "talk",
+   "session": "Spotlight 1",
+   "title": "Coco: An Agentic Copilot for the Hardware–Software Co-Design Lifecycle",
+   "speakers": "Samuel Kushnir & Kavya Sreedhar (Google DeepMind)",
+   "url": ""
+  },
+  {
+   "start": "15:40",
+   "end": "15:50",
+   "type": "talk",
+   "session": "Spotlight 2",
+   "title": "MaxKernel: Agentic Kernel Generation for TPUs",
+   "speakers": "Sethu Sankaran (Google)",
+   "url": ""
+  },
+  {
+   "start": "15:50",
+   "end": "16:00",
+   "type": "talk",
+   "session": "Spotlight 3",
+   "title": "SpecRouter: Learned Cost-Aware Selection Among Heterogeneous Speculative Drafters",
+   "speakers": "Jennifer Zhu (Microsoft)",
+   "url": ""
+  },
+  {
+   "start": "16:00",
+   "end": "16:10",
+   "type": "talk",
+   "session": "Spotlight 4",
+   "title": "Exploiting answer-invariant redundancies in satellite imagery for efficient VLM inference on edge",
+   "speakers": "Ishani Janveja (UIUC)",
+   "url": ""
+  },
+  {
+   "start": "16:10",
+   "end": "17:00",
+   "type": "posters",
+   "session": "Poster Session 2",
+   "title": "Poster Session 2",
+   "speakers": "",
+   "url": ""
+  }
+ ],
+ "papers": [
+  {
+   "title": "Coco: An Agentic Copilot for the Hardware–Software Co-Design Lifecycle",
+   "authors": "Samuel Kushnir & Kavya Sreedhar (Google DeepMind)",
+   "url": "",
+   "session": "",
+   "award": "spotlight"
+  },
+  {
+   "title": "MaxKernel: Agentic Kernel Generation for TPUs",
+   "authors": "Sethu Sankaran (Google)",
+   "url": "",
+   "session": "",
+   "award": "spotlight"
+  },
+  {
+   "title": "SpecRouter: Learned Cost-Aware Selection Among Heterogeneous Speculative Drafters",
+   "authors": "Jennifer Zhu (Microsoft)",
+   "url": "",
+   "session": "",
+   "award": "spotlight"
+  },
+  {
+   "title": "Exploiting answer-invariant redundancies in satellite imagery for efficient VLM inference on edge",
+   "authors": "Ishani Janveja (UIUC)",
+   "url": "",
+   "session": "",
+   "award": "spotlight"
+  }
+ ]
+}

@@ -1,0 +1,215 @@
+{
+ "id": "137520",
+ "title": "Collaborative, Open, and Decentralized Training of Foundation Models",
+ "website": "https://collaborative-open-decentralized-fomo.github.io/",
+ "organizers": [
+  "Thalaiyasingam Ajanthan",
+  "Sameera Ramasinghe",
+  "Benjamin Thérien",
+  "Anastasia Koloskova",
+  "Kaja Gruntkowska",
+  "Eugene Belilovsky",
+  "Aakanksha Chowdhery",
+  "Nicholas Lane",
+  "Aj"
+ ],
+ "source": "workshop website",
+ "schedule_source": "https://collaborative-open-decentralized-fomo.github.io/#schedule",
+ "papers_source": "https://collaborative-open-decentralized-fomo.github.io/#schedule",
+ "retrieved": "2026-12-09",
+ "notes": "Site states Friday 11 December 2026, all times Sydney (AEDT); printed in 12-hour form without am/pm and converted to 24-hour. Four invited talks and Nic Lane's talk have no title; the 14:30 'Protocol NanoGPT' slot has no speaker listed (typed talk by assumption). The site has no accepted-papers page: only the 4 contributed-talk papers are listed (no authors), recorded as orals; the 18 posters are not named.",
+ "items": [
+  {
+   "start": "08:45",
+   "end": "09:00",
+   "type": "other",
+   "session": "Opening remarks",
+   "title": "Opening remarks",
+   "speakers": "Organizers",
+   "url": ""
+  },
+  {
+   "start": "09:00",
+   "end": "09:30",
+   "type": "talk",
+   "session": "Invited talk",
+   "title": "Invited talk: Virginia Smith",
+   "speakers": "Virginia Smith",
+   "url": ""
+  },
+  {
+   "start": "09:30",
+   "end": "10:00",
+   "type": "talk",
+   "session": "Invited talk",
+   "title": "Invited talk: Alexander Long",
+   "speakers": "Alexander Long",
+   "url": ""
+  },
+  {
+   "start": "10:00",
+   "end": "10:15",
+   "type": "break",
+   "session": "Coffee break",
+   "title": "Coffee break",
+   "speakers": "",
+   "url": ""
+  },
+  {
+   "start": "10:15",
+   "end": "10:45",
+   "type": "talk",
+   "session": "Invited talk",
+   "title": "Invited talk: Peter Richtárik",
+   "speakers": "Peter Richtárik",
+   "url": ""
+  },
+  {
+   "start": "10:45",
+   "end": "11:15",
+   "type": "talk",
+   "session": "Invited talk",
+   "title": "Pushing Frontiers in Open Language Model Post-Training",
+   "speakers": "Nathan Lambert",
+   "url": ""
+  },
+  {
+   "start": "11:15",
+   "end": "11:27",
+   "type": "talk",
+   "session": "Contributed talk",
+   "title": "TMax: A Simple Recipe for Terminal Agents",
+   "speakers": "",
+   "url": "https://openreview.net/forum?id=vXz4dltrPp"
+  },
+  {
+   "start": "11:27",
+   "end": "11:39",
+   "type": "talk",
+   "session": "Contributed talk",
+   "title": "SeedFlood: Toward Scalable Decentralized LLM Fine-tuning via Zeroth Order Optimization",
+   "speakers": "",
+   "url": "https://openreview.net/forum?id=QAqytXjNA2"
+  },
+  {
+   "start": "11:39",
+   "end": "11:51",
+   "type": "talk",
+   "session": "Contributed talk",
+   "title": "SESAME: Communication-Optimal Secure Aggregation for Sign-Based Federated Learning",
+   "speakers": "",
+   "url": "https://openreview.net/forum?id=0AKnKn9l9v"
+  },
+  {
+   "start": "11:51",
+   "end": "12:03",
+   "type": "talk",
+   "session": "Contributed talk",
+   "title": "GridFlow: Decentralized Block-Based Flow Matching",
+   "speakers": "",
+   "url": "https://openreview.net/forum?id=0FddZoRO3w"
+  },
+  {
+   "start": "12:03",
+   "end": "12:15",
+   "type": "talk",
+   "session": "Talk",
+   "title": "Talk: Nic Lane",
+   "speakers": "Nic Lane",
+   "url": ""
+  },
+  {
+   "start": "12:15",
+   "end": "13:30",
+   "type": "break",
+   "session": "Lunch",
+   "title": "Lunch",
+   "speakers": "",
+   "url": ""
+  },
+  {
+   "start": "13:30",
+   "end": "14:00",
+   "type": "talk",
+   "session": "Invited talk",
+   "title": "A proposal for a Collaborative Stack for Frontier-Scale 360-Open LLMs",
+   "speakers": "Ion Stoica",
+   "url": ""
+  },
+  {
+   "start": "14:00",
+   "end": "14:30",
+   "type": "talk",
+   "session": "Invited talk",
+   "title": "Invited talk: Max Ryabinin",
+   "speakers": "Max Ryabinin",
+   "url": ""
+  },
+  {
+   "start": "14:30",
+   "end": "14:45",
+   "type": "talk",
+   "session": "Afternoon: Invited Talks, Posters, and Panel",
+   "title": "Protocol NanoGPT",
+   "speakers": "",
+   "url": ""
+  },
+  {
+   "start": "14:45",
+   "end": "15:45",
+   "type": "posters",
+   "session": "Poster session",
+   "title": "Poster session (18 posters) + coffee break",
+   "speakers": "All poster authors",
+   "url": ""
+  },
+  {
+   "start": "15:45",
+   "end": "16:45",
+   "type": "panel",
+   "session": "Panel",
+   "title": "Panel discussion & Q&A",
+   "speakers": "Invited speakers",
+   "url": ""
+  },
+  {
+   "start": "16:45",
+   "end": "17:00",
+   "type": "other",
+   "session": "Awards & closing remarks",
+   "title": "Awards & closing remarks",
+   "speakers": "Organizers",
+   "url": ""
+  }
+ ],
+ "papers": [
+  {
+   "title": "TMax: A Simple Recipe for Terminal Agents",
+   "authors": "",
+   "url": "https://openreview.net/forum?id=vXz4dltrPp",
+   "session": "",
+   "award": "oral"
+  },
+  {
+   "title": "SeedFlood: Toward Scalable Decentralized LLM Fine-tuning via Zeroth Order Optimization",
+   "authors": "",
+   "url": "https://openreview.net/forum?id=QAqytXjNA2",
+   "session": "",
+   "award": "oral"
+  },
+  {
+   "title": "SESAME: Communication-Optimal Secure Aggregation for Sign-Based Federated Learning",
+   "authors": "",
+   "url": "https://openreview.net/forum?id=0AKnKn9l9v",
+   "session": "",
+   "award": "oral"
+  },
+  {
+   "title": "GridFlow: Decentralized Block-Based Flow Matching",
+   "authors": "",
+   "url": "https://openreview.net/forum?id=0FddZoRO3w",
+   "session": "",
+   "award": "oral"
+  }
+ ]
+}

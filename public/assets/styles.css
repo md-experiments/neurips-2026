@@ -122,7 +122,7 @@ a{color:inherit}
 .nx-vote{padding:2px 8px;border:1px solid var(--color-border-line);border-radius:999px;background:var(--color-panel);color:var(--color-fg);font:inherit;font-size:var(--cds-font-size-caption);font-variant-numeric:tabular-nums;cursor:pointer;white-space:nowrap}
 .nx-vote[aria-pressed="true"]{background:var(--color-fg);color:var(--color-bg);border-color:var(--color-fg)}
 .nx-ev .nx-vote{font-size:.85em}
-.nx #list,.nx #calendar,.nx #hier{scroll-margin-top:calc(var(--nx-bar) + 8px)}
+.nx #list,.nx #calendar,.nx #hier,.nx #inside{scroll-margin-top:calc(var(--nx-bar) + 8px)}
 .nx-stars{color:var(--color-warn);white-space:nowrap;letter-spacing:1px;cursor:help}
 .nx-stars-in{color:var(--color-warn);font-size:.85em;font-weight:600;cursor:help}
 
@@ -170,3 +170,10 @@ a{color:inherit}
 .sm-how .nx-sub{margin-top:var(--cds-gap-sm);font-size:var(--cds-font-size-body)}
 .sm-download{align-self:flex-start}
 @media print{.sm-download,.sm-find,.nx-topbar{display:none}}
+
+/* one workshop open: what it is and the way back */
+.nx-inside{display:flex;flex-direction:column;gap:6px;align-items:flex-start;border-left:4px solid var(--color-ok)}
+.nx-inside.nx-off{display:none}
+.nx-inside-title{font-weight:var(--cds-font-weight-medium)}
+.nx-inside .nx-muted{font-size:var(--cds-font-size-caption)}
+.nx-table .nx-link{text-align:left}

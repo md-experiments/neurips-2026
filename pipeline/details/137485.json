@@ -1,0 +1,283 @@
+{
+ "id": "137485",
+ "title": "Symmetry and Geometry in Neural Representations NeurIPS Workshops 2026",
+ "website": "https://neurreps.org/",
+ "organizers": [
+  "Francisco Acosta",
+  "David Klindt",
+  "Louisa Cornelis",
+  "Alison Pouplin",
+  "Nina Miolane",
+  "Fatih Dinc"
+ ],
+ "source": "workshop website",
+ "schedule_source": "https://neurreps.org/#schedule",
+ "papers_source": "https://neurreps.org/#schedule",
+ "retrieved": "2026-12-09",
+ "notes": "Schedule taken from the Schedule section of the home page (site states Fri Dec 11, Hall 4, ICC Sydney; the page source calls it tentative). Times printed in 12-hour form were converted to 24-hour; it runs 08:45–18:05, past the 17:00 NeurIPS slot. The site has no full accepted-paper list (papers are only on OpenReview); the 9 papers listed are the spotlight talks named in the schedule, with only the presenter given, not the author list.",
+ "items": [
+  {
+   "start": "08:45",
+   "end": "09:00",
+   "type": "other",
+   "session": "Opening remarks",
+   "title": "Introduction & Opening Remarks",
+   "speakers": "Louisa Cornelis (UC Santa Barbara) — Organizer",
+   "url": ""
+  },
+  {
+   "start": "09:00",
+   "end": "09:30",
+   "type": "talk",
+   "session": "Session I — Symmetry and Geometric Priors in Machine Learning",
+   "title": "Geometry-Aware Generative Models for Cellular, Molecular and Neural Data",
+   "speakers": "Smita Krishnaswamy (Yale University)",
+   "url": ""
+  },
+  {
+   "start": "09:30",
+   "end": "10:00",
+   "type": "talk",
+   "session": "Session I — Symmetry and Geometric Priors in Machine Learning",
+   "title": "Representation Learning in Graph Foundation Models",
+   "speakers": "Mikhail Galkin (Google DeepMind)",
+   "url": ""
+  },
+  {
+   "start": "10:00",
+   "end": "10:30",
+   "type": "talk",
+   "session": "Spotlight Talks — Extended Abstract Track",
+   "title": "Broken scale symmetries in undercomplete linear autoencoders",
+   "speakers": "Farhad Pashakhanloo",
+   "url": ""
+  },
+  {
+   "start": "10:00",
+   "end": "10:30",
+   "type": "talk",
+   "session": "Spotlight Talks — Extended Abstract Track",
+   "title": "Character Subspaces Leave No Room for Grokking",
+   "speakers": "Chon-Fai Kam",
+   "url": ""
+  },
+  {
+   "start": "10:00",
+   "end": "10:30",
+   "type": "talk",
+   "session": "Spotlight Talks — Extended Abstract Track",
+   "title": "EquiSolv: O(3)-Equivariant Neural Networks for Predicting Protein Solvation Free Energy Fields",
+   "speakers": "Masoud Ramuz",
+   "url": ""
+  },
+  {
+   "start": "10:30",
+   "end": "12:00",
+   "type": "posters",
+   "session": "Poster Session I",
+   "title": "Poster Session I",
+   "speakers": "",
+   "url": ""
+  },
+  {
+   "start": "12:00",
+   "end": "13:00",
+   "type": "break",
+   "session": "Lunch Break",
+   "title": "Lunch Break",
+   "speakers": "",
+   "url": ""
+  },
+  {
+   "start": "13:00",
+   "end": "13:30",
+   "type": "talk",
+   "session": "Session II — Representation Geometry Across Biological and Artificial Neural Networks",
+   "title": "Do World Models need Objects?",
+   "speakers": "Thomas Kipf (Google DeepMind)",
+   "url": ""
+  },
+  {
+   "start": "13:30",
+   "end": "14:00",
+   "type": "talk",
+   "session": "Session II — Representation Geometry Across Biological and Artificial Neural Networks",
+   "title": "Multi-Agent Reinforcement Learning for Understanding Neural Computation",
+   "speakers": "Kanaka Rajan (Harvard Medical School & Kempner Institute)",
+   "url": ""
+  },
+  {
+   "start": "14:00",
+   "end": "14:30",
+   "type": "talk",
+   "session": "Spotlight Talks — Proceedings Track",
+   "title": "The Computational Value of Sensory-Aligned Receptive Fields Depends on Neuronal Expressivity",
+   "speakers": "Agnese Adorante",
+   "url": ""
+  },
+  {
+   "start": "14:00",
+   "end": "14:30",
+   "type": "talk",
+   "session": "Spotlight Talks — Proceedings Track",
+   "title": "Diffusion Operator Geometry of Feedforward Representations",
+   "speakers": "Kanishka Reddy",
+   "url": ""
+  },
+  {
+   "start": "14:00",
+   "end": "14:30",
+   "type": "talk",
+   "session": "Spotlight Talks — Proceedings Track",
+   "title": "Identifiability of Deep Normalized Attention: Or, Machine Verified Proofs for Neuroalgebraic Geometry",
+   "speakers": "James Amarel",
+   "url": ""
+  },
+  {
+   "start": "14:30",
+   "end": "15:00",
+   "type": "break",
+   "session": "Coffee Break",
+   "title": "Coffee Break",
+   "speakers": "",
+   "url": ""
+  },
+  {
+   "start": "15:00",
+   "end": "15:30",
+   "type": "talk",
+   "session": "Session III — Geometric and Topological Methods for Scientific Discovery",
+   "title": "The Quest for Representational Universals",
+   "speakers": "Phillip Isola (MIT)",
+   "url": ""
+  },
+  {
+   "start": "15:30",
+   "end": "16:00",
+   "type": "talk",
+   "session": "Session III — Geometric and Topological Methods for Scientific Discovery",
+   "title": "Neuron activities steer attractors approximation during memory processing in mice",
+   "speakers": "Peng (Paul) Yuan (Fudan University)",
+   "url": ""
+  },
+  {
+   "start": "16:00",
+   "end": "16:30",
+   "type": "panel",
+   "session": "Panel",
+   "title": "Panel: Topology, Geometry, and Neuroscience — Towards a Unified Framework",
+   "speakers": "Aditya Nair, Hidenori Tanaka (moderator: David Klindt)",
+   "url": ""
+  },
+  {
+   "start": "16:30",
+   "end": "17:00",
+   "type": "talk",
+   "session": "Spotlight Talks — Extended Abstract Track",
+   "title": "Spokes, not a Ring: Testing Continuity of Representation Manifolds",
+   "speakers": "Diksha Gupta",
+   "url": ""
+  },
+  {
+   "start": "16:30",
+   "end": "17:00",
+   "type": "talk",
+   "session": "Spotlight Talks — Extended Abstract Track",
+   "title": "Large-Scale In Silico Analysis of Visual Property Representations Across Cortical Regions and Representational Metrics",
+   "speakers": "Colin Conwell",
+   "url": ""
+  },
+  {
+   "start": "16:30",
+   "end": "17:00",
+   "type": "talk",
+   "session": "Spotlight Talks — Extended Abstract Track",
+   "title": "Functionally Equivalent, Structurally Distinct Solutions in Low-Rank Recurrent Networks",
+   "speakers": "Yoav Ger",
+   "url": ""
+  },
+  {
+   "start": "17:00",
+   "end": "17:05",
+   "type": "other",
+   "session": "Best Paper Awards",
+   "title": "Best Paper Awards",
+   "speakers": "",
+   "url": ""
+  },
+  {
+   "start": "17:05",
+   "end": "18:05",
+   "type": "posters",
+   "session": "Poster Session II",
+   "title": "Poster Session II",
+   "speakers": "",
+   "url": ""
+  }
+ ],
+ "papers": [
+  {
+   "title": "Broken scale symmetries in undercomplete linear autoencoders",
+   "authors": "Farhad Pashakhanloo (presenter)",
+   "url": "",
+   "session": "Spotlight Talks — Extended Abstract Track",
+   "award": "spotlight"
+  },
+  {
+   "title": "Character Subspaces Leave No Room for Grokking",
+   "authors": "Chon-Fai Kam (presenter)",
+   "url": "",
+   "session": "Spotlight Talks — Extended Abstract Track",
+   "award": "spotlight"
+  },
+  {
+   "title": "EquiSolv: O(3)-Equivariant Neural Networks for Predicting Protein Solvation Free Energy Fields",
+   "authors": "Masoud Ramuz (presenter)",
+   "url": "",
+   "session": "Spotlight Talks — Extended Abstract Track",
+   "award": "spotlight"
+  },
+  {
+   "title": "The Computational Value of Sensory-Aligned Receptive Fields Depends on Neuronal Expressivity",
+   "authors": "Agnese Adorante (presenter)",
+   "url": "",
+   "session": "Spotlight Talks — Proceedings Track",
+   "award": "spotlight"
+  },
+  {
+   "title": "Diffusion Operator Geometry of Feedforward Representations",
+   "authors": "Kanishka Reddy (presenter)",
+   "url": "",
+   "session": "Spotlight Talks — Proceedings Track",
+   "award": "spotlight"
+  },
+  {
+   "title": "Identifiability of Deep Normalized Attention: Or, Machine Verified Proofs for Neuroalgebraic Geometry",
+   "authors": "James Amarel (presenter)",
+   "url": "",
+   "session": "Spotlight Talks — Proceedings Track",
+   "award": "spotlight"
+  },
+  {
+   "title": "Spokes, not a Ring: Testing Continuity of Representation Manifolds",
+   "authors": "Diksha Gupta (presenter)",
+   "url": "",
+   "session": "Spotlight Talks — Extended Abstract Track",
+   "award": "spotlight"
+  },
+  {
+   "title": "Large-Scale In Silico Analysis of Visual Property Representations Across Cortical Regions and Representational Metrics",
+   "authors": "Colin Conwell (presenter)",
+   "url": "",
+   "session": "Spotlight Talks — Extended Abstract Track",
+   "award": "spotlight"
+  },
+  {
+   "title": "Functionally Equivalent, Structurally Distinct Solutions in Low-Rank Recurrent Networks",
+   "authors": "Yoav Ger (presenter)",
+   "url": "",
+   "session": "Spotlight Talks — Extended Abstract Track",
+   "award": "spotlight"
+  }
+ ]
+}

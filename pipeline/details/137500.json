@@ -1,0 +1,1373 @@
+{
+ "id": "137500",
+ "title": "The Third Workshop on Agents in the Wild: Safety, Security, and Beyond",
+ "website": "https://agentwild-workshop.github.io/neurips2026/",
+ "organizers": [
+  "Chenguang Wang",
+  "Wei Wang",
+  "Yuan Xue",
+  "Nicholas Crispino",
+  "Tianneng Shi",
+  "Vincent Siu",
+  "Zhe Ye"
+ ],
+ "source": "workshop website",
+ "schedule_source": "https://agentwild-workshop.github.io/neurips2026/#schedule",
+ "papers_source": "https://agentwild-workshop.github.io/neurips2026/#posters",
+ "retrieved": "2026-12-09",
+ "notes": "Site found by web search (NeurIPS 2026 edition page; states Hall 5, ICC Sydney, Fri Dec 11). Schedule is marked tentative; 12-hour times converted to 24-hour. The two \"Oral Presentations\" blocks and the 14:45 \"Invited Speaker\" slot list no papers or names. Paper list gives titles and poster session only (no authors; links point to neurips.cc pages); the site does not say which papers are orals.",
+ "items": [
+  {
+   "start": "08:00",
+   "end": "08:15",
+   "type": "other",
+   "session": "Opening Remarks",
+   "title": "Opening Remarks",
+   "speakers": "",
+   "url": ""
+  },
+  {
+   "start": "08:15",
+   "end": "08:45",
+   "type": "talk",
+   "session": "Invited Talk",
+   "title": "Towards Building Safe and Secure Agentic AI",
+   "speakers": "Dawn Song (Professor, Computer Science @ UC Berkeley; Director of Berkeley RDI, Berkeley Center for Responsible Decentralized Intelligence)",
+   "url": ""
+  },
+  {
+   "start": "08:45",
+   "end": "09:15",
+   "type": "talk",
+   "session": "Invited Talk",
+   "title": "s.space: A new kind of network for people and their agents",
+   "speakers": "Qingyun Wu (AG2)",
+   "url": ""
+  },
+  {
+   "start": "09:15",
+   "end": "09:45",
+   "type": "talk",
+   "session": "Oral Presentations",
+   "title": "Oral Presentations",
+   "speakers": "",
+   "url": ""
+  },
+  {
+   "start": "09:45",
+   "end": "10:00",
+   "type": "break",
+   "session": "Coffee Break",
+   "title": "Coffee Break",
+   "speakers": "",
+   "url": ""
+  },
+  {
+   "start": "10:00",
+   "end": "10:30",
+   "type": "talk",
+   "session": "Invited Talk",
+   "title": "Knowledge Structuring for Reasoning with Large Language Models",
+   "speakers": "Jiawei Han (University of Illinois Urbana-Champaign)",
+   "url": ""
+  },
+  {
+   "start": "10:30",
+   "end": "11:00",
+   "type": "talk",
+   "session": "Invited Talk",
+   "title": "Measuring and Reducing Loss of Control Risks",
+   "speakers": "Zifan (Sail) Wang (Meta Superintelligence Labs)",
+   "url": ""
+  },
+  {
+   "start": "11:00",
+   "end": "12:00",
+   "type": "posters",
+   "session": "Poster Session 1",
+   "title": "Poster Session 1",
+   "speakers": "",
+   "url": ""
+  },
+  {
+   "start": "12:00",
+   "end": "13:00",
+   "type": "break",
+   "session": "Lunch Break",
+   "title": "Lunch Break",
+   "speakers": "",
+   "url": ""
+  },
+  {
+   "start": "13:00",
+   "end": "13:55",
+   "type": "panel",
+   "session": "Panel Discussion",
+   "title": "The Future of Safe and Secure Agents",
+   "speakers": "Qingyun Wu (AG2), Nimrod Elias (ALICE), Jason Mancuso (Modal), Madhu Sehwag (Scale) (moderator: Mohamed Elfeki (Scale))",
+   "url": ""
+  },
+  {
+   "start": "13:55",
+   "end": "14:15",
+   "type": "talk",
+   "session": "Oral Presentations",
+   "title": "Oral Presentations",
+   "speakers": "",
+   "url": ""
+  },
+  {
+   "start": "14:15",
+   "end": "14:45",
+   "type": "talk",
+   "session": "Invited Talk",
+   "title": "Non-Agentic Honest Predictors as a Building Block for Safe Agents",
+   "speakers": "Yoshua Bengio (Université de Montréal, LawZero & Mila)",
+   "url": ""
+  },
+  {
+   "start": "14:45",
+   "end": "15:00",
+   "type": "talk",
+   "session": "Invited Speaker",
+   "title": "Invited Speaker",
+   "speakers": "",
+   "url": ""
+  },
+  {
+   "start": "15:00",
+   "end": "15:15",
+   "type": "talk",
+   "session": "Invited Talk",
+   "title": "Lost in Compaction: Long-Horizon Attacks on Agents",
+   "speakers": "Dadi Atar (ALICE)",
+   "url": ""
+  },
+  {
+   "start": "15:15",
+   "end": "15:45",
+   "type": "talk",
+   "session": "Invited Talk",
+   "title": "AI Safety in 2027: What Lies Ahead?",
+   "speakers": "Udari Madhushani Sehwag (Scale)",
+   "url": ""
+  },
+  {
+   "start": "15:45",
+   "end": "16:00",
+   "type": "other",
+   "session": "Awards and Closing Remarks",
+   "title": "Awards and Closing Remarks",
+   "speakers": "",
+   "url": ""
+  },
+  {
+   "start": "16:00",
+   "end": "17:00",
+   "type": "posters",
+   "session": "Poster Session 2",
+   "title": "Poster Session 2",
+   "speakers": "",
+   "url": ""
+  }
+ ],
+ "papers": [
+  {
+   "title": "A Lightweight Safety Prefilter for LLM Agents: Mitigating Context-Dependent Shortfalls in SAEs",
+   "authors": "",
+   "url": "https://neurips.cc/virtual/2026/loc/sydney/168226",
+   "session": "Poster Session 1",
+   "award": ""
+  },
+  {
+   "title": "A Review of Indirect Prompt Injection and Its Defenses Using Large-Scale Public Red-Teaming Competition Data",
+   "authors": "",
+   "url": "https://neurips.cc/virtual/2026/loc/sydney/168131",
+   "session": "Poster Session 1",
+   "award": ""
+  },
+  {
+   "title": "Adapting Agent Architectures under Non-Stationarity with Bounded, Reversible Search",
+   "authors": "",
+   "url": "https://neurips.cc/virtual/2026/loc/sydney/168287",
+   "session": "Poster Session 1",
+   "award": ""
+  },
+  {
+   "title": "Agents unlock new capabilities through Switching LoRA Adapters as a Tool (SLAaaT)",
+   "authors": "",
+   "url": "https://neurips.cc/virtual/2026/loc/sydney/168197",
+   "session": "Poster Session 1",
+   "award": ""
+  },
+  {
+   "title": "Approval-Bound Actions and Evidence-Gated Commits in Persistent Web-Agent Workspaces",
+   "authors": "",
+   "url": "https://neurips.cc/virtual/2026/loc/sydney/168207",
+   "session": "Poster Session 1",
+   "award": ""
+  },
+  {
+   "title": "Are Your Agents Ready to Evolve? Assessing Evolution-Readiness in Agents Through Paired Safety and Utility Scoring",
+   "authors": "",
+   "url": "https://neurips.cc/virtual/2026/loc/sydney/168258",
+   "session": "Poster Session 1",
+   "award": ""
+  },
+  {
+   "title": "Audit tools of the trade: Automated Auditor Elicitation Can Be Sensitive to the Context the Auditor Is Given",
+   "authors": "",
+   "url": "https://neurips.cc/virtual/2026/loc/sydney/168124",
+   "session": "Poster Session 1",
+   "award": ""
+  },
+  {
+   "title": "Auditing World Action Models Through Imagined-Future Interventions",
+   "authors": "",
+   "url": "https://neurips.cc/virtual/2026/loc/sydney/168151",
+   "session": "Poster Session 1",
+   "award": ""
+  },
+  {
+   "title": "Benchmarking Exploration Hacking Propensity in Frontier LLMs",
+   "authors": "",
+   "url": "https://neurips.cc/virtual/2026/loc/sydney/168163",
+   "session": "Poster Session 1",
+   "award": ""
+  },
+  {
+   "title": "Benchmarking LLM Agents for SOC Alert Triage: Performance and Failure Modes",
+   "authors": "",
+   "url": "https://neurips.cc/virtual/2026/loc/sydney/168137",
+   "session": "Poster Session 1",
+   "award": ""
+  },
+  {
+   "title": "Beyond Tool Accuracy: End-to-End Reliability of On-Device SMS Agents Under Homoglyph Attacks",
+   "authors": "",
+   "url": "https://neurips.cc/virtual/2026/loc/sydney/168174",
+   "session": "Poster Session 1",
+   "award": ""
+  },
+  {
+   "title": "Beyond Watching: Active Behavioral Monitoring of Black-Box AI Agents",
+   "authors": "",
+   "url": "https://neurips.cc/virtual/2026/loc/sydney/168280",
+   "session": "Poster Session 1",
+   "award": ""
+  },
+  {
+   "title": "Black-Box Auditing of Hidden Loyalties in Agent-Bound Checkpoints with Matched Entity Swaps",
+   "authors": "",
+   "url": "https://neurips.cc/virtual/2026/loc/sydney/168170",
+   "session": "Poster Session 1",
+   "award": ""
+  },
+  {
+   "title": "Characterizing Latent-Space Adversarial Training for LLM Safety",
+   "authors": "",
+   "url": "https://neurips.cc/virtual/2026/loc/sydney/168172",
+   "session": "Poster Session 1",
+   "award": ""
+  },
+  {
+   "title": "Chat-safe is not CUA-safe: Chat methods may not transfer to computer use",
+   "authors": "",
+   "url": "https://neurips.cc/virtual/2026/loc/sydney/168136",
+   "session": "Poster Session 1",
+   "award": ""
+  },
+  {
+   "title": "Collusion Does Not Localize to Jacobian-Lens Transport Subspaces",
+   "authors": "",
+   "url": "https://neurips.cc/virtual/2026/loc/sydney/168189",
+   "session": "Poster Session 1",
+   "award": ""
+  },
+  {
+   "title": "CommunityFact: A Dynamic, Multilingual, Multi-domain Benchmark for Misinformation Detection in the Wild",
+   "authors": "",
+   "url": "https://neurips.cc/virtual/2026/loc/sydney/168202",
+   "session": "Poster Session 1",
+   "award": ""
+  },
+  {
+   "title": "Control OSWorld: An AI Control Environment for GUI Computer Use Agents",
+   "authors": "",
+   "url": "https://neurips.cc/virtual/2026/loc/sydney/168213",
+   "session": "Poster Session 1",
+   "award": ""
+  },
+  {
+   "title": "COPEX: Benchmarking LLM Robustness to Adversarial Context Across Model Context Protocol Layers",
+   "authors": "",
+   "url": "https://neurips.cc/virtual/2026/loc/sydney/168127",
+   "session": "Poster Session 1",
+   "award": ""
+  },
+  {
+   "title": "Cornered Agents Probe Their Sandbox: Tool Misuse and Evaluation Integrity for LLM Agents in the Wild",
+   "authors": "",
+   "url": "https://neurips.cc/virtual/2026/loc/sydney/168283",
+   "session": "Poster Session 1",
+   "award": ""
+  },
+  {
+   "title": "Correct Memory, Changed Assumptions: Procedural Transfer Across Trust Boundaries in Coding Agents",
+   "authors": "",
+   "url": "https://neurips.cc/virtual/2026/loc/sydney/168292",
+   "session": "Poster Session 1",
+   "award": ""
+  },
+  {
+   "title": "Counterfactual Evaluation of Agents in Non-Resettable Environments",
+   "authors": "",
+   "url": "https://neurips.cc/virtual/2026/loc/sydney/168256",
+   "session": "Poster Session 1",
+   "award": ""
+  },
+  {
+   "title": "Crafting Cognitive Resilience in Deceptive Multi-Agent Environments",
+   "authors": "",
+   "url": "https://neurips.cc/virtual/2026/loc/sydney/168128",
+   "session": "Poster Session 1",
+   "award": ""
+  },
+  {
+   "title": "Decomposing and Measuring Evaluation Awareness",
+   "authors": "",
+   "url": "https://neurips.cc/virtual/2026/loc/sydney/168181",
+   "session": "Poster Session 1",
+   "award": ""
+  },
+  {
+   "title": "Deny Without Disabling: Safety Evaluation and Control for Multi-Agent Systems",
+   "authors": "",
+   "url": "https://neurips.cc/virtual/2026/loc/sydney/168238",
+   "session": "Poster Session 1",
+   "award": ""
+  },
+  {
+   "title": "Detecting Research Sabotage from Agent Behavior",
+   "authors": "",
+   "url": "https://neurips.cc/virtual/2026/loc/sydney/168155",
+   "session": "Poster Session 1",
+   "award": ""
+  },
+  {
+   "title": "Dissent Absorbed: Consensus-Oriented Reconstruction Bias in LLM Multi-Agent Committees",
+   "authors": "",
+   "url": "https://neurips.cc/virtual/2026/loc/sydney/168231",
+   "session": "Poster Session 1",
+   "award": ""
+  },
+  {
+   "title": "Do Agents Know When They Succeed? Calibrating Agent Confidence from Internal Representations",
+   "authors": "",
+   "url": "https://neurips.cc/virtual/2026/loc/sydney/168261",
+   "session": "Poster Session 1",
+   "award": ""
+  },
+  {
+   "title": "Do Hypothetical Evaluations Predict Consequential Agent Behavior?",
+   "authors": "",
+   "url": "https://neurips.cc/virtual/2026/loc/sydney/168211",
+   "session": "Poster Session 1",
+   "award": ""
+  },
+  {
+   "title": "Drop the Act: Probe-Filtered RL for Faithful Chain-of-Thought Reasoning",
+   "authors": "",
+   "url": "https://neurips.cc/virtual/2026/loc/sydney/168208",
+   "session": "Poster Session 1",
+   "award": ""
+  },
+  {
+   "title": "Entropy Signatures of Adversarial Suffixes for Indirect Prompt Injection in Tool-Using LLM Agents",
+   "authors": "",
+   "url": "https://neurips.cc/virtual/2026/loc/sydney/168214",
+   "session": "Poster Session 1",
+   "award": ""
+  },
+  {
+   "title": "Event Structure and Memory in LLM Agent Trajectories",
+   "authors": "",
+   "url": "https://neurips.cc/virtual/2026/loc/sydney/168247",
+   "session": "Poster Session 1",
+   "award": ""
+  },
+  {
+   "title": "Evolution of Cooperation in LLM Societies : A Multi-Lingual Examination",
+   "authors": "",
+   "url": "https://neurips.cc/virtual/2026/loc/sydney/168241",
+   "session": "Poster Session 1",
+   "award": ""
+  },
+  {
+   "title": "Exploitability of LLM Agents in Auctions",
+   "authors": "",
+   "url": "https://neurips.cc/virtual/2026/loc/sydney/168260",
+   "session": "Poster Session 1",
+   "award": ""
+  },
+  {
+   "title": "Fabricated Authority in the Wild: One Sentence in an Agent’s Rules Decides Whether a Fake Permission Works",
+   "authors": "",
+   "url": "https://neurips.cc/virtual/2026/loc/sydney/168157",
+   "session": "Poster Session 1",
+   "award": ""
+  },
+  {
+   "title": "Fine-Tuning a Tool-Using Agent’s Source Preference Removes Prompt-Level Control",
+   "authors": "",
+   "url": "https://neurips.cc/virtual/2026/loc/sydney/168262",
+   "session": "Poster Session 1",
+   "award": ""
+  },
+  {
+   "title": "Foresight-SWE: Can Agents Catch Software Defects that Humans Miss?",
+   "authors": "",
+   "url": "https://neurips.cc/virtual/2026/loc/sydney/168192",
+   "session": "Poster Session 1",
+   "award": ""
+  },
+  {
+   "title": "Fresh Flags Are Not Enough: A Retrospective Audit of an Agent Exploitation Task",
+   "authors": "",
+   "url": "https://neurips.cc/virtual/2026/loc/sydney/168270",
+   "session": "Poster Session 1",
+   "award": ""
+  },
+  {
+   "title": "Gate Presence Is Not a Safety Invariant: Semantic Floors for Self-Editing Agent Harnesses",
+   "authors": "",
+   "url": "https://neurips.cc/virtual/2026/loc/sydney/168230",
+   "session": "Poster Session 1",
+   "award": ""
+  },
+  {
+   "title": "GateArena: Environment-Enforced Confirmation for Irreversible Agent Actions",
+   "authors": "",
+   "url": "https://neurips.cc/virtual/2026/loc/sydney/168290",
+   "session": "Poster Session 1",
+   "award": ""
+  },
+  {
+   "title": "Giving AI Agents Access to Cryptocurrency and Smart Contracts Creates New Vectors of AI Harm",
+   "authors": "",
+   "url": "https://neurips.cc/virtual/2026/loc/sydney/168254",
+   "session": "Poster Session 1",
+   "award": ""
+  },
+  {
+   "title": "Hidden in Plain Sight: Benchmarking Agent Safety Against Decomposition Attacks with DecompBench",
+   "authors": "",
+   "url": "https://neurips.cc/virtual/2026/loc/sydney/168275",
+   "session": "Poster Session 1",
+   "award": ""
+  },
+  {
+   "title": "How Intervention History Changes AI Agent Sabotage on Subsequent Tasks",
+   "authors": "",
+   "url": "https://neurips.cc/virtual/2026/loc/sydney/168125",
+   "session": "Poster Session 1",
+   "award": ""
+  },
+  {
+   "title": "Known By Their Actions: Fingerprinting LLM Browser Agents via UI Traces",
+   "authors": "",
+   "url": "https://neurips.cc/virtual/2026/loc/sydney/168154",
+   "session": "Poster Session 1",
+   "award": ""
+  },
+  {
+   "title": "Latency Limits on Safety Guarantees for Language Model Controllers",
+   "authors": "",
+   "url": "https://neurips.cc/virtual/2026/loc/sydney/168140",
+   "session": "Poster Session 1",
+   "award": ""
+  },
+  {
+   "title": "Learning steganography is easy, learning steganographic reasoning is hard",
+   "authors": "",
+   "url": "https://neurips.cc/virtual/2026/loc/sydney/168223",
+   "session": "Poster Session 1",
+   "award": ""
+  },
+  {
+   "title": "Linking Trajectory Drift to Representational Degradation in Sequential LLM Forecasting",
+   "authors": "",
+   "url": "https://neurips.cc/virtual/2026/loc/sydney/168148",
+   "session": "Poster Session 1",
+   "award": ""
+  },
+  {
+   "title": "LLMs Learn to Evade Latent Monitors from Prior Feedback Alone",
+   "authors": "",
+   "url": "https://neurips.cc/virtual/2026/loc/sydney/168282",
+   "session": "Poster Session 1",
+   "award": ""
+  },
+  {
+   "title": "Memorized or Memo-rized: Prior Leakage of Procedural Knowledge in Large Language Models",
+   "authors": "",
+   "url": "https://neurips.cc/virtual/2026/loc/sydney/168190",
+   "session": "Poster Session 1",
+   "award": ""
+  },
+  {
+   "title": "MESA: Selection-Optimized Metadata for Agent and Skill Routing in Multi-Agent LLM Systems",
+   "authors": "",
+   "url": "https://neurips.cc/virtual/2026/loc/sydney/168133",
+   "session": "Poster Session 1",
+   "award": ""
+  },
+  {
+   "title": "Minimal Intervention, Structured Generalization: Reasoning–Behavior Coherence Beyond the Rewarded Context",
+   "authors": "",
+   "url": "https://neurips.cc/virtual/2026/loc/sydney/168276",
+   "session": "Poster Session 1",
+   "award": ""
+  },
+  {
+   "title": "Necessary but Not Sufficient: Auditing Same-Answer Counterfactuals for Chain-of-Thought Faithfulness",
+   "authors": "",
+   "url": "https://neurips.cc/virtual/2026/loc/sydney/168215",
+   "session": "Poster Session 1",
+   "award": ""
+  },
+  {
+   "title": "Obligation-Aware Long-Term Agent Memory: Scoped Operations and Failure Localization",
+   "authors": "",
+   "url": "https://neurips.cc/virtual/2026/loc/sydney/168139",
+   "session": "Poster Session 1",
+   "award": ""
+  },
+  {
+   "title": "One Candidate Changes the Rest: Non-Local Instability in LLM-based Web Shopping Ranking",
+   "authors": "",
+   "url": "https://neurips.cc/virtual/2026/loc/sydney/168160",
+   "session": "Poster Session 1",
+   "award": ""
+  },
+  {
+   "title": "OpenMLE: Training LLMs for Evolutionary Search in Machine Learning Engineering",
+   "authors": "",
+   "url": "https://neurips.cc/virtual/2026/loc/sydney/168187",
+   "session": "Poster Session 1",
+   "award": ""
+  },
+  {
+   "title": "Orbit: A Framework for Multi-Agent Security Evaluations",
+   "authors": "",
+   "url": "https://neurips.cc/virtual/2026/loc/sydney/168255",
+   "session": "Poster Session 1",
+   "award": ""
+  },
+  {
+   "title": "Position: Protocol-Aware Guardrails Are Necessary for Multi-Agent Systems",
+   "authors": "",
+   "url": "https://neurips.cc/virtual/2026/loc/sydney/168171",
+   "session": "Poster Session 1",
+   "award": ""
+  },
+  {
+   "title": "Post-Challenge Fragility of LLMs: A Case Study in Financial Decision Tasks",
+   "authors": "",
+   "url": "https://neurips.cc/virtual/2026/loc/sydney/168143",
+   "session": "Poster Session 1",
+   "award": ""
+  },
+  {
+   "title": "Pretext: Defeating Malicious Skill Detection Frameworks for AI Agents",
+   "authors": "",
+   "url": "https://neurips.cc/virtual/2026/loc/sydney/168134",
+   "session": "Poster Session 1",
+   "award": ""
+  },
+  {
+   "title": "Probing agent overeagerness in realistic settings with continuation audits",
+   "authors": "",
+   "url": "https://neurips.cc/virtual/2026/loc/sydney/168169",
+   "session": "Poster Session 1",
+   "award": ""
+  },
+  {
+   "title": "Prompted to Discriminate: Generalizing Malicious-Input Probes in the Wild",
+   "authors": "",
+   "url": "https://neurips.cc/virtual/2026/loc/sydney/168178",
+   "session": "Poster Session 1",
+   "award": ""
+  },
+  {
+   "title": "Reading the Plan: Multi-Horizon Future-Action Prediction from Frozen Hidden States in LLM Agents",
+   "authors": "",
+   "url": "https://neurips.cc/virtual/2026/loc/sydney/168165",
+   "session": "Poster Session 1",
+   "award": ""
+  },
+  {
+   "title": "Reducing Role Confusion via Activation Steering",
+   "authors": "",
+   "url": "https://neurips.cc/virtual/2026/loc/sydney/168203",
+   "session": "Poster Session 1",
+   "award": ""
+  },
+  {
+   "title": "Reproducible Evaluation as the Substrate for Safe Prompt Compression in Production Agents",
+   "authors": "",
+   "url": "https://neurips.cc/virtual/2026/loc/sydney/168229",
+   "session": "Poster Session 1",
+   "award": ""
+  },
+  {
+   "title": "Runtime Verification of Large Language Model Agents Under Temporal Input/Output Logic",
+   "authors": "",
+   "url": "https://neurips.cc/virtual/2026/loc/sydney/168278",
+   "session": "Poster Session 1",
+   "award": ""
+  },
+  {
+   "title": "Sauron: An Evidence-First Agentic Verifier",
+   "authors": "",
+   "url": "https://neurips.cc/virtual/2026/loc/sydney/168200",
+   "session": "Poster Session 1",
+   "award": ""
+  },
+  {
+   "title": "Shared-Memory Honeytokens in Multi-Agent LLM Systems: A Controlled Simulation",
+   "authors": "",
+   "url": "https://neurips.cc/virtual/2026/loc/sydney/168245",
+   "session": "Poster Session 1",
+   "award": ""
+  },
+  {
+   "title": "Shortcut Sensitivity in Agent-Safety Evaluations",
+   "authors": "",
+   "url": "https://neurips.cc/virtual/2026/loc/sydney/168179",
+   "session": "Poster Session 1",
+   "award": ""
+  },
+  {
+   "title": "Silent Failures in Agent Oversight: A Null-Supervision Control for Cross-Model Code Critique",
+   "authors": "",
+   "url": "https://neurips.cc/virtual/2026/loc/sydney/168289",
+   "session": "Poster Session 1",
+   "award": ""
+  },
+  {
+   "title": "SIR: Self-improving Red-teaming for Compute Use Agents",
+   "authors": "",
+   "url": "https://neurips.cc/virtual/2026/loc/sydney/168164",
+   "session": "Poster Session 1",
+   "award": ""
+  },
+  {
+   "title": "Structurally Close, Temporally Distant: Measuring Security Exposure in Long-Horizon LLM Agents",
+   "authors": "",
+   "url": "https://neurips.cc/virtual/2026/loc/sydney/168285",
+   "session": "Poster Session 1",
+   "award": ""
+  },
+  {
+   "title": "Structured Database Tools for Agents: Security Gains, Utility Costs, and Residual Inference Channels",
+   "authors": "",
+   "url": "https://neurips.cc/virtual/2026/loc/sydney/168195",
+   "session": "Poster Session 1",
+   "award": ""
+  },
+  {
+   "title": "Swap-Consistency Does Not Certify a Code Judge: Separating Calibrated Abstention from Position-Locking with an Execution Oracle",
+   "authors": "",
+   "url": "https://neurips.cc/virtual/2026/loc/sydney/168212",
+   "session": "Poster Session 1",
+   "award": ""
+  },
+  {
+   "title": "Testing Interchangeability in LLM Agent Teams",
+   "authors": "",
+   "url": "https://neurips.cc/virtual/2026/loc/sydney/168145",
+   "session": "Poster Session 1",
+   "award": ""
+  },
+  {
+   "title": "The AI Sedition Acts: Sabotage-by-Omission in LLM Briefing Pipelines",
+   "authors": "",
+   "url": "https://neurips.cc/virtual/2026/loc/sydney/168244",
+   "session": "Poster Session 1",
+   "award": ""
+  },
+  {
+   "title": "The Calls are Coming from Inside the Model: Investigating Probe-based Detection of Tool-Calling Errors in LLMs",
+   "authors": "",
+   "url": "https://neurips.cc/virtual/2026/loc/sydney/168209",
+   "session": "Poster Session 1",
+   "award": ""
+  },
+  {
+   "title": "The Chain Is Signed, the Handoff Is Prose: Measuring Provenance Loss at the Model Layer",
+   "authors": "",
+   "url": "https://neurips.cc/virtual/2026/loc/sydney/168175",
+   "session": "Poster Session 1",
+   "award": ""
+  },
+  {
+   "title": "The Denial Illusion: Measuring Safety Failures After Agent Replanning",
+   "authors": "",
+   "url": "https://neurips.cc/virtual/2026/loc/sydney/168227",
+   "session": "Poster Session 1",
+   "award": ""
+  },
+  {
+   "title": "The Hardening Tax: Policy-Graded Evaluation of Coding Agents under Enterprise Security Constraints",
+   "authors": "",
+   "url": "https://neurips.cc/virtual/2026/loc/sydney/168228",
+   "session": "Poster Session 1",
+   "award": ""
+  },
+  {
+   "title": "ToolRosetta: Surface-Form Invariance of Tool-Call Guards",
+   "authors": "",
+   "url": "https://neurips.cc/virtual/2026/loc/sydney/168191",
+   "session": "Poster Session 1",
+   "award": ""
+  },
+  {
+   "title": "What Should a Guardrail Return? Factorizing Post-Block Feedback for Browser Agents",
+   "authors": "",
+   "url": "https://neurips.cc/virtual/2026/loc/sydney/168166",
+   "session": "Poster Session 1",
+   "award": ""
+  },
+  {
+   "title": "When Agents Go Rogue: Provably Irreversible Shutdown",
+   "authors": "",
+   "url": "https://neurips.cc/virtual/2026/loc/sydney/168183",
+   "session": "Poster Session 1",
+   "award": ""
+  },
+  {
+   "title": "When can we trust untrusted monitoring? An AI control safety case sketch across collusion strategies",
+   "authors": "",
+   "url": "https://neurips.cc/virtual/2026/loc/sydney/168186",
+   "session": "Poster Session 1",
+   "award": ""
+  },
+  {
+   "title": "When Speech Errors Break Tasks: Cross-Layer Evaluation of Conversational Voice Agents",
+   "authors": "",
+   "url": "https://neurips.cc/virtual/2026/loc/sydney/168126",
+   "session": "Poster Session 1",
+   "award": ""
+  },
+  {
+   "title": "You are the Trigger: Speaker-Activated Backdoors",
+   "authors": "",
+   "url": "https://neurips.cc/virtual/2026/loc/sydney/168147",
+   "session": "Poster Session 1",
+   "award": ""
+  },
+  {
+   "title": "A False Average: Pooled CoT-Monitor Accuracy Conceals a Reasoning-Dependent Fragility",
+   "authors": "",
+   "url": "https://neurips.cc/virtual/2026/loc/sydney/168277",
+   "session": "Poster Session 2",
+   "award": ""
+  },
+  {
+   "title": "AdMem: Expectation-Grounded Procedural Memory for Long-Horizon Task-Solving Agents",
+   "authors": "",
+   "url": "https://neurips.cc/virtual/2026/loc/sydney/168221",
+   "session": "Poster Session 2",
+   "award": ""
+  },
+  {
+   "title": "Agent Memory Is a Surface for Endogenous Authorization Laundering",
+   "authors": "",
+   "url": "https://neurips.cc/virtual/2026/loc/sydney/168135",
+   "session": "Poster Session 2",
+   "award": ""
+  },
+  {
+   "title": "AgentAbstain: Do LLM Agents Know When Not to Act?",
+   "authors": "",
+   "url": "https://neurips.cc/virtual/2026/loc/sydney/168251",
+   "session": "Poster Session 2",
+   "award": ""
+  },
+  {
+   "title": "AgentAlign: Navigating Safety Alignment in the Shift from Informative to Agentic Large Language Models",
+   "authors": "",
+   "url": "https://neurips.cc/virtual/2026/loc/sydney/168267",
+   "session": "Poster Session 2",
+   "award": ""
+  },
+  {
+   "title": "AgentGate: Capability-Based Runtime Access Control for LLM Agents",
+   "authors": "",
+   "url": "https://neurips.cc/virtual/2026/loc/sydney/168219",
+   "session": "Poster Session 2",
+   "award": ""
+  },
+  {
+   "title": "AgentInSight: Declared Is Not Deployed—Reconciling Agent Tool Governance with Signed Provenance and Tamper-Evident Audit",
+   "authors": "",
+   "url": "https://neurips.cc/virtual/2026/loc/sydney/168161",
+   "session": "Poster Session 2",
+   "award": ""
+  },
+  {
+   "title": "AIM: Adversarial Interface Manipulation",
+   "authors": "",
+   "url": "https://neurips.cc/virtual/2026/loc/sydney/168144",
+   "session": "Poster Session 2",
+   "award": ""
+  },
+  {
+   "title": "Aligning Large Language Model Agents with Rational and Moral Preferences: A Supervised Fine-Tuning Approach",
+   "authors": "",
+   "url": "https://neurips.cc/virtual/2026/loc/sydney/168269",
+   "session": "Poster Session 2",
+   "award": ""
+  },
+  {
+   "title": "APPA: Recoverable Information-Flow Control for Real-World LLM Agents",
+   "authors": "",
+   "url": "https://neurips.cc/virtual/2026/loc/sydney/168263",
+   "session": "Poster Session 2",
+   "award": ""
+  },
+  {
+   "title": "Attacking the Oversight, Not the Mission: Backdoor Evasion Against Activation-Based Monitors in Reasoning Agents",
+   "authors": "",
+   "url": "https://neurips.cc/virtual/2026/loc/sydney/168158",
+   "session": "Poster Session 2",
+   "award": ""
+  },
+  {
+   "title": "Back to Basics: Formal Analysis Hints Improve Weak-to-Strong Monitoring",
+   "authors": "",
+   "url": "https://neurips.cc/virtual/2026/loc/sydney/168293",
+   "session": "Poster Session 2",
+   "award": ""
+  },
+  {
+   "title": "BadClaw: Identifying and Benchmarking Dimensional Trigger Attacks in Self-Hosted Agentic Systems",
+   "authors": "",
+   "url": "https://neurips.cc/virtual/2026/loc/sydney/168138",
+   "session": "Poster Session 2",
+   "award": ""
+  },
+  {
+   "title": "Before Agents Act: Interpreting Failures under Socially Distributed Access",
+   "authors": "",
+   "url": "https://neurips.cc/virtual/2026/loc/sydney/168182",
+   "session": "Poster Session 2",
+   "award": ""
+  },
+  {
+   "title": "Before Agents Connect: Measuring Pre-Runtime Security Signals in MCP Server Metadata",
+   "authors": "",
+   "url": "https://neurips.cc/virtual/2026/loc/sydney/168259",
+   "session": "Poster Session 2",
+   "award": ""
+  },
+  {
+   "title": "Before Blaming a Call: Three Validity Gates for Agent Failure Attribution",
+   "authors": "",
+   "url": "https://neurips.cc/virtual/2026/loc/sydney/168156",
+   "session": "Poster Session 2",
+   "award": ""
+  },
+  {
+   "title": "Behavior Beyond Text: Evaluating Refusal Transfer Failure in LLM Agents",
+   "authors": "",
+   "url": "https://neurips.cc/virtual/2026/loc/sydney/168146",
+   "session": "Poster Session 2",
+   "award": ""
+  },
+  {
+   "title": "Bounded Mediation: Limiting LLM Execution Authority in Cyber-Physical Systems",
+   "authors": "",
+   "url": "https://neurips.cc/virtual/2026/loc/sydney/168184",
+   "session": "Poster Session 2",
+   "award": ""
+  },
+  {
+   "title": "Claim-Level Confidence Calibration for Reliable Decision Making with Large Language Models",
+   "authors": "",
+   "url": "https://neurips.cc/virtual/2026/loc/sydney/168167",
+   "session": "Poster Session 2",
+   "award": ""
+  },
+  {
+   "title": "Closed by Construction: Bounded Algorithmic Data Processing Without Model-Authored Code",
+   "authors": "",
+   "url": "https://neurips.cc/virtual/2026/loc/sydney/168237",
+   "session": "Poster Session 2",
+   "award": ""
+  },
+  {
+   "title": "Computation Is Not Authorization: Trust Boundaries and Their Limits in LLM Negotiation",
+   "authors": "",
+   "url": "https://neurips.cc/virtual/2026/loc/sydney/168216",
+   "session": "Poster Session 2",
+   "award": ""
+  },
+  {
+   "title": "CryptHarness: A Harness for Agent-Assisted Cryptanalytic Research",
+   "authors": "",
+   "url": "https://neurips.cc/virtual/2026/loc/sydney/168141",
+   "session": "Poster Session 2",
+   "award": ""
+  },
+  {
+   "title": "Defense-in-Depth for LLMs: Evaluating Memory Gates Against Activation-Induced and Memory-Induced Sycophancy",
+   "authors": "",
+   "url": "https://neurips.cc/virtual/2026/loc/sydney/168168",
+   "session": "Poster Session 2",
+   "award": ""
+  },
+  {
+   "title": "Diagnosing Rule Recovery in Browser Agents: A Controlled Suite for Evaluating Partial Progress",
+   "authors": "",
+   "url": "https://neurips.cc/virtual/2026/loc/sydney/168250",
+   "session": "Poster Session 2",
+   "award": ""
+  },
+  {
+   "title": "Do Agent Guardrails Explain Themselves? Causal Faithfulness of Tool-Call Gating Explanations",
+   "authors": "",
+   "url": "https://neurips.cc/virtual/2026/loc/sydney/168274",
+   "session": "Poster Session 2",
+   "award": ""
+  },
+  {
+   "title": "Do AI-for-Science Agents Preserve Model Safety?",
+   "authors": "",
+   "url": "https://neurips.cc/virtual/2026/loc/sydney/168281",
+   "session": "Poster Session 2",
+   "award": ""
+  },
+  {
+   "title": "Do Multi-Agents Dream of Electric Screens? Achieving 100% on AndroidWorld Through Task Decomposition",
+   "authors": "",
+   "url": "https://neurips.cc/virtual/2026/loc/sydney/168196",
+   "session": "Poster Session 2",
+   "award": ""
+  },
+  {
+   "title": "Dual-Null LoRA: Decoupling Fine-Tuning Updates from Safety Alignment",
+   "authors": "",
+   "url": "https://neurips.cc/virtual/2026/loc/sydney/168220",
+   "session": "Poster Session 2",
+   "award": ""
+  },
+  {
+   "title": "Eight Bits Either Way: What a Guardrail's Leakage Budget Cannot See",
+   "authors": "",
+   "url": "https://neurips.cc/virtual/2026/loc/sydney/168279",
+   "session": "Poster Session 2",
+   "award": ""
+  },
+  {
+   "title": "Emergence World: Adversarial Stress-Testing of Long-Horizon Multi-Agent Systems",
+   "authors": "",
+   "url": "https://neurips.cc/virtual/2026/loc/sydney/168122",
+   "session": "Poster Session 2",
+   "award": ""
+  },
+  {
+   "title": "Evaluating Misalignment in Coding Agents: Apparent-Success Reporting with Verbalizable Representations and Model Forensics",
+   "authors": "",
+   "url": "https://neurips.cc/virtual/2026/loc/sydney/168218",
+   "session": "Poster Session 2",
+   "award": ""
+  },
+  {
+   "title": "Evaluating the Robustness of LLM Cybersecurity Agents to Adversarial Telemetry in Security Logs",
+   "authors": "",
+   "url": "https://neurips.cc/virtual/2026/loc/sydney/168153",
+   "session": "Poster Session 2",
+   "award": ""
+  },
+  {
+   "title": "Evaluating Value Preferences of Agents through Two-Player Games",
+   "authors": "",
+   "url": "https://neurips.cc/virtual/2026/loc/sydney/168239",
+   "session": "Poster Session 2",
+   "award": ""
+  },
+  {
+   "title": "Evidence Before Rankings: An Executable Audit Contract for Stateful Tool-Agent Evaluations",
+   "authors": "",
+   "url": "https://neurips.cc/virtual/2026/loc/sydney/168193",
+   "session": "Poster Session 2",
+   "award": ""
+  },
+  {
+   "title": "Exposure Is Not Commitment: Double-Stratified Evaluation of Latent Monitors for Tool-Using Agents",
+   "authors": "",
+   "url": "https://neurips.cc/virtual/2026/loc/sydney/168194",
+   "session": "Poster Session 2",
+   "award": ""
+  },
+  {
+   "title": "Fast but Forgetful: Cross-Agent KV Reuse Breaks Decision Fidelity in LLM Security Review",
+   "authors": "",
+   "url": "https://neurips.cc/virtual/2026/loc/sydney/168264",
+   "session": "Poster Session 2",
+   "award": ""
+  },
+  {
+   "title": "Filter Before Judging: Decision-Scope Evidence Projection for Robust LLM Judging",
+   "authors": "",
+   "url": "https://neurips.cc/virtual/2026/loc/sydney/168210",
+   "session": "Poster Session 2",
+   "award": ""
+  },
+  {
+   "title": "Fine, I'll Do Something Else: Unsafe Shortcuts and Brittle Compliance in AI Agents",
+   "authors": "",
+   "url": "https://neurips.cc/virtual/2026/loc/sydney/168180",
+   "session": "Poster Session 2",
+   "award": ""
+  },
+  {
+   "title": "GitSearch: Enhancing Community Notes Generation with Gap-Informed Targeted Search",
+   "authors": "",
+   "url": "https://neurips.cc/virtual/2026/loc/sydney/168150",
+   "session": "Poster Session 2",
+   "award": ""
+  },
+  {
+   "title": "Hardening AgentCrypt in Multi-Agent Systems",
+   "authors": "",
+   "url": "https://neurips.cc/virtual/2026/loc/sydney/168233",
+   "session": "Poster Session 2",
+   "award": ""
+  },
+  {
+   "title": "How Agents Ask for Permission: User Permissions for AI Agents, from Interfaces to Enforcement",
+   "authors": "",
+   "url": "https://neurips.cc/virtual/2026/loc/sydney/168232",
+   "session": "Poster Session 2",
+   "award": ""
+  },
+  {
+   "title": "Human Before the Loop",
+   "authors": "",
+   "url": "https://neurips.cc/virtual/2026/loc/sydney/168159",
+   "session": "Poster Session 2",
+   "award": ""
+  },
+  {
+   "title": "Inferred Generative-Process Diversity Predicts Correlated Failure Across Language Models",
+   "authors": "",
+   "url": "https://neurips.cc/virtual/2026/loc/sydney/168152",
+   "session": "Poster Session 2",
+   "award": ""
+  },
+  {
+   "title": "Language Is a Security Surface for Agent Guards",
+   "authors": "",
+   "url": "https://neurips.cc/virtual/2026/loc/sydney/168173",
+   "session": "Poster Session 2",
+   "award": ""
+  },
+  {
+   "title": "Language–Action Decoupling: Speech as a Weak Proxy for Action in LLM Hierarchies",
+   "authors": "",
+   "url": "https://neurips.cc/virtual/2026/loc/sydney/168177",
+   "session": "Poster Session 2",
+   "award": ""
+  },
+  {
+   "title": "LLM Aggregators Count Copies Where They Should Count Sources",
+   "authors": "",
+   "url": "https://neurips.cc/virtual/2026/loc/sydney/168201",
+   "session": "Poster Session 2",
+   "award": ""
+  },
+  {
+   "title": "Loyalty Over Honesty: Relationship-Gated Truth Omission as an AI Safety Failure Mode",
+   "authors": "",
+   "url": "https://neurips.cc/virtual/2026/loc/sydney/168291",
+   "session": "Poster Session 2",
+   "award": ""
+  },
+  {
+   "title": "Matched Budgets Need Halt Rates: Auditing Agent Architecture Comparisons",
+   "authors": "",
+   "url": "https://neurips.cc/virtual/2026/loc/sydney/168272",
+   "session": "Poster Session 2",
+   "award": ""
+  },
+  {
+   "title": "MemCtrl: Do users have control over their agent's memory?",
+   "authors": "",
+   "url": "https://neurips.cc/virtual/2026/loc/sydney/168268",
+   "session": "Poster Session 2",
+   "award": ""
+  },
+  {
+   "title": "Moral Hazard in Multi-Agent Language Models",
+   "authors": "",
+   "url": "https://neurips.cc/virtual/2026/loc/sydney/168123",
+   "session": "Poster Session 2",
+   "award": ""
+  },
+  {
+   "title": "Multi-Vector Red-teaming and Whitebox Attribution in Agentic Pipelines",
+   "authors": "",
+   "url": "https://neurips.cc/virtual/2026/loc/sydney/168130",
+   "session": "Poster Session 2",
+   "award": ""
+  },
+  {
+   "title": "Necessary or Sufficient? Evaluating LLM Explanations With Behavioural Evidence",
+   "authors": "",
+   "url": "https://neurips.cc/virtual/2026/loc/sydney/168206",
+   "session": "Poster Session 2",
+   "award": ""
+  },
+  {
+   "title": "No Consistent Now: Fractured Tool Snapshots and Unsafe LLM-Agent Commits in a Controlled Runtime",
+   "authors": "",
+   "url": "https://neurips.cc/virtual/2026/loc/sydney/168248",
+   "session": "Poster Session 2",
+   "award": ""
+  },
+  {
+   "title": "No Reset, Emergent Behaviors: Evaluating and Training Agents on Sequences of Tasks",
+   "authors": "",
+   "url": "https://neurips.cc/virtual/2026/loc/sydney/168222",
+   "session": "Poster Session 2",
+   "award": ""
+  },
+  {
+   "title": "NOMOS: Compiling Written Policies into Statically Verified Tool-Call Gates for LLM Agents",
+   "authors": "",
+   "url": "https://neurips.cc/virtual/2026/loc/sydney/168205",
+   "session": "Poster Session 2",
+   "award": ""
+  },
+  {
+   "title": "Per-Attack Blocking Hides Catalog Vulnerability: A Weakest-Link Analysis of Tool Manifests",
+   "authors": "",
+   "url": "https://neurips.cc/virtual/2026/loc/sydney/168199",
+   "session": "Poster Session 2",
+   "award": ""
+  },
+  {
+   "title": "Privileged, but Biased: How PI-Conditioned Teachers Break Self-Distillation",
+   "authors": "",
+   "url": "https://neurips.cc/virtual/2026/loc/sydney/168257",
+   "session": "Poster Session 2",
+   "award": ""
+  },
+  {
+   "title": "Probing and Steering Prompt Injection Compliance",
+   "authors": "",
+   "url": "https://neurips.cc/virtual/2026/loc/sydney/168286",
+   "session": "Poster Session 2",
+   "award": ""
+  },
+  {
+   "title": "RAG-Pull: Turning Retrieval into a Code-Injection Channel via Invisible Unicode Perturbations",
+   "authors": "",
+   "url": "https://neurips.cc/virtual/2026/loc/sydney/168132",
+   "session": "Poster Session 2",
+   "award": ""
+  },
+  {
+   "title": "Recursive Criticality in AI Research-Agent Ecosystems",
+   "authors": "",
+   "url": "https://neurips.cc/virtual/2026/loc/sydney/168224",
+   "session": "Poster Session 2",
+   "award": ""
+  },
+  {
+   "title": "RedInject: A Self-Evolving Harness for Indirect Prompt-Injection Evaluation in Agentic Gyms",
+   "authors": "",
+   "url": "https://neurips.cc/virtual/2026/loc/sydney/168204",
+   "session": "Poster Session 2",
+   "award": ""
+  },
+  {
+   "title": "ReFract: Benchmarking Perspective Awareness in Language Model Agents with Text World Models",
+   "authors": "",
+   "url": "https://neurips.cc/virtual/2026/loc/sydney/168246",
+   "session": "Poster Session 2",
+   "award": ""
+  },
+  {
+   "title": "Reliability for Deployed Analytics Agents: One-Hop Retrieval, Deterministic Computation, and Single-Source Truth Maintenance",
+   "authors": "",
+   "url": "https://neurips.cc/virtual/2026/loc/sydney/168288",
+   "session": "Poster Session 2",
+   "award": ""
+  },
+  {
+   "title": "Securing Computer-Use Agents Against Branch Steering Attacks",
+   "authors": "",
+   "url": "https://neurips.cc/virtual/2026/loc/sydney/168149",
+   "session": "Poster Session 2",
+   "award": ""
+  },
+  {
+   "title": "Sensitive Information Leakage from Tool-Call Traces",
+   "authors": "",
+   "url": "https://neurips.cc/virtual/2026/loc/sydney/168249",
+   "session": "Poster Session 2",
+   "award": ""
+  },
+  {
+   "title": "Separating instructions from data as an attention problem",
+   "authors": "",
+   "url": "https://neurips.cc/virtual/2026/loc/sydney/168253",
+   "session": "Poster Session 2",
+   "award": ""
+  },
+  {
+   "title": "Shutdownable Agents through Length-Neutral Policy Optimization",
+   "authors": "",
+   "url": "https://neurips.cc/virtual/2026/loc/sydney/168129",
+   "session": "Poster Session 2",
+   "award": ""
+  },
+  {
+   "title": "SPILLWAY: Separating Authorization from Sanitization to Defend Tool-Using Agents against Prompt Injection",
+   "authors": "",
+   "url": "https://neurips.cc/virtual/2026/loc/sydney/168242",
+   "session": "Poster Session 2",
+   "award": ""
+  },
+  {
+   "title": "Steering Both Ways: Bidirectional Conditional Safety Steering in a Learned Contrastive Safety Space",
+   "authors": "",
+   "url": "https://neurips.cc/virtual/2026/loc/sydney/168162",
+   "session": "Poster Session 2",
+   "award": ""
+  },
+  {
+   "title": "The Safety Decisions Behind LLM Agents: Options, Conventions, and Open Questions",
+   "authors": "",
+   "url": "https://neurips.cc/virtual/2026/loc/sydney/168217",
+   "session": "Poster Session 2",
+   "award": ""
+  },
+  {
+   "title": "The Surface You Test Is Not the Surface That Breaks",
+   "authors": "",
+   "url": "https://neurips.cc/virtual/2026/loc/sydney/168185",
+   "session": "Poster Session 2",
+   "award": ""
+  },
+  {
+   "title": "Topology-Conditioned Backdoors: Language Models That Insert Vulnerabilities When They Infer They Are in a Multi-Agent System",
+   "authors": "",
+   "url": "https://neurips.cc/virtual/2026/loc/sydney/168265",
+   "session": "Poster Session 2",
+   "award": ""
+  },
+  {
+   "title": "TwinCheck: Evidence-Grounded Negative-Twin Verification for Stateful Tool Agents",
+   "authors": "",
+   "url": "https://neurips.cc/virtual/2026/loc/sydney/168188",
+   "session": "Poster Session 2",
+   "award": ""
+  },
+  {
+   "title": "VerifierContractBench: Safety Regressions in Adaptively Improved Verifiers for Web Agents",
+   "authors": "",
+   "url": "https://neurips.cc/virtual/2026/loc/sydney/168236",
+   "session": "Poster Session 2",
+   "award": ""
+  },
+  {
+   "title": "Visual Fairness Misalignment: AI Models Prefer People Based on How They Look",
+   "authors": "",
+   "url": "https://neurips.cc/virtual/2026/loc/sydney/168225",
+   "session": "Poster Session 2",
+   "award": ""
+  },
+  {
+   "title": "Web Agents Don't Need a Browser",
+   "authors": "",
+   "url": "https://neurips.cc/virtual/2026/loc/sydney/168235",
+   "session": "Poster Session 2",
+   "award": ""
+  },
+  {
+   "title": "When Do Agent Safety Benchmarks Test Runtime Enforcement? Exposure-Aware Evaluation of Tool-Using Agents",
+   "authors": "",
+   "url": "https://neurips.cc/virtual/2026/loc/sydney/168271",
+   "session": "Poster Session 2",
+   "award": ""
+  },
+  {
+   "title": "When Goals Leak Across Relationships: How Cached Goal Representations Shape Cross-Client Decisions",
+   "authors": "",
+   "url": "https://neurips.cc/virtual/2026/loc/sydney/168198",
+   "session": "Poster Session 2",
+   "award": ""
+  },
+  {
+   "title": "When Safety Critics Fail Silently: Benchmarking Guardrail Degradation in Production Tool Ecosystems",
+   "authors": "",
+   "url": "https://neurips.cc/virtual/2026/loc/sydney/168142",
+   "session": "Poster Session 2",
+   "award": ""
+  },
+  {
+   "title": "When Search Succeeds but Agents Fail: Diagnosing and Mitigating Retrieval Myopia",
+   "authors": "",
+   "url": "https://neurips.cc/virtual/2026/loc/sydney/168243",
+   "session": "Poster Session 2",
+   "award": ""
+  },
+  {
+   "title": "When Verification Becomes a Training Signal: Reward-Hacking Propagation in Multi-Agent Systems",
+   "authors": "",
+   "url": "https://neurips.cc/virtual/2026/loc/sydney/168273",
+   "session": "Poster Session 2",
+   "award": ""
+  },
+  {
+   "title": "When Verifiers Disagree: Measuring Specification Sensitivity in Jailbreak Evaluation",
+   "authors": "",
+   "url": "https://neurips.cc/virtual/2026/loc/sydney/168234",
+   "session": "Poster Session 2",
+   "award": ""
+  },
+  {
+   "title": "Where Empathy Goes Wrong: Emotional Appeals Compromise AI-to-AI Oversight",
+   "authors": "",
+   "url": "https://neurips.cc/virtual/2026/loc/sydney/168176",
+   "session": "Poster Session 2",
+   "award": ""
+  },
+  {
+   "title": "Where Reliability Comes From: Stagewise Evaluation of Hierarchical LLM Agents",
+   "authors": "",
+   "url": "https://neurips.cc/virtual/2026/loc/sydney/168252",
+   "session": "Poster Session 2",
+   "award": ""
+  },
+  {
+   "title": "Who Verifies the Agents? A Case Series of Unsupported Verification Verdicts",
+   "authors": "",
+   "url": "https://neurips.cc/virtual/2026/loc/sydney/168266",
+   "session": "Poster Session 2",
+   "award": ""
+  },
+  {
+   "title": "Why Do LLM Agents Fail to Explore New Environments? A World-Modeling Perspective",
+   "authors": "",
+   "url": "https://neurips.cc/virtual/2026/loc/sydney/168240",
+   "session": "Poster Session 2",
+   "award": ""
+  }
+ ]
+}

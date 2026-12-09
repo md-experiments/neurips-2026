@@ -1,0 +1,38 @@
+{
+ "id": "137689",
+ "title": "Learn2Design 2026: A physics experiment design competition for gravitational wave detectors",
+ "website": "",
+ "organizers": [
+  "Jonathan Klimesch",
+  "Laurin Sefa",
+  "Soham Basu",
+  "Shanmugapriya Kanagasabapathi",
+  "Sören Arlt",
+  "Xuemei Gu",
+  "Thomas Christie",
+  "Colin Doumont",
+  "Andreas Freise",
+  "Rana Adhikari",
+  "Philipp Hennig",
+  "Mario Krenn"
+ ],
+ "source": "neurips.cc",
+ "schedule_source": "https://neurips.cc/virtual/2026/competition/137689",
+ "papers_source": "",
+ "retrieved": "2026-12-09",
+ "notes": "",
+ "items": [
+  {
+   "id": "181067",
+   "start": "09:30",
+   "end": "",
+   "type": "posters",
+   "title": "Learn2Design Posters",
+   "speakers": "Sebastian Böhler, Oleksandra Menzatiuk, Jinah Lee, Sebastian Ament, Jude Wallis, Matthew Taylor",
+   "url": "https://neurips.cc/virtual/2026/181067",
+   "link": "",
+   "session": "Learn2Design Posters"
+  }
+ ],
+ "papers": []
+}

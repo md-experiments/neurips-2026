@@ -1,0 +1,594 @@
+{
+ "id": "137483",
+ "title": "Diffusion Language Models: Foundations, Efficiency, and Reasoning",
+ "website": "https://7amin.github.io/diffulm-neurips2026/",
+ "organizers": [
+  "Irina Belousova",
+  "Shansan Gong",
+  "Amin Karimi Monsefi",
+  "Pavlo Molchanov",
+  "Jinjie Ni",
+  "Michael Shieh",
+  "Yizhe Zhang",
+  "Yuchen Zhu",
+  "Amin Karimi Monsefi"
+ ],
+ "source": "workshop website",
+ "schedule_source": "https://7amin.github.io/diffulm-neurips2026/",
+ "papers_source": "https://7amin.github.io/diffulm-neurips2026/papers.html",
+ "retrieved": "2026-12-09",
+ "notes": "Schedule is explicitly Sydney, Dec 11, AEDT. Invited talk titles are not published. The two Oral Sessions (two papers each, 8 min talk + 2 min Q&A) are kept as single blocks because the site does not say which of the 4 oral papers is in which session; the poster-session assignment (I or II) of the 58 poster papers is not published either.",
+ "items": [
+  {
+   "start": "08:15",
+   "end": "08:25",
+   "type": "other",
+   "session": "Opening Remarks",
+   "title": "Opening Remarks",
+   "speakers": "",
+   "url": ""
+  },
+  {
+   "start": "08:25",
+   "end": "09:00",
+   "type": "talk",
+   "session": "Invited Talk",
+   "title": "Invited Talk: Stefano Ermon",
+   "speakers": "Stefano Ermon (Stanford University)",
+   "url": ""
+  },
+  {
+   "start": "09:00",
+   "end": "09:35",
+   "type": "talk",
+   "session": "Invited Talk",
+   "title": "Invited Talk: Subham Sahoo",
+   "speakers": "Subham Sahoo (MBZUAI)",
+   "url": ""
+  },
+  {
+   "start": "09:35",
+   "end": "10:35",
+   "type": "posters",
+   "session": "Poster Session I",
+   "title": "Poster Session I + Coffee",
+   "speakers": "",
+   "url": ""
+  },
+  {
+   "start": "10:35",
+   "end": "11:10",
+   "type": "talk",
+   "session": "Invited Talk",
+   "title": "Invited Talk: Arash Vahdat",
+   "speakers": "Arash Vahdat (NVIDIA Research)",
+   "url": ""
+  },
+  {
+   "start": "11:10",
+   "end": "11:30",
+   "type": "talk",
+   "session": "Oral Session I",
+   "title": "Oral Session I",
+   "speakers": "",
+   "url": ""
+  },
+  {
+   "start": "11:30",
+   "end": "11:55",
+   "type": "talk",
+   "session": "Invited Talk",
+   "title": "Invited Talk: Irina Belousova",
+   "speakers": "Irina Belousova (Apple)",
+   "url": ""
+  },
+  {
+   "start": "11:55",
+   "end": "13:00",
+   "type": "break",
+   "session": "Lunch Break",
+   "title": "Lunch Break",
+   "speakers": "",
+   "url": ""
+  },
+  {
+   "start": "13:00",
+   "end": "13:35",
+   "type": "talk",
+   "session": "Invited Talk",
+   "title": "Invited Talk: Volodymyr Kuleshov",
+   "speakers": "Volodymyr Kuleshov (Cornell · Inception Labs)",
+   "url": ""
+  },
+  {
+   "start": "13:35",
+   "end": "14:10",
+   "type": "talk",
+   "session": "Invited Talk",
+   "title": "Invited Talk: Aditya Grover",
+   "speakers": "Aditya Grover (UCLA · Inception)",
+   "url": ""
+  },
+  {
+   "start": "14:10",
+   "end": "15:10",
+   "type": "posters",
+   "session": "Poster Session II",
+   "title": "Poster Session II + Coffee",
+   "speakers": "",
+   "url": ""
+  },
+  {
+   "start": "15:10",
+   "end": "15:45",
+   "type": "talk",
+   "session": "Invited Talk",
+   "title": "Invited Talk: Minhyuk Sung",
+   "speakers": "Minhyuk Sung (KAIST)",
+   "url": ""
+  },
+  {
+   "start": "15:45",
+   "end": "16:05",
+   "type": "talk",
+   "session": "Oral Session II",
+   "title": "Oral Session II",
+   "speakers": "",
+   "url": ""
+  },
+  {
+   "start": "16:05",
+   "end": "16:50",
+   "type": "panel",
+   "session": "Panel Discussion",
+   "title": "Panel Discussion",
+   "speakers": "Arash Vahdat (NVIDIA Research), Subham Sahoo (MBZUAI), Masatoshi Uehara (OpenAI), Louis Béthune (Apple), Volodymyr Kuleshov (Cornell · Inception Labs)",
+   "url": ""
+  },
+  {
+   "start": "16:50",
+   "end": "17:00",
+   "type": "other",
+   "session": "Closing Remarks + Awards",
+   "title": "Closing Remarks + Awards",
+   "speakers": "",
+   "url": ""
+  }
+ ],
+ "papers": [
+  {
+   "title": "Outcome-Routed Distillation and Reinforcement Learning for Diffusion Language Models",
+   "authors": "Wentao Lu, Tianyu Zhu, Jesse Clark",
+   "url": "https://openreview.net/forum?id=1SzPhAFsDd",
+   "session": "",
+   "award": "oral"
+  },
+  {
+   "title": "QWaF: Ultra-Low-Bit KV-Cache Quantization for Block-Diffusion Language Models",
+   "authors": "Junwon Lee, Jae-sun Seo, Jong Hwan Ko",
+   "url": "https://openreview.net/forum?id=EALAEHQG9D",
+   "session": "",
+   "award": "oral"
+  },
+  {
+   "title": "Representation-Space MMD for Few-step Continuous Diffusion Language Models",
+   "authors": "Ilya Drobyshevskiy, Maksim Semenov, Ilia Sudakov, Nikita Gushchin, Nikita Balagansky, Viacheslav Meshchaninov, Dmitry Baranchuk",
+   "url": "https://openreview.net/forum?id=1yZVQG6ozr",
+   "session": "",
+   "award": "oral"
+  },
+  {
+   "title": "What Does a Discrete Diffusion Model Learn? One Reverse Process in Three Coordinates",
+   "authors": "Rodrigo Casado Noguerales, Bernhard Schölkopf, Thomas Hofmann, Aran Raoufi",
+   "url": "https://openreview.net/forum?id=LFSpYJ226z",
+   "session": "",
+   "award": "oral"
+  },
+  {
+   "title": "AnchorRank: Training-Free Anchor based Plan-and-Execute Decoding in DLMs",
+   "authors": "Neharika Jali, Jane H. Lee, Anupam Nayak, Chu-Cheng Lin, Jinoo Baek",
+   "url": "https://openreview.net/forum?id=oYe1LDVTYj",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "Architecture Outweighs Budget: a Controlled Comparison of Low-Budget AR-to-Diffusion Conversion in MoE LLMs",
+   "authors": "Wentao Lu, Tianyu Zhu, Jesse Clark",
+   "url": "https://openreview.net/forum?id=UNmgGqNa9a",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "Before Token Revelation: Linguistic Structure Across Denoising in Diffusion Language Models",
+   "authors": "Sai Raghuram Jandhyam, Ryan Dhalbisoi, Jennifer Seok, Justice Sefas, Daniel Huang",
+   "url": "https://openreview.net/forum?id=87YbjrcmsB",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "BitSieve: One Bit Budget for KV Selection and Quantization in Block Diffusion LLMs",
+   "authors": "Gleb Molodtsov, Ekaterina Alimaskina, Artur Zagitov, Evgeny Uskov, Aleksandr Beznosikov",
+   "url": "https://openreview.net/forum?id=KjDGwTiywA",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "Block Parallelism for Efficient Distributed Long-Context Diffusion Language Model Training",
+   "authors": "Tarun Suresh, Pranshu Chaturvedi, Hangoo Kang, Parth Shroff, Ishan S. Khare, Hermann Kumbong, Azalia Mirhoseini",
+   "url": "https://openreview.net/forum?id=5LL1Axy6kr",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "ConGO: Consistency-guided Optimization for Parallel Decoding in Discrete Diffusion",
+   "authors": "Jelena Trisovic, Michael Hersche, Nicolas Menet, Abbas Rahimi",
+   "url": "https://openreview.net/forum?id=Im7njAuE6T",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "Coverage, Not Ranking: Re-examining KV-Staleness Signals for Block-Diffusion Language Models",
+   "authors": "Shis Maheta, Dev Patel, Krrish Bhagat",
+   "url": "https://openreview.net/forum?id=dEBi3cMXXq",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "d3LLM-v2: Ultra-Fast Agentic Diffusion LLM via Reward Gating and Online Distillation",
+   "authors": "Yu-Yang Qian, Yan-Yu Long, Lanxiang Hu, Shen Nie, Chongxuan Li, Peng Zhao, Hao Zhang",
+   "url": "https://openreview.net/forum?id=C0Gkm22iHE",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "DACA-GRPO: Denoising-Aware Credit Assignment for Reinforcement Learning in Diffusion Language Models",
+   "authors": "Dominic Culver, Yizhe Zhang",
+   "url": "https://openreview.net/forum?id=ws6YzYjnmC",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "Decentralized Diffusion Language Models",
+   "authors": "Yuehao Wang, Jinghan Ke, Yuqing Jian, Peihao Wang, Jiajun Zhu, Yifan Yu, Qinsi Wang, Qixing Huang, Chenfeng Xu, Zhangyang Wang",
+   "url": "https://openreview.net/forum?id=IhLEUKpe6N",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "DenMark: Robust Semantic Watermarking for Diffusion Language Models",
+   "authors": "Tianhao Ma, Weihao Xuan, Dong-Dong Wu, Farshid Nooshi, Takashi Ishida, Naoto Yokoya, Masashi Sugiyama",
+   "url": "https://openreview.net/forum?id=X0UR4P6FUk",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "Diff Diffusion: Predicting Edit Paths with Diffusion Models for Efficient Code Editing",
+   "authors": "xuxiaolong, Hao Jiang, Bo Jiang, Zhiwen Deng, Ningyuan Sun, Chen Bingzhou, Jin chen, Chenxing Wei",
+   "url": "https://openreview.net/forum?id=NLBf1woUhz",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "Diffusion Language Models Are Natively Length-Aware",
+   "authors": "Vittorio Rossi, Giacomo Cirò, Davide Beltrame, Luca Gandolfi, Paul Röttger, Dirk Hovy",
+   "url": "https://openreview.net/forum?id=HdUzz1tsuY",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "Discrete Diffusion Models with Interpolation-Based Controllable Resampling",
+   "authors": "Sirine Ayadi, Marcel Kollovieh, Stephan Günnemann",
+   "url": "https://openreview.net/forum?id=SW3urEc8uE",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "DMLLM-Cache: Efficient Caching for Multimodal Generation with Diffusion Language Models",
+   "authors": "Zhibo Ren, Guanxi Lu, Zhican Wang, Hao Mark Chen, Wenxi Gao, Hongxiang Fan",
+   "url": "https://openreview.net/forum?id=3hyG4YJ9I9",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "DUEL: Exact Likelihood for Masked Diffusion via Deterministic Unmasking",
+   "authors": "Gilad Turok, Yair Schiff, Christopher De Sa, Volodymyr Kuleshov",
+   "url": "https://openreview.net/forum?id=WqgJUnbwGe",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "Efficient Diffusion Language Model Serving beyond Autoregressive Assumptions",
+   "authors": "Guan-Ming Chiu, Jeng-Yue Liu",
+   "url": "https://openreview.net/forum?id=468jKk8uHD",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "E-MoE: Enhanced Mixture-of-Experts for Non-Factorized Discrete Diffusion Language Models",
+   "authors": "Arseny Ivanov, Alexander Kolesov, Alexander Korotin, Ivan Oseledets, Mikhail Goncharov",
+   "url": "https://openreview.net/forum?id=dgNMZ4i9bL",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "End-to-End Guarantees for Masked Diffusion Models under Conditional Mixing",
+   "authors": "Fareed Sheriff",
+   "url": "https://openreview.net/forum?id=3FCSCrl7gw",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "Error Feedback Enables Activation Compression for Pipeline-Parallel Diffusion Language Model Inference",
+   "authors": "Jinseok Chung, Namhoon Lee",
+   "url": "https://openreview.net/forum?id=w7anRholbK",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "Faster Density Estimation and Inference-Time Steering for Flow Language Models",
+   "authors": "Hanlin Yu, Sibylle Marcotte, Arto Klami, Christian A. Naesseth, Omar Chehab",
+   "url": "https://openreview.net/forum?id=8wHfdd4s9G",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "Flow Reasoning Models: Turning Flows Into Efficient Recurrent Reasoners",
+   "authors": "Alec Helbling, Andrey Bryutkin, Mauro Martino, Duen Horng Chau, Nima Dehmamy, Hendrik Strobelt",
+   "url": "https://openreview.net/forum?id=uUfYlispKi",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "Fork-dLLM: Avoiding the Flexibility Trap in Diffusion Language Models",
+   "authors": "Stipe Frkovic, Metod Jazbec, Christian A. Naesseth",
+   "url": "https://openreview.net/forum?id=Qn8GTRQcpt",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "From Autoregression to Block Diffusion: Adapting Language Models for Efficient Parallel Decoding",
+   "authors": "Rouzbeh Amin Tafreshi, Jack Fan, Edoardo Mosca, Mathias Lechner, Alexander Amini",
+   "url": "https://openreview.net/forum?id=7h7pb4WSkn",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "From Interface to Inference: Eliciting Any-Order Inference from Any-Order Models",
+   "authors": "Seunggeun Kim, Jaeyeon Kim, Taekyun Lee, Yuyuan Chen, Yilun Du, Sham M. Kakade, Sitan Chen",
+   "url": "https://openreview.net/forum?id=qDYEnLu77i",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "From Truncation to Commitment: Persistent Context in Uniform Discrete Diffusion",
+   "authors": "Satoshi Hayakawa",
+   "url": "https://openreview.net/forum?id=kLIMaYWqt2",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "GLUQuant: Leveraging Expert Activation Geometry for 2-Bit Diffusion MoEs",
+   "authors": "Honjar Xing",
+   "url": "https://openreview.net/forum?id=EKkGxoNfw1",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "GoldiMask: Fine-Tuning Diffusion Language Models in the Measured Zone of Learnability",
+   "authors": "Loay Mualem, Lluís Pastor-Pérez, Vinh Tong, Mathias Niepert",
+   "url": "https://openreview.net/forum?id=qK0y8ZInCr",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "Hidden Messages Between Diffusion Language Model Agents: Causal Evidence for Latent Communication",
+   "authors": "Alan-Barsag Gazzaev, Alexey Gavrilov, Sergey Muravyov, Ilya Makarov",
+   "url": "https://openreview.net/forum?id=it1vyA845c",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "How Much Dependency Can a Marginal Rule See? Total Correlation in Diffusion LM Parallel Decoding",
+   "authors": "Dovud Asadov, Rustambek Urokov, Qobiljon Toshnazarov, KAYUMOV ABDUAZIZ, Mardon Hazratov, Husanboy Mansuraliyev",
+   "url": "https://openreview.net/forum?id=PpLNb6QDJM",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "How Much Jointness Must a Denoiser Predict? Harmonic Elicitation Limits for Parallel Diffusion Language Models",
+   "authors": "Manoj Saravanan",
+   "url": "https://openreview.net/forum?id=TKTuXpNHFm",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "Label Collapse in Diffusion Language Model In-Context Learning",
+   "authors": "Ziye Guo, Ye Yuan",
+   "url": "https://openreview.net/forum?id=tKHtN4hKM6",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "Latent Space Co-training for Few-Step Text Generation",
+   "authors": "Maksim Semenov, Nikita Balagansky, Ilya Drobyshevskiy, Dmitry Baranchuk, Nikita Gushchin, Daniil Gavrilov, Aibek Alanov, Viacheslav Meshchaninov",
+   "url": "https://openreview.net/forum?id=SCcegUL9wr",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "Low-Confidence Remasking Traps Flexibility: Realizing Arbitrary-Order Potential for Diverse Rollouts in Diffusion LLMs",
+   "authors": "Moongyu Jeon, Dongjae Jeon, Bumjun Kim, Mingyu Kim, Albert No",
+   "url": "https://openreview.net/forum?id=cQKT3Iwpww",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "Measuring Parallel Decoding in Diffusion Language Models: Decoder Settings, Generated Text, and Commit Order",
+   "authors": "Parsa Rahimi, Azim Dehghani Amirabad",
+   "url": "https://openreview.net/forum?id=whxRwaSf3D",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "On the Trainability of Masked Diffusion Language Models via Blockwise Locality",
+   "authors": "Yuxiang Wang, Xiang Yu, Baojian Zhou, Qifang Zhao, Keyue Jiang, Yanghua Xiao, Xiaoxiao Xu",
+   "url": "https://openreview.net/forum?id=Z2Km47RWuO",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "One-Step Generation via Riemannian Wasserstein Gradient Flows",
+   "authors": "David Li, Chanhyuk Lee, Jaehoon Yoo, Nikita Gushchin, Floor Eijkelboom, Eric Moulines, Maxim Panov, Alexander Korotin, Seunghoon Hong, Jinwoo Kim",
+   "url": "https://openreview.net/forum?id=f6gfk5Gm5y",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "Optimizers for Discrete Diffusion Models: A Controlled Benchmark",
+   "authors": "Arman Bolatov, Egor Shulgin, David Li, Abduragim Shtanchaev, Sebastian U Stich, Maxim Panov, Eric Moulines, Peter Richtárik, Martin Takáč",
+   "url": "https://openreview.net/forum?id=TNRQBe8ERK",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "Phase-MoE: A Co-Design to Bound the Expert Explosion in Block Diffusion Language Models",
+   "authors": "Van-Hoan Trinh, Vincent Pauline, Stefan Bauer",
+   "url": "https://openreview.net/forum?id=c1f7goCZTx",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "Plan and Patch : Diffusion Language Models for Agentic Planning",
+   "authors": "Syamantak Kumar, Jiang Guo, Hassan Hamad, Hideo Kobayashi, Yi Xiang, YZ Yang, Yanjun Qi, Daniele Bonadiman, Jiarong Jiang",
+   "url": "https://openreview.net/forum?id=Kv9HzqX7CS",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "Refinement Buys Intelligibility, Search Buys Identity: What Test-Time Compute Buys in Masked-Diffusion TTS",
+   "authors": "Nityanand Mathur, Hamees Sayed, Ayush Pratap Singh",
+   "url": "https://openreview.net/forum?id=E659lrDKOx",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "Revision Breaks Monotone Decoding: Termination and Progress in Diffusion Language Models",
+   "authors": "Srinivas Harish",
+   "url": "https://openreview.net/forum?id=WWI7Cw3fTL",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "SpanBench: When Does Bidirectional Generation Help? Controlled Multi-Span Infilling and Local Editing",
+   "authors": "Ashraf Shaik",
+   "url": "https://openreview.net/forum?id=tTHr8fPbXm",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "SPIRA: Sparse Pre-RoPE Informed Routing Attention for Diffusion Language Models",
+   "authors": "Chaehyeon Min, Seokho Han, Junwon Lee, Jong Hwan Ko",
+   "url": "https://openreview.net/forum?id=0IKE307zTG",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "Steering Embedded Language Flows with Formal Constraints",
+   "authors": "Xiao Tu, Yuntong Gu, Xiangming Meng",
+   "url": "https://openreview.net/forum?id=NRzCFsG5br",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "Temporal Expert Caching for Accelerating Inference in MoE Diffusion Language Models",
+   "authors": "Vikhyath Kothamasu, Sandeep Kumar, Deepika Palagani",
+   "url": "https://openreview.net/forum?id=tFNnQ8QDNO",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "Temporal Self-Distillation: Faster Inference in Discrete Diffusion Language Models",
+   "authors": "Andrea Miele, Shijian Xu, Metod Jazbec, Volker Roth, Eric Nalisnick, Ilija Bogunovic",
+   "url": "https://openreview.net/forum?id=phhuEbSKYn",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "The Entropy–Drift Correlation Is Not One Quantity",
+   "authors": "Dev Patel, Krrish Bhagat, Shis Maheta",
+   "url": "https://openreview.net/forum?id=VD5eexBqHh",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "The Hidden Cost of MoE Diffusion Decoding: Profiling and Fixing the Sampler",
+   "authors": "Harshit Samrat, Ramakrishna Paramahamsa Kompella",
+   "url": "https://openreview.net/forum?id=NLWD1QAOoG",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "The Wrong Data at the Right Time: Off-Domain Mixing for Discrete Diffusion",
+   "authors": "Julian Kleutgens, Mauricio Tec, Claudio Battiloro, Francesca Dominici, Giannis Daras",
+   "url": "https://openreview.net/forum?id=KEcrzRo40P",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "Trace–Answer Compatibility Emerges at Depth and Mediates Prediction in Diffusion Language Models",
+   "authors": "Ashutosh Ojha, Pranath Reddy, Sergei Gleyzer",
+   "url": "https://openreview.net/forum?id=lloPMAgsCs",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "Trajectory as the Teacher: Few-Step Discrete Flow Matching via Energy-Navigated Distillation",
+   "authors": "Dominic Culver",
+   "url": "https://openreview.net/forum?id=QXY0NnEOKC",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "TwinQuant: Decoding-Aware Dual-Centred Quantization for Diffusion Language Models",
+   "authors": "Seokho Han, Chaehyeon Min, Junwon Lee, Jong Hwan Ko",
+   "url": "https://openreview.net/forum?id=MxHfIGPlWN",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "Two Lenses, Two Inference Modes: Comparing Autoregressive and Diffusion Language Models",
+   "authors": "Jacob Maimon",
+   "url": "https://openreview.net/forum?id=j2NMg6l1zw",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "Walk Fast, but Be Careful: Understanding Parallel Sampling in Masked Diffusion",
+   "authors": "Vansh Bansal, Cholyeon Cho, Syamantak Kumar, Sujay Sanghavi, Purnamrita Sarkar",
+   "url": "https://openreview.net/forum?id=F6rOk6Lm4I",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "When Do Denoising Errors Propagate? A Theory of Downstream Sensitivity in Diffusion Language Models",
+   "authors": "Preeti, Venkata Siddharth Dhara, Kiran Ravish, Ankita Kushwaha, Pawan Kumar",
+   "url": "https://openreview.net/forum?id=ONfFGeo3KZ",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "When Does Decoding Order Cost Coverage in Diffusion Large Language Models?",
+   "authors": "Sean Wu, Jaewon Lee, Hongjian Zhou, Fenglin Liu, Zachary Shinnick, David A. Clifton, Junchi Yu",
+   "url": "https://openreview.net/forum?id=Q5AwXXhKqR",
+   "session": "",
+   "award": ""
+  },
+  {
+   "title": "Where Arbitrary Order Helps: Future-First Story Generation with Diffusion Language Models",
+   "authors": "Yiran Li",
+   "url": "https://openreview.net/forum?id=DMoWNBcRon",
+   "session": "",
+   "award": ""
+  }
+ ]
+}

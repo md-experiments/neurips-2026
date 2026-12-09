@@ -1,0 +1,240 @@
+{
+ "id": "137512",
+ "title": "Real-Time Conversational Agents: Toward Natural Multimodal Interaction",
+ "website": "https://rtcaneurips26.github.io/",
+ "organizers": [
+  "Niki Foteinopoulou",
+  "Alessandro Conti",
+  "Jack Saunders",
+  "Oya Celiktutan",
+  "Cigdem Beyan",
+  "Ioannis Patras"
+ ],
+ "source": "workshop website",
+ "schedule_source": "https://rtcaneurips26.github.io/#schedule",
+ "papers_source": "https://rtcaneurips26.github.io/#schedule",
+ "retrieved": "2026-12-09",
+ "notes": "Site found by search (named in the workshop's CfP; same title, Saturday 12 Dec, Room MR C4.11, ICC Sydney, AEDT). The schedule prints start times only, so each end time is the next row's start; Closing Remarks (16:50) has no end time (the site says the day runs to 17:00). The site has no accepted-papers list; papers[] holds only the 8 oral titles from the schedule (no authors or links given). Poster Session 1 runs 12:15-13:45 with no separate lunch row. The panel lists \"a panellist from OpenAI\" unnamed.",
+ "items": [
+  {
+   "start": "08:30",
+   "end": "08:45",
+   "type": "other",
+   "session": "Opening Remarks",
+   "title": "Opening Remarks",
+   "speakers": "Ioannis Patras (Queen Mary University of London)",
+   "url": ""
+  },
+  {
+   "start": "08:45",
+   "end": "09:30",
+   "type": "talk",
+   "session": "Invited Talk",
+   "title": "From Reaction to Reasoning: Toward a Foundation Model for Social Communication",
+   "speakers": "Mohammad Soleymani (USC Institute for Creative Technologies)",
+   "url": ""
+  },
+  {
+   "start": "09:30",
+   "end": "10:00",
+   "type": "break",
+   "session": "Coffee Break & Poster Setup",
+   "title": "Coffee Break & Poster Setup",
+   "speakers": "",
+   "url": ""
+  },
+  {
+   "start": "10:00",
+   "end": "10:45",
+   "type": "talk",
+   "session": "Invited Talk",
+   "title": "Bringing Holistic Audio-Visual Avatars into the 3D World",
+   "speakers": "Evonne Ng (Meta Reality Labs / UC Berkeley)",
+   "url": ""
+  },
+  {
+   "start": "10:45",
+   "end": "10:55",
+   "type": "talk",
+   "session": "Oral Session — Full-Duplex Speech, Turn-Taking, and Interruption",
+   "title": "From Voice Activity to Active Listening: A Semantic Turn-Taking Controller for Full-Duplex Voice Agents",
+   "speakers": "",
+   "url": ""
+  },
+  {
+   "start": "10:55",
+   "end": "11:05",
+   "type": "talk",
+   "session": "Oral Session — Full-Duplex Speech, Turn-Taking, and Interruption",
+   "title": "Continue, Adapt, or Yield: In-Turn Adaptation to Overlapping Speech in Full-Duplex Agents",
+   "speakers": "",
+   "url": ""
+  },
+  {
+   "start": "11:05",
+   "end": "11:15",
+   "type": "talk",
+   "session": "Oral Session — Full-Duplex Speech, Turn-Taking, and Interruption",
+   "title": "From Text to Voice: How Real-Time Pipelines Change Interruption Recovery in Cascaded Clinical Agents",
+   "speakers": "",
+   "url": ""
+  },
+  {
+   "start": "11:15",
+   "end": "11:30",
+   "type": "talk",
+   "session": "Oral Session — Full-Duplex Speech, Turn-Taking, and Interruption",
+   "title": "Spoken Dialogue Arena: A Live, Full-Duplex A/B Evaluation Platform for Spoken Dialogue Systems",
+   "speakers": "",
+   "url": ""
+  },
+  {
+   "start": "11:30",
+   "end": "12:15",
+   "type": "talk",
+   "session": "Invited Talk",
+   "title": "From Saliency to Scanpaths: Modelling wandering eyes",
+   "speakers": "Dimitris Samaras (Stony Brook University)",
+   "url": ""
+  },
+  {
+   "start": "12:15",
+   "end": "13:45",
+   "type": "posters",
+   "session": "Poster Session 1",
+   "title": "Poster Session 1",
+   "speakers": "",
+   "url": ""
+  },
+  {
+   "start": "13:45",
+   "end": "13:55",
+   "type": "talk",
+   "session": "Oral Session — Multimodal, Embodied, and Visual Interaction",
+   "title": "TAPE: A Training-Free Remedy for Temporal Amnesia in Streaming Video Understanding",
+   "speakers": "",
+   "url": ""
+  },
+  {
+   "start": "13:55",
+   "end": "14:05",
+   "type": "talk",
+   "session": "Oral Session — Multimodal, Embodied, and Visual Interaction",
+   "title": "Reference-Based Directed Granger Gain for Evaluating Speech-Conditioned Listener Motion",
+   "speakers": "",
+   "url": ""
+  },
+  {
+   "start": "14:05",
+   "end": "14:15",
+   "type": "talk",
+   "session": "Oral Session — Multimodal, Embodied, and Visual Interaction",
+   "title": "The Puppet Test: Toward a Nonverbal Interaction Benchmark for Human-Robot Interaction",
+   "speakers": "",
+   "url": ""
+  },
+  {
+   "start": "14:15",
+   "end": "14:30",
+   "type": "talk",
+   "session": "Oral Session — Multimodal, Embodied, and Visual Interaction",
+   "title": "PAIR: Perceptual Affective Inference and Regulation in a Real-Time Multimodal Conversational Agent",
+   "speakers": "",
+   "url": ""
+  },
+  {
+   "start": "14:30",
+   "end": "15:30",
+   "type": "posters",
+   "session": "Poster Session 2",
+   "title": "Poster Session 2",
+   "speakers": "",
+   "url": ""
+  },
+  {
+   "start": "15:30",
+   "end": "16:15",
+   "type": "talk",
+   "session": "Invited Talk",
+   "title": "Feeling in Real Time: Affective Intelligence for Conversational Agents",
+   "speakers": "Bjoern Schuller (Technical University of Munich / Imperial College London)",
+   "url": ""
+  },
+  {
+   "start": "16:15",
+   "end": "16:50",
+   "type": "panel",
+   "session": "Panel Discussion",
+   "title": "Panel Discussion",
+   "speakers": "Mohammad Soleymani, Evonne Ng, Dimitris Samaras, and a panellist from OpenAI",
+   "url": ""
+  },
+  {
+   "start": "16:50",
+   "end": "",
+   "type": "other",
+   "session": "Closing Remarks",
+   "title": "Closing Remarks",
+   "speakers": "",
+   "url": ""
+  }
+ ],
+ "papers": [
+  {
+   "title": "From Voice Activity to Active Listening: A Semantic Turn-Taking Controller for Full-Duplex Voice Agents",
+   "authors": "",
+   "url": "",
+   "session": "Oral Session — Full-Duplex Speech, Turn-Taking, and Interruption",
+   "award": "oral"
+  },
+  {
+   "title": "Continue, Adapt, or Yield: In-Turn Adaptation to Overlapping Speech in Full-Duplex Agents",
+   "authors": "",
+   "url": "",
+   "session": "Oral Session — Full-Duplex Speech, Turn-Taking, and Interruption",
+   "award": "oral"
+  },
+  {
+   "title": "From Text to Voice: How Real-Time Pipelines Change Interruption Recovery in Cascaded Clinical Agents",
+   "authors": "",
+   "url": "",
+   "session": "Oral Session — Full-Duplex Speech, Turn-Taking, and Interruption",
+   "award": "oral"
+  },
+  {
+   "title": "Spoken Dialogue Arena: A Live, Full-Duplex A/B Evaluation Platform for Spoken Dialogue Systems",
+   "authors": "",
+   "url": "",
+   "session": "Oral Session — Full-Duplex Speech, Turn-Taking, and Interruption",
+   "award": "oral"
+  },
+  {
+   "title": "TAPE: A Training-Free Remedy for Temporal Amnesia in Streaming Video Understanding",
+   "authors": "",
+   "url": "",
+   "session": "Oral Session — Multimodal, Embodied, and Visual Interaction",
+   "award": "oral"
+  },
+  {
+   "title": "Reference-Based Directed Granger Gain for Evaluating Speech-Conditioned Listener Motion",
+   "authors": "",
+   "url": "",
+   "session": "Oral Session — Multimodal, Embodied, and Visual Interaction",
+   "award": "oral"
+  },
+  {
+   "title": "The Puppet Test: Toward a Nonverbal Interaction Benchmark for Human-Robot Interaction",
+   "authors": "",
+   "url": "",
+   "session": "Oral Session — Multimodal, Embodied, and Visual Interaction",
+   "award": "oral"
+  },
+  {
+   "title": "PAIR: Perceptual Affective Inference and Regulation in a Real-Time Multimodal Conversational Agent",
+   "authors": "",
+   "url": "",
+   "session": "Oral Session — Multimodal, Embodied, and Visual Interaction",
+   "award": "oral"
+  }
+ ]
+}

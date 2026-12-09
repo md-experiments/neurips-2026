@@ -21,7 +21,7 @@ python3 02_build_program.py      # + raw/nips2026.json    -> work/program_topics
 python3 03_tag_industries.py     # + industry tags        -> ../public/data/program.csv
 ```
 
-With the 30 Nov 2026 inputs this reproduces the committed `program.csv` exactly.
+With the 30 Nov 2026 inputs, steps 1–3 followed by steps 6–7 (below) reproduce the committed `program.csv`.
 
 ## Files
 
@@ -31,6 +31,38 @@ With the 30 Nov 2026 inputs this reproduces the committed `program.csv` exactly.
 - `paths.py`: where the scripts read and write.
 
 The theme level (`l3`) comes from clustering (TF-IDF and k-means) inside each subtopic, so theme names can change when the inputs change.
+
+## Inside workshops and competitions
+
+The calendar gives one line per workshop and competition. Two more steps add what happens inside each one. They need
+no raw inputs: step 6 downloads the pages it needs into `raw/events/`.
+
+```
+python3 06_event_pages.py     # neurips.cc page of each workshop and competition -> details/<id>.json
+python3 07_add_details.py     # details/*.json -> rows in ../public/data/program.csv, and ../public/data/event_details.csv
+```
+
+Run both after steps 1–3, since step 3 writes `program.csv` afresh. Step 7 can be rerun on its own after editing a details file.
+
+`details/<id>.json` is one hand-editable file per event: `organizers`, `website`, `source`, `schedule_source`, `papers_source`,
+`retrieved`, `notes`, then
+
+- `items`: the timed agenda. Each has `start` and `end` (Sydney time, `HH:MM`), `type` (`talk`, `panel`, `posters`, `break`,
+  `other`), `session` (the event's own label, such as "Invited talk" or "Poster session 1"), `title`, `speakers`, `url`.
+- `papers`: accepted papers. Each has `title`, `authors`, `url`, `session` (its poster session, if known), `award`.
+
+Where the schedules come from:
+
+- **Competitions**: neurips.cc shows their schedule to everyone, so step 6 reads it from there (`source` is `neurips.cc`).
+- **Workshops**: neurips.cc shows a workshop's schedule only when signed in. The committed files were instead read from
+  each workshop's own website on 9 Dec 2026 (`source` is `workshop website`; `notes` says what was assumed), by an AI model
+  (Claude), not by a script. Step 6 leaves those files alone apart from organisers and the website link.
+  To use the official schedule for a workshop, save its neurips.cc page while signed in as `raw/events/<id>.html` and rerun
+  steps 6 and 7: a page that shows a schedule replaces what was read from the website.
+
+Step 7 leaves out breaks and opening or closing remarks, shows a paper that is also a talk once (as the talk), gives each
+other paper the time of its poster session (the first one when the site does not say which; the whole workshop when there
+is none), and prints a `check:` line for any item whose time falls outside the event's hours.
 
 ## Stars
 
