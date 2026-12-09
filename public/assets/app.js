@@ -75,12 +75,31 @@ window.NX = {
       (skip.includes('industry') || !p.industry || r.industry === p.industry) &&
       (skip.includes('path') || ((!path[0] || r.l1 === path[0]) && (!path[1] || r.l2 === path[1]) && (!path[2] || r.l3 === path[2]))) &&
       (!p.going || gm.has(r.id)) &&
+      (!p.star || r.stars > 0) &&
       (!only || only.has(r.id)) &&
       (!p.who || (gm.get(r.id) || []).some((w) => w.uid === p.who)) &&
       (!q || (r.title || '').toLowerCase().includes(q) || (r.authors || '').toLowerCase().includes(q)));
   },
   // papers/talks, or distinct agenda slots (a poster session counts once)
   count(rows, p) { return NX.agenda(p) ? new Set(rows.map((r) => r.box)).size : rows.length; },
+  // ★ per shortlist that picked the paper; the tooltip names the shortlists
+  stars(r) {
+    const s = document.createElement('span'); s.className = 'nx-stars';
+    s.textContent = '★'.repeat(r.stars);
+    s.title = 'Picked by: ' + r.starwhy;
+    s.setAttribute('role', 'img');
+    s.setAttribute('aria-label', r.stars + (r.stars === 1 ? ' star' : ' stars') + ', picked by ' + r.starwhy);
+    return s;
+  },
+  // for an agenda slot: how many starred papers are inside
+  starsInside(rs) {
+    const n = rs.filter((r) => r.stars > 0).length;
+    if (!n) return null;
+    const s = document.createElement('div'); s.className = 'nx-stars-in';
+    s.textContent = '★ ' + n + ' starred inside';
+    s.title = rs.filter((r) => r.stars > 0).map((r) => '★'.repeat(r.stars) + ' ' + r.title).join('\n');
+    return s;
+  },
   chip(w, extra) {
     const s = document.createElement('span'); s.className = 'nx-chip';
     const d = document.createElement('span'); d.className = 'nx-dot'; d.style.background = NX.color(w.color);
@@ -251,6 +270,7 @@ NX.COMING_DAYS = NX.ALL_DAYS.filter((d) => !NXRT.isPast(d));
       b.setAttribute('aria-pressed', String((b.dataset.v || '') === cur[b.dataset.p]));
     });
     document.querySelectorAll('#going-only').forEach((c) => { c.checked = !!p.going; });
+    document.querySelectorAll('#nx-star').forEach((b) => { b.setAttribute('aria-pressed', String(!!p.star)); });
     document.querySelectorAll('#nx-chats').forEach((b) => { b.setAttribute('aria-pressed', String(!!p.chats)); b.hidden = NXRT.mode() !== 'firebase'; });
     document.querySelectorAll('#nx-top').forEach((b) => { b.setAttribute('aria-pressed', String(!!p.top)); b.hidden = NXRT.mode() !== 'firebase'; });
     document.querySelectorAll('#list-title').forEach((e) => { e.textContent = p.chats ? 'Latest chats' : p.top ? 'Most upvoted' : 'Sessions in this branch'; });
@@ -281,6 +301,14 @@ NX.COMING_DAYS = NX.ALL_DAYS.filter((d) => !NXRT.isPast(d));
       if (on) NX.toList();
     }));
   });
+  // "Starred": only papers picked by outside shortlists
+  document.querySelectorAll('#nx-star').forEach((b) => b.addEventListener('click', () => {
+    window.NX_LIMIT = 100;
+    const on = !dash.params().star;
+    // list the starred papers themselves, not the sessions they are in
+    dash.setParams(on ? {star: '1', unit: 'paper', chats: null, top: null} : {star: null});
+    if (on) NX.toList();
+  }));
   // "Show past days": off by default; turning it off also drops a filter on a past day
   document.querySelectorAll('#nx-past').forEach((b) => b.addEventListener('click', () => {
     const p = dash.params();
@@ -652,6 +680,9 @@ dash.draw('calendar', (el) => {
       if (/^https?:\/\//.test(url || '')) { const a = document.createElement('a'); a.href = url; a.target = '_blank'; a.rel = 'noopener'; a.textContent = f.boxtitle; ti.append(a); }
       else ti.textContent = f.boxtitle;
       card.append(tm, ti);
+      if (single && f.stars) ti.prepend(NX.stars(f), ' ');
+      const inside = single ? null : NX.starsInside(rs);
+      if (inside) card.append(inside);
       if (!single && rs.length !== all.length) {
         const k = document.createElement('div'); k.className = 'nx-ev-time'; k.textContent = NX.fmt(rs.length) + ' match your filters'; card.append(k);
       }
@@ -768,6 +799,9 @@ dash.draw('rows', (tb) => {
     if (/^https?:\/\//.test(r.url || '')) {
       const a = document.createElement('a'); a.href = r.url; a.target = '_blank'; a.rel = 'noopener'; a.textContent = r.title; c1.append(a);
     } else c1.textContent = r.title;
+    if (!r._group && r.stars) c1.prepend(NX.stars(r), ' ');
+    const inside = r._group ? NX.starsInside(inner) : null;
+    if (inside) c1.append(inside);
     if (r.authors) { const s = document.createElement('div'); s.className = 'nx-muted'; s.textContent = r.authors; c1.append(s); }
     if (r._last) { const s = document.createElement('div'); s.className = 'nx-muted'; s.textContent = 'Latest comment: ' + NX.when(r._last); c1.append(s); }
     const pill = document.createElement('span');

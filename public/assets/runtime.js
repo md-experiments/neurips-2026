@@ -6,7 +6,7 @@
 // Without a config, picks stay in this browser (with export / import) and comments are off.
 (function () {
   'use strict';
-  const DEFAULTS = {path: '', day: '', part: '', kind: '', track: '', country: '', industry: '', q: '', unit: 'agenda', view: 'calendar', past: '', going: '', who: '', chats: '', top: ''};
+  const DEFAULTS = {path: '', day: '', part: '', kind: '', track: '', country: '', industry: '', q: '', unit: 'agenda', view: 'calendar', past: '', going: '', who: '', chats: '', top: '', star: ''};
   const LS_PICKS = 'nx-neurips26-picks';
   // Firestore collections. The prefix keeps them apart from anything else in the same Firebase project.
   const COL = {picks: 'neurips2026_picks', threads: 'neurips2026_threads', votes: 'neurips2026_votes'};
@@ -136,9 +136,12 @@
     const y = stateNow().y;
     if (typeof y === 'number' && y > 0 && window.scrollY < 2) window.scrollTo(0, y);
   }));
-  fetch('data/program.csv')
-    .then((r) => { if (!r.ok) throw new Error('HTTP ' + r.status); return r.text(); })
-    .then((text) => { const all = d3.csvParse(text); const rows = all.filter((r) => !isPast(r.day)); state.cols = all.columns; state.allTalks = all; state.talks = rows; state.talksStatus = 'ok'; schedule(); restorePlace(); })
+  // stars from outside shortlists (data/stars.csv); the program still loads without them
+  const starsFile = fetch('data/stars.csv').then((r) => (r.ok ? r.text() : '')).catch(() => '');
+  Promise.all([fetch('data/program.csv').then((r) => { if (!r.ok) throw new Error('HTTP ' + r.status); return r.text(); }), starsFile])
+    .then(([text, starText]) => { const all = d3.csvParse(text);
+      const stars = new Map(d3.csvParse(starText).map((s) => [s.id, s]));
+      all.forEach((r) => { const s = stars.get(r.id); r.stars = s ? +s.stars || 0 : 0; r.starwhy = s ? s.sources : ''; }); const rows = all.filter((r) => !isPast(r.day)); state.cols = all.columns; state.allTalks = all; state.talks = rows; state.talksStatus = 'ok'; schedule(); restorePlace(); })
     .catch((e) => { console.error('program data', e); state.talksStatus = 'error'; schedule(); });
 
   // ---- who is using the page

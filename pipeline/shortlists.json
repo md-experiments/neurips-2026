@@ -1,0 +1,77 @@
+{
+  "_about": "Papers picked by outside shortlists, compiled 9 Dec 2026. Each source lists paper titles (a distinctive leading part is enough). 04_star_shortlists.py matches them to program.csv.",
+  "renamed": {
+    "_about": "Shortlist title -> the title the same paper has in the Sydney program.",
+    "Chain-of-Thought Is Not Explainability": "Chain-of-Thought Is Not Sufficient for Explainability",
+    "Test Time Search Requires Training for Diversity": "Vector Policy Optimization: Training for Diversity Improves Test-Time Search"
+  },
+  "sources": {
+    "LS": {
+      "name": "Latent Space (swyx)",
+      "titles": [
+        "Recursive Language Models", "Finetuning with Sampling", "LeJEPA", "MiMo-V2.6", "DFlash", "DSpark",
+        "Fixed-Point Reasoners", "How Much Is One Recurrence Worth", "DeepSeek-V4.1-Flash",
+        "The Dead Salmons of AI Interpretability", "Mind Viruses", "Continuous Latent Diffusion Language Model",
+        "Generative Modeling via Drifting", "π0.7", "Fast-WAM", "Nemotron-Cascade", "Gated DeltaNet", "DeepInfer"
+      ]
+    },
+    "AX": {
+      "name": "alphaXiv Sydney top 20",
+      "titles": [
+        "Chain-of-Thought Is Not Explainability",
+        "Position: Next-Generation Game Engines Should Be Built on Interactive Generative Video",
+        "ELF: Embedded Language Flows", "When does LeJEPA learn a World Model", "Hyperagents", "Self-Distilled RLVR",
+        "Probabilistic Recursive Reasoning", "Recursive Multi-Agent Systems", "SkillOS", "SkillOpt",
+        "Continuous Latent Diffusion Language Model", "Fast-WAM", "Finetuning with Sampling",
+        "Masked Visual Actions for Unified World Modeling", "Hawkeye: Hardware-Aware GPU Kernel Optimization", "MemRL",
+        "Test Time Search Requires Training for Diversity",
+        "Reconstruction or Semantics? What Makes a Latent Space Useful for Robotic World Models",
+        "Beyond Semantics: The Unreasonable Effectiveness of Reasonless Intermediate Tokens",
+        "PiD: Fast and High-Resolution Latent Decoding with Pixel Diffusion"
+      ]
+    },
+    "AIC": {
+      "name": "AI Connections",
+      "titles": [
+        "DINOv3", "Two Speeds of Learning", "What Is a Repeated Token Worth", "Nemotron-Cascade", "Leaderboard Hacking",
+        "Neural Chameleons", "Computer Use at the Edge of the Statistical Precipice", "MLS-Bench",
+        "Escaping the Cognitive Well", "Agent Security is a Systems Problem",
+        "Geometry-Aware Similarity Metrics for Neural Representations", "Scale-Sensitive Shattering",
+        "Targeted Review for AI-Assisted Biodiversity Surveys"
+      ]
+    },
+    "PD": {
+      "name": "Paper Digest top 20",
+      "titles": [
+        "DINOv3", "Fast-WAM", "Persona Vectors", "LeWorldModel", "SkillsBench", "SkillRL",
+        "Securing AI Agents with Information-Flow Control", "SkillOpt", "MemSkill", "Generative Modeling via Drifting",
+        "MemRL", "Self-Distilled RLVR", "Recursive Language Models", "Skill-Inject", "FineVision", "SkillOS",
+        "Understanding Gradient Orthogonalization for Deep Learning", "Skill-SD",
+        "Poisoning Attacks on LLMs Require a Near-constant Number of Poison Samples",
+        "Jointly Reinforcing Diversity and Quality in Language Model Generations"
+      ]
+    },
+    "NB": {
+      "name": "Nebius",
+      "titles": [
+        "Self-Programmed Execution for Language-Model Agents", "Embedded Arena", "HyperAgents",
+        "Recursive Multi-Agent Systems", "The Silent Hyperparameter", "D-PACE", "FRESCO",
+        "Reasoning with Undecoded Tokens in Diffusion Language Models", "SOLE-R1", "APIVOT",
+        "Locating and Repairing Domain Shift in VLM Trajectory Planning",
+        "Deep Generative Models for Phylogenetic Inference", "How Post-Training Shapes Biological Reasoning Models",
+        "Symb-xMIL", "The 1/W Law", "Energy Is All We Need: Beyond FLOPs",
+        "GPU Hierarchy Meets Structured Matrices", "SimWorld Studio", "FETTUCCINE", "EVA-RNA"
+      ]
+    },
+    "Award": {
+      "name": "NeurIPS award",
+      "titles": [
+        "Geometry-Aware Similarity Metrics for Neural Representations", "Nemotron-Cascade",
+        "Prediction Under Imperfect Compression", "Are Evaluation Outcomes Artifacts of Design Choices",
+        "HABIT: Human-Aware Behavior and Interaction Training Dataset", "Scale-Sensitive Shattering",
+        "Targeted Review for AI-Assisted Biodiversity Surveys",
+        "Uniform-in-Time Weak Propagation of Chaos in Shallow Neural Networks", "MOVEBENCH"
+      ]
+    }
+  }
+}

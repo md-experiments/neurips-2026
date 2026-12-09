@@ -123,3 +123,5 @@ a{color:inherit}
 .nx-vote[aria-pressed="true"]{background:var(--color-fg);color:var(--color-bg);border-color:var(--color-fg)}
 .nx-ev .nx-vote{font-size:.85em}
 .nx #list,.nx #calendar,.nx #hier{scroll-margin-top:calc(var(--nx-bar) + 8px)}
+.nx-stars{color:var(--color-warn);white-space:nowrap;letter-spacing:1px;cursor:help}
+.nx-stars-in{color:var(--color-warn);font-size:.85em;font-weight:600;cursor:help}

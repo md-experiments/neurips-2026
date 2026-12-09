@@ -31,3 +31,9 @@ With the 30 Nov 2026 inputs this reproduces the committed `program.csv` exactly.
 - `paths.py`: where the scripts read and write.
 
 The theme level (`l3`) comes from clustering (TF-IDF and k-means) inside each subtopic, so theme names can change when the inputs change.
+
+## Stars
+
+`python3 04_star_shortlists.py` reads `shortlists.json` (papers picked by outside shortlists, by source) and the committed
+`program.csv`, and writes `../public/data/stars.csv`. It needs no raw inputs. It prints the shortlisted titles it could not
+find in the Sydney program; add a title that changed to `renamed` in `shortlists.json`.
