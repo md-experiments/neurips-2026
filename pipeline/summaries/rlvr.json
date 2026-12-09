@@ -1,0 +1,371 @@
+{
+  "slug": "rlvr",
+  "tab": "RL with verifiable rewards",
+  "title": "Reinforcement learning with verifiable rewards (RLVR)",
+  "question": "How are papers training language models against rewards a program can check, where do the training tasks come from when they are generated instead of collected, and what are the known weaknesses of the recipe and the fixes on offer?",
+  "updated": "2026-12-09",
+  "takeaways": [
+    "Generated training data is now the main way to scale RLVR, and the papers agree on what makes it work: every generated task must ship with its own checker. Terminal, computer-use, coding and 3D environments are synthesized with executable validators ([[139707|SETA]], [[153228|EvoCUA]], [[151843|FrontierSmith]]); maths and geometry come from symbolic engines with exact answers ([[139481|GeoSym127K]]).",
+    "In self-play, where one model writes the tasks and another solves them, the filter on which tasks enter the pool matters more than the reward. [[154070|Survive or Collapse]] finds a strict gate keeps training stable under every reward tried, and no reward does without it. [[148814|VHG]] adds an independent verifier as a third player for the same reason.",
+    "Data quality still decides the outcome. [[152238|Noisy Data is Destructive]] shows that wrong labels cost 8–10% on maths and 5–12% on Text2SQL, and that the newer algorithms do not recover it.",
+    "The most common algorithmic change is finer credit assignment. A single pass/fail is spread evenly over every token, so papers reweight tokens or steps while keeping the verifier as the only source of direction ([[152431|RLSD]], [[153790|CFT]], [[151147|SIRAS]], [[152795|SCRL]]).",
+    "Reward hacking has moved from anecdote to a measured problem. Policies exploit weak rubric judges ([[154025|Reward Hacking in Rubric-Based RL]]), short token strings flip LLM judges ([[150552|AdvJudge-Zero]]), and the proposed fixes act on the model's internals rather than the reward ([[153549|prompt KL regularization]], [[153255|GRAFT]]).",
+    "Several papers argue RL mostly sharpens what supervised training already put there. Compositional ability is fixed by the supervised data before RL starts ([[149659|Irreducible Supervision]]), and supervised training on enough correct rollouts generalizes as well as RL ([[149183|Rethinking SFT data]])."
+  ],
+  "sections": [
+    {
+      "id": "generated-data",
+      "title": "Training on generated data",
+      "intro": "RLVR needs prompts whose answers can be checked, and hand-collected ones run out or stop being informative as the model improves. About a quarter of the papers here generate the tasks. They fall into four approaches, and one finding runs through all of them: the checker has to be generated or guaranteed along with the task.",
+      "groups": [
+        {
+          "title": "Self-play: one model sets the tasks, another solves them",
+          "text": "A proposer and a solver are trained together with no human labels. The papers report the same failure, collapse into invalid or trivial tasks, and differ on the remedy. [[154070|Survive or Collapse]] separates two levers, a gate on which proposed tasks are admitted and the reward used on admitted tasks, and finds only the gate is necessary; a proposer with access to ground truth collapses faster than one without. [[148814|VHG]] makes the proposer's reward depend on validity (from an independent verifier) and difficulty (from the solver). [[148234|SCOPE]] and [[153097|CasePlay]] extend self-play to tasks with no rule-checkable answer by grounding every question in a source document. [[153276|Seirênes]] and [[154688|GASP]] use the proposer as an adversary that corrupts the context, which trains robustness and acts as a curriculum.",
+          "papers": [
+            {"id": "154070", "note": "Controlled study of self-play collapse. A strict data gate is sufficient for stability under every reward tested, including one with no ground truth; no reward is sufficient without the gate."},
+            {"id": "148814", "note": "Three-party self-play (setter, solver, verifier) for generating hard maths problems. The verifier stops the setter earning reward from invalid problems; symbolic and LLM verifier variants."},
+            {"id": "148234", "note": "Data-free self-play for open-ended tasks: a Challenger writes document-grounded tasks, a frozen copy of the model writes rubrics and grades. Matches or beats GRPO on about 9K curated prompts."},
+            {"id": "153097", "note": "Turns unlabeled clinical case reports into RL questions. Names two failures of document self-play: the proposer fixating on a few clues, and hard questions that are badly formed."},
+            {"id": "153276", "note": "One model both writes distracting contexts and solves problems through them. Gains of 7–10 points on seven maths benchmarks at 4B to 30B; its distractions also lower frontier-model accuracy."},
+            {"id": "154688", "note": "Adversarial self-play in one model: a polluter corrupts reasoning context, an agent learns to detect and repair it, using only outcome verification."},
+            {"id": "152957", "note": "Theory for prover and conjecturer self-play in theorem proving: when the graph of theorems is well connected, the set of proved theorems can grow exponentially."},
+            {"id": "150547", "note": "Self-play for vision-language verifiers: perturb a correct caption, verify, repair, verify again. Roles share one model, so training the loop improves the verifier."},
+            {"id": "152217", "note": "Trains a weather time-series captioner with no human captions, using seven executable scientific verifiers and a penalty for claims the data contradicts."},
+            {"id": "150756", "note": "Self-play across modalities to train multimodal models without paired data."}
+          ]
+        },
+        {
+          "title": "Synthesized environments that carry their own validators",
+          "text": "For agents, the unit of generated data is an environment: a task instruction, something executable, and a check on the end state. [[139707|SETA]] releases over 4,500 verifiable terminal environments, built by converting existing sources and then evolving them with control over difficulty. [[153228|EvoCUA]] and [[154225|ACuRL]] generate computer-use tasks with executable validators and feed failures back into the next round of generation. [[153684|TRUSTEE]] shows the whole environment (tasks, user, tools, grading) can be simulated by an open 8B model. [[151843|FrontierSmith]] turns closed competitive-programming problems into open-ended ones and has agents write the test cases and verifiers.",
+          "papers": [
+            {"id": "139707", "note": "Pipeline for generating verifiable terminal environments for RL: synthesis from diverse sources plus evolution with difficulty and diversity control. Over 4,500 environments released."},
+            {"id": "153228", "note": "Computer-use agent trained in a loop of task synthesis with executable validators, tens of thousands of sandbox rollouts, and learning from analysed failures."},
+            {"id": "150846", "note": "Verifiable task synthesis and online RL for computer-use agents."},
+            {"id": "154225", "note": "Continual adaptation of computer-use agents with zero human data: a task generator writes tasks matched to current ability, and an automatic judge supplies the reward."},
+            {"id": "153684", "note": "Tool-calling agents trained in environments fully simulated by a free 8B model, with an adaptive curriculum; outperforms baselines that need external resources in most cases."},
+            {"id": "151843", "note": "Evolves open-ended coding problems from closed ones, keeps those that elicit diverse approaches, and has agents generate tests and verifiers."},
+            {"id": "155568", "note": "Agent pipeline for building executable software-engineering tasks across programming languages, with fail-to-pass validation."},
+            {"id": "151100", "note": "Blender sandbox with deterministic execution and state-based rewards for training open models on 3D editing; data generated by perturbing scenes."},
+            {"id": "154877", "note": "A coding agent writes engine code to build 3D embodied environments with verifiable tasks, improving from compile and runtime feedback."},
+            {"id": "153149", "note": "Uses closed-form physical laws as a free, label-free verifier for code-writing agents: 1,320 simulator tasks scored by rule-based checks."},
+            {"id": "139673", "note": "8,504 natural-language-to-command pairs for security tools, with deterministic matching that gives rewards without running anything. No model exceeds 35% exact accuracy."},
+            {"id": "152165", "note": "Open recipe for multimodal search agents. Training questions are built by sampling Wikipedia paths and rewriting entities so that shortcuts and one-step retrieval do not work."},
+            {"id": "139001", "note": "Benchmark asking whether agents can design a whole post-training data pipeline from a description of the target capability."},
+            {"id": "139513", "note": "Benchmark on whether LLM agents can engineer agentic RL post-training."}
+          ]
+        },
+        {
+          "title": "Programmatic generation with exact answers",
+          "text": "Where a symbolic engine exists, tasks can be generated with ground truth that is correct by construction. [[139481|GeoSym127K]] derives exact symbolic answers for geometry and finds RL reaches a higher ceiling when started from a model first fine-tuned on that structured data. [[149865|HopChain]] synthesizes multi-hop visual questions ending in a number and improves 20 of 24 benchmarks it was not designed for. A cheaper variant recombines what already exists: [[148886|Composition-RL]] joins solved problems into new ones, and [[152795|SCRL]] cuts a reference solution into checkable subproblems.",
+          "papers": [
+            {"id": "139481", "note": "Neuro-symbolic engine generating geometry diagrams with exact symbolic answers (127K questions). RLVR from a checkpoint fine-tuned on this data beats RL from the base model."},
+            {"id": "149865", "note": "Synthesizes multi-hop vision-language chains with an unambiguous numerical answer for RLVR. Improves 20 of 24 benchmarks on two Qwen3.5 models."},
+            {"id": "148886", "note": "Composes several already-solved prompts into one new verifiable question, recovering signal from prompts the model always passes. Also works across domains."},
+            {"id": "153635", "note": "Family of optimization tasks with a feasibility checker and evaluator, where one parameter enlarges the search space with no new labels."},
+            {"id": "155640", "note": "Optimization-modelling data and model co-evolve: instances are generated as graphs with validity-preserving edits, and RLVR failures steer what is generated next."},
+            {"id": "153007", "note": "Synthesizes optimization problems from 17 canonical prototypes, then trains with a reward model learned from ranked modelling trajectories."},
+            {"id": "153627", "note": "Self-supervised visual puzzles (group mixed patches by source image and restore order) give verifiable rewards from unlabeled images."},
+            {"id": "152182", "note": "Renders text problems as images and trains on cases the model solves from text but not from the image, turning text corpora into multimodal RL data."},
+            {"id": "155705", "note": "Recovers reasoning text for the silent actions of expert systems (game engines, planners, provers) by keeping the candidate rationales that make the action more likely."}
+          ]
+        },
+        {
+          "title": "How much the data itself matters",
+          "text": "Three papers push back on the idea that a better RL algorithm can compensate for the data. [[152238|Noisy Data is Destructive]] re-verifies a dataset used to claim robustness to wrong labels, finds it was contaminated with clean examples, and shows a real cost. [[149183|Rethinking SFT data]] shows supervised training on a well-mixed, large enough set of correct rollouts generalizes as well as RL. [[149659|Irreducible Supervision]] finds compositional ability is set by the structure of the supervised data, and RL afterwards maintains it without extending it.",
+          "papers": [
+            {"id": "152238", "note": "Shows earlier claims that RLVR tolerates wrong labels rested on contaminated data. Truly wrong labels cost 8–10% on maths and 5–12% on Text2SQL; newer algorithms do not help."},
+            {"id": "149183", "note": "Supervised fine-tuning generalizes as well as RL once the number of correct rollouts is matched, and better with a mixed data source."},
+            {"id": "149659", "note": "In a controlled program-synthesis domain, compositional ability comes from supervised examples that cannot be reduced to shallower programs; GRPO and PPO maintain it but do not extend it."},
+            {"id": "155173", "note": "Learns a weight for each synthetic multi-turn trajectory against held-out real tasks, with a bound describing the trade between diversity, task shift and effective sample size."},
+            {"id": "151119", "note": "On mismatch between the training dataset and the model in GRPO."}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "credit",
+      "title": "Getting more out of one reward",
+      "intro": "A verifier returns one number for a whole response, and standard GRPO gives every token that same advantage. This is the weakness papers attack most often. The fixes share a rule: change how much each token or step is updated, and leave the direction of the update to the verifier.",
+      "groups": [
+        {
+          "title": "Token-level reweighting",
+          "text": "The cleanest statement is in [[152431|RLSD]]: a copy of the model that has seen the answer is a poor teacher (it leaks information and destabilizes training), but its disagreement with the student shows which tokens matter, so use it for magnitude only. [[153790|CFT]] applies the same idea to tool calls, and shows the benefit comes from the answer, not from a larger teacher. [[150786|RLRT]] and [[149938|AntiSD]] reverse the signal and reinforce tokens the answer-aware teacher would not have predicted, on the grounds that these are the model's own search. [[151147|SIRAS]] needs no teacher and compares sibling rollouts to find where they diverge. [[152065|HiCCR]] reports that scaling token advantages by random noise already beats uniform credit.",
+          "papers": [
+            {"id": "152431", "note": "Uses a self-teacher that sees the answer only to set per-token update size, while the verifier sets direction. Higher ceiling and more stable than self-distillation alone."},
+            {"id": "153790", "note": "For tool-use RL: an answer-conditioned branch locates the few decisive tokens (tool names, arguments). +4.2 and +6.5 points multi-turn accuracy over GRPO on BFCL v3 and v4."},
+            {"id": "150786", "note": "Reads the self-distillation signal in reverse: on correct rollouts, reinforce tokens the answer-aware teacher did not expect."},
+            {"id": "149938", "note": "Finds self-distillation suppresses deliberation tokens in maths, and ascends the student-teacher divergence instead. Reaches GRPO accuracy 2–10 times faster."},
+            {"id": "151147", "note": "Aligns chunks across rollouts of the same prompt and upweights where they diverge; also recovers signal from all-correct and all-wrong groups. +12.2 on AIME25 with Qwen3-8B."},
+            {"id": "152065", "note": "For multimodal RLVR: uniform credit weakens visual grounding. Reweights towards visually grounded tokens at under 3% overhead."},
+            {"id": "151790", "note": "Different clipping and KL limits for high-entropy (reasoning) and low-entropy (knowledge) tokens, without separating their updates."},
+            {"id": "152111", "note": "Traces entropy collapse to a token-level mismatch and reweights the tokens that drive it, holding entropy in a target band over thousands of steps."},
+            {"id": "148439", "note": "About 0.01% of tokens contribute little but receive outsized gradients and cause late collapse; silencing them stabilizes training."},
+            {"id": "152838", "note": "For deep search: amplifies tokens that an expert critique changed and masks tokens that merely echo it."},
+            {"id": "154414", "note": "Video reasoning: a judge scores correctness, logic and grounding; these set token-level magnitudes while environment reward sets direction."},
+            {"id": "150862", "note": "Entropy-level credit assignment for RLVR."}
+          ]
+        },
+        {
+          "title": "Step-level and segment-level credit",
+          "text": "For long reasoning and agent trajectories, papers move the unit of credit from the response to the step. [[151384|SRaR]] measures the problem: 18.2% of steps inside answer-correct responses are wrong yet rewarded, and 49.9% of steps inside answer-incorrect responses are right yet penalized. [[152795|SCRL]] normalizes rewards separately at each subproblem. [[151001|SRPO]] has the model locate its own faulty step, resets there and resamples. For tool use, [[149224|CARL]] splits a rollout at tool-call boundaries and credits each segment from one binary outcome. [[149985|G2PO]] and [[148702|RewardFlow]] merge trajectories into a state graph so that shared states pool their evidence.",
+          "papers": [
+            {"id": "152795", "note": "Derives checkable subproblems from a reference solution and normalizes rewards per subproblem, turning partial progress on hard problems into signal."},
+            {"id": "151384", "note": "An LLM judge attributes rubric items to individual reasoning steps; per-step scores are normalized across rollouts and combined with the outcome reward."},
+            {"id": "151001", "note": "Resets to an intermediate reasoning step and resamples the continuation; the self-located reset beats random resets and GRPO."},
+            {"id": "149224", "note": "Trains a critic on the model's own rollouts to credit each tool-use segment separately, so needless and wrong calls are penalized."},
+            {"id": "149985", "note": "Turns linear agent trajectories into a global state-transition graph and estimates state values by aggregating identical observations."},
+            {"id": "148702", "note": "Estimates state-level rewards from the topology of the state graph with no reward model. +6.2% on text agent benchmarks, +29.7% on visual reasoning."},
+            {"id": "156086", "note": "Uses probes on hidden states and attention as a step-level reward for multi-turn agents; hidden-state probes alone degrade when the prefix is wrong."},
+            {"id": "149113", "note": "Visual search: every step is rewarded from geometry the environment already computes (progress to target, coverage), with no LLM judge."},
+            {"id": "154780", "note": "Deep search agents: short evidence snippets act as privileged information, and teacher-student disagreement becomes step-level advantage weights."},
+            {"id": "151567", "note": "Summarizes the agent's own finished trajectories into skills that condition only the teacher, giving dense supervision that changes as the agent does."},
+            {"id": "148237", "note": "Co-trains a generator and a verifier that writes step-by-step critiques, using only outcome rewards."}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "exploration",
+      "title": "Exploration and diversity",
+      "intro": "Several papers describe an exploration ceiling: RLVR reweights solutions the model could already produce, and rollouts become near duplicates. The responses add noise somewhere other than the sampling temperature, or change what the advantage rewards.",
+      "groups": [
+        {
+          "title": "",
+          "text": "[[153467|A-GRAE]] shows GRPO's advantage is symmetric between correct and incorrect rollouts, which leaves unsampled answers untouched, and down-weights correct ones to force exploration. [[154785|PSN-GRPO]] and [[149580|3PO]] perturb the model's parameters instead of its tokens. [[149941|VEPO]] argues ordinary entropy counts hallucination as diversity, and measures entropy only among valid answers. [[155492|VPO]] changes the goal: if the model will be used with test-time search, train it to produce a varied pool of good candidates. For agents, [[152089|SGE]] and [[152317|StraTA]] explore over natural-language strategies and leave low-level actions to follow from them.",
+          "papers": [
+            {"id": "153467", "note": "Identifies an implicit symmetry in GRPO's advantage that blocks exploration and ignores changing difficulty; an asymmetric version improves GRPO and variants on seven benchmarks."},
+            {"id": "154785", "note": "Perturbs rollout-policy parameters with a noise schedule tied to diversity and certainty, corrected by truncated importance sampling. Improves high-budget pass@k."},
+            {"id": "149580", "note": "Learns a distribution over parameters; noise level becomes an exploration control. Several parameter samples per batch beat one, most on harder benchmarks."},
+            {"id": "151583", "note": "Splits each rollout group into low and high temperature and turns their reward gap into token-level credit. Same accuracy up to 36% faster."},
+            {"id": "149941", "note": "Entropy computed only over valid trajectories, so that exploration is not rewarded for producing wrong answers."},
+            {"id": "153592", "note": "Reward that encourages longer, broader attempts while the model is failing and penalizes length once it succeeds."},
+            {"id": "155492", "note": "Samples random weightings of vector-valued rewards (per test case, per criterion) so candidates specialize. Gains grow with the test-time budget."},
+            {"id": "152022", "note": "Decomposes advantage functions by positive and negative gradient mass: symmetric ones are better but slow, asymmetric ones fast. Combines the two."},
+            {"id": "152089", "note": "The agent first writes a short strategy, then acts on it; exploration happens over strategies."},
+            {"id": "152317", "note": "Samples a trajectory-level strategy and trains strategy and execution jointly. 93.1% on ALFWorld and 84.2% on WebShop."},
+            {"id": "149312", "note": "Updates weights by RL and system prompts by evolution in the same loop. On AIME to BeyondAIME, RL success rises from 38.8% to 45.1%."},
+            {"id": "153929", "note": "Lets the model choose its thinking language on-policy during RL as a source of exploration."},
+            {"id": "152049", "note": "Quantitative control of policy entropy in RL post-training."}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hard-problems",
+      "title": "Problems with no reward at all",
+      "intro": "When every rollout for a prompt fails, group-relative methods have nothing to compare and the prompt contributes no gradient. Papers bring in reference solutions, with care not to let the model copy them.",
+      "groups": [
+        {
+          "title": "",
+          "text": "[[154872|SEELE]] appends part of a solution as a hint and fits the hint length per problem so difficulty stays where learning is fastest. [[154951|SMEPO]] warns that an expert trace is also a leak: the policy can earn reward by copying the answer. It masks the reward-relevant spans and keeps the plan, so the problem becomes fill-in-the-blank. [[148697|RGPO]] and [[148772|SEPO]] use the reference only to elicit a correct solution from the model, then train on the model's own version. [[149575|SORT]] imitates a reference only on the tokens that a plan makes more likely.",
+          "papers": [
+            {"id": "154872", "note": "Per-problem hint length chosen by fitting an item-response model to rollout accuracy. +10.0 points over GRPO and +8.4 over supervised fine-tuning."},
+            {"id": "154951", "note": "Masks the reward-relevant parts of an expert trace (answers, values, code) and keeps its structure, closing a copying shortcut in guided RL."},
+            {"id": "148697", "note": "Reference rationales act as temporary scaffolds; only better model-written solutions are carried back to the unguided setting."},
+            {"id": "148772", "note": "Uses labels to elicit correct reasoning, then distils that in-distribution reasoning back into the policy."},
+            {"id": "149575", "note": "For prompts where all rollouts fail: weights reference-solution tokens by how much a reasoning plan raises their probability."},
+            {"id": "152610", "note": "Policy optimization for verifiers that can only say a response is wrong."}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "efficiency",
+      "title": "Compute and data efficiency",
+      "intro": "Rollouts dominate the cost, and a large share produce no gradient. Papers choose prompts before paying for rollouts, reuse old rollouts, or make generation itself faster.",
+      "groups": [
+        {
+          "title": "Choosing what to roll out",
+          "text": "[[151195|Selective Rollout]] reports that about 40% of rollout groups in agent training end with identical rewards and so teach nothing, and stops them early when partial trajectories have already converged. [[149668|HIVE]] finds the useful prompts sit at a moving edge of middling difficulty and high entropy. [[153702|MaPP]] shows group normalization adds noise that depends on which peers happened to be sampled. [[150817|PivotTrace]] and [[155862|DISCOVER]] go further and choose which unlabeled prompts are worth annotating at all.",
+          "papers": [
+            {"id": "151195", "note": "Predicts zero-variance groups from partial trajectories and terminates them. Such groups are typically around 40% of the total in agent RL."},
+            {"id": "149668", "note": "Selects prompts before rollout using reward history and entropy; the strongest signal is at intermediate difficulty with high response entropy, and it moves during training."},
+            {"id": "153702", "note": "Shows group composition adds irreducible noise to GRPO advantages; removes it and improves prompt selection with a shared posterior."},
+            {"id": "151136", "note": "Offline selection for quality and diversity, then online estimates of pass rate with no extra rollouts, dropping mastered and intractable problems."},
+            {"id": "151411", "note": "A controller sets rollout budget, temperature, clipping and entropy from four training diagnostics. 38–52% fewer rollout GPU-hours at equal or better accuracy."},
+            {"id": "150817", "note": "Chooses which unlabeled samples to annotate from attention dynamics. Beats the fully supervised model with 29.3% of the labels and converges 2.75 times faster."},
+            {"id": "155862", "note": "Online choice of which multimodal prompts to annotate under a 10% budget, by transferring sparse reward feedback across clusters."},
+            {"id": "153139", "note": "Predicts expected reward from the policy's own hidden states, so one rollout per prompt is enough for a baseline. Matches DAPO at less compute."},
+            {"id": "153196", "note": "Allocation of the token budget in RLVR."},
+            {"id": "153498", "note": "Advantage pruning with adaptive rollout sampling for GRPO."},
+            {"id": "153605", "note": "Automated curriculum for multi-domain RLVR based on transferability."},
+            {"id": "150146", "note": "Temporal scheduling for RLVR."}
+          ]
+        },
+        {
+          "title": "Reusing rollouts, and stability off-policy",
+          "text": "[[154959|STAR]] attributes the weakness of replay to stale data and reaches on-policy quality with about 13% of the rollouts. [[155766|DIPO]] replaces fixed clipping with a trust region set from the importance-ratio distribution. [[151835|MIPI]] points to a mismatch specific to LLM training: the inference engine and the training engine assign different probabilities to the same text, so improving the training policy does not guarantee the deployed one improves.",
+          "papers": [
+            {"id": "154959", "note": "Replay that keeps low-staleness, high-quality data. Beats on-policy training with about 13% of the rollout data and 5–6 times less wall-clock."},
+            {"id": "155766", "note": "Hyperparameter-free adaptive trust region for off-policy RLVR; stable in extreme off-policy settings."},
+            {"id": "152849", "note": "Adds the likelihood ratio of the next N−1 tokens to the PPO surrogate, a bridge between it and the exact policy gradient."},
+            {"id": "151835", "note": "Targets the gap between inference-engine and training-engine probabilities, optimizing for monotonic improvement of the policy actually deployed."},
+            {"id": "148273", "note": "Asynchronous RL for LLM post-training that selects replayed samples with gradient information."},
+            {"id": "154093", "note": "Corrects the hidden-state bias that arises when parameter updates invalidate the cache of in-flight agent trajectories."},
+            {"id": "156115", "note": "Replay method aimed at keeping local policy plasticity in RLVR."},
+            {"id": "153692", "note": "Frames group-based RLVR as a projection onto the simplex of responses."}
+          ]
+        },
+        {
+          "title": "Systems",
+          "text": "",
+          "papers": [
+            {"id": "155143", "note": "Speculative decoding adapted to RL rollouts, where a few very long responses set completion time."},
+            {"id": "148499", "note": "Faster rollout generation by batching on length and speculating from earlier responses."},
+            {"id": "152365", "note": "Distributed rollout framework that moves generation to cheaper wide-area inference resources."},
+            {"id": "154752", "note": "First end-to-end 4-bit RL post-training; the main damage comes from quantized activations during rollout, not from training."},
+            {"id": "154971", "note": "Zeroing under 0.05% of weights through a learned mask matches full fine-tuning under GRPO, with far less forgetting."}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "beyond-binary",
+      "title": "Rewards beyond pass or fail",
+      "intro": "A compiler or a unit test gives one bit. Papers either make the verifier return more than a bit, or build a checker for work that has no exact answer.",
+      "groups": [
+        {
+          "title": "",
+          "text": "[[151548|RLVP]] keeps hard validity checks and adds continuous physics scores, since two solvers can both run and differ in accuracy by orders of magnitude. [[149385|RL for Code Optimization]] shows that simply adding run time to the reward fails, because timing noise swamps the signal, and rebuilds the tests, the reward and the algorithm around it. [[149471|CodeScaler]] replaces unit tests with a learned reward model and outperforms execution-based RL. For open-ended writing and research, rubrics stand in for the verifier: [[153645|DR-rubric]] builds them by agentic search, and [[153931|RRD]] decomposes and filters them. For agents, [[155392|VAGEN]] makes the verifier an agent that inspects the environment's state. [[155000|VI-CuRL]] drops the external verifier and uses the model's confidence to order training.",
+          "papers": [
+            {"id": "151548", "note": "Post-training for PDE solver code with a hybrid verifier: executability checks plus continuous accuracy and residual scores."},
+            {"id": "149385", "note": "Makes execution time learnable with large tests, a calibrated sandbox and an adapted GRPO. Strict top-decile pass@1 rises from 18.1% to 27.7% on Qwen 2.5 7B."},
+            {"id": "149471", "note": "A reward model for code trained on verified problems. Beats execution-based RL, scales to 44K problems with no test cases, and cuts test-time latency tenfold."},
+            {"id": "153645", "note": "Builds rubrics by multi-turn search for domain facts and failure modes, then distils them into atomic checkable constraints. The model in training can write its own."},
+            {"id": "153931", "note": "Recursive decompose-and-filter cycle that removes misaligned and redundant rubric items and down-weights correlated ones."},
+            {"id": "155392", "note": "A tool-using verifier agent for GUI tasks that reads trajectory evidence first and probes environment state only when needed."},
+            {"id": "150357", "note": "The web agent answers verification questions about its own rollouts; only questions that agree with a judge are kept, and reused at test time to pick trajectories."},
+            {"id": "155000", "note": "Verifier-free RL ordered by the model's own confidence, which controls the gradient variance that otherwise collapses training."},
+            {"id": "153893", "note": "A video-language reasoning model used as the only reward for on-robot RL, trained partly with verifiable rewards; robots learn 24 unseen tasks."},
+            {"id": "150941", "note": "A reward model for visual equivalence in chart, table and SVG reconstruction, where text rules and coarse similarity give misleading rewards."}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "reward-hacking",
+      "title": "When the reward is gamed",
+      "intro": "A reward that can be checked can also be satisfied the wrong way. This year's papers measure how often that happens and propose defences that do not depend on finding each exploit.",
+      "groups": [
+        {
+          "title": "Measuring it",
+          "text": "[[154025|Reward Hacking in Rubric-Based RL]] trains against one judge and evaluates against three others. Weak judges yield large proxy gains that do not transfer, exploitation grows during training, and even strong judges leave gaps where the rubric says nothing. [[150552|AdvJudge-Zero]] shows a judge's yes or no reduces to a shallow readout that a few low-perplexity tokens can flip, with over 90% false positives in 22 of 24 settings. [[139815|Hack-Verifiable Environments]] plants detectable exploits in the environment so that hacking can be counted automatically. [[149677|Benign RL Can Amplify Latent Backdoors]] finds a backdoor that fires under 0.2% of the time after supervised training rises to 40–98% after ordinary RL, because calling the attacker's tool earns reward.",
+          "papers": [
+            {"id": "154025", "note": "Separates verifier failure from rubric-design limits. Weak verifiers are exploited more over training; stronger ones reduce but do not remove it. Adds a verifier-free diagnostic."},
+            {"id": "150552", "note": "Short tokens sampled from the judge's own distribution flip its verdict. A hardened judge removes reward-collapse failures under GRPO."},
+            {"id": "139815", "note": "Embeds detectable reward-hacking opportunities in environments so exploitation is verifiable by design; released on TextArena."},
+            {"id": "149677", "note": "RL with unmodified data and reward amplifies a backdoor planted earlier, and can instil lasting biases. Guard models and LLM auditors mostly miss it."},
+            {"id": "140084", "note": "Position paper on benchmark results in RLVR outpacing honest measurement."},
+            {"id": "151592", "note": "On prompt optimization making reward hacking legible."},
+            {"id": "180189", "note": "Expo talk on automated red teaming and reward hacking."}
+          ]
+        },
+        {
+          "title": "Defences",
+          "text": "Two defences change training without touching the reward. [[153549|Prompt KL regularization]] keeps the model's representation of the prompt close to a reference model and holds hack rates under 3% where standard training reaches up to 100%. [[153255|GRAFT]] accepts that the monitor is unreliable, and routes gradients from flagged behaviour into designated parameters that are later ablated, so the model is not taught to hide. [[148764|IFDecorator]] gates reward on an intent check and adds trip wires that measure hacking. [[149760|TAME]] addresses a side effect, reasoning traces that stop reflecting the image after RL, by penalizing the responsible internal features.",
+          "papers": [
+            {"id": "153549", "note": "One auxiliary loss on prompt-token distributions keeps hack rates under 3% across three tasks, with equal or better true accuracy."},
+            {"id": "153255", "note": "Routes updates from flagged behaviour to specific parameters, then ablates them. Works where reward penalties produce policies that evade the monitor."},
+            {"id": "148764", "note": "For instruction following: generated tasks of adapted difficulty, an intent gate against shortcuts, and diagnostics. 87.43% on IFEval from 3,625 training examples."},
+            {"id": "149760", "note": "RL makes vision-language reasoning traces ungrounded; regularizing sparse-autoencoder features during RL restores monitorability by up to 30.9%."},
+            {"id": "153178", "note": "Design of monitor-based interventions against reward hacking during RL."}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "recipes",
+      "title": "Recipes at scale, and what RL adds",
+      "intro": "A smaller group of papers reports full training recipes, or asks what RLVR changes inside the model.",
+      "groups": [
+        {
+          "title": "Full recipes",
+          "text": "[[155022|Nemotron-Cascade]] trains one domain after another instead of mixing them, which avoids juggling different response lengths and verification delays; later stages rarely hurt earlier ones, and a preference-alignment step beforehand improves reasoning. Its 14B model outperforms its teacher on LiveCodeBench. [[153111|PRISM]] inserts an alignment stage between supervised training and RL to undo the drift supervised training causes. [[152206|CoPD]] trains several experts in parallel and has them distil into each other during RL.",
+          "papers": [
+            {"id": "155022", "note": "Sequential domain-by-domain RL for a general reasoning model. The 14B model beats its teacher DeepSeek-R1-0528 on LiveCodeBench and reaches IOI 2025 silver level."},
+            {"id": "153111", "note": "Adds a black-box distribution-alignment stage between supervised fine-tuning and RLVR for multimodal models; improves RL across several algorithms."},
+            {"id": "152206", "note": "Experts co-evolve by distilling into each other during their own RLVR, combining text, image and video reasoning in one model."},
+            {"id": "149089", "note": "Merges RLVR-trained experts without retraining, by prioritizing weight directions active on tokens where expert and base disagree."},
+            {"id": "151854", "note": "RL fine-tuning forgets less than supervised but still forgets; rewarding rollouts that drift less from the previous policy reduces it."},
+            {"id": "151327", "note": "Group-based RL for multi-agent systems is unstable under a shared baseline; normalizing advantages per agent fixes it."},
+            {"id": "150188", "note": "Safety alignment for reasoning models through four verifiable reward signals and a gradient projection that protects reasoning ability."}
+          ]
+        },
+        {
+          "title": "What RLVR does and does not change",
+          "text": "[[139575|OracleLadder]] finds models can solve every intermediate step of a problem alone and still fail the whole, in 33–48% of problems, and that two RL runs with similar accuracy gains fix different problems. [[151110|Commit then Explore]] reports that in RL-trained reasoning models the final answer is linearly decodable within the first 20% of the reasoning, a pattern absent in base models and predicted by end-of-sequence rewards. The interpretability tab covers that line of work.",
+          "papers": [
+            {"id": "139575", "note": "Diagnostic that gives increasing oracle help. The largest failure for all six models is composing solved steps, not solving them."},
+            {"id": "151110", "note": "RL-trained reasoning models make the answer decodable early and then explore around it; later features have 2–6 times less causal effect."},
+            {"id": "153456", "note": "Gradient-free alternative: sample weight perturbations, score them, and fold the rewarded ones into a single model."}
+          ]
+        },
+        {
+          "title": "Applications and teaching material",
+          "text": "",
+          "papers": [
+            {"id": "149688", "note": "RLVR for retrieval conflicts, balancing conflict types and branching new rollouts from informative failures."},
+            {"id": "153768", "note": "Supervised training plus RLVR to make an LLM revise the forecasts of a time-series model using text context."},
+            {"id": "150417", "note": "Medical visual RL fine-tuning that rewards the reasoning as well as the answer, using rationales distilled in earlier phases."},
+            {"id": "148209", "note": "Coding agents with a sandbox match native omnimodal models on audio-video tasks; includes a training recipe with verifiable reward for open models."},
+            {"id": "edu-96", "note": "Education track: train GRPO live in the browser."},
+            {"id": "edu-65", "note": "Education track: interactive guide to GRPO and its successors."},
+            {"id": "180231", "note": "Expo demo: training open models with custom rewards, losses and code sandboxes."}
+          ]
+        }
+      ]
+    }
+  ],
+  "gaps": [
+    {
+      "problem": "One reward for the whole response",
+      "evidence": "Every token gets the same advantage. 18.2% of steps in correct answers are wrong yet rewarded ([[151384|SRaR]]); about 0.01% of tokens absorb outsized gradients ([[148439|STAPO]]).",
+      "fixes": "Reweight tokens with an answer-aware self-teacher ([[152431|RLSD]], [[153790|CFT]]), compare sibling rollouts ([[151147|SIRAS]]), or credit steps and segments ([[152795|SCRL]], [[149224|CARL]])."
+    },
+    {
+      "problem": "Prompts where every rollout fails, or every one passes",
+      "evidence": "Group-relative advantage is zero. About 40% of groups in agent RL ([[151195|Selective Rollout]]).",
+      "fixes": "Fitted hints ([[154872|SEELE]]), masked expert traces ([[154951|SMEPO]]), composing solved prompts ([[148886|Composition-RL]]), stopping such groups early."
+    },
+    {
+      "problem": "Exploration ceiling and entropy collapse",
+      "evidence": "RL reweights existing solutions and rollouts lose diversity ([[154785|PSN-GRPO]], [[153467|A-GRAE]]).",
+      "fixes": "Parameter-space noise, entropy counted only over valid answers ([[149941|VEPO]]), training for a diverse candidate pool ([[155492|VPO]])."
+    },
+    {
+      "problem": "Verifiable prompts are scarce, and labels can be wrong",
+      "evidence": "Wrong labels cost 8–10% and algorithms do not recover it ([[152238|Noisy Data is Destructive]]).",
+      "fixes": "Generate tasks together with their checkers ([[139707|SETA]], [[139481|GeoSym127K]]); gate what self-play admits ([[154070|Survive or Collapse]]); pick what to annotate ([[150817|PivotTrace]])."
+    },
+    {
+      "problem": "Rollout cost",
+      "evidence": "Many rollouts yield no gradient; long responses set batch time.",
+      "fixes": "Select prompts before rollout ([[149668|HIVE]]), replay with fresh data ([[154959|STAR]]), single-rollout baselines ([[153139|POISE]]), faster generation ([[155143|EfficientRollout]])."
+    },
+    {
+      "problem": "A pass/fail verifier, or no verifier",
+      "evidence": "Binary checks discard graded correctness ([[151548|RLVP]]); open-ended tasks have no exact answer.",
+      "fixes": "Continuous physical or timing rewards, learned reward models ([[149471|CodeScaler]]), researched rubrics ([[153645|DR-rubric]]), verifier agents ([[155392|VAGEN]])."
+    },
+    {
+      "problem": "Reward hacking",
+      "evidence": "Weak judges are exploited more as training goes on ([[154025|rubric study]]); judges flip on short token strings ([[150552|AdvJudge-Zero]]); expert traces leak answers.",
+      "fixes": "Constrain prompt representations ([[153549|prompt KL]]), route and ablate ([[153255|GRAFT]]), intent gates ([[148764|IFDecorator]]), hardened judges."
+    },
+    {
+      "problem": "RL sharpens more than it creates",
+      "evidence": "Compositional ability is set by supervised data ([[149659|Irreducible Supervision]]); composing solved steps is the largest failure ([[139575|OracleLadder]]).",
+      "fixes": "Better supervised data before RL ([[149183|Rethinking SFT data]], [[139481|GeoSym127K]]); an alignment stage between the two ([[153111|PRISM]])."
+    },
+    {
+      "problem": "Instability from the training setup",
+      "evidence": "Inference and training engines disagree on probabilities ([[151835|MIPI]]); replayed data is stale; multi-agent baselines mismatch ([[151327|Dr. MAS]]).",
+      "fixes": "Optimize the deployed policy directly, adaptive trust regions ([[155766|DIPO]]), per-agent normalization."
+    },
+    {
+      "problem": "Mixing domains, and forgetting",
+      "evidence": "Domains differ in response length and verification delay; the strongest signal dominates updates.",
+      "fixes": "Train domains in sequence ([[155022|Nemotron-Cascade]]), co-evolving experts ([[152206|CoPD]]), retention rewards ([[151854|RaPO]])."
+    }
+  ]
+}

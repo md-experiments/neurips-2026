@@ -37,3 +37,13 @@ The theme level (`l3`) comes from clustering (TF-IDF and k-means) inside each su
 `python3 04_star_shortlists.py` reads `shortlists.json` (papers picked by outside shortlists, by source) and the committed
 `program.csv`, and writes `../public/data/stars.csv`. It needs no raw inputs. It prints the shortlisted titles it could not
 find in the Sydney program; add a title that changed to `renamed` in `shortlists.json`.
+
+## Summaries
+
+`python3 05_build_summaries.py` reads `summaries/*.json` (the written post-conference summaries), the committed `program.csv`
+and `stars.csv`, and writes `../public/data/summaries/<slug>.json` and `index.json` (the tab list; tab order is `ORDER` in the
+script). It needs no raw inputs. It stops if a summary names an id that is not in the program, lists a paper twice, or cites
+(`[[id|label]]`) a paper it does not list.
+
+To start a new topic, copy one of the files in `summaries/`, change `slug`, and fill it in. Abstracts for choosing papers are in
+`raw/nips2026.json` (not committed); a paper whose track in `program.csv` is "Not in paper list" has none and shows as "title only".
