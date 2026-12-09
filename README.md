@@ -13,6 +13,8 @@ tutorials, Expo sessions and events, with the data stored in this repo.
 - **Picks**: people sign in with Google (optional; browsing needs no account) and mark what they are going to. Names show on calendar slots, tree branches and list rows.
 - **Paper talk**: every paper, event and agenda slot has a comment thread (the 💬 button) that updates live.
   **See latest chats** shows the 10 threads with the most recent comments, newest first, and filters the page to them.
+- **Stars**: a ★ marks a paper that outside shortlists picked: Latent Space (swyx), alphaXiv's Sydney top 20, or any two of
+  those plus AI Connections, Paper Digest, Nebius and the NeurIPS awards. One ★ per source. **★ Starred** shows only these papers.
 - **Upvotes**: the ▲ button on every paper, event and agenda slot is a +1 for "interesting" (separate from "Going").
   **Most upvoted** shows the 20 with the most upvotes, highest first.
 
