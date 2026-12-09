@@ -67,6 +67,50 @@
     return li;
   };
 
+  // ---- the same summary as a Markdown file: citations become links to the paper on neurips.cc
+  const mdEsc = (t) => String(t).replace(/([\\\[\]*_`|<>])/g, '\\$1');
+  const mdLink = (label, url) => '[' + mdEsc(label) + '](' + url.replace(/[()]/g, encodeURIComponent) + ')';
+  const mdProse = (text) => {
+    let out = '', last = 0, m;
+    CITE.lastIndex = 0;
+    while ((m = CITE.exec(text))) {
+      const p = topic.papers[m[1]];
+      out += mdEsc(text.slice(last, m.index)) + (p ? mdLink(m[2], p.url) : mdEsc(m[2]));
+      last = m.index + m[0].length;
+    }
+    return out + mdEsc(text.slice(last));
+  };
+  const markdown = () => {
+    const ids = Object.keys(topic.papers);
+    const read = ids.filter((i) => !topic.papers[i].titleOnly).length;
+    const L = [];
+    L.push('# ' + mdEsc(topic.title), '', '_' + mdEsc(topic.question) + '_', '');
+    L.push('NeurIPS 2026 Sydney, post-conference summary. ' + ids.length + ' papers and sessions: ' + read + ' read from their abstracts, ' + (ids.length - read) +
+      ' placed from the title alone (marked "title only"). Written ' + topic.updated + ' by an AI model (Claude) from abstracts, not from the full papers.', '');
+    L.push('## In short', '');
+    topic.takeaways.forEach((t, i) => L.push((i + 1) + '. ' + mdProse(t)));
+    L.push('');
+    topic.sections.forEach((s) => {
+      L.push('## ' + mdEsc(s.title), '');
+      if (s.intro) L.push(mdProse(s.intro), '');
+      s.groups.forEach((g) => {
+        if (g.title) L.push('### ' + mdEsc(g.title), '');
+        if (g.text) L.push(mdProse(g.text), '');
+        g.papers.forEach((x) => {
+          const p = topic.papers[x.id];
+          const tags = [p.kind !== 'Poster' ? p.kind : '', p.stars ? '★'.repeat(p.stars.n) : '', p.titleOnly ? 'title only' : ''].filter(Boolean);
+          const meta = [p.authors, [p.day, p.session].filter(Boolean).join(', ')].filter(Boolean).map(mdEsc).join(' · ');
+          L.push('- **' + mdLink(p.title, p.url) + '**' + (tags.length ? ' (' + tags.join(', ') + ')' : '') + ': ' + mdEsc(x.note) + (meta ? ' _' + meta + '_' : ''));
+        });
+        L.push('');
+      });
+    });
+    L.push('## Weaknesses and fixes', '', '| Weakness | What the papers report | What they propose |', '|---|---|---|');
+    topic.gaps.forEach((g) => L.push('| ' + [g.problem, g.evidence, g.fixes].map(mdProse).join(' | ') + ' |'));
+    L.push('');
+    return L.join('\n');
+  };
+
   // ---- the page
   const draw = () => {
     document.title = topic.title + ' — NeurIPS 2026 Sydney summaries';
@@ -82,6 +126,19 @@
     header.append(el('p', 'nx-note', ids.length + ' papers and sessions from the Sydney program. ' + read + ' were read from their abstracts; ' + (ids.length - read) +
       ' had no abstract available and are placed from the title alone (marked “title only”). Written ' + when +
       ' by an AI model (Claude) from abstracts, not from the full papers, so check a paper before relying on a claim about it.'));
+    const dl = el('button', 'nx-btn sm-download', '↓ Download as Markdown');
+    dl.type = 'button';
+    dl.addEventListener('click', () => {
+      const url = URL.createObjectURL(new Blob([markdown()], {type: 'text/markdown;charset=utf-8'}));
+      const a = el('a');
+      a.href = url;
+      a.download = 'neurips-2026-' + topic.slug + '.md';
+      document.body.append(a);
+      a.click();
+      a.remove();
+      setTimeout(() => URL.revokeObjectURL(url), 1000);
+    });
+    header.append(dl);
     out.push(header);
 
     const short = el('section', 'nx-card sm-short');
