@@ -12,5 +12,12 @@
   "title": "Interpreting how models and agents decide",
   "question": "What can be learned about why a model or an agent did something by reading its thinking trace, its activations or its weights, which new methods do that, and how far can each be trusted?",
   "count": 101
+ },
+ {
+  "slug": "judges",
+  "tab": "Automated judging",
+  "title": "Automated evaluation where no program can check the answer",
+  "question": "When the output is writing, analysis, an image or an agent's behaviour, and no test can mark it right or wrong, how far can a model's judgment stand in for a person's, what makes that judgment fail, and what happens when it is used as feedback or as the reward a model is trained on?",
+  "count": 123
  }
 ]
