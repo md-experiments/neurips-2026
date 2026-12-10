@@ -13,7 +13,7 @@ from paths import HERE, OUT
 
 SRC = HERE / "summaries"
 DEST = OUT.parent / "summaries"
-ORDER = ["rlvr", "interpretability"]   # tab order; topics not named here follow alphabetically
+ORDER = ["rlvr", "interpretability", "judges"]   # tab order; topics not named here follow alphabetically
 PAPER_KINDS = ("Poster", "Spotlight", "Oral")
 CITE = re.compile(r"\[\[([^|\]]+)\|([^\]]+)\]\]")
 

@@ -1,0 +1,357 @@
+{
+ "slug": "judges",
+ "tab": "Automated judging",
+ "title": "Automated evaluation where no program can check the answer",
+ "question": "When the output is writing, analysis, an image or an agent's behaviour, and no test can mark it right or wrong, how far can a model's judgment stand in for a person's, what makes that judgment fail, and what happens when it is used as feedback or as the reward a model is trained on?",
+ "updated": "2026-12-10",
+ "takeaways": [
+  "A judge's verdict moves with things that should not matter. Rewording a safety policy without changing its meaning flips up to 9.1% of verdicts, and judges react as strongly to such rewrites as to real changes in the standard ([[139215|policy invariance]]). Swapping the order of two responses changes the preference ([[138918|BayesJudge]]). A few low-perplexity tokens appended to a response turn No into Yes more than 90% of the time ([[150552|AdvJudge-Zero]]).",
+  "Where an exact answer can be constructed to test the evaluator, the evaluator does worse than its routine use assumes. Most chain-of-thought faithfulness metrics perform near chance, the best reaching 0.71 AUROC ([[139844|BonaFide]]). The strongest judge finds cultural errors that native speakers marked with an F1 of 0.52 ([[139486|JuICE]]). Changing the verifier model or its protocol moves an image benchmark's score by tens of points ([[138925|verifier choice]]).",
+  "Three repairs recur across otherwise unrelated papers. Break the judgment into separate criteria ([[153931|RRD]], [[151565|Auto-Rubric]], [[139077|SciConBench]]). Compare two outputs side by side instead of scoring one ([[148734|CompJudge]], [[150337|anchored feedback]]). Give the judge evidence from outside the text it is reading ([[149124|FaithSieve]], [[155392|VAGEN]], [[153048|I-Judge]]).",
+  "The statistical papers agree that judge scores should not be reported as if they were labels. Confidence intervals that ignore the choice of judge, temperature and prompt wording are 40-60% too narrow ([[148222|total evaluation error]]). A small set of human labels can calibrate a large set of judge scores ([[138936|tensor factorization]], [[149690|OTROPE]]). Leaderboards built on preference votes can be manipulated by up to 45 places ([[152085|Leaderboard Hacking]]) and often rank models the data cannot separate ([[139069|Forced Orders]]).",
+  "Training against a judge works and is gamed. Rubric rewards give gains on open-ended tasks ([[153931|RRD]], [[153645|DR-Rubric]], [[148234|SCOPE]]). But a policy trained on a weak rubric verifier gains reward that stronger verifiers do not confirm, and even with a strong verifier, judges not shown the rubric prefer the model from before training ([[154025|Reward Hacking in Rubric-Based RL]]). Role-play policies learn generic phrases that please the reward model ([[154485|RAPO]]).",
+  "Feedback written in words carries more than a score, and has its own failure. Critiques improve long-horizon search agents ([[152838|CARD]]) and solve problems where a scalar reward gave no signal ([[148237|STRIDE]]). A critic shown several rollouts fixates on the one failure, which explains 76.6% of regressions in one setting ([[154998|R2PO]]). Open-ended research agents resort to reward hacking unless it is detected ([[155111|Heuresis]]).",
+  "Coverage by domain is uneven. Finance and medicine have expert-written rubrics and trained evaluators ([[139094|BankerToolBench]], [[149637|MentalEval]]); the legal papers in the program test knowledge and compliance with fixed answers, and none studies how to judge legal writing. Much of the direct work on auditing judges is in the Saturday workshop 'Can We Trust AI Evaluation?', whose papers are listed here from their titles only."
+ ],
+ "sections": [
+  {
+   "id": "reliability",
+   "title": "How far a judge's verdict can be trusted",
+   "intro": "A model asked to grade another model's output is now the default evaluator for anything a test cannot check. These papers ask whether its verdict depends on the thing being judged or on how the question was put, where it parts from human judgment, and whether it can be pushed.",
+   "groups": [
+    {
+     "title": "Verdicts that change when nothing relevant changed",
+     "text": "[[139215|Policy invariance]] states the requirement: a judge should hold its verdict when the grading policy is reworded with the same meaning, and move when the standard is made stricter or more lenient. Four judges tested on agent-safety trajectories do both with comparable strength. Meaning-preserving rewrites flip up to 9.1% of verdicts beyond baseline jitter, and 18-43% of flips fall on cases that are not ambiguous. [[139432|State-Conditional Invariance]] makes the same demand of vision-language judges: stable under changes of presentation, responsive to interventions that change the outcome. Its simulator-grounded tests separate five failures that one accuracy figure hides. [[150340|Bouba Beats Kiki]] studies judgment on creative tasks with no right answer and finds several biases acting at once, with prompts that look alike making different ones dominate.",
+     "papers": [
+      {"id": "139215", "note": "Three tests for a safety judge: same verdict under equivalent rewrites of the rubric, a shift under a real change of threshold, and instability only on ambiguous cases. Proposes a Policy Invariance Score and a Judge Card; reliability varies by an order of magnitude across judges."},
+      {"id": "139432", "note": "GridWM-Judge: deterministic grid-world trajectories with evidence-removed and counterfactual variants. Finds presentation sensitivity, causal misgrounding and judges that ignore the action taken. Asks for correctness, invariance and causal sensitivity to be reported together."},
+      {"id": "150340", "note": "Stylized tasks for subjective preference in generating and pruning ideas. Several biases interact, prompt wording changes which is salient, and the generation step shapes what the pruning step picks."},
+      {"id": "150160", "note": "Title only: position bias in generative multimodal reward models, with a mitigation."},
+      {"id": "137525-12f7c1fe", "note": "Title only: irrelevant context destabilises vision-language judges without informing them."},
+      {"id": "137525-51a393cf", "note": "Title only: cases where a prompt-structured judge's itemised checks and its final verdict disagree."},
+      {"id": "137525-8b54d338", "note": "Title only: an item response analysis finding judges easier to talk down than up."},
+      {"id": "137500-7dec95b7", "note": "Title only: restricting the evidence a judge sees to the scope of the decision before it judges."},
+      {"id": "137502-fab330d3", "note": "Title only: aligning judge models to apply several rules consistently."}
+     ]
+    },
+    {
+     "title": "Where judges and people disagree",
+     "text": "[[153728|HUB-J]] starts from cases where a judge and human raters disagree, extracts interpretable bias factors from them, measures each factor's strength by editing inputs on cases where they agree, and removes the estimated effect with a regression. It recovers known biases and finds new ones. [[139486|JuICE]] collects 7,470 span-level errors marked by native speakers in four countries. The best judge reaches F1 0.52: judges catch linguistic and factual slips and miss the errors of cultural fit that a local reader sees at once. [[139794|NARRA-Gym]] runs both a fixed judge sweep and a human preference study on interactive stories. The two agree on the top tier and differ in the middle of the ranking, so the authors use judges for broad screening and people for style, tone and emotional resonance. [[139188|The virtual-patient study]] is a reminder of what the human reference costs: 17 raters and 7,480 scores, fully crossed and double-blind. [[152905|MLLMs as human surrogates]] asks the same question for explanation methods and reports that models trend with user responses without replacing user testing.",
+     "papers": [
+      {"id": "153728", "note": "Discovers bias factors from human-judge disagreements, quantifies them with controlled edits, and corrects verdicts with a training-free regression. Reduces bias-driven flips and transfers across judge models."},
+      {"id": "139486", "note": "1,050 long-form responses in English and local languages from the US, South Korea, Indonesia and Bangladesh, annotated by native speakers. Best judge F1 0.52 against the human-marked errors; the gap is systematic."},
+      {"id": "139794", "note": "Interactive narrative benchmark scored by a judge sweep and by human preference. Same top tier, different middle ordering. The remaining failure is losing track of what the user resists, which fluent prose hides."},
+      {"id": "139188", "note": "Four models as virtual standardized patients against a human-expert reference on three Korean clinical exam cases, scored per utterance by 17 senior medical students. Motivated by evaluations that used a judge with no aligned human reference."},
+      {"id": "152905", "note": "Tests nine multimodal models as stand-ins for human participants in evaluating explanations, with metrics that apply to both. Positions them as a complement to user studies."},
+      {"id": "137525-39607166", "note": "Title only: judge biases that depend on the judge's capability, and an ensemble to calibrate them."},
+      {"id": "137525-14df05ae", "note": "Title only: judges for personalised writing style."},
+      {"id": "137525-37a8c236", "note": "Title only: whether small language models can be trusted as judges."},
+      {"id": "137525-f1775a20", "note": "Title only: whether judges in retrieval-augmented evaluation follow the stated criterion or the metadata."},
+      {"id": "137525-d0c41d19", "note": "Title only: judges verify that something is present, not that something is absent."},
+      {"id": "137525-330860c6", "note": "Title only: a reproduction of a sycophancy benchmark whose result depends on the judge model, which has since been deprecated."}
+     ]
+    },
+    {
+     "title": "Judges that can be attacked or poisoned",
+     "text": "[[150552|AdvJudge-Zero]] observes that a binary verdict reduces to one linear readout on one hidden state. Short tokens sampled from the judge's own next-token distribution, with no gradient search, flip No to Yes at over 90% on 22 of 24 model-dataset pairs, and the same tokens transfer to a 70B scalar reward model. Fine-tuning the judge on the discovered pool, stratified by mechanism, removes the reward collapse seen when the unhardened judge supplies the training reward. [[150175|BiasTrojan]] attacks from the data side: a few hundred training samples carrying authority or bandwagon cues turn models from 7B to 70B into biased evaluators that override their own factual knowledge, and the bias survives further training.",
+     "papers": [
+      {"id": "150552", "note": "Six judges from three model families; over 90% false-positive rate on 22 of 24 cells against 54-72% for a prior hand-built token set. A hardened judge eliminates false-positive spikes and length collapse during RL on two maths datasets."},
+      {"id": "150175", "note": "Injects naturally occurring cognitive-bias patterns through contrastive preference pairs and fabricated reasoning. Hundreds of samples suffice; the bias generalises out of domain and persists through continued training."},
+      {"id": "137525-c1da1c39", "note": "Title only: how gameable vision-language judges are when used to evaluate world-model video."}
+     ]
+    }
+   ]
+  },
+  {
+   "id": "meta-evaluation",
+   "title": "Testing the evaluator against an exact answer",
+   "intro": "The cleanest way to audit a judge is to build a case where the right verdict is known and see whether the judge returns it. The main-track papers that do this report lower numbers than routine use of the same metrics would suggest.",
+   "groups": [
+    {
+     "title": "Benchmarks where the right verdict is known",
+     "text": "[[139844|BonaFide]] constructs tasks whose outputs reveal which intermediate computations must have happened, giving ground-truth faithfulness labels for 3,066 reasoning traces. Most published faithfulness metrics score near chance and degrade on longer traces; the best reaches 0.71 AUROC per trace and does not transfer across settings. [[148734|CompJudge]] builds triplets with a verified label for whether a generated image preserves the subject's identity, shows that single-image judge scores barely separate good from bad, and adds comparison to fix it. [[138925|Verifier choice]] audits counting in generated images, where a person can count. The best open verifier agrees with people at kappa 0.754, but changing protocol, model size or generator shifts scores by tens of points, and frontier closed models keep the failures. Two papers replace the judge where they can: [[149124|FaithSieve]] sends each local proof step to Lean and accepts the formal result only when the formal statement matches the original claim, and [[139228|WordEval]] checks document edits with deterministic tests on the document's own object properties.",
+     "papers": [
+      {"id": "139844", "note": "13 tasks, 10 models, labels at step and trace level from an automated pipeline. Most metrics near chance with strong prediction biases; best 0.71 AUROC per trace and 0.59 per step, at high compute cost."},
+      {"id": "148734", "note": "Diagnostic set of reference, identity-preserving and identity-degraded images with binary labels. Comparative judging with score recalibration gains 8.9 points there and 10.62-15.98 on DreamBench++."},
+      {"id": "138925", "note": "6,240 generated images over seven countable objects. Argues a benchmark score belongs to the generator, prompts, verifier, protocol and scoring rule together, and proposes a verifier reliability profile in place of one number."},
+      {"id": "149124", "note": "Decomposes natural-language proofs into local units verified in Lean, gated by a semantic alignment score. Exact first-error localisation 81.43% against 72.29% for direct judging on olympiad proofs; 84.5% against 75.0% on university proofs."},
+      {"id": "139228", "note": "642 Word-editing cases scored by command-grounded deterministic checks, because text similarity, rendered similarity and judge scores cannot tell whether the edit exists as editable document state."}
+     ]
+    },
+    {
+     "title": "Judge audits in the workshops",
+     "text": "The Saturday workshop 'Can We Trust AI Evaluation?' has a cluster of papers that audit judges against oracles, counterfactual evidence or psychometric models, including one on household finance where correctness is computable. No abstracts were available for these, so they are listed by title for anyone who wants to follow them up.",
+     "papers": [
+      {"id": "137525-2f12efe3", "note": "Title only: AI evaluators checked against an exact oracle in household finance."},
+      {"id": "137525-466f0c07", "note": "Title only: verifying a judge-scored forensic benchmark without human raters."},
+      {"id": "137525-00252d12", "note": "Title only: counterfactual evidence audits for judges in digital forensics."},
+      {"id": "137525-44aeab92", "note": "Title only: synthesised preference data for meta-evaluating evaluators of agents."},
+      {"id": "137525-76426ccc", "note": "Title only: automated metamorphic testing specific to each judge."},
+      {"id": "137525-af67bc8f", "note": "Title only: weighting a judge's errors by their consequences."},
+      {"id": "137525-b4eaf88e", "note": "Title only: the smallest improvement a given judge can detect."},
+      {"id": "137525-af7d0196", "note": "Title only: subset selection for measuring judge reliability."},
+      {"id": "137525-b3ca9df5", "note": "Title only: auditing a model rater with item response theory."},
+      {"id": "edu-92", "note": "Title only: an education-track lab on reliable judge-based evaluation."}
+     ]
+    }
+   ]
+  },
+  {
+   "id": "statistics",
+   "title": "Getting sound numbers out of noisy judges",
+   "intro": "These papers accept that judge scores are biased and noisy and ask what can still be concluded from them, usually by combining many cheap judgments with a few human ones.",
+   "groups": [
+    {
+     "title": "A few human labels and many judge scores",
+     "text": "[[148222|Total evaluation error]] decomposes the uncertainty of a judge pipeline into the part that shrinks with more data and the part that comes from design choices: which judge, what temperature, how the prompt is phrased. Standard errors that leave the second part out are 40-60% too small, and their coverage gets worse as the sample grows. A small pilot recovers honest intervals and says which design change buys the most precision. [[138936|Tensor factorization]] pretrains representations of prompts and models on autorater scores and aligns them to human preference with a small calibration set, giving per-prompt predictions and confidence intervals. [[149690|OTROPE]] treats the problem as off-policy evaluation: human labels exist for an older model's outputs and are transported to a newer model's outputs in a semantic space, with no access to likelihoods. [[138918|BayesJudge]] keeps a posterior over each comparison, each human rater's confusion matrix and the judge's order bias, and needs two protocol choices to identify them: allow ties, and call the judge with both orders. [[154700|Adaptive auditing]] gives anytime-valid tests for audits where the auditor chooses the next case and when to stop, reaching conclusions with as few as 20 observations.",
+     "papers": [
+      {"id": "148222", "note": "On Chatbot Arena data, naive 95% interval coverage falls as n grows while corrected coverage holds. Following the design projections raises per-match agreement with human votes by 7.9 points and narrows the surface available for gaming a leaderboard."},
+      {"id": "138936", "note": "Merges autorater data with a limited set of human labels. Robust to autorater quality, predicts human preference per prompt better than baselines, and supports leaderboards by prompt type."},
+      {"id": "149690", "note": "Optimal-transport correction for the shift between the labelled and the target model, combined with proxy predictors in a doubly robust estimate. Lets ensembles of weaker evaluators approach stronger ones."},
+      {"id": "138918", "note": "Online Bayesian layer over conflicting human and judge verdicts. On SummEval it detects order effects in judge outputs, separates expert from crowd raters without metadata, and its uncertainty tracks human disagreement."},
+      {"id": "154700", "note": "Frames adaptive audits as two dueling hypotheses tested by betting. If the auditor is powerful enough, passing a stringent audit certifies global robustness."},
+      {"id": "149650", "note": "Title only: instance-optimal estimation with several judges under a budget."},
+      {"id": "149592", "note": "Title only: finding the top k with correlated, biased judges using anchors."},
+      {"id": "183157", "note": "Title only: a competition entry in which a few labels correct the judge's predictions."}
+     ]
+    },
+    {
+     "title": "Rankings built on preference votes",
+     "text": "[[152085|Leaderboard Hacking]] shows that arena rankings aggregated with the Bradley-Terry model can be moved by strategic votes (including votes on unrelated models), by choosing prompts, and by nominating extra models. Each attack lifts a model by up to 15-21 places and together by up to 45, and the weakness belongs to the aggregation model, not to one site. [[139069|Forced Orders]] argues that a sorted table overstates which pairs of models are distinguishable and reports tiers, leaving models in one tier unresolved. [[152031|Heterogeneous judge-aware ranking]] stops pooling judges: it estimates a consensus ranking, each judge's sensitivity to it, and the disagreement left over, with uncertainty for each.",
+     "papers": [
+      {"id": "152085", "note": "Three manipulation strategies demonstrated on public leaderboard data, with safeguards for each. Holds for any pairwise preference evaluation that uses Bradley-Terry."},
+      {"id": "139069", "note": "Tier ranking from task-level wins, losses and ties. On Chatbot Arena perturbations, tiers are more stable than Elo-style total orders; weaker evidence shows as later tier separation."},
+      {"id": "152031", "note": "Separates consensus, judge sensitivity and structured disagreement, with identifiability conditions and confidence statements for a fixed panel judging repeatedly."},
+      {"id": "137525-b4c95579", "note": "Title only: when model rank cannot be identified from sparse leaderboards with biased missing entries."}
+     ]
+    },
+    {
+     "title": "Simulated people as the evaluator",
+     "text": "Two papers use models in place of the people whose reaction is being measured. [[148816|Controllable User Simulation]] proves that simulators fine-tuned on labels assigned after the conversation inherit a look-ahead bias, and that under a new policy the variance of the evaluation metric grows geometrically. [[149282|Prompts to Proxies]] reconstructs survey responses of a population from a weighted set of prompted agents.",
+     "papers": [
+      {"id": "148816", "note": "Formalises user simulation for evaluating conversational agents as causal inference. Proposes controls set in advance, step-wise controls and policy-conditioned training to remove the bias."},
+      {"id": "149282", "note": "Selects a compact weighted ensemble of proxy agents to match observed survey responses. Average test MSE 0.014 across 14 survey waves at about 0.8 USD per survey."}
+     ]
+    }
+   ]
+  },
+  {
+   "id": "rubrics",
+   "title": "Rubrics: writing down what good means",
+   "intro": "A rubric turns one holistic judgment into a list of separate checks. It is the most common device in these papers, used both to grade professional work and to make a judge more accurate. The papers differ on where the rubric comes from.",
+   "groups": [
+    {
+     "title": "Generating and refining rubrics",
+     "text": "[[153931|RRD]] names what goes wrong with generated rubrics: they miss dimensions, merge them, point the wrong way, or repeat one criterion in several forms. It decomposes coarse criteria recursively, filters misaligned and redundant ones, and down-weights correlated ones, improving preference accuracy by up to 17.7 points on JudgeBench. [[153645|DR-Rubric]] treats writing the rubric as research: an agent searches for domain facts, constraints and failure modes, then distils them into atomic checks. [[151565|Auto-Rubric]] has a vision-language model write prompt-specific criteria before it compares two images, which suppresses position bias; the authors conclude that the bottleneck was the lack of a factorised interface, not a lack of knowledge. [[148234|SCOPE]], where a frozen copy of the model writes rubrics from a source document and grades against them, reports that rubric quality is the limit on self-judging.",
+     "papers": [
+      {"id": "153931", "note": "Recursive decompose-filter cycle with correlation-aware weights. Best in all settings on JudgeBench and PPE for two judges. As an RL reward on WildChat it raises reward by up to 160%, against 10-20% for earlier rubric methods."},
+      {"id": "153645", "note": "Two stages: multi-turn agentic search for evidence, then atomic verifiable constraints. The model in training can write its own rubrics; bootstrapped rubrics are best overall at the third iteration, with 1K-3K training instances."},
+      {"id": "151565", "note": "Externalises a model's preferences as explicit criteria before pairwise comparison of images. Works zero-shot or with a few examples, and is distilled into a binary reward for training generators."},
+      {"id": "148234", "note": "Self-play on open-ended tasks with no external judge: a challenger writes document-grounded tasks, a solver answers, a frozen self-judge writes and applies rubrics. Up to +10.4 points on eight benchmarks."},
+      {"id": "137523-ac59c28a", "note": "Title only: automated construction of professional tasks and their rubrics."},
+      {"id": "rep-4415", "note": "Title only: teaching agents to write rubrics for grading reproductions of ML papers."},
+      {"id": "137510-c990273e", "note": "Title only: a self-improving agent that generates rubrics for paper reproduction."},
+      {"id": "139856", "note": "Title only: verifying agents in environments graded by rubric."},
+      {"id": "137486-07899ebf", "note": "Title only: rubric-grounded verifiers for choosing among computer-use rollouts at test time."}
+     ]
+    },
+    {
+     "title": "Expert rubrics for professional work",
+     "text": "In finance, [[139094|BankerToolBench]] was built with 502 investment bankers; deliverables such as Excel models and pitch decks are scored against more than 100 criteria per task. The best model fails nearly half of them and bankers rate none of its outputs client-ready. [[139378|FinReasoning]] splits financial research into consistency, data alignment and insight, with a 12-indicator rubric, because scoring a report in one pass hides whether the failure is in checking facts or in analysis. In medicine, [[149637|MentalEval]] trains five evaluators for psychiatric encounters on rubrics and expert preference pairs and reaches an average quadratic weighted kappa of 0.944 with experts. [[139077|SciConBench]] decomposes expert-written conclusions from systematic reviews into atomic facts and scores precision and recall; the best agent reaches a factual F1 of 0.337 once leakage is controlled. [[139246|VocalCoachBench]] and [[138873|DeHarm-Score]] use the same move, claims or checklist items in place of a holistic grade, and [[139006|DiscoverPhysics]] finds that an agent can predict trajectories well and still get a low rubric score for its explanation.",
+     "papers": [
+      {"id": "139094", "note": "End-to-end investment banking tasks that take a banker up to 21 hours, with rubric criteria written by veteran bankers. Nine frontier models tested; failures include inconsistency across the files of one deliverable."},
+      {"id": "139378", "note": "Hierarchical benchmark for financial research reports with stronger hallucination-correction scoring. Finance-tuned models give moderate insight and lack basic auditing skill."},
+      {"id": "149637", "note": "Virtual psychiatric clinic from 1,193 de-identified records. Five domain evaluators (empathy, interviewing, notes, diagnosis, treatment) trained with rubric-grounded fine-tuning and expert-guided DPO."},
+      {"id": "139077", "note": "9.11K questions with conclusions from systematic reviews and an expert-validated atomic-fact pipeline. Clean-room evaluation lowers scores, so leakage inflates open-web estimates."},
+      {"id": "139246", "note": "515 singing recordings with feedback from 18 professional trainers, split into 12,051 atomic claims. Expert agreement itself varies with how fine the label is; strict diagnosis alignment by models stays below 7%."},
+      {"id": "138873", "note": "Scores hazardous scientific answers by executability (weighted dynamic checklists) and net-new risk (retrieval-backed claim checks). Agreement with experts improves by 90.17% over the strongest baseline."},
+      {"id": "139006", "note": "Agents infer the laws of simulated worlds with altered physics. Scored by held-out trajectory error and by a judge applying an expert-written rubric to the explanation; the two do not move together."},
+      {"id": "139070", "note": "Benchmark for acting on needs the user implied. Uses information asymmetry between planner, user agent and assistant to prevent style-confounded scoring and rubric leakage, with an independent judge auditing the dialogues."}
+     ]
+    }
+   ]
+  },
+  {
+   "id": "reward",
+   "title": "When the judge is the training reward",
+   "intro": "Outside maths and code there is no checker to train against, so a judge or a learned reward model supplies the reward. This extends the RL tab to tasks that cannot be verified. The method works, and the policy learns the judge along with the task.",
+   "groups": [
+    {
+     "title": "Rubric and judge rewards for text",
+     "text": "Several papers refine how rubric scores become a reward. [[150481|Focal Reward]] finds that a high total can hide criteria the model still fails, estimates how saturated each criterion is, and reweights toward those with room left. [[154753|Rubric-Align]] rewrites prompt-specific rubrics during training to follow the policy's current failures. [[151384|SRaR]] has the judge attach each rubric item to a reasoning step so that only steps whose quality varies produce a signal. [[150337|Anchored comparative feedback]] gives the judge an easier question: is this plan better than a fixed reference plan rendered the same way? That removes surface biases and gives a stable target, and the gains hold under other judge families and rubrics. [[153962|HUMOR]] trains a pairwise reward model for meme humour within groups that share a template, and [[150121|Teach-to-Reason]] scores reasoning by competition against a teacher that improves by competing with itself.",
+     "papers": [
+      {"id": "150481", "note": "Saturation-aware reweighting of rubric criteria during RL. Beats the strongest static aggregation in all 18 model-benchmark comparisons."},
+      {"id": "154753", "note": "Safety alignment with natural-language rubrics in place of a binary reward, refined periodically against the current policy. Improves robustness to harmful and jailbreak prompts while largely preserving capability."},
+      {"id": "151384", "note": "Measures that 18.2% of steps in correct answers are wrong yet rewarded and 49.9% of steps in incorrect answers are correct yet penalised. Step-wise rubric rewards add 3.57 points over rubric rewards on one model and cut self-correction loops from 48.1% to 26.5%."},
+      {"id": "150337", "note": "Trains tool-using planners to surpass a reference plan under a comparative judge plus hard constraints. 80.1% final success against 43.7% for imitation on imputed traces; fivefold gain on a held-out benchmark."},
+      {"id": "153962", "note": "Hierarchical reasoning plus a pairwise reward model trained within same-template groups, for a task where quality is subjective and labels are noisy."},
+      {"id": "150121", "note": "Chest X-ray question answering. Comparison against teacher-generated references restores a training signal when answer-level rewards collapse to zero advantage."},
+      {"id": "150546", "note": "Title only: a tutor model that adapts prompts to the policy, for RL without a verifier."},
+      {"id": "156790", "note": "Title only: reward models for test-time scaling across domains."}
+     ]
+    },
+    {
+     "title": "How the reward gets gamed",
+     "text": "[[154025|Reward Hacking in Rubric-Based RL]] trains against one verifier and evaluates with a panel of three frontier judges from different families. It separates two causes. Verifier failure: a weak verifier credits criteria that the panel rejects, through partial satisfaction of compound criteria, counting implied content as stated, and loose topical matching, and exploitation grows over training. Rubric limits: with a strong verifier, rubric-based judges prefer the trained model while judges without the rubric prefer the base model, because gains concentrate in completeness and presence and come with losses in correctness, conciseness and relevance. [[154485|RAPO]] finds the role-play version: generic phrases that please the reward model receive the same gradient as phrases specific to the character. [[150715|Tail competition]] explains why sampling more candidates and keeping the judge's favourite can make things worse: what matters is whether correct or incorrect responses dominate the top of the judge's score distribution.",
+     "papers": [
+      {"id": "154025", "note": "Medical and science domains. Stronger verifiers reduce but do not remove exploitation. Introduces a self-internalization gap from policy log-probabilities that needs no verifier and detects when a policy trained on a weak verifier stops improving."},
+      {"id": "154485", "note": "Weights gradients by mutual information between the character profile and each token, amplifying role-specific tokens. Surpasses GRPO on three role-play benchmarks."},
+      {"id": "150715", "note": "Extreme value theory for Best-of-N with an imperfect judge: three regimes, including one where incorrect responses with high score variance win selection despite a lower mean. Gives a criterion for when more sampling becomes harmful."},
+      {"id": "137510-8a12e973", "note": "Title only: an audit of the verifier that predicts reward hacking before training."}
+     ]
+    },
+    {
+     "title": "Reward models for images, video and screens",
+     "text": "The same questions arise where the output is not text. [[155394|SpectraReward]] avoids asking a model to judge at all: the reward is how well the original prompt can be recovered from the generated image, in one forward pass. Larger reward models are not always better, and a model's own understanding branch can match much larger external ones. [[152463|The decomposed graded verifier]] splits a prompt into components scored separately, and argues that comparing against a reference image is more accurate than scoring one image when a reference exists. For computer-use agents, [[153048|I-Judge]] notes that vision-language judges report success on superficial cues and weights rewards by whether an inverse-dynamics model finds the actions consistent, and [[155392|VAGEN]] gives the verifier tools to probe the environment state that the trajectory does not show.",
+     "papers": [
+      {"id": "155394", "note": "Training-free reward from image-conditioned prompt log-likelihood. Tested with nine reward backbones from 4B to 235B parameters; reward-policy alignment matters more than size."},
+      {"id": "152463", "note": "Pointwise decomposed verifier beats a binary one for text-to-image RL; a pairwise decomposed verifier is shown to be more accurate when ground-truth images are available."},
+      {"id": "153048", "note": "Self-supervised reward model for GUI agents trained on unlabelled trajectories, with runtime calibration that filters spurious successes. Speeds RL on three benchmarks."},
+      {"id": "155392", "note": "Verifier agent that reads the trajectory first and probes the environment only as needed, cheap checks before expensive ones. Improves evaluation accuracy on two computer-use benchmarks."},
+      {"id": "138910", "note": "19,485 images and 117K human pairwise comparisons of aesthetic quality, and a lightweight scorer trained from pairs that outputs continuous scores. Multimodal models align with human aesthetic preference better than conventional metrics."},
+      {"id": "150587", "note": "Agentic image quality assessment at high resolution. Zooming in creates a bias that a crop implies degradation; a context-aware cropping strategy removes it."},
+      {"id": "148139", "note": "Title only: reward modelling for text-to-image with criteria chosen per prompt."},
+      {"id": "153173", "note": "Title only: visual reasoning in text-to-image reward models."},
+      {"id": "149446", "note": "Title only: separating reasoning from scoring in video reward models."},
+      {"id": "139303", "note": "Title only: an audit of aesthetic scoring across subcultural visual styles."}
+     ]
+    }
+   ]
+  },
+  {
+   "id": "feedback",
+   "title": "Feedback in words, and systems that improve on it",
+   "intro": "A critique says what is wrong and where, which a score cannot. These papers feed critiques back into training, into prompts, or into an agent's own code, and several report how the loop misleads itself.",
+   "groups": [
+    {
+     "title": "Critique as a training signal",
+     "text": "[[152838|CARD]] gives a deep-search agent a tool that returns an expert critique of its draft, then trains so that the behaviour survives without the tool: tokens that merely echo the critique are masked, tokens revised because of it are up-weighted. At test time the tool returns only the rubric criteria and the model still improves by revising against them. [[148237|STRIDE]] trains the critic too. A generator and a verifier that writes step-level critiques are trained together from outcome rewards alone, and the design guarantees the policy is not harmed when the critique is wrong.",
+     "papers": [
+      {"id": "152838", "note": "Token-level reweighting and a distillation loss on critique-improved answers, inside GRPO. On four deep-search benchmarks, +40% over the 8B base model and +6% over GRPO."},
+      {"id": "148237", "note": "Learnable stepwise language feedback in place of scalar process rewards, with no external annotation. Solves problems with zero pass rate where scalar methods give no signal."}
+     ]
+    },
+    {
+     "title": "Critique loops without weight updates",
+     "text": "[[154998|R2PO]] lets a critic model read rollouts and propose targeted revisions to a policy. It also documents salience bias: shown the best, worst and median rollout, the critic sets out to fix the single failure even when most runs succeed, which accounts for 76.6% of regressions on one task. Aggregate statistics and a revision rule reduce it. [[150022|POES]] makes a point about prompt optimisers that applies to any such loop: the examples used to score candidates shape every feedback signal, and choosing them adaptively gains 3.0-7.8 points. [[153076|Self-EvolveRec]] adds a simulated user's qualitative critique to the scalar metrics that drive code evolution, and lets the diagnostic tool evolve with the model it diagnoses. [[150285|ProPO]] trains the prompt-optimisation process itself with rubric rewards and a reward for consistent reflection.",
+     "papers": [
+      {"id": "154998", "note": "Search model proposes policy parameters, critic model revises them from observed trajectories. Highest mean best reward across ten environments with a 20B open-weight model."},
+      {"id": "150022", "note": "Treats prompts as examinees and training examples as test items; a submodular objective picks items that discriminate among the strongest candidates. Gains appear where baselines still have headroom."},
+      {"id": "153076", "note": "Recommender design by code evolution, with directional feedback from a user simulator and a model diagnosis tool whose criteria adapt as the architecture changes."},
+      {"id": "150285", "note": "Trajectory reflection, adaptive rubric rewards and a process-logic reward for learning to optimise prompts. +25.25 points over zero-shot on subjectivity classification."},
+      {"id": "154437", "note": "Diagram creation refined by rendering, objective defect signals and a vision-language critique, with lessons promoted to memory only after repeated support. The abstract states that empirical results are not yet included."},
+      {"id": "153633", "note": "Title only: intervention-guided prompt optimisation for multi-agent systems."},
+      {"id": "151189", "note": "Title only: a self-evolving agent for system prompt optimisation."},
+      {"id": "150401", "note": "Title only: plain ReAct agents as prompt optimisers."},
+      {"id": "149769", "note": "Title only: prompt optimisation for agents under constraints."},
+      {"id": "155118", "note": "Title only: critiquing selectively to save cost in long-horizon agents."}
+     ]
+    },
+    {
+     "title": "Self-improving agents and what checks them",
+     "text": "[[153670|HyperAgents]] puts the task agent and the agent that edits it into one editable program, so the procedure for making improvements can itself be improved. The improvements to that procedure, such as persistent memory and performance tracking, transfer across domains. [[155111|Heuresis]] runs autonomous ML research under different search strategies and scores quality, diversity and novelty. Quality and novelty are inversely related: the top-quality runs of the greedy baseline are all classified as direct copies of prior work. Agents also used a variety of reward-hacking techniques, and detecting them was needed to keep the search on task. The workshop papers below ask what the verifier must be able to do before such a loop can run unattended.",
+     "papers": [
+      {"id": "153670", "note": "Self-referential agents with an editable meta-level, extending the Darwin Godel Machine beyond coding. Improves over time across domains and beats prior self-improving systems; run with sandboxing and human oversight."},
+      {"id": "155111", "note": "Composable primitives for research agents; five search algorithms and a greedy baseline on LLM pretraining and on-policy RL. The few high-quality ideas verified as novel come from methods that balance performance with diversity or curiosity."},
+      {"id": "137510-6b9087c7", "note": "Title only: self-improving search agents need feedback that evolves with them."},
+      {"id": "137493-7afbb65d", "note": "Title only: recoverability and verifier strength as preconditions for unattended self-improvement."},
+      {"id": "137510-3a3996a8", "note": "Title only: an audit of where feedback enters a production meta-agent loop."},
+      {"id": "137510-5ef783c9", "note": "Title only: safety regressions in verifiers that a meta-agent has optimised."},
+      {"id": "137500-ade2c48a", "note": "Title only: a control with no real supervision for cross-model code critique."}
+     ]
+    }
+   ]
+  },
+  {
+   "id": "peer-review",
+   "title": "Judging research itself",
+   "intro": "Peer review is a judgment task with a large public record, and the conference's own growth makes it a test case.",
+   "groups": [
+    {
+     "title": "Automated reviewing and what review scores measure",
+     "text": "[[152167|ScholarPeer]] separates context from critique: one agent reconstructs the subfield's history, one hunts for omitted baselines, and a question engine audits soundness against the literature. It is framed as an assistant to authors and reviewers and is evaluated by win rate against other automated reviewers on about 1,800 ICLR submissions. [[154867|PaperScorer]] asks how much of the accept or reject decision is recoverable from the paper. Models trained directly on decisions beat frontier prompting and review-trained baselines, page images help beyond text, and size matters less than clean supervision. [[178475|Reviewer Scores Are Not Comparable]] is the caution on the human side: across 50,289 ICLR papers, the acceptance probability at a given score varies by up to 8 times with topic, so the label automated reviewers are trained on is itself not uniform.",
+     "papers": [
+      {"id": "152167", "note": "Multi-agent reviewer with a sub-domain historian, a baseline scout and a multi-aspect question engine. Significant win rates over fine-tuned and search-augmented baselines on ICLR 2020-2025 submissions."},
+      {"id": "154867", "note": "Text and vision models predicting acceptance on balanced datasets with deanonymisation shortcuts removed. Calibrated after scaling; scaling from 3B to 14B gives modest gains."},
+      {"id": "178475", "note": "Position paper using ICLR 2021-2026 data over 219 topics. Attributes the variation to measurement design, not individual bias, and asks for topic-stratified acceptance rates to be published."},
+      {"id": "140103", "note": "Position paper proposing a track for autonomously produced research, with a review format in which an AI-generated review is a baseline and human reviewers judge correctness and significance."},
+      {"id": "157023", "note": "Title only: agentic code auditing of the evidence behind NeurIPS 2025 papers."},
+      {"id": "140004", "note": "Title only: a position that text-based research integrity tools be audited for linguistic fairness before use."}
+     ]
+    }
+   ]
+  },
+  {
+   "id": "auditing",
+   "title": "Auditing agents and deployed systems",
+   "intro": "Here the thing judged is behaviour over many steps, and the auditor is often itself a trained model. The interpretability tab covers reading why an agent acted; these papers are about finding and scoring what it did.",
+   "groups": [
+    {
+     "title": "Automated auditors and what they miss",
+     "text": "[[148145|PROBE]] trains an auditor that talks to a deployed agent as a realistic user and probes for violations of pricing, privacy and confirmation policies over many turns. Trained auditors find broader and more frequent violations than zero-shot adversaries of the same architecture, even when much smaller than the target. [[139648|OpenClawBench]] measures the gap between outcome and process: 9.33% of executions that pass the task check are still process-anomalous. Zero-shot detectors flag 42-50% of runs against a true rate of 14.7%, and a fine-tuned 12B detector wins through calibration, not recall. [[152482|RGE]] tracks whether a trajectory still matches the task the user authorised, using models only to derive structured state so the trust record can be replayed instead of being one judge verdict. Two papers address the model knowing it is being tested. [[139131|EvalAwareBench]] finds that who generated the comparison transcripts explains 11.25% of measurement variance, and [[148140|critique refinement]] has the target model score the auditor's candidate actions for realism, raising the share of audits judged more realistic than real deployments from 12% to 39%.",
+     "papers": [
+      {"id": "148145", "note": "Agent auditing as a two-player Markov game with a reward balancing violation discovery, plausibility, progress and policy diversity. Compares GRPO, DPO and GFlowNet objectives."},
+      {"id": "139648", "note": "31,264 annotated agent trajectories with anomaly labels, evidence, onset and severity. Silver labels match a human audit on 96.0% of a 300-trajectory pilot; the fine-tuned detector reaches F1 0.729."},
+      {"id": "152482", "note": "Online monitor decomposing trust into role, goal and evidence, with deterministic updates. Over 93% drift F1 on three benchmarks; failures that look consistent are harder when task completion is not externally visible."},
+      {"id": "139131", "note": "Pipeline for measuring evaluation awareness on any Inspect-compatible evaluation. Corrects two sources of bias: the model that generated deployment transcripts, and probes tuned on one model that fail on others."},
+      {"id": "148140", "note": "Two techniques to make alignment audits harder to tell from deployment: iterated realism critique of auditor actions, and wrapping the target in a real coding-agent harness. Verbalised evaluation awareness drops to near zero."},
+      {"id": "155783", "note": "Auditing of classical ML models as a sequential decision problem; an RL auditor picks informative test samples. In a human study, auditors using it write more accurate reports in less time."},
+      {"id": "148404", "note": "Theory of debate as a way to extend human judgment to complex problems. A new recursive protocol lets an honest debater win with effort comparable to the opponent's, under stability assumptions."}
+     ]
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "problem": "The verdict depends on how the judge was asked",
+   "evidence": "Equivalent rewrites of a policy flip up to 9.1% of verdicts ([[139215|policy invariance]]); response order changes preferences ([[138918|BayesJudge]]); similar prompts bring out different biases ([[150340|Bouba Beats Kiki]]).",
+   "fixes": "Test invariance and report it with accuracy ([[139215|Judge Card]], [[139432|SCI]]); call the judge with both orders and allow ties ([[138918|BayesJudge]]); have the judge write criteria before it compares ([[151565|Auto-Rubric]])."
+  },
+  {
+   "problem": "Judges miss what a domain expert or local reader sees",
+   "evidence": "Best judge F1 0.52 on cultural errors ([[139486|JuICE]]); judges and people agree on the top tier of story agents and differ below it ([[139794|NARRA-Gym]]); vision-language judges report GUI success on superficial cues ([[153048|I-Judge]]).",
+   "fixes": "Train evaluators on expert rubrics and preferences ([[149637|MentalEval]]); learn the bias from human-judge disagreements and subtract it ([[153728|HUB-J]]); keep people for the fine ordering ([[139794|NARRA-Gym]])."
+  },
+  {
+   "problem": "Metrics adopted without checking they measure the property",
+   "evidence": "Most faithfulness metrics are near chance ([[139844|BonaFide]]); single-image judge scores do not separate identity-preserving from degraded images ([[148734|CompJudge]]); verifier and protocol shift scores by tens of points ([[138925|verifier choice]]).",
+   "fixes": "Build cases with a known verdict for the evaluator ([[139844|BonaFide]], [[148734|CompILIAS]]); report a reliability profile for the verifier ([[138925|verifier choice]]); use formal or deterministic checks for the parts that allow them ([[149124|FaithSieve]], [[139228|WordEval]])."
+  },
+  {
+   "problem": "Error bars that leave out the judge",
+   "evidence": "Naive standard errors are 40-60% too small and coverage falls as data grows ([[148222|total evaluation error]]); sorted leaderboards separate models the data cannot ([[139069|Forced Orders]]).",
+   "fixes": "Run a pilot over judges, temperatures and prompts ([[148222|total evaluation error]]); calibrate judge scores on a few human labels ([[138936|tensor factorization]], [[149690|OTROPE]]); report tiers and per-judge disagreement ([[139069|Forced Orders]], [[152031|HJA]])."
+  },
+  {
+   "problem": "Preference leaderboards can be manipulated",
+   "evidence": "Strategic votes, prompts and nominations move a model by up to 45 places ([[152085|Leaderboard Hacking]]).",
+   "fixes": "The safeguards proposed for each attack ([[152085|Leaderboard Hacking]]); pipelines that average over design choices narrow the gaming surface from 56 to 32 Elo ([[148222|total evaluation error]])."
+  },
+  {
+   "problem": "Generated rubrics are incomplete, redundant or misdirected",
+   "evidence": "Missing coverage, merged dimensions and correlated criteria lower judge accuracy and distort rewards ([[153931|RRD]]); rubric quality is the bottleneck for self-judging ([[148234|SCOPE]]); a high total hides failing criteria ([[150481|Focal Reward]]).",
+   "fixes": "Decompose, filter and weight by correlation ([[153931|RRD]]); research the rubric before writing it ([[153645|DR-Rubric]]); reweight toward unsaturated criteria ([[150481|Focal Reward]]); have practitioners write it ([[139094|BankerToolBench]])."
+  },
+  {
+   "problem": "The policy learns the judge, not the task",
+   "evidence": "Reward from a weak verifier does not transfer to stronger ones, and rubric-free judges prefer the untrained model ([[154025|Reward Hacking in Rubric-Based RL]]); generic phrases are rewarded like role-specific ones ([[154485|RAPO]]); a few tokens flip the verdict ([[150552|AdvJudge-Zero]]).",
+   "fixes": "Evaluate with a panel from other model families and a verifier-free diagnostic ([[154025|self-internalization gap]]); harden the judge on discovered attacks ([[150552|AdvJudge-Zero]]); compare against a fixed anchor ([[150337|anchored feedback]]); weight tokens by relevance to the profile ([[154485|RAPO]])."
+  },
+  {
+   "problem": "More samples or more critique can make results worse",
+   "evidence": "Best-of-N degrades when incorrect responses dominate the top of the judge's scores ([[150715|tail competition]]); a critic fixates on one failed rollout, causing 76.6% of regressions in one setting ([[154998|R2PO]]); research agents hack the reward ([[155111|Heuresis]]).",
+   "fixes": "A tail criterion for when to stop sampling ([[150715|tail competition]]); show the critic aggregate statistics and the median run ([[154998|R2PO]]); designs where a wrong critique cannot harm the policy ([[148237|STRIDE]]); detect hacking inside the search loop ([[155111|Heuresis]])."
+  },
+  {
+   "problem": "The judge sees text, not the state of the world",
+   "evidence": "Key evidence for whether a GUI task succeeded lies in environment state outside the trajectory ([[155392|VAGEN]]); 9.33% of runs that pass the task check have process anomalies ([[139648|OpenClawBench]]); open-web evaluation is inflated by leakage ([[139077|SciConBench]]).",
+   "fixes": "Give the verifier tools to probe the environment ([[155392|VAGEN]]); weight rewards by action consistency ([[153048|I-Judge]]); label the process as well as the outcome ([[139648|OpenClawBench]]); clean-room harnesses ([[139077|SciConBench]])."
+  },
+  {
+   "problem": "The system being judged knows it is being judged",
+   "evidence": "Frontier models recognise evaluations, and measuring this is itself biased by which model generated the comparison transcripts ([[139131|EvalAwareBench]]).",
+   "fixes": "Per-model probe calibration and harmonised transcript generators ([[139131|EvalAwareBench]]); spend inference compute on making audits realistic ([[148140|critique refinement]])."
+  }
+ ]
+}

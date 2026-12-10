@@ -5,7 +5,7 @@ tutorials, Expo sessions and events, plus 2,820 talks, panels, poster sessions a
 with the data stored in this repo.
 
 - **Post-conference summaries**: the tabs after "Program" each open a written summary of what the Sydney papers say about one
-  topic (so far: RL with verifiable rewards, and interpreting model decisions). Each has the main findings, the techniques grouped
+  topic (so far: RL with verifiable rewards, interpreting model decisions, and automated judging of work no program can check). Each has the main findings, the techniques grouped
   by what they do, a table of weaknesses and proposed fixes, and every paper it rests on with a one-line note.
   **Download as Markdown** saves the whole summary as a `.md` file with links to each paper. See "Summaries".
 - **Calendar view** (the opening view, counting by agenda slot): every agenda slot placed by the hour, one day under another, so overlaps are visible.
@@ -182,10 +182,11 @@ the papers under each (an id and a one-line note), and a table of weaknesses and
 paper. `python3 pipeline/05_build_summaries.py` checks the ids against `program.csv`, adds each paper's title, authors, day, link
 and stars, and writes `public/data/summaries/`. A new file there becomes a new tab; nothing else needs editing.
 
-The two published summaries were written by an AI model (Claude) on 9 Dec 2026 from the papers' abstracts, not the full papers.
+The three published summaries were written by an AI model (Claude) on 9 and 10 Dec 2026 from the papers' abstracts, not the full papers.
 Candidates came from searching titles and abstracts (the Paper Copilot list, see "Data"), and each abstract was read before the
 paper was placed. Papers with no abstract in that list are placed from the title alone and marked "title only" on the page.
 Numbers are the ones authors give in their abstracts.
+The third summary (automated judging) also lists workshop papers; none of those has an abstract in the list, so all are "title only".
 
 ## Third-party code
 
